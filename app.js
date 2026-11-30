@@ -774,7 +774,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
   };
   // Holdings earnings notes. Dates for MU/CRDO are also in upgrades.js; timing and PLTR (not on the board) are recorded here.
   const EARN_NOTES = {
-    MU: { date: "2026-12-23" },
+    MU: { date: "2026-12-17" },  // Micron IR Nov 19, 2026: fiscal Q1 call Dec 17, 2:30 p.m. Mountain time
     CRDO: { date: "2026-12-01", timing: "after close" },
     PLTR: { date: "2027-02-01", timing: "after close", estimate: true },
   };
@@ -1561,6 +1561,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     if (chartDrawer) chartDrawer.scrollTop = 0;
     openTvChart(t);
     try { if (window.__NX) window.__NX.detailOpt(t); } catch (_) {}
+    try { if (window.THESIS_CARD_UI) window.THESIS_CARD_UI.render(t); } catch (err) { console.warn("thesis card", err); }
   }
 
   function closeChart(fromRouter) {
@@ -1581,6 +1582,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     destroyCharts();
     { const h = document.getElementById("tv-chart"); if (h) h.innerHTML = ""; }
     setChartStatus(null);
+    try { if (window.THESIS_CARD_UI) window.THESIS_CARD_UI.clear(); } catch (_) {}
     try {
       const u = new URL(location.href);
       u.searchParams.delete("ticker");
@@ -1641,7 +1643,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     btn.className = "chip pack-chip";
     btn.dataset.packId = p.id;
     btn.innerHTML = `${SHORT[p.name] || p.name}<b>${p.count}</b>`;
-    btn.title = p.name;
+    btn.title = p.note ? `${p.name} — ${p.note}` : p.name;
     btn.addEventListener("click", () => {
       if (state.packIds.has(p.id)) state.packIds.delete(p.id);
       else state.packIds.add(p.id);
@@ -1650,6 +1652,30 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     });
     packChips.appendChild(wrapChipWithScreener(btn, p.id, p.name));
   });
+
+  const packNotesEl = document.getElementById("pack-def-notes");
+  if (packNotesEl) {
+    const notes = (data.packs || []).filter((p) => p.note);
+    if (notes.length) {
+      packNotesEl.hidden = false;
+      packNotesEl.innerHTML = notes.map((p) => `<span><b>${escapeHtml(SHORT[p.name] || p.name)}:</b> ${escapeHtml(p.note)}</span>`).join("");
+    }
+  }
+
+  const chNotes = document.getElementById("channel-refresh-notes");
+  if (chNotes) {
+    const ch = data.channelRefresh || {};
+    const bits = [];
+    if (ch.ttf === "ok") bits.push("TTF source list refreshed Nov 30, 2026 from free captions.");
+    if (ch.ttg === "ok-with-gaps") bits.push("TTG source list refreshed Nov 30, 2026 from free captions, with gaps: 12 of 31 new recaps were rate-limited, so only titles and descriptions were used for those videos.");
+    if (ch.tsm === "pending") bits.push("TSM refresh pending — YouTube rate-limited captions; the Sep 30, 2026 captioned file is still in use.");
+    bits.push("ANT and SPCX are channel labels (Anthropic, SpaceX), not verified tickers, so they have no quote rows.");
+    if (bits.length) {
+      chNotes.hidden = false;
+      chNotes.textContent = bits.join(" ");
+    }
+  }
+
 
   // Additive pack chips (teal/green; same OR filter via state.packIds) + Finviz links
   const additiveChips = $("#additive-pack-chips");
