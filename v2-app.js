@@ -1,4 +1,4 @@
-/* Bearish Bulls Picks — redesign v2 (R1+R2). Research only. Never invents data. */
+/* Bearish Bulls Picks — redesign v2 (R1–R4). Research only. Never invents data. */
 (function () {
   "use strict";
 
@@ -118,16 +118,39 @@
   function addPacks() {
     return ((window.ADDITIVE_PACKS && window.ADDITIVE_PACKS.packs) || (window.additivePacks && window.additivePacks.packs) || []);
   }
+  function nPacks() {
+    return (window.N_PACKS && window.N_PACKS.packs) || [];
+  }
+  function nPackOf(id) {
+    return nPacks().find((p) => p.id === id) || null;
+  }
+  function s5LabTickers() {
+    return ((window.N_PACKS && window.N_PACKS.s5Lab && window.N_PACKS.s5Lab.tickers) || []);
+  }
   function screensOf(s) {
     const ids = new Set(s.packIds || []);
     addPacks().forEach((p) => { if ((p.tickers || []).indexOf(s.ticker) !== -1) ids.add(p.id); });
+    nPacks().forEach((p) => { if ((p.tickers || []).indexOf(s.ticker) !== -1) ids.add(p.id); });
     return Array.from(ids);
+  }
+  function badgesOf(t) {
+    const out = [];
+    nPacks().forEach((p) => {
+      const b = (p.badges && p.badges[t]) || [];
+      b.forEach((x) => { if (out.indexOf(x) === -1) out.push(x); });
+      if ((p.s1Overlay || []).indexOf(t) !== -1 && out.indexOf("SEPA / pullback setup") === -1) out.push("SEPA / pullback setup");
+    });
+    if (s5LabTickers().indexOf(t) !== -1) out.push("S5 lab (higher-risk)");
+    return out;
   }
   function packName(id) {
     const p = ((window.WATCHLIST || {}).packs || []).find((x) => x.id === id);
     if (p) return SHORT_PACK[p.name] || p.name;
     const a = addPacks().find((x) => x.id === id);
     if (a) return SHORT_PACK[a.name] || a.name;
+    const n = nPackOf(id);
+    if (n) return (n.code ? n.code + " " : "") + n.name;
+    if (id === "s5-lab") return "S5 lab (higher-risk)";
     return id.replace(/-/g, " ");
   }
   function humanizeRule(s) {
@@ -273,7 +296,8 @@
     let rows = boardRows();
     const q = state.boardQ.trim().toLowerCase();
     if (q) rows = rows.filter((s) => (s.ticker || "").toLowerCase().indexOf(q) !== -1 || (s.name || "").toLowerCase().indexOf(q) !== -1);
-    if (state.boardPack !== "all") rows = rows.filter((s) => s._screens.indexOf(state.boardPack) !== -1);
+    if (state.boardPack === "s5-lab") rows = rows.filter((s) => s5LabTickers().indexOf(s.ticker) !== -1);
+    else if (state.boardPack !== "all") rows = rows.filter((s) => s._screens.indexOf(state.boardPack) !== -1);
     const parts = (state.boardSort || "score-desc").split("-");
     const key = parts[0];
     const mul = parts[1] === "asc" ? 1 : -1;
@@ -289,7 +313,9 @@
     const shown = state.boardAll ? rows : rows.slice(0, 40);
     const packs = (window.WATCHLIST && window.WATCHLIST.packs) || [];
     const add = addPacks();
-    const packOpts = packs.concat(add).map((p) => '<option value="' + esc(p.id) + '"' + (state.boardPack === p.id ? " selected" : "") + ">" + esc(p.name) + "</option>").join("");
+    const nopts = nPacks().map((p) => '<option value="' + esc(p.id) + '"' + (state.boardPack === p.id ? " selected" : "") + ">" + esc((p.code ? p.code + " " : "") + p.name) + "</option>").join("");
+    const packOpts = nopts + '<option disabled>--- frozen v2.1 ---</option>' + packs.concat(add).map((p) => '<option value="' + esc(p.id) + '"' + (state.boardPack === p.id ? " selected" : "") + ">" + esc(p.name) + "</option>").join("") +
+      '<option disabled>--- isolated lab ---</option><option value="s5-lab"' + (state.boardPack === "s5-lab" ? " selected" : "") + ">S5 lab (higher-risk)</option>";
     const body = shown.map((s) => {
       const chips = s._screens.slice(0, 3).map((id) => '<span class="chip">' + esc(packName(id)) + "</span>").join(" ");
       const more = s._screens.length > 3 ? ' <span class="chip">+' + (s._screens.length - 3) + "</span>" : "";
@@ -303,7 +329,7 @@
       return '<option value="' + val + '"' + (state.boardSort === val ? " selected" : "") + ">" + label + "</option>";
     };
     return '<h2 style="font-size:20px;letter-spacing:-0.02em;margin:0 0 6px">Board</h2>' +
-      '<p class="lede">Stocks only. Index and sector tickets are off this table. Combined score is the headline number (enter 72 / exit 68). Quotes missing are labeled, not invented.</p>' +
+      '<p class="lede">Stocks only. Index and sector tickets are off this table. Combined score is the headline number (enter 72 / exit 68). N1–N8 run in parallel with frozen v2.1 and TTF×Books packs. S1 and S6 are no longer membership packs. Quotes missing are labeled, not invented.</p>' +
       '<div class="controls">' +
         '<label class="sr-only" for="board-q">Search</label><input id="board-q" type="search" placeholder="Search ticker or name" value="' + esc(state.boardQ) + '">' +
         '<label class="sr-only" for="board-sort">Sort</label><select id="board-sort">' +
@@ -504,7 +530,19 @@
       '<div class="perf-pills"><span class="chip">' + snaps.filter(function (s) { return !s.backfilled; }).length + " forward snapshots</span>" +
       '<span class="chip">' + snaps.filter(function (s) { return s.backfilled; }).length + " reconstructed Oct snapshots, excluded from the averages</span></div>" +
       '<div class="tbl-wrap"><table class="board perf-table" aria-label="Pack track record versus SPY and QQQ, backfill excluded"><thead><tr><th>Pack</th>' + W.map(function (p) { return "<th>" + esc(p[1]) + "</th>"; }).join("") + "</tr></thead><tbody>" + body + "</tbody></table></div>" +
-      '<p class="tbl-note">Hit rate is the share of completed, non-backfilled cohorts that beat SPY. “Worst cohort” is the weakest completed horizon return in that set — it is not a path drawdown. Approved v2.1 pack definitions were not changed in this rebuild.</p>';
+      '<p class="tbl-note">Hit rate is the share of completed, non-backfilled cohorts that beat SPY. “Worst cohort” is the weakest completed horizon return in that set — it is not a path drawdown. Approved v2.1 pack definitions were not changed in this rebuild.</p>' +
+      renderNSeriesNote();
+  }
+  function renderNSeriesNote() {
+    const N = window.N_PACKS;
+    const start = (N && N.seriesStart) || "2026-11-30";
+    const ready = N && N.official;
+    return '<article class="card panel" style="margin-top:22px"><h2>N1–N8 series (separate history)</h2>' +
+      "<p>The new screens start on " + esc(start) + ". They are <strong>not</strong> spliced onto the v2.1 or TTF×Books averages above, and no backfilled membership was invented for earlier dates. " +
+      (ready
+        ? "The first official post-close capture is on file. One-week, four-week, and twelve-week windows will stay insufficient data until those horizons actually elapse."
+        : "The first official capture is still pending the post-close Finviz run, so N-pack track-record windows are Not ready.") +
+      ' See <a href="#/screens">N1–N8 screens</a>.</p></article>';
   }
 
   function renderValidation() {
@@ -514,7 +552,7 @@
     return '<p class="kicker" style="margin-top:18px">Research only</p><h1>Point-in-time validation</h1>' +
       '<div class="headline"><strong>' + esc(site.headline || "No statistically supported beat yet") + ".</strong> " + esc(site.why || "") + "</div>" +
       '<p class="lede">As of ' + esc(P.as_of || "") + ". Prices through " + esc(P.prices_through || "") + ". Deflated Sharpe at or above 0.95 would be a strong result; under 0.5 is treated as noise in this file. Highest in the file: " + esc(site.highest_dsr) + " (" + esc(site.highest_dsr_pack || "") + "). Probabilities are a " + esc(site.probabilities_label || "model estimate") + " until about " + esc(site.calibrated_after || "2026-12-23") + ".</p>" +
-      '<details class="more"><summary>Learn more</summary><p>' + esc(((P.caveats || []).join(" ")) || (P.disclaimer || "Method notes are in the PIT file.")) + " November 27 backfill is excluded. A new screen series, if approved later, will not be spliced onto this history.</p></details>";
+      '<details class="more"><summary>Learn more</summary><p>' + esc(((P.caveats || []).join(" ")) || (P.disclaimer || "Method notes are in the PIT file.")) + " November 27 backfill is excluded. The N1–N8 series starts 2026-11-30 and is not spliced onto this v2.1 history.</p></details>";
   }
 
   function renderExits() {
@@ -530,9 +568,73 @@
   }
 
   function renderBooks() {
-    return '<p class="kicker" style="margin-top:18px">Research only</p><h1>Books</h1>' +
-      '<p class="lede">Stock and options rules already on this site stay in force. A wider book and screener rewrite (R3-R4) is a later, separate step. Approved v2.1 packs are unchanged.</p>' +
-      '<div class="more-list"><a href="legacy.html#/books"><h3>Open the older books page</h3><p>The previous book-alignment view, kept as a legacy tool.</p></a></div>';
+    const B = window.BOOKS_R3;
+    const rules = (B && B.rules) || [];
+    const by = {};
+    rules.forEach(function (r) {
+      const k = r.bookId || r.book;
+      if (!by[k]) by[k] = { title: r.book, rows: [] };
+      by[k].rows.push(r);
+    });
+    const books = Object.keys(by).map(function (k) {
+      const b = by[k];
+      const lis = b.rows.map(function (r) {
+        return "<li><strong>" + esc(r.id) + ".</strong> " + esc(r.rule) + " — " + esc(r.test) +
+          " <span class=\"muted\">(" + esc(r.kind) + (r.usedIn && r.usedIn.length ? "; " + r.usedIn.join(", ") : "") + ")</span><br><span class=\"cite\">" + esc(r.source) + "</span></li>";
+      }).join("");
+      return "<article class=\"card panel book-card\"><h2>" + esc(b.title) + "</h2><ul>" + lis + "</ul></article>";
+    }).join("");
+    return '<p class="kicker" style="margin-top:18px">Research only · legal sources only</p><h1>Book rules</h1>' +
+      '<p class="lede">The 18 scoring rules already on this site stay in force, and v2.1 pack definitions were not changed. Below are the R3 extracts from 12 works, written only from author, publisher, company, foundation, or faculty sources already allowed in the library policy. Full texts still under copyright that are not on this box were not downloaded. Missing page numbers and missing filing inputs are labeled, not invented.</p>' +
+      (books || "<p>Book-rule file is not loaded.</p>") +
+      '<p class="tbl-note">Citations and the full write-up live in library/BOOKS-RULES-R3.md. Options rules remain in BOOKS-RULES-OPTIONS.md. Atlas can later upload purchased PDFs to add page citations.</p>' +
+      '<div class="more-list"><a href="legacy.html#/books"><h3>Older books-alignment page</h3><p>The previous alignment view, kept as a legacy tool.</p></a></div>';
+  }
+  function renderScreens() {
+    const N = window.N_PACKS;
+    if (!N) return '<p class="kicker" style="margin-top:18px">Research only</p><h1>Screens</h1><p class="lede">The N-pack file is not loaded. No membership is invented.</p>';
+    const status = N.official ? ("First official capture " + (N.asOf ? fmtCT(N.asOf) : "on file") + ".") :
+      (N.firstCaptureStatus === "pending-post-close" ? "First official capture is the post-close Finviz run today. Membership is Not ready until that capture lands. No backfill was invented." :
+        "A capture is on file but is not yet the official post-close stamp.");
+    const cards = (N.packs || []).map(function (p) {
+      const members = (p.tickers || []).map(function (t) {
+        return '<a href="#/stock/' + encodeURIComponent(t) + '">' + esc(t) + "</a>";
+      }).join(", ");
+      const near = (p.nearMiss || []).slice(0, 8).map(function (n) {
+        return "<li><a href=\"#/stock/" + encodeURIComponent(n.ticker) + "\">" + esc(n.ticker) + "</a> — " + esc(n.why) + "</li>";
+      }).join("");
+      const dropped = (p.filtersDroppedByFinviz || []).length ? "<p class=\"note\">Finviz dropped filters: " + esc(p.filtersDroppedByFinviz.join(", ")) + ".</p>" : "";
+      return '<article class="card panel"><div class="hd"><h2 style="margin:0">' + esc(p.code + " · " + p.name) + "</h2><span class=\"chip\">" +
+        (p.status === "captured" ? (p.count + " names") : "Not ready") + "</span></div>" +
+        "<p>" + esc(p.purpose || "") + "</p>" +
+        (p.status === "captured" ? ("<p>" + (members || "<span class=\"miss\">No name cleared the post-filters.</span>") + "</p>" +
+          (p.finvizCount != null ? "<p class=\"muted\">Finviz pre-filter: " + p.finvizCount + " names (capped at 200). Post-filters then applied.</p>" : "") +
+          (near ? "<details class=\"more\"><summary>Near misses (" + p.nearMiss.length + ")</summary><ul>" + near + "</ul></details>" : ""))
+          : "<p class=\"miss\">Membership is Not ready until the first official capture.</p>") +
+        dropped +
+        '<details class="more"><summary>Filters and sources</summary><p>' + esc((p.mapsTo || []).join(" · ")) + "</p>" +
+        (p.publicUrl ? "<p><a href=\"" + esc(p.publicUrl) + "\" target=\"_blank\" rel=\"noopener\">Finviz public URL</a></p>" : "") +
+        ((p.postFilters || []).map(function (f) { return "<p>" + esc(f.rule || f) + "</p>"; }).join("")) + "</details></article>";
+    }).join("");
+    const plan = N.s1s6 || {};
+    const s5 = N.s5Lab || {};
+    const s6 = N.s6Context || {};
+    const s5list = (s5.tickers || []).slice(0, 36).map(function (t) { return '<a href="#/stock/' + encodeURIComponent(t) + '">' + esc(t) + "</a>"; }).join(", ");
+    return '<p class="kicker" style="margin-top:18px">Research only · new series, not spliced onto v2.1 history</p><h1>N1–N8 screens</h1>' +
+      '<p class="lede">' + esc(N.note || "") + " " + esc(status) + ' Frozen v2.1 and TTF×Books packs still run in parallel and still feed the public track record.</p>' +
+      cards +
+      '<h2 style="font-size:18px;margin-top:28px">S1–S6 in the interface</h2>' +
+      "<ul class=\"plan-list\">" +
+        "<li><strong>S1 Pullback to trend</strong> — " + esc(plan.s1 || "Retired as a pack; setup overlay only.") + "</li>" +
+        "<li><strong>S2 Earnings momentum</strong> — " + esc(plan.s2 || "Promoted to N6.") + "</li>" +
+        "<li><strong>S3 RS leaders</strong> — " + esc(plan.s3 || "Merged into N5 as a badge.") + "</li>" +
+        "<li><strong>S4 Base breakout</strong> — " + esc(plan.s4 || "Merged into N5 as a badge.") + "</li>" +
+        "<li><strong>S5 Oversold quality</strong> — " + esc(plan.s5 || "Isolated higher-risk lab.") + " " +
+          (s5.count ? (s5.count + " names today (not mixed into the Top 5): " + s5list) : "List is Not ready.") + "</li>" +
+        "<li><strong>S6 Sector rotation</strong> — " + esc(plan.s6 || "Retired as a pack; market context only.") +
+          (s6.count ? " (" + s6.count + " names kept as context, not as a membership pack)." : "") + "</li>" +
+      "</ul>" +
+      '<p class="tbl-note">The underlying S1–S6 capture files are still saved. They are just not shown as peer packs on this page or in the Top 5.</p>';
   }
   function renderGate() {
     const G = window.GATE_SUMMARY;
@@ -577,7 +679,8 @@
       '<div class="more-list">' +
         '<a href="#/validation"><h3>Validation</h3><p>Point-in-time results. No statistically supported beat is claimed until the file says so.</p></a>' +
         '<a href="#/exits"><h3>Exits and decay</h3><p>What the file shows after names leave a pack or cross 72 / 68.</p></a>' +
-        '<a href="#/books"><h3>Books</h3><p>Current book rules stay in force. The wider rewrite comes later.</p></a>' +
+        '<a href="#/screens"><h3>N1–N8 screens</h3><p>The new lineup, running in parallel with frozen v2.1 packs. S1–S6 are retired, merged, or isolated here — their files are kept.</p></a>' +
+        '<a href="#/books"><h3>Books</h3><p>R3 rule extracts from 12 works, with legal citations. The 18 existing scoring rules stay in force.</p></a>' +
         '<a href="legacy.html#/spy"><h3>SPY playbook</h3><p>Short-dated index context. This is not the 45-90 day swing-call list.</p></a>' +
         '<a href="#/gate"><h3>Quality gate</h3><p>Today’s mechanical sample — pass, fail, or not in the sample.</p></a>' +
         '<a href="#/market"><h3>Market news</h3><p>Cited headlines, when the market file is present.</p></a>' +
@@ -593,7 +696,7 @@
         '<a href="legacy.html#/lab"><h3>Research lab (legacy)</h3><p>The old tool grid, unchanged.</p></a>' +
         '<a href="legacy.html#/watchlist"><h3>Old watchlist page</h3><p>The previous full list view, now folded into Today’s board.</p></a>' +
         '<a href="legacy.html#/table"><h3>Table / compare</h3><p>Legacy compare table.</p></a>' +
-        '<a href="legacy.html#/screens"><h3>Six screens and investor presets</h3><p>Legacy pack browsers. v2.1 definitions were not changed.</p></a>' +
+        '<a href="legacy.html#/screens"><h3>Six screens and investor presets (legacy files)</h3><p>S1–S6 and A–F files are still captured. The main site now uses N1–N8, with S1–S6 retired, merged, or isolated.</p></a>' +
       "</div></details>";
   }
 
@@ -647,8 +750,12 @@
       if (score != null) why.push("Combined score is " + score + " (enter " + enter + ", exit " + exit + ").");
       const scn = s ? screensOf(s) : [];
       if (scn.length) why.push("Clears " + scn.length + " screen" + (scn.length === 1 ? "" : "s") + ": " + scn.map(packName).join(", ") + ".");
-      else why.push("This name is on the board but is not in a v2.1 pack today.");
+      else why.push("This name is on the board but is not in a v2.1 or N pack today.");
     }
+    const nHits = nPacks().filter(function (p) { return (p.tickers || []).indexOf(t) !== -1; });
+    if (nHits.length) why.push("In the new series: " + nHits.map(function (p) { return p.code + " " + p.name; }).join(", ") + ".");
+    const bdg = badgesOf(t);
+    if (bdg.length) why.push("Setup badges: " + bdg.join("; ") + ".");
     if (card && card.thesis) why.push(String(card.thesis).split("|")[0].trim());
     const risks = [];
     if (H && H.swap_line && H.swap_line.status === "above line" && livePx != null && H.price && livePx < H.price.close) {
@@ -662,6 +769,7 @@
       risks.push("Position size is insufficient data, so this page does not size a share count.");
     }
     (card && card.risks || []).slice(0, 3).forEach(function (r) { risks.push(r); });
+    risks.push("A Beneish M-score is Not ready — the eight filing ratios are not computed in the current file, so no manipulation flag is shown.");
     if (!risks.length) risks.push("Inputs that would change the call are listed below when the file has them. Missing inputs are not filled in.");
     const change = ((card && (card.whatWouldChangeTheThesis || card.invalidation)) || []).slice();
     if (score != null) change.unshift("A combined score drop below " + exit + " would hit the exit line.");
@@ -674,11 +782,17 @@
     const valText = valPeer && valPeer.pe && valPeer.pe.value != null
       ? ("P/E " + Number(valPeer.pe.value).toFixed(1) + " vs peer median " + Number(valPeer.pe.peer_median).toFixed(1) + (valPeer.pe.premium_vs_median_pct != null ? " (" + (valPeer.pe.premium_vs_median_pct > 0 ? "+" : "") + valPeer.pe.premium_vs_median_pct + "%)" : ""))
       : "Not ready";
-    const valSub = valPeer && valPeer.pe && valPeer.pe.value != null
-      ? ("Peer set is other board names in the same TradingView industry. Own-history percentile is not in this file, so it is not shown.")
-      : "Own-history percentile and peer multiples were not in the loaded files for this name.";
-    const qVal = (kn.fScore && kn.fScore.value != null) ? ("F-score " + kn.fScore.value) : (fam && fam.quality != null ? String(fam.quality) : (fac && fac.quality != null ? String(fac.quality) : "Not ready"));
-    const qSub = (kn.fScore && kn.fScore.value != null) ? "Piotroski F-score from the scores file." : (fam || fac ? "Quality family or factor score from the combined file. A numeric F-score was not printed for this name." : "A numeric quality or F-score was not in the file.");
+    const valSub = "Versus its own history: Not ready — this file does not keep a history of this name’s valuation multiples, so no percentile is invented. " +
+      (valPeer && valPeer.pe && valPeer.pe.value != null
+        ? "Versus peers: other board names in the same TradingView industry."
+        : "Versus peers: Not ready — peer multiples were not in the loaded files for this name.");
+    const fscoreVal = (kn.fScore && kn.fScore.value != null) ? kn.fScore.value : (rec && rec.fscore);
+    const qFam = fam && fam.quality != null ? fam.quality : (fac && fac.quality);
+    const qVal = fscoreVal != null && qFam != null ? ("F " + fscoreVal + " · quality " + qFam) : (fscoreVal != null ? ("F-score " + fscoreVal) : (qFam != null ? String(qFam) : "Not ready"));
+    const gpa = rec && rec.metrics && rec.metrics.gpa;
+    const qSub = (fscoreVal != null ? "Piotroski F-score from the combined file. " : "A numeric F-score is Not ready for this name. ") +
+      (qFam != null ? "Quality family score " + qFam + " is a provisional combined-file reading. " : "") +
+      (gpa != null ? "Gross profits/assets " + Number(gpa).toFixed(2) + " (Novy-Marx; books cut is 0.33)." : "Gross profitability is Not ready.");
     const gVal = (kn.forwardGrowth && kn.forwardGrowth.next_fy_eps_growth_pct != null) ? (Number(kn.forwardGrowth.next_fy_eps_growth_pct).toFixed(1) + "% fwd EPS") : (fam && fam.growth != null ? String(fam.growth) : (fac && fac.growth != null ? String(fac.growth) : "Not ready"));
     const gSub = (kn.revenueGrowth && kn.revenueGrowth.latest_quarter_yoy_pct != null) ? ("Latest quarter revenue +" + kn.revenueGrowth.latest_quarter_yoy_pct + "% YoY" + (kn.revenueGrowth.latest_quarter_frame ? " (" + kn.revenueGrowth.latest_quarter_frame + ")" : "") + ".") : (fam || fac ? "Growth family or factor score from the combined file." : "A standalone growth score was not in the file.");
     const tech = rec && rec.tech;
@@ -832,6 +946,7 @@
     else if (view === "validation") app.innerHTML = renderValidation();
     else if (view === "exits") app.innerHTML = renderExits();
     else if (view === "books") app.innerHTML = renderBooks();
+    else if (view === "screens") app.innerHTML = renderScreens();
     else if (view === "gate") app.innerHTML = renderGate();
     else if (view === "market") app.innerHTML = renderMarket();
     else if (view === "more") app.innerHTML = renderMore();

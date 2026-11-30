@@ -341,3 +341,11 @@ details.more summary { cursor: pointer; font-weight: 650; color: var(--ink); }
 
 .fb label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
 .fb input, .fb textarea { width: 100%; }
+
+.book-card ul { margin: 8px 0 0; padding-left: 18px; }
+.book-card li { margin: 0 0 8px; font-size: 14px; line-height: 1.45; }
+.book-card .cite { color: var(--muted); font-size: 12px; }
+.muted { color: var(--muted); }
+.plan-list { margin: 8px 0 16px; padding-left: 18px; }
+.plan-list li { margin: 0 0 8px; font-size: 15px; line-height: 1.45; }
+.book-card h2, .card.panel h2 { font-size: 16px; }
