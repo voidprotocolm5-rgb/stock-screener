@@ -1,14 +1,34 @@
 {
- "updatedAt": "2026-11-25T15:12:08-0600",
- "tickers": 288,
- "files": 1728,
- "good": 1722,
- "coveragePct": 99.7,
- "tickersFull": 287,
- "tickersWithAnyChart": 287,
+ "updatedAt": "2026-11-30T12:21:43-0600",
+ "tickers": 354,
+ "files": 2124,
+ "good": 2110,
+ "coveragePct": 99.3,
+ "tickersFull": 351,
+ "tickersWithAnyChart": 352,
  "misses": [
   {
+   "ticker": "BRK.B",
+   "missingRanges": [
+    "1d",
+    "5d"
+   ],
+   "reason": "no data from Yahoo chart API (both hosts) or Nasdaq API \u2014 symbol has no price history"
+  },
+  {
    "ticker": "MPW",
+   "missingRanges": [
+    "1d",
+    "5d",
+    "1mo",
+    "3mo",
+    "1y",
+    "ytd"
+   ],
+   "reason": "no data from Yahoo chart API (both hosts) or Nasdaq API \u2014 symbol has no price history"
+  },
+  {
+   "ticker": "VIX",
    "missingRanges": [
     "1d",
     "5d",

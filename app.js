@@ -708,6 +708,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     </article>`;
   }
   function viewOptionPicks(root, d) {
+    if (window.PHASE2 && window.PHASE2.gateOptions) d = window.PHASE2.gateOptions(d);
     const from = d.quotesFrom ? fmtCT(d.quotesFrom, { weekday: "short", month: "short", day: "numeric" }) : "n/a";
     const to = d.quotesTo ? fmtCT(d.quotesTo) : "";
     const groups = {};
@@ -715,17 +716,18 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     const dropHtml = Object.keys(groups).map((k) => `<li><b>${esc(k)}:</b> ${esc([...new Set(groups[k])].join(", "))}</li>`).join("");
     root.innerHTML = `
       <header class="nx-head"><p class="eyebrow">Research only · not a trade instruction</p><h2>Options watchlist</h2>
-        <p class="nx-lead">One specific contract for each name, with entry, stop, and take-profit. Calls come from stocks that pass all three buy gates. Puts come from weak, liquid names. Each list keeps only options that trade well.</p></header>
+        <p class="nx-lead">A short list of 45–90 day swing calls: one contract per name, with the entry, the stop, take-profit targets, and a $250–400 sizing reminder. Research only, not a trade instruction. Short-dated SPY setups stay on the SPY playbook tab.</p></header>
       <div class="nx-banner is-warn op-stamp"><b>Delayed snapshot, ${esc(from)}${to ? `–${esc(to)}` : ""} CT.</b> These are real quotes from CBOE and Nasdaq, delayed about 15 minutes, not live. They refresh when you ask for the options watchlist. Check the price in your broker and use a limit order.</div>
       <section class="nx-rules-strip" aria-label="Rules that apply to every idea">
         <div class="nx-mini"><h4>Budget</h4><p>$250–400 per trade. If one contract costs more, the card gives a spread that fits.</p></div>
-        <div class="nx-mini"><h4>Contract</h4><p>Delta 0.50–0.70, 30–90 days, avoiding earnings where possible. Open interest 500+ and a tight bid/ask. ${chip("C1 C4 C12")}</p></div>
-        <div class="nx-mini"><h4>Exits</h4><p>Stop at −35% or the stop level. TP1 at +1R (+35%): sell 1/3 to 1/2 and move the stop to breakeven. TP2: the rest. ${chip("D1 D3 D7")}</p></div>
+        <div class="nx-mini"><h4>Contract</h4><p>Delta 0.50–0.70, 45–90 days to expiry, avoiding earnings where possible. Open interest 500+ and a tight bid/ask. ${chip("C1 C4 C12")}</p></div>
+        <div class="nx-mini"><h4>Exits</h4><p>Stop at −35% of premium or the stop level. Take-profit 1: +35% (about 1R) — sell one-third to one-half and move the stop to breakeven. Take-profit 2: the rest, at the stock target on the card. ${chip("D1 D3 D7")}</p></div>
+        <div class="nx-mini"><h4>Do not chase</h4><p>Use the entry on the card as the minimum. If the stock is already extended, set an alert and wait. Budget $250–400 of premium per idea, limit order at the mid.</p></div>
       </section>
-      <section class="nx-sec"><div class="nx-sec-head"><h3>Calls <span class="nx-count">${d.calls.length} picks</span></h3><p class="nx-dim">Best score first. “Wait” means stretched, earnings too close, or in a don’t-chase zone.</p></div>
-        ${d.calls.length ? `<div class="nx-grid op-grid">${d.calls.map(pickCard).join("")}</div>` : `<p class="nx-empty">No call passes the filters today.</p>`}</section>
-      <section class="nx-sec"><div class="nx-sec-head"><h3>Puts <span class="nx-count">${d.puts.length} picks</span></h3><p class="nx-dim">Weakest first. Wait for a failed bounce or a breakdown. A weak chart alone isn’t a trade. ${chip("B3 B16")}</p></div>
-        ${d.puts.length ? `<div class="nx-grid op-grid">${d.puts.map(pickCard).join("")}</div>` : `<p class="nx-empty">No put passes the filters today.</p>`}</section>
+      <section class="nx-sec"><div class="nx-sec-head"><h3>Swing calls <span class="nx-count">${d.calls.length} name${d.calls.length === 1 ? "" : "s"}</span></h3><p class="nx-dim">“Near the trigger” means wait for the entry. “Set an alert” means do not chase. If fewer than three names clear, the short list is shown as-is.</p></div>
+        ${d.calls.length ? `<div class="nx-grid op-grid">${d.calls.map(pickCard).join("")}</div>` : `<p class="nx-empty">No call passes the 45–90 day filters today. The list is not padded.</p>`}</section>
+      ${d.puts && d.puts.length ? `<section class="nx-sec"><div class="nx-sec-head"><h3>Puts <span class="nx-count">${d.puts.length} picks</span></h3><p class="nx-dim">Weakest first. Wait for a failed bounce or a breakdown. A weak chart alone isn’t a trade. ${chip("B3 B16")}</p></div>
+        <div class="nx-grid op-grid">${d.puts.map(pickCard).join("")}</div></section>` : ""}
       <details class="op-more op-dropped"><summary>Names left off and why (${(d.dropped || []).length})</summary><div class="op-more-body"><ul>${dropHtml}</ul>
         <p class="nx-dim">IV method: ${esc((d.rules && d.rules.ivMethod) || "")}. There isn’t a year of IV history yet, so this uses 30-day IV against 30-day realized volatility as a stand-in for IV rank.</p></div></details>
       <p class="nx-foot">${esc(d.disclaimer || "")} Built ${esc(fmtCT(d.generatedAt, { month: "short", day: "numeric" }))} CT.</p>`;
@@ -813,6 +815,10 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
   }
   function viewHoldings() {
     const root = document.getElementById("hold-root"); if (!root) return;
+    if (window.PHASE2 && window.PHASE2.renderHoldingsCockpit) {
+      window.PHASE2.renderHoldingsCockpit(root);
+      return;
+    }
     root.innerHTML = `<header class="nx-head"><p class="eyebrow">Research only</p><h2>Holdings</h2>
         <p class="nx-lead">Your two books at a glance: buy gates, add zones and earnings. Tap a name for the full detail page.</p><p class="nx-stamp">${stamp()} · prices refresh from TradingView when the page is open (about 15 minutes delayed)</p></header>
       ${BOOKS.map((b) => `<section class="nx-sec"><div class="nx-sec-head"><h3>${esc(b.name)} <span class="nx-count">${b.tickers.join(" · ")}</span></h3></div><div class="nx-grid nx-grid-hold">${b.tickers.map(holdCard).join("")}</div></section>`).join("")}
@@ -1568,7 +1574,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     if (!chartDrawer || chartDrawer.hidden) return;
     if (fromRouter !== true && /^#\/stock\//.test(location.hash)) {
       if (state.detailFromApp && history.state && history.state.nxStock) { history.back(); return; }
-      try { history.replaceState(null, "", "#/" + (state.view || "watchlist")); } catch (_) {}
+      try { history.replaceState(null, "", "#/" + (state.view || "today")); } catch (_) {}
     }
     state.detailFromApp = false;
     chartDrawer.hidden = true;
@@ -2121,9 +2127,9 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     });
   }
 
-  const NX_VIEWS = ["holdings", "watchlist", "options", "spy", "books", "gate", "market", "performance", "investors", "packrecord", "sectors", "table", "mywatch", "xsources", "distance", "catalysts", "screens", "rotation", "signals", "optgrades", "qfactors", "qbacktest", "qregime", "qportfolio", "qpead", "qalt", "graduated", "optbt", "valuation", "beat", "mlens", "earnfc", "tone", "supply", "score", "scout", "scen", "crowd", "analyst", "demand", "filings", "analog", "intra"];
+  const NX_VIEWS = ["today", "lab", "holdings", "watchlist", "options", "spy", "books", "gate", "market", "performance", "investors", "packrecord", "sectors", "table", "mywatch", "xsources", "distance", "catalysts", "screens", "rotation", "signals", "optgrades", "qfactors", "qbacktest", "qregime", "qportfolio", "qpead", "qalt", "graduated", "optbt", "valuation", "beat", "mlens", "earnfc", "tone", "supply", "score", "scout", "scen", "crowd", "analyst", "demand", "filings", "analog", "intra"];
   function setView(view, fromRouter) {
-    if (!NX_VIEWS.includes(view)) view = "holdings";
+    if (!NX_VIEWS.includes(view)) view = "today";
     const changed = state.view !== view;
     state.view = view;
     if (!fromRouter && location.hash !== "#/" + view) { try { history.pushState({ nxView: view }, "", "#/" + view); } catch (_) {} }
@@ -2135,29 +2141,19 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     const isSub = !!document.querySelector(`#nav-more-menu .view-tab[data-view="${view}"]`);
     if (moreBtn) { moreBtn.classList.toggle("is-on", isSub); moreBtn.innerHTML = `<span class="lbl-long">${isSub ? document.querySelector(`#nav-more-menu .view-tab[data-view="${view}"]`).textContent : "More"} ▾</span><span class="lbl-short" aria-hidden="true">${isSub ? "More•" : "More"}</span>`; }
     const menu = document.getElementById("nav-more-menu"); if (menu && !menu.hidden) { menu.hidden = true; if (moreBtn) moreBtn.setAttribute("aria-expanded", "false"); }
-    ["holdings", "options", "spy", "books"].forEach((v) => { const p = document.getElementById("view-" + v); if (p) p.hidden = view !== v; });
+    document.querySelectorAll(".view-panel").forEach((p) => { p.hidden = p.id !== "view-" + view; });
     try { if (window.__NX && ["holdings", "options", "spy", "books"].includes(view)) window.__NX.render(view); } catch (err) { console.warn("NX render", err); }
     if (changed && !fromRouter) { try { window.scrollTo({ top: 0 }); } catch (_) {} }
-    const wl = $("#view-watchlist");
-    const gt = $("#view-gate");
-    const mk = $("#view-market");
-    if (wl) wl.hidden = view !== "watchlist";
-    if (gt) gt.hidden = view !== "gate";
-    if (mk) mk.hidden = view !== "market";
-    const pf = $("#view-performance");
-    if (pf) pf.hidden = view !== "performance";
     if (view === "performance") renderPerformance();
     if (view === "market") renderMarket();
     if (view === "gate") renderGate();
-    const iv = $("#view-investors");
-    if (iv) iv.hidden = view !== "investors";
     if (view === "investors") renderInvestors();
-    ["packrecord", "sectors", "table", "mywatch", "xsources"].forEach((v) => { const p = document.getElementById("view-" + v); if (p) p.hidden = view !== v; });
     try { if (window.__UPG) window.__UPG.renderView(view); } catch (_) {}
     try { if (window.R6UI) window.R6UI.renderView(view); } catch (err) { console.warn("R6 render", err); }
     try { if (window.QUANTUI) window.QUANTUI.renderView(view); } catch (err) { console.warn("Quant render", err); }
     try { if (window.PLANUI) window.PLANUI.renderView(view); } catch (err) { console.warn("Plan render", err); }
     try { if (window.EDGEUI) window.EDGEUI.renderView(view); } catch (err) { console.warn("Edge render", err); }
+    try { if (window.PHASE2) window.PHASE2.onView(view); } catch (err) { console.warn("Phase2 render", err); }
   }
 
   function jumpToTicker(ticker) {
@@ -3036,12 +3032,12 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     const m = h.match(/^stock\/([A-Za-z0-9.\-]+)$/);
     if (m) {
       const t = m[1].toUpperCase();
-      if (!state.view) setView("holdings", true);
+      if (!state.view) setView("today", true);
       if (knownTicker(t)) { openChart(t, null, true); return; }
     }
     closeChart(true);
     const v = h.split("/")[0];
-    setView(NX_VIEWS.includes(v) ? v : (state.view || "holdings"), true);
+    setView(NX_VIEWS.includes(v) ? v : (state.view || "today"), true);
   }
   window.addEventListener("popstate", route);
   window.addEventListener("hashchange", route);
@@ -3061,7 +3057,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
       setTimeout(() => { const el = idt || sm; if (el) el.scrollIntoView({ block: "start" }); }, 50);
     } else if (!start && pv && NX_VIEWS.includes(pv)) start = "#/" + pv;
     const baseView = (start.match(/^#\/([a-z]+)/) || [])[1];
-    setView(baseView && baseView !== "stock" && NX_VIEWS.includes(baseView) ? baseView : "holdings", true);
+    setView(baseView && baseView !== "stock" && NX_VIEWS.includes(baseView) ? baseView : "today", true);
     try { const u = new URL(location.href); u.searchParams.delete("view"); u.searchParams.delete("ticker"); const q = u.searchParams.toString(); history.replaceState({ nxView: state.view }, "", u.pathname + (q ? "?" + q : "") + "#/" + state.view); } catch (_) {}
     if (deepTicker && knownTicker(deepTicker)) openChart(deepTicker);
     else if (/^#\/stock\//.test(start)) { const t = decodeURIComponent(start.slice(8)).toUpperCase(); if (knownTicker(t)) openChart(t); }

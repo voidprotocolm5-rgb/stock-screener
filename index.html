@@ -18,43 +18,44 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>(function(){try{var t=localStorage.getItem("ss-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-  <link rel="stylesheet" href="styles.css?v=202611301208">
-  <script src="data.js?v=202611301208"></script>
-  <script src="freshness.js?v=202611301208"></script>
-  <script src="crdo-preprint.js?v=202611301208"></script>
-  <script src="thesis-cards.js?v=202611301208"></script>
-  <script src="exchanges.js?v=202611301208"></script>
-  <script src="performance.js?v=202611301208"></script>
-  <script src="scores.js?v=202611301208"></script>
-  <script src="market.js?v=202611301208"></script>
-  <script src="gate-summary.js?v=202611301208"></script>
-  <script src="books-align.js?v=202611301208"></script>
-  <script src="additive-packs.js?v=202611301208"></script>
-  <script src="pack-screener-urls.js?v=202611301208"></script>
-  <script src="profiles.js?v=202611301208"></script>
-  <script src="options-picks.js?v=202611301208"></script>
-  <script src="research6.js?v=202611301208"></script>
-  <script src="r6-ui.js?v=202611301208"></script>
-  <script src="quant.js?v=202611301208"></script>
-  <script src="quant-ui.js?v=202611301208"></script>
-  <script src="plan.js?v=202611301208"></script>
-  <script src="optbt.js?v=202611301208"></script>
-  <script src="edge.js?v=202611301208"></script>
-  <script src="events.js?v=202611301208"></script>
-  <script src="sentiment.js?v=202611301208"></script>
-  <script src="scoreboard.js?v=202611301208"></script>
-  <script src="pit.js?v=202611301208"></script>
-  <script src="scout.js?v=202611301208"></script>
-  <script src="scenario.js?v=202611301208"></script>
-  <script src="crowd.js?v=202611301208"></script>
-  <script src="analysts.js?v=202611301208"></script>
-  <script src="demand.js?v=202611301208"></script>
-  <script src="filings.js?v=202611301208"></script>
-  <script src="analogs.js?v=202611301208"></script>
-  <script src="intraday.js?v=202611301208"></script>
-  <script src="edge-ui.js?v=202611301208"></script>
-  <script src="edge2-ui.js?v=202611301208"></script>
-  <script src="plan-ui.js?v=202611301208"></script>
+  <link rel="stylesheet" href="styles.css?v=202611301222">
+  <script src="data.js?v=202611301222"></script>
+  <script src="freshness.js?v=202611301222"></script>
+  <script src="crdo-preprint.js?v=202611301222"></script>
+  <script src="thesis-cards.js?v=202611301222"></script>
+  <script src="holdings-cockpit.js?v=202611301222"></script>
+  <script src="exchanges.js?v=202611301222"></script>
+  <script src="performance.js?v=202611301222"></script>
+  <script src="scores.js?v=202611301222"></script>
+  <script src="market.js?v=202611301222"></script>
+  <script src="gate-summary.js?v=202611301222"></script>
+  <script src="books-align.js?v=202611301222"></script>
+  <script src="additive-packs.js?v=202611301222"></script>
+  <script src="pack-screener-urls.js?v=202611301222"></script>
+  <script src="profiles.js?v=202611301222"></script>
+  <script src="options-picks.js?v=202611301222"></script>
+  <script src="research6.js?v=202611301222"></script>
+  <script src="r6-ui.js?v=202611301222"></script>
+  <script src="quant.js?v=202611301222"></script>
+  <script src="quant-ui.js?v=202611301222"></script>
+  <script src="plan.js?v=202611301222"></script>
+  <script src="optbt.js?v=202611301222"></script>
+  <script src="edge.js?v=202611301222"></script>
+  <script src="events.js?v=202611301222"></script>
+  <script src="sentiment.js?v=202611301222"></script>
+  <script src="scoreboard.js?v=202611301222"></script>
+  <script src="pit.js?v=202611301222"></script>
+  <script src="scout.js?v=202611301222"></script>
+  <script src="scenario.js?v=202611301222"></script>
+  <script src="crowd.js?v=202611301222"></script>
+  <script src="analysts.js?v=202611301222"></script>
+  <script src="demand.js?v=202611301222"></script>
+  <script src="filings.js?v=202611301222"></script>
+  <script src="analogs.js?v=202611301222"></script>
+  <script src="intraday.js?v=202611301222"></script>
+  <script src="edge-ui.js?v=202611301222"></script>
+  <script src="edge2-ui.js?v=202611301222"></script>
+  <script src="plan-ui.js?v=202611301222"></script>
 </head>
 <body>
   <div class="shell">
@@ -81,11 +82,10 @@
 
     <div class="nav-wrap" id="nav-wrap">
       <nav class="view-nav primary-nav" aria-label="Primary">
+        <button type="button" class="view-tab is-on" data-view="today" id="tab-today" aria-current="page">Today</button>
         <button type="button" class="view-tab" data-view="holdings" id="tab-holdings">Holdings</button>
-        <button type="button" class="view-tab is-on" data-view="watchlist" id="tab-watchlist">Watchlist</button>
+        <button type="button" class="view-tab" data-view="watchlist" id="tab-watchlist">Watchlist</button>
         <button type="button" class="view-tab" data-view="options" id="tab-options">Options</button>
-        <button type="button" class="view-tab" data-view="spy" id="tab-spy"><span class="lbl-long">SPY playbook</span><span class="lbl-short">SPY</span></button>
-        <button type="button" class="view-tab" data-view="books" id="tab-books">Books</button>
         <button type="button" class="view-tab more-toggle" id="nav-more-btn" aria-expanded="false" aria-controls="nav-more-menu" aria-label="More views"><span class="lbl-long">More ▾</span><span class="lbl-short" aria-hidden="true">More</span></button>
       </nav>
       <div class="nav-more-menu" id="nav-more-menu" hidden>
@@ -93,40 +93,14 @@
         <button type="button" class="view-tab sub-tab" data-view="market" id="tab-market">Market news</button>
         <button type="button" class="view-tab sub-tab" data-view="performance" id="tab-performance">Track record</button>
         <button type="button" class="view-tab sub-tab" data-view="investors" id="tab-investors">Investor presets</button>
-        <button type="button" class="view-tab sub-tab" data-view="packrecord" id="tab-packrecord">Pack record</button>
+        <button type="button" class="view-tab sub-tab" data-view="screens" id="tab-screens">Six screens</button>
+        <button type="button" class="view-tab sub-tab" data-view="catalysts" id="tab-catalysts">Earnings &amp; catalysts</button>
         <button type="button" class="view-tab sub-tab" data-view="sectors" id="tab-sectors">Sectors</button>
         <button type="button" class="view-tab sub-tab" data-view="table" id="tab-table">Table / compare</button>
         <button type="button" class="view-tab sub-tab" data-view="mywatch" id="tab-mywatch">★ My watchlist</button>
-        <button type="button" class="view-tab sub-tab" data-view="xsources" id="tab-xsources">X sources</button>
-        <button type="button" class="view-tab sub-tab" data-view="distance" id="tab-distance">Distance to pass</button>
-        <button type="button" class="view-tab sub-tab" data-view="catalysts" id="tab-catalysts">Earnings &amp; catalysts</button>
-        <button type="button" class="view-tab sub-tab" data-view="screens" id="tab-screens">Six screens (S1–S6)</button>
-        <button type="button" class="view-tab sub-tab" data-view="rotation" id="tab-rotation">Sector rotation</button>
-        <button type="button" class="view-tab sub-tab" data-view="signals" id="tab-signals">Signal tracker</button>
-        <button type="button" class="view-tab sub-tab" data-view="optgrades" id="tab-optgrades">Option grades</button>
-        <button type="button" class="view-tab sub-tab" data-view="qfactors" id="tab-qfactors">Quant: factors &amp; risk rank</button>
-        <button type="button" class="view-tab sub-tab" data-view="qbacktest" id="tab-qbacktest">Quant: backtests</button>
-        <button type="button" class="view-tab sub-tab" data-view="qregime" id="tab-qregime">Quant: regime</button>
-        <button type="button" class="view-tab sub-tab" data-view="qportfolio" id="tab-qportfolio">Quant: portfolio &amp; MC</button>
-        <button type="button" class="view-tab sub-tab" data-view="qpead" id="tab-qpead">Quant: earnings drift</button>
-        <button type="button" class="view-tab sub-tab" data-view="qalt" id="tab-qalt">Quant: alt-data</button>
-        <button type="button" class="view-tab sub-tab" data-view="graduated" id="tab-graduated">Graduated list</button>
-        <button type="button" class="view-tab sub-tab" data-view="optbt" id="tab-optbt">Options backtest (modeled)</button>
-        <button type="button" class="view-tab sub-tab" data-view="valuation" id="tab-valuation">Valuation check</button>
-        <button type="button" class="view-tab sub-tab" data-view="beat" id="tab-beat">Beat-SPY probability</button>
-        <button type="button" class="view-tab sub-tab" data-view="mlens" id="tab-mlens">ML ensemble (walk-forward)</button>
-        <button type="button" class="view-tab sub-tab" data-view="earnfc" id="tab-earnfc">Earnings move forecaster</button>
-        <button type="button" class="view-tab sub-tab" data-view="tone" id="tab-tone">News &amp; call tone</button>
-        <button type="button" class="view-tab sub-tab" data-view="supply" id="tab-supply">Supply-chain map</button>
-        <button type="button" class="view-tab sub-tab" data-view="score" id="tab-score">Scoreboard (self-grading)</button>
-        <button type="button" class="view-tab sub-tab" data-view="scout" id="tab-scout">Scout analytics</button>
-        <button type="button" class="view-tab sub-tab" data-view="scen" id="tab-scen">Scenario engine</button>
-        <button type="button" class="view-tab sub-tab" data-view="crowd" id="tab-crowd">Crowd radar</button>
-        <button type="button" class="view-tab sub-tab" data-view="analyst" id="tab-analyst">Analyst accuracy</button>
-        <button type="button" class="view-tab sub-tab" data-view="demand" id="tab-demand">Hidden demand</button>
-        <button type="button" class="view-tab sub-tab" data-view="filings" id="tab-filings">Filing changes</button>
-        <button type="button" class="view-tab sub-tab" data-view="analog" id="tab-analog">Twin-stock analogs</button>
-        <button type="button" class="view-tab sub-tab" data-view="intra" id="tab-intra">SPY 0-7 DTE dashboard</button>
+        <button type="button" class="view-tab sub-tab" data-view="spy" id="tab-spy">SPY playbook</button>
+        <button type="button" class="view-tab sub-tab" data-view="books" id="tab-books">Books</button>
+        <button type="button" class="view-tab sub-tab" data-view="lab" id="tab-lab">Research lab</button>
       </div>
     </div>
 
@@ -145,6 +119,68 @@
     <div id="view-r6" class="view-panel" hidden>
       <section id="r6-root" class="nx-root" aria-label="Research tools"></section>
     </div>
+
+    <div id="view-today" class="view-panel">
+      <!-- Top 5 + entered/exited are moved here from the watchlist view -->
+      <section class="ss-hero" id="top5" aria-labelledby="top5-title">
+        <p class="eyebrow">Research and education only · not investment advice</p>
+        <h2 class="ss-hero-title" id="top5-title">Today's Top 5</h2>
+        <p class="ss-hero-sub" id="top5-sub">—</p>
+        <div class="ss-cards" id="top5-cards"></div>
+        <section class="sc-diffs" id="sc-diffs" aria-label="Entered and exited today"></section>
+      </section>
+      <section class="today-hold-strip" id="today-hold-strip" aria-label="Holdings decision strip"></section>
+      <section class="today-table-sec" aria-label="Today's board">
+        <div class="today-table-head">
+          <h2>The board</h2>
+          <p id="today-table-meta" class="today-table-meta">—</p>
+        </div>
+        <div class="today-controls">
+          <label class="search">
+            <span aria-hidden="true">⌕</span>
+            <input id="today-search" type="search" placeholder="Search ticker or name" autocomplete="off">
+          </label>
+          <label class="sr-only" for="today-sort">Sort</label>
+          <select id="today-sort">
+            <option value="score-desc" selected>Score ↓</option>
+            <option value="score-asc">Score ↑</option>
+            <option value="changePct-desc">% Change ↓</option>
+            <option value="changePct-asc">% Change ↑</option>
+            <option value="ticker-asc">Ticker A–Z</option>
+            <option value="price-desc">Price ↓</option>
+          </select>
+          <label class="sr-only" for="today-pack">Screen</label>
+          <select id="today-pack">
+            <option value="all">All screens</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table class="wl-table" aria-label="Today's board">
+            <thead>
+              <tr>
+                <th class="col-ticker">Ticker</th>
+                <th class="col-name">Name</th>
+                <th class="col-price num">Price</th>
+                <th class="col-chg num">% Change</th>
+                <th class="col-score num">Score</th>
+                <th class="col-packs">Screens</th>
+              </tr>
+            </thead>
+            <tbody id="today-table-body"></tbody>
+          </table>
+          <div id="today-empty" class="empty-state" hidden>
+            <div class="empty-icon">∅</div>
+            <h3>No tickers match</h3>
+            <p>Try clearing the search or picking a different screen.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="view-lab" class="view-panel" hidden>
+      <section id="lab-root" class="nx-root" aria-label="Research lab"></section>
+    </div>
+
     <div id="view-holdings" class="view-panel" hidden>
       <section id="hold-root" class="nx-root" aria-label="Holdings"></section>
     </div>
@@ -158,13 +194,11 @@
       <section id="books-root" class="nx-root" aria-label="Book rules"></section>
     </div>
 
-    <div id="view-watchlist" class="view-panel">
-      <section class="ss-hero" id="top5" aria-labelledby="top5-title">
-        <p class="eyebrow">Research and education only · not investment advice</p>
-        <h2 class="ss-hero-title" id="top5-title">Today's Top 5</h2>
-        <p class="ss-hero-sub" id="top5-sub">—</p>
-        <div class="ss-cards" id="top5-cards"></div>
-        <section class="sc-diffs" id="sc-diffs" aria-label="Entered and exited today"></section>
+    <div id="view-watchlist" class="view-panel" hidden>
+      <section class="wl-intro" aria-label="Watchlist">
+        <p class="eyebrow">Research only</p>
+        <h2>Watchlist — all screens</h2>
+        <p class="wl-intro-lead">The full filterable list. Today's Top 5 and the holdings strip live on the <a href="#/today">Today</a> page.</p>
       </section>
       <section class="ss-glossary" id="glossary" hidden aria-label="Glossary">
         <h3>Glossary</h3>
@@ -455,11 +489,34 @@
     <footer class="footer">
       <div>
         <strong>Research and education only, not investment advice.</strong>
-        Not investment advice. Does not place orders or connect to a broker.
+        Does not place orders or connect to a broker.
         Series 7/63 framing: informational watchlist for personal research organization.
       </div>
+      <section class="feedback" id="feedback" aria-label="Feedback">
+        <h2>Send feedback</h2>
+        <p>Questions, corrections, or something that looks wrong? Email <a href="mailto:bearishbulls@mail.grokbot.com">bearishbulls@mail.grokbot.com</a>. The form below opens a draft in your mail app — nothing is sent automatically.</p>
+        <form id="feedback-form" class="feedback-form">
+          <label>Your name <span class="nx-dim">(optional)</span>
+            <input type="text" name="name" autocomplete="name">
+          </label>
+          <label>Your email <span class="nx-dim">(optional)</span>
+            <input type="email" name="email" autocomplete="email">
+          </label>
+          <label>Message
+            <textarea name="body" required rows="4" placeholder="What should we fix or add?"></textarea>
+          </label>
+          <button type="submit" class="ghost-button">Open email draft</button>
+        </form>
+      </section>
+      <details class="changelog" id="changelog">
+        <summary>What changed</summary>
+        <ul>
+          <li><b>Nov 30, 2026 (Phase 2).</b> New Today page (Top 5, one table, holdings decision strip). Holdings cockpit with add / trim / wait / swap cards, no journal. Options tab tightened to a short 45–90 day swing-call list. Ticker pages are full pages, not a slide-out. Feedback form restored. More menu shortened; deeper tools moved to Research lab. Charts rebaked, including new board names.</li>
+          <li><b>Nov 30, 2026 (Phase 1).</b> Freshness stamps in Central Time, official CRDO pre-print card, thesis cards on ticker pages, Finviz pack notes (Stalwart / Hidden Gem filter, SMA50 post-filter, truncated screens), Trading Fraternity and Tribeca channel refresh. The Stock Market Live refresh is still pending.</li>
+        </ul>
+      </details>
       <div class="footer-links">
-                <span>Atlas Reed</span>
+        <span>Atlas Reed</span>
         <span>Finviz v2.1 packs</span>
         <span>TTF / TSM source badges ≠ pack pills ≠ book pills</span>
         <span>Yahoo quotes · quality gate · cited Market · no invented data</span>
@@ -468,11 +525,10 @@
   </div>
 
   <!-- Stock detail page (hash route #/stock/TICKER). v41: full-page view, replaces the right-side drawer -->
-  <div id="chart-drawer" class="chart-drawer" hidden aria-hidden="true">
-    <div class="chart-backdrop" data-chart-close tabindex="-1" aria-hidden="true"></div>
-    <article class="chart-panel" role="region" aria-label="Stock detail" aria-labelledby="chart-ticker" id="chart-panel">
+  <div id="chart-drawer" class="chart-drawer stock-page" hidden aria-hidden="true">
+    <article class="chart-panel stock-panel" role="region" aria-label="Stock detail" aria-labelledby="chart-ticker" id="chart-panel">
       <div class="detail-bar" id="detail-bar">
-        <button type="button" class="detail-back" data-chart-close aria-label="Back to list"><span aria-hidden="true">←</span> Back</button>
+        <button type="button" class="detail-back" data-chart-close aria-label="Back to Today"><span aria-hidden="true">←</span> Back</button>
         <span class="detail-bar-title" id="detail-bar-title" aria-hidden="true"></span>
       </div>
       <header class="chart-header">
@@ -524,8 +580,9 @@
   </div>
 
   <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
-  <script src="app.js?v=202611301208"></script>
-  <script src="freshness-ui.js?v=202611301208"></script>
-  <script src="thesis-card-ui.js?v=202611301208"></script>
+  <script src="phase2-ui.js?v=202611301222"></script>
+  <script src="app.js?v=202611301222"></script>
+  <script src="freshness-ui.js?v=202611301222"></script>
+  <script src="thesis-card-ui.js?v=202611301222"></script>
 </body>
 </html>
