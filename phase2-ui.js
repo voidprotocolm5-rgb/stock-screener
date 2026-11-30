@@ -391,6 +391,9 @@
     {
       title: "Market and record",
       items: [
+        ["performance", "Track record versus SPY and QQQ", "Public pack results, with the November 27 backfill excluded."],
+        ["validation", "Point-in-time validation", "What actually happened after a signal. No statistically supported beat yet."],
+        ["exits", "Exits and edge decay", "Names leaving packs, scores crossing 72/68, and whether a forward edge fades."],
         ["packrecord", "Pack record", "How each Finviz pack has done since it was captured."],
         ["xsources", "X sources", "Public posts, only for names that already clear this site’s own bars."],
         ["rotation", "Sector rotation", "Which sectors are leading or lagging."],

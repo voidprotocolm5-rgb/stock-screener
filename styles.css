@@ -1830,3 +1830,31 @@ body.chart-open { overflow: hidden; }
   .hd-strip { grid-template-columns: 1fr; }
   .today-controls { flex-direction: column; align-items: stretch; }
 }
+
+
+/* ===== Phase 3: track record, PIT, exits, ticker chips ===== */
+.p3-banner { margin: 12px 0 18px; padding: 12px 14px; border-radius: 14px; border: 1px solid rgba(232, 196, 104, 0.45); background: var(--panel); max-width: 90ch; }
+.p3-banner.is-key { border-color: rgba(61, 214, 189, 0.4); }
+.p3-table-wrap { margin: 8px 0 24px; overflow-x: auto; }
+.p3-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.p3-table th, .p3-table td { padding: 8px 10px; border-bottom: 1px solid var(--line-soft); vertical-align: top; text-align: left; }
+.p3-table th { color: var(--muted); font-weight: 600; font-size: 0.78rem; }
+.p3-na, .perf-na b { color: var(--muted); font-weight: 500; }
+.p3-learn { max-width: 90ch; }
+.p3-learn p, .p3-learn li { margin: 0 0 8px; }
+.p3-sec { margin: 0 0 24px; }
+.p3-sec h3 { margin: 0 0 8px; font-size: 1.08rem; }
+.p3-cross { margin: 0; padding-left: 1.15rem; }
+.p3-note { color: var(--muted); }
+.phase3-ticker-root { display: grid; gap: 16px; margin: 12px 0 24px; }
+.phase3-ticker-root[hidden] { display: none !important; }
+.p3-tk-block { background: var(--panel); border: 1px solid var(--line-soft); border-radius: 18px; padding: 16px 18px; }
+.p3-tk-block h3 { margin: 0 0 8px; font-size: 1.05rem; }
+.p3-chips { margin: 0; padding-left: 1.15rem; }
+.p3-chips li { margin: 0 0 6px; }
+.p3-chips li.is-suspect, .p3-flag-note, .p3-flag { color: #e8c468; }
+.p3-hold-extra { margin: 24px 0 8px; }
+.p3-hold-extra h3 { margin: 0 0 12px; }
+@media (max-width: 700px) {
+  .p3-table { font-size: 0.8rem; }
+}

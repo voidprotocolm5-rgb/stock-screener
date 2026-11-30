@@ -1568,6 +1568,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     openTvChart(t);
     try { if (window.__NX) window.__NX.detailOpt(t); } catch (_) {}
     try { if (window.THESIS_CARD_UI) window.THESIS_CARD_UI.render(t); } catch (err) { console.warn("thesis card", err); }
+    try { if (window.PHASE3) window.PHASE3.renderTicker(t); } catch (err) { console.warn("phase3 ticker", err); }
   }
 
   function closeChart(fromRouter) {
@@ -1589,6 +1590,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     { const h = document.getElementById("tv-chart"); if (h) h.innerHTML = ""; }
     setChartStatus(null);
     try { if (window.THESIS_CARD_UI) window.THESIS_CARD_UI.clear(); } catch (_) {}
+    try { if (window.PHASE3) window.PHASE3.renderTicker(null); } catch (_) {}
     try {
       const u = new URL(location.href);
       u.searchParams.delete("ticker");
@@ -1956,6 +1958,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
 
   // ===== Performance (forward track record) =====
   function renderPerformance() {
+    if (window.PHASE3 && window.PHASE3.renderTrackRecord) { window.PHASE3.renderTrackRecord(); return; }
     const el = document.getElementById("perf-root");
     const P = window.PERFORMANCE;
     if (!el) return;
@@ -2127,7 +2130,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     });
   }
 
-  const NX_VIEWS = ["today", "lab", "holdings", "watchlist", "options", "spy", "books", "gate", "market", "performance", "investors", "packrecord", "sectors", "table", "mywatch", "xsources", "distance", "catalysts", "screens", "rotation", "signals", "optgrades", "qfactors", "qbacktest", "qregime", "qportfolio", "qpead", "qalt", "graduated", "optbt", "valuation", "beat", "mlens", "earnfc", "tone", "supply", "score", "scout", "scen", "crowd", "analyst", "demand", "filings", "analog", "intra"];
+  const NX_VIEWS = ["today", "lab", "holdings", "watchlist", "options", "spy", "books", "gate", "market", "performance", "validation", "exits", "investors", "packrecord", "sectors", "table", "mywatch", "xsources", "distance", "catalysts", "screens", "rotation", "signals", "optgrades", "qfactors", "qbacktest", "qregime", "qportfolio", "qpead", "qalt", "graduated", "optbt", "valuation", "beat", "mlens", "earnfc", "tone", "supply", "score", "scout", "scen", "crowd", "analyst", "demand", "filings", "analog", "intra"];
   function setView(view, fromRouter) {
     if (!NX_VIEWS.includes(view)) view = "today";
     const changed = state.view !== view;
@@ -2154,6 +2157,7 @@ window.OPT_RULES = {"built": "2026-11-13", "options": [{"id": "A1", "sec": "(a) 
     try { if (window.PLANUI) window.PLANUI.renderView(view); } catch (err) { console.warn("Plan render", err); }
     try { if (window.EDGEUI) window.EDGEUI.renderView(view); } catch (err) { console.warn("Edge render", err); }
     try { if (window.PHASE2) window.PHASE2.onView(view); } catch (err) { console.warn("Phase2 render", err); }
+    try { if (window.PHASE3) window.PHASE3.onView(view); } catch (err) { console.warn("Phase3 render", err); }
   }
 
   function jumpToTicker(ticker) {

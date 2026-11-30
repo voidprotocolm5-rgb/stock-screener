@@ -18,44 +18,49 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <script>(function(){try{var t=localStorage.getItem("ss-theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-  <link rel="stylesheet" href="styles.css?v=202611301222">
-  <script src="data.js?v=202611301222"></script>
-  <script src="freshness.js?v=202611301222"></script>
-  <script src="crdo-preprint.js?v=202611301222"></script>
-  <script src="thesis-cards.js?v=202611301222"></script>
-  <script src="holdings-cockpit.js?v=202611301222"></script>
-  <script src="exchanges.js?v=202611301222"></script>
-  <script src="performance.js?v=202611301222"></script>
-  <script src="scores.js?v=202611301222"></script>
-  <script src="market.js?v=202611301222"></script>
-  <script src="gate-summary.js?v=202611301222"></script>
-  <script src="books-align.js?v=202611301222"></script>
-  <script src="additive-packs.js?v=202611301222"></script>
-  <script src="pack-screener-urls.js?v=202611301222"></script>
-  <script src="profiles.js?v=202611301222"></script>
-  <script src="options-picks.js?v=202611301222"></script>
-  <script src="research6.js?v=202611301222"></script>
-  <script src="r6-ui.js?v=202611301222"></script>
-  <script src="quant.js?v=202611301222"></script>
-  <script src="quant-ui.js?v=202611301222"></script>
-  <script src="plan.js?v=202611301222"></script>
-  <script src="optbt.js?v=202611301222"></script>
-  <script src="edge.js?v=202611301222"></script>
-  <script src="events.js?v=202611301222"></script>
-  <script src="sentiment.js?v=202611301222"></script>
-  <script src="scoreboard.js?v=202611301222"></script>
-  <script src="pit.js?v=202611301222"></script>
-  <script src="scout.js?v=202611301222"></script>
-  <script src="scenario.js?v=202611301222"></script>
-  <script src="crowd.js?v=202611301222"></script>
-  <script src="analysts.js?v=202611301222"></script>
-  <script src="demand.js?v=202611301222"></script>
-  <script src="filings.js?v=202611301222"></script>
-  <script src="analogs.js?v=202611301222"></script>
-  <script src="intraday.js?v=202611301222"></script>
-  <script src="edge-ui.js?v=202611301222"></script>
-  <script src="edge2-ui.js?v=202611301222"></script>
-  <script src="plan-ui.js?v=202611301222"></script>
+  <link rel="stylesheet" href="styles.css?v=202611301230">
+  <script src="data.js?v=202611301230"></script>
+  <script src="freshness.js?v=202611301230"></script>
+  <script src="crdo-preprint.js?v=202611301230"></script>
+  <script src="thesis-cards.js?v=202611301230"></script>
+  <script src="holdings-cockpit.js?v=202611301230"></script>
+  <script src="pit-v3.js?v=202611301230"></script>
+  <script src="exit-decay.js?v=202611301230"></script>
+  <script src="dilution-chips.js?v=202611301230"></script>
+  <script src="lynch-tags.js?v=202611301230"></script>
+  <script src="peers-data.js?v=202611301230"></script>
+  <script src="exchanges.js?v=202611301230"></script>
+  <script src="performance.js?v=202611301230"></script>
+  <script src="scores.js?v=202611301230"></script>
+  <script src="market.js?v=202611301230"></script>
+  <script src="gate-summary.js?v=202611301230"></script>
+  <script src="books-align.js?v=202611301230"></script>
+  <script src="additive-packs.js?v=202611301230"></script>
+  <script src="pack-screener-urls.js?v=202611301230"></script>
+  <script src="profiles.js?v=202611301230"></script>
+  <script src="options-picks.js?v=202611301230"></script>
+  <script src="research6.js?v=202611301230"></script>
+  <script src="r6-ui.js?v=202611301230"></script>
+  <script src="quant.js?v=202611301230"></script>
+  <script src="quant-ui.js?v=202611301230"></script>
+  <script src="plan.js?v=202611301230"></script>
+  <script src="optbt.js?v=202611301230"></script>
+  <script src="edge.js?v=202611301230"></script>
+  <script src="events.js?v=202611301230"></script>
+  <script src="sentiment.js?v=202611301230"></script>
+  <script src="scoreboard.js?v=202611301230"></script>
+  <script src="pit.js?v=202611301230"></script>
+  <script src="scout.js?v=202611301230"></script>
+  <script src="scenario.js?v=202611301230"></script>
+  <script src="crowd.js?v=202611301230"></script>
+  <script src="analysts.js?v=202611301230"></script>
+  <script src="demand.js?v=202611301230"></script>
+  <script src="filings.js?v=202611301230"></script>
+  <script src="analogs.js?v=202611301230"></script>
+  <script src="intraday.js?v=202611301230"></script>
+  <script src="edge-ui.js?v=202611301230"></script>
+  <script src="edge2-ui.js?v=202611301230"></script>
+  <script src="plan-ui.js?v=202611301230"></script>
 </head>
 <body>
   <div class="shell">
@@ -92,6 +97,8 @@
         <button type="button" class="view-tab sub-tab" data-view="gate" id="tab-gate">Quality gate</button>
         <button type="button" class="view-tab sub-tab" data-view="market" id="tab-market">Market news</button>
         <button type="button" class="view-tab sub-tab" data-view="performance" id="tab-performance">Track record</button>
+        <button type="button" class="view-tab sub-tab" data-view="validation" id="tab-validation">Validation</button>
+        <button type="button" class="view-tab sub-tab" data-view="exits" id="tab-exits">Exits &amp; decay</button>
         <button type="button" class="view-tab sub-tab" data-view="investors" id="tab-investors">Investor presets</button>
         <button type="button" class="view-tab sub-tab" data-view="screens" id="tab-screens">Six screens</button>
         <button type="button" class="view-tab sub-tab" data-view="catalysts" id="tab-catalysts">Earnings &amp; catalysts</button>
@@ -450,6 +457,12 @@
     <div id="view-performance" class="view-panel" hidden>
       <section id="perf-root" class="perf-root" aria-label="Track record"></section>
     </div>
+    <div id="view-validation" class="view-panel" hidden>
+      <section id="pit-root" class="nx-root" aria-label="Point-in-time validation"></section>
+    </div>
+    <div id="view-exits" class="view-panel" hidden>
+      <section id="exits-root" class="nx-root" aria-label="Screen exits and edge decay"></section>
+    </div>
 
     <div id="view-market" class="view-panel" hidden>
       <section class="market-hero" aria-label="Market briefing overview">
@@ -511,6 +524,7 @@
       <details class="changelog" id="changelog">
         <summary>What changed</summary>
         <ul>
+          <li><b>Nov 30, 2026 (Phase 3).</b> Public track record versus SPY and QQQ, with the November 27 backfill excluded. Point-in-time validation: no statistically supported beat yet; probabilities are model estimates until about December 23. Screen exits and edge decay, including NVDA and AU crossing below the 68 exit line. Dilution chips (with data-suspect and likely false-positive notes), Lynch tags and the cyclical low-PEG warning, and peer valuation plus EPS revisions on ticker pages.</li>
           <li><b>Nov 30, 2026 (Phase 2).</b> New Today page (Top 5, one table, holdings decision strip). Holdings cockpit with add / trim / wait / swap cards, no journal. Options tab tightened to a short 45–90 day swing-call list. Ticker pages are full pages, not a slide-out. Feedback form restored. More menu shortened; deeper tools moved to Research lab. Charts rebaked, including new board names.</li>
           <li><b>Nov 30, 2026 (Phase 1).</b> Freshness stamps in Central Time, official CRDO pre-print card, thesis cards on ticker pages, Finviz pack notes (Stalwart / Hidden Gem filter, SMA50 post-filter, truncated screens), Trading Fraternity and Tribeca channel refresh. The Stock Market Live refresh is still pending.</li>
         </ul>
@@ -575,14 +589,16 @@
       </div>
       <footer class="chart-meta" id="chart-meta"></footer>
       <section id="thesis-card-root" class="thesis-card-root" hidden></section>
+      <section id="phase3-ticker-root" class="phase3-ticker-root" hidden></section>
       <p class="chart-footnote">Research only · TradingView chart (baked Yahoo chart as fallback) · not investment advice</p>
     </article>
   </div>
 
   <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
-  <script src="phase2-ui.js?v=202611301222"></script>
-  <script src="app.js?v=202611301222"></script>
-  <script src="freshness-ui.js?v=202611301222"></script>
-  <script src="thesis-card-ui.js?v=202611301222"></script>
+  <script src="phase2-ui.js?v=202611301230"></script>
+  <script src="phase3-ui.js?v=202611301230"></script>
+  <script src="app.js?v=202611301230"></script>
+  <script src="freshness-ui.js?v=202611301230"></script>
+  <script src="thesis-card-ui.js?v=202611301230"></script>
 </body>
 </html>
