@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-11-30T15:55:13-0600",
- "tickers": 481,
- "files": 2886,
- "good": 2872,
+ "updatedAt": "2026-12-01T13:06:37-0600",
+ "tickers": 512,
+ "files": 3072,
+ "good": 3058,
  "coveragePct": 99.5,
- "tickersFull": 478,
- "tickersWithAnyChart": 479,
+ "tickersFull": 509,
+ "tickersWithAnyChart": 510,
  "misses": [
   {
    "ticker": "BRK.B",
