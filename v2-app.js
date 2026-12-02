@@ -110,6 +110,96 @@
     const r = scoreRec(t);
     return r && r.score != null ? Number(r.score) : null;
   }
+  function na(v) { return v == null || v === "" ? "n/a" : v; }
+  function fmtMcap(n) {
+    if (n == null || isNaN(Number(n))) return null;
+    const v = Number(n);
+    const trim = function (x) { return x.toFixed(x >= 10 ? 0 : 1).replace(/\.0$/, ""); };
+    if (v >= 1e12) return "$" + trim(v / 1e12) + "T";
+    if (v >= 1e9) return "$" + trim(v / 1e9) + "B";
+    if (v >= 1e6) return "$" + trim(v / 1e6) + "M";
+    return "$" + Math.round(v).toLocaleString("en-US");
+  }
+  function fmtDe(n) {
+    if (n == null || isNaN(Number(n))) return null;
+    const v = Number(n);
+    return v >= 10 ? String(Math.round(v)) : v.toFixed(2).replace(/\.00$/, "");
+  }
+  function nextEarningsOf(t) {
+    const H = window.HOLDINGS_COCKPIT && window.HOLDINGS_COCKPIT.holdings && window.HOLDINGS_COCKPIT.holdings[t];
+    if (H && H.earnings && H.earnings.date) return H.earnings;
+    const ev = window.CRDO_PREPRINT && window.CRDO_PREPRINT.event;
+    if (t === "CRDO" && ev && ev.date) return ev;
+    return null;
+  }
+  function factsOf(s) {
+    const t = s.ticker;
+    const rec = scoreRec(t) || {};
+    const S = window.SCORES || {};
+    const hyst = (S.combined && S.combined.hysteresis) || S.hysteresis || {};
+    const enter = hyst.enter != null ? hyst.enter : 72;
+    const exit = hyst.exit != null ? hyst.exit : 68;
+    const score = rec.score != null ? rec.score : null;
+    const fscore = rec.fscore != null ? rec.fscore : null;
+    const de = rec.metrics && rec.metrics.de != null ? rec.metrics.de : null;
+    const rsi = rec.tech && rec.tech.rsi != null ? rec.tech.rsi : null;
+    const legacy = (S.scores && S.scores[t] && S.scores[t].inputs) || {};
+    const sma200 = legacy.SMA200;
+    const close = rec.close != null ? rec.close : legacy.close;
+    let vs200 = null;
+    if (close != null && sma200) {
+      const pct = Math.round((Number(close) / Number(sma200)) * 100);
+      vs200 = (Number(close) >= Number(sma200) ? "above" : "below") + " 200-day (" + pct + "%)";
+    } else if (rec.tech && rec.tech.aboveSma200 === true) vs200 = "above 200-day";
+    else if (rec.tech && rec.tech.aboveSma200 === false) vs200 = "below 200-day";
+    let vs20 = null;
+    if (rec.tech && rec.tech.aboveSma20 === true) vs20 = "above 20-day";
+    else if (rec.tech && rec.tech.aboveSma20 === false) vs20 = "below 20-day";
+    const earn = nextEarningsOf(t);
+    let earnLbl = null;
+    if (earn && earn.date) {
+      earnLbl = weekdayDate(earn.date) + (earn.timing ? ", " + earn.timing : "");
+    }
+    return {
+      score: score,
+      enter: enter,
+      exit: exit,
+      fscore: fscore,
+      de: de,
+      rsi: rsi,
+      vs200: vs200,
+      vs20: vs20,
+      mcap: s.marketCap != null ? s.marketCap : null,
+      shares: rec.shareChangePct != null ? rec.shareChangePct : null,
+      earn: earnLbl
+    };
+  }
+  function factsLine(f) {
+    const bits = [];
+    if (f.score != null) bits.push(f.score + " (enter " + f.enter + " / exit " + f.exit + ")");
+    else bits.push("score n/a (enter " + f.enter + " / exit " + f.exit + ")");
+    bits.push("F " + na(f.fscore));
+    bits.push("D/E " + na(fmtDe(f.de)));
+    bits.push("RSI " + (f.rsi != null ? Math.round(Number(f.rsi)) : "n/a"));
+    bits.push(f.vs200 || "200-day n/a");
+    if (f.vs20) bits.push(f.vs20);
+    bits.push(fmtMcap(f.mcap) || "mcap n/a");
+    bits.push(f.shares != null ? ("shares " + (f.shares > 0 ? "+" : "") + Number(f.shares).toFixed(1).replace(/\.0$/, "") + "%") : "shares n/a");
+    bits.push("earn " + na(f.earn));
+    return bits.join(" · ");
+  }
+  function factsTipText(f) {
+    const lines = [];
+    lines.push("Combined score " + na(f.score) + " · enter " + f.enter + " / exit " + f.exit);
+    lines.push("F-score " + na(f.fscore));
+    lines.push("D/E " + na(fmtDe(f.de)));
+    lines.push("RSI " + (f.rsi != null ? Math.round(Number(f.rsi)) : "n/a"));
+    lines.push("Trend: " + [f.vs200 || "200-day n/a", f.vs20].filter(Boolean).join("; "));
+    lines.push("Market cap " + (fmtMcap(f.mcap) || "n/a"));
+    lines.push("Share change " + (f.shares != null ? ((f.shares > 0 ? "+" : "") + Number(f.shares).toFixed(1).replace(/\.0$/, "") + "%") : "n/a"));
+    lines.push("Next earnings " + na(f.earn));
+    return lines.join("\n");
+  }
   function gateOf(t) {
     const g = window.GATE_SUMMARY;
     if (!g || !g.tickers) return null;
@@ -343,8 +433,7 @@
   }
   function chipWrapHtml(chip) {
     const tip = chip.title || "";
-    return '<span class="chip-wrap"><button type="button" class="chip ' + esc(chip.cls || "") + '" title="' + esc(tip) + '" aria-label="' + esc(chip.label + (tip ? ". " + tip : "")) + '">' + esc(chip.label) + "</button>" +
-      (tip ? '<span class="chip-pop" role="tooltip">' + esc(tip) + "</span>" : "") + "</span>";
+    return '<span class="chip-wrap"><button type="button" class="chip ' + esc(chip.cls || "") + '"' + (tip ? ' data-tip="' + esc(tip) + '"' : "") + ' aria-label="' + esc(chip.label + (tip ? ". " + tip : "")) + '">' + esc(chip.label) + "</button></span>";
   }
   function chipsCellHtml(chips, limit) {
     // Source chips always stay visible; +N only hides leftover screen / near-miss / hard-gate chips.
@@ -355,7 +444,7 @@
     const rest = others.slice(maxOthers);
     const shown = shownOthers.concat(sources);
     const more = rest.length
-      ? ' <span class="chip-wrap"><span class="chip more" title="' + esc(rest.map(function (c) { return c.label + (c.title ? " — " + c.title : ""); }).join(" · ")) + '">+' + rest.length + "</span></span>"
+      ? ' <span class="chip-wrap"><span class="chip more" data-tip="' + esc(rest.map(function (c) { return c.label + (c.title ? " — " + c.title : ""); }).join(" · ")) + '">+' + rest.length + "</span></span>"
       : "";
     return shown.map(chipWrapHtml).join(" ") + more;
   }
@@ -729,31 +818,41 @@
       const allChips = boardChipsOf(s);
       const dim = s._tier.key === "near" || s._tier.key === "hard" || s._tier.key === "unscreened";
       const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "hard" ? "hard gate" : (s._tier.key === "unscreened" ? "no screen" : ""));
+      const facts = factsOf(s);
+      const fLine = factsLine(facts);
+      const fTip = factsTipText(facts);
       const scoreTd = '<td class="num' + (dim ? " score-dim" : "") + '">' +
         (s._score != null ? s._score : "\u2014") +
         (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</td>";
-      return "<tr class=\"tier-row " + esc(s._tier.cls) + "\" data-why=\"" + esc(s._whyHere) + "\">" +
+      return "<tr class=\"tier-row " + esc(s._tier.cls) + "\" tabindex=\"0\" data-ticker=\"" + esc(s.ticker) + "\" data-why=\"" + esc(s._whyHere) + "\" data-facts=\"" + esc(fTip) + "\">" +
         "<td class=\"col-tkr\"><div class=\"tkr-cell\">" + tierBadgeHtml(s._tier) +
         ' <a href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a></div>" +
         '<div class="why-here">' + esc(s._whyHere) + "</div></td>" +
-        "<td>" + esc(s.name || "") + "</td>" +
+        "<td class=\"col-name\"><div class=\"name-cell\">" + esc(s.name || "") + "</div>" +
+        '<div class="facts-line">' + esc(fLine) + "</div></td>" +
         '<td class="num">' + (s.price != null ? money(s.price) : '<span class="miss">Quote missing</span>') + "</td>" +
         '<td class="num ' + numCls(s.changePct) + '">' + (s.price != null && s.changePct != null ? pct(s.changePct) : "\u2014") + "</td>" +
         scoreTd +
+        '<td class="spark-td"><span class="spark-slot" data-spark="' + esc(s.ticker) + '">n/a</span></td>' +
         '<td class="screens">' + chipsCellHtml(allChips, 3) + "</td></tr>";
     }).join("");
     const cards = shown.map((s) => {
       const allChips = boardChipsOf(s);
       const dim = s._tier.key === "near" || s._tier.key === "hard" || s._tier.key === "unscreened";
       const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "hard" ? "hard gate" : (s._tier.key === "unscreened" ? "no screen" : ""));
-      return '<article class="board-card ' + esc(s._tier.cls) + '"><div class="board-card-hd">' +
+      const facts = factsOf(s);
+      const fLine = factsLine(facts);
+      const fTip = factsTipText(facts);
+      return '<article class="board-card ' + esc(s._tier.cls) + '" tabindex="0" data-ticker="' + esc(s.ticker) + '" data-why="' + esc(s._whyHere) + '" data-facts="' + esc(fTip) + '"><div class="board-card-hd">' +
         '<div><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" +
-        '<div class="why-here">' + esc(s._whyHere) + "</div></div>" +
+        '<div class="why-here">' + esc(s._whyHere) + "</div>" +
+        '<div class="facts-line">' + esc(fLine) + "</div></div>" +
         '<div class="px">' + (s.price != null ? money(s.price) : "Quote missing") +
         (s.price != null && s.changePct != null ? ' <span class="chg ' + numCls(s.changePct) + '">' + pct(s.changePct) + "</span>" : "") +
         "</div></div><div class=\"board-card-meta\">" + tierBadgeHtml(s._tier) +
         '<span class="score' + (dim ? " score-dim" : "") + '">' + (s._score != null ? s._score : "\u2014") +
-        (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</span></div>" +
+        (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</span>" +
+        '<span class="spark-slot" data-spark="' + esc(s.ticker) + '">n/a</span></div>' +
         '<div class="screens">' + chipsCellHtml(allChips, 3) + "</div></article>";
     }).join("");
     const opt = function (val, label) {
@@ -784,8 +883,18 @@
         "</div>" +
         '<label class="tier-toggle"><input type="checkbox" id="board-low-toggle"' + (state.boardTier === "all" ? " checked" : "") + "> Show " + lowCount + " near misses / hard-gate fails</label>" +
       "</div>" +
-      '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th>Screens</th></tr></thead><tbody>' +
-      (body || '<tr><td colspan="6">No tickers match.</td></tr>') + "</tbody></table></div>" +
+      '<details class="chip-legend"><summary>What do these mean?</summary>' +
+        '<div class="chip-legend-body">' +
+          "<p><strong>SCREEN + SOURCE (BOTH)</strong> — Clears at least one screen and also has a counted source (TTF, TSM, TTG, X @SuperLuckeee, X @itsmichaelluu, a holding, or a thesis card).</p>" +
+          "<p><strong>PASS</strong> — Clears at least one screen, with no counted source.</p>" +
+          "<p><strong>SOURCED</strong> — Mentioned by a counted source, but does not clear a screen. A near-miss or hard-gate name with a source stays here, and the source chip stays visible.</p>" +
+          "<p><strong>NEAR MISS</strong> — In a screen’s near-miss list, missed only a soft post-filter, and has no counted source.</p>" +
+          "<p><strong>HARD-GATE FAIL</strong> — Failed a hard gate (dilution, negative FCF, D/E&gt;2, F-score ≤ 3, broken chart, or volume &lt; 200k) and has no counted source.</p>" +
+          "<p><strong>Chip colors.</strong> Solid gray = cleared a screen. Outlined gray = near-miss. Red outline = hard gate. Amber = TTF. Cyan = TSM. Green = TTG. Blue = X. Purple = holding or thesis card. Yellow = S5 lab or an uncaptioned TTG recap. A stale TSM chip has a brown ring.</p>" +
+          "<p>Combined scores are provisional. The enter line is 72 and the exit line is 68. Missing facts are shown as n/a, never invented. Hover a row or chip for the full why-line and facts; it does not change row height. Click a row to open the ticker page. The 5-day sparkline uses the existing charts/*_5d.json file when it is present.</p>" +
+        "</div></details>" +
+      '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th class="spark-th">5d</th><th>Screens</th></tr></thead><tbody>' +
+      (body || '<tr><td colspan="8">No tickers match.</td></tr>') + "</tbody></table></div>" +
       '<div class="board-cards" aria-label="Today\'s stock board">' + (cards || '<p class="miss">No tickers match.</p>') + "</div>" +
       '<p class="tbl-note">Showing ' + shown.length + " of " + total + " stocks." + (total > 40 && !state.boardAll ? ' <button type="button" class="show-all" id="board-more">Show all ' + total + "</button>" : "") + " Default view is SCREEN + SOURCE, PASS, and SOURCED, sorted by trust tier then score. Scores are provisional equal-weight combined scores.</p>";
   }
@@ -1416,20 +1525,158 @@
     bindView();
     window.scrollTo(0, 0);
   }
-  function bindChipTips() {
+  function goToTicker(t) {
+    if (!t) return;
+    location.hash = "#/stock/" + encodeURIComponent(t);
+  }
+  function floatEl() {
+    let tip = document.getElementById("board-float");
+    if (!tip) {
+      tip = document.createElement("div");
+      tip.id = "board-float";
+      tip.className = "board-float";
+      tip.setAttribute("role", "tooltip");
+      tip.hidden = true;
+      document.body.appendChild(tip);
+    }
+    return tip;
+  }
+  function placeFloat(tip, x, y) {
+    const pad = 8;
+    const w = tip.offsetWidth;
+    const h = tip.offsetHeight;
+    let left = x + 18;
+    let top = y + 22;
+    if (left + w > window.innerWidth - pad) left = Math.max(pad, x - w - 14);
+    if (top + h > window.innerHeight - pad) top = Math.max(pad, y - h - 14);
+    tip.style.left = left + "px";
+    tip.style.top = top + "px";
+  }
+  function rowFloatHtml(row) {
+    const why = row.getAttribute("data-why") || "";
+    const facts = row.getAttribute("data-facts") || "";
+    let html = "";
+    if (why) html += '<p class="float-why">' + esc(why) + "</p>";
+    if (facts) {
+      html += '<ul class="float-facts">' + facts.split("\n").map(function (line) {
+        return "<li>" + esc(line) + "</li>";
+      }).join("") + "</ul>";
+    }
+    return html;
+  }
+  function bindBoardUi() {
     const root = document.getElementById("app");
-    if (!root) return;
+    if (!root || root.dataset.boardUiBound) return;
+    root.dataset.boardUiBound = "1";
+    const tip = floatEl();
+    let srcEl = null;
+    let hideT = null;
+    const cancelHide = function () { if (hideT) { clearTimeout(hideT); hideT = null; } };
+    const hide = function () {
+      tip.hidden = true;
+      tip.innerHTML = "";
+      srcEl = null;
+    };
+    const showFor = function (el, html, x, y) {
+      cancelHide();
+      if (srcEl !== el) {
+        tip.innerHTML = html;
+        srcEl = el;
+      }
+      tip.hidden = false;
+      placeFloat(tip, x, y);
+    };
+    const tipTarget = function (e) {
+      const chip = e.target.closest("[data-tip]");
+      if (chip && root.contains(chip) && chip.getAttribute("data-tip")) return { el: chip, html: "<p>" + esc(chip.getAttribute("data-tip")) + "</p>" };
+      const row = e.target.closest("tr.tier-row, article.board-card");
+      if (row && root.contains(row) && (row.getAttribute("data-why") || row.getAttribute("data-facts"))) {
+        return { el: row, html: rowFloatHtml(row) };
+      }
+      return null;
+    };
+    root.addEventListener("pointerover", function (e) {
+      const hit = tipTarget(e);
+      if (!hit) return;
+      showFor(hit.el, hit.html, e.clientX, e.clientY);
+    });
+    root.addEventListener("pointermove", function (e) {
+      if (!srcEl || tip.hidden) return;
+      const hit = tipTarget(e);
+      if (hit) {
+        if (hit.el !== srcEl) showFor(hit.el, hit.html, e.clientX, e.clientY);
+        else placeFloat(tip, e.clientX, e.clientY);
+      }
+    });
+    root.addEventListener("pointerout", function (e) {
+      if (!srcEl) return;
+      const to = e.relatedTarget;
+      if (to && srcEl.contains(to)) return;
+      const hit = to && root.contains(to) ? tipTarget({ target: to, clientX: 0, clientY: 0 }) : null;
+      if (hit && hit.el === srcEl) return;
+      cancelHide();
+      hideT = setTimeout(hide, 60);
+    });
     root.addEventListener("click", function (e) {
-      const wrap = e.target.closest(".chip-wrap");
-      const opens = root.querySelectorAll(".chip-wrap.is-open");
-      for (let i = 0; i < opens.length; i++) { if (opens[i] !== wrap) opens[i].classList.remove("is-open"); }
-      if (!wrap || !wrap.querySelector(".chip-pop")) return;
-      if (e.target.closest("a")) return;
-      wrap.classList.toggle("is-open");
+      if (e.target.closest("a, button, select, input, label, summary, .chip-wrap, .chip, .tier-pill, .tier-toggle, #board-more")) return;
+      const row = e.target.closest("tr.tier-row, article.board-card");
+      if (!row) return;
+      const t = row.getAttribute("data-ticker");
+      if (t) goToTicker(t);
+    });
+    root.addEventListener("keydown", function (e) {
+      const row = e.target.closest("tr.tier-row, article.board-card");
+      if (!row || (e.key !== "Enter" && e.key !== " ")) return;
+      if (e.target.closest("a, button, input, select, summary")) return;
+      e.preventDefault();
+      const t = row.getAttribute("data-ticker");
+      if (t) goToTicker(t);
     });
   }
+  function sparkSvg(closes) {
+    const w = 72, h = 28, p = 1;
+    const min = Math.min.apply(null, closes);
+    const max = Math.max.apply(null, closes);
+    const span = max - min || 1;
+    const n = closes.length;
+    const pts = closes.map(function (c, i) {
+      const x = p + (i / Math.max(1, n - 1)) * (w - 2 * p);
+      const y = h - p - ((c - min) / span) * (h - 2 * p);
+      return x.toFixed(1) + "," + y.toFixed(1);
+    }).join(" ");
+    const up = closes[closes.length - 1] >= closes[0];
+    const color = up ? "#0b7a45" : "#b42318";
+    return '<svg width="' + w + '" height="' + h + '" viewBox="0 0 ' + w + " " + h + '" class="spark" aria-hidden="true"><polyline fill="none" stroke="' + color + '" stroke-width="1.5" points="' + pts + '"/></svg>';
+  }
+  function bindSparklines(root) {
+    if (!root || !window.IntersectionObserver) return;
+    const slots = root.querySelectorAll(".spark-slot[data-spark]:not([data-spark-load])");
+    if (!slots.length) return;
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        loadSpark(en.target);
+      });
+    }, { rootMargin: "80px" });
+    slots.forEach(function (el) { el.setAttribute("data-spark-load", "1"); io.observe(el); });
+  }
+  function loadSpark(el) {
+    const t = el.getAttribute("data-spark");
+    if (!t) { el.textContent = "n/a"; return; }
+    fetch("charts/" + encodeURIComponent(t) + "_5d.json").then(function (r) {
+      if (!r.ok) { el.textContent = "n/a"; return null; }
+      return r.json();
+    }).then(function (j) {
+      if (!j) return;
+      const closes = (j.bars || []).map(function (b) { return b && b.c; }).filter(function (n) { return n != null && !isNaN(Number(n)); }).map(Number);
+      if (closes.length < 2) { el.textContent = "n/a"; return; }
+      el.innerHTML = sparkSvg(closes);
+    }).catch(function () { el.textContent = "n/a"; });
+  }
   function bindView() {
-    bindChipTips();
+    bindBoardUi();
+    bindSparklines(document.getElementById("app"));
     const q = document.getElementById("board-q");
     if (q) q.addEventListener("input", function () {
       state.boardQ = q.value;
@@ -1454,14 +1701,6 @@
       if (!b) return;
       state.boardTier = b.getAttribute("data-tier");
       refreshTodayBoard();
-    });
-    const tbl = document.querySelector("table.board");
-    if (tbl) tbl.addEventListener("click", function (e) {
-      if (e.target.closest("a, .chip-wrap, button, select, input")) return;
-      const tr = e.target.closest("tr.tier-row");
-      if (!tr) return;
-      tbl.querySelectorAll("tr.tier-row.is-open").forEach(function (r) { if (r !== tr) r.classList.remove("is-open"); });
-      tr.classList.toggle("is-open");
     });
     const ranges = document.getElementById("chart-ranges");
     if (ranges) ranges.addEventListener("click", function (e) {
