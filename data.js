@@ -2,10 +2,10 @@
 window.WATCHLIST = {
   "updatedAt": "2026-12-01T11:31:39-06:00",
   "capturedAt": "2026-12-01T11:24:59-06:00",
-  "uniqueCount": 476,
+  "uniqueCount": 554,
   "quotedCount": 474,
   "ttfCount": 76,
-  "tsmCount": 42,
+  "tsmCount": 172,
   "ttgCount": 103,
   "packs": [
     {
@@ -51,14 +51,114 @@ window.WATCHLIST = {
   "channelRefresh": {
     "ttf": "ok",
     "ttg": "ok-with-gaps",
-    "tsm": "pending",
+    "tsm": "ok",
     "ttfUpdatedAt": "2026-11-30T12:02:40-06:00",
     "ttgUpdatedAt": "2026-11-30T12:48:04-06:00",
-    "tsmUpdatedAt": "2026-09-30T14:27:43-05:00",
+    "tsmUpdatedAt": "2026-12-02T00:51:24-06:00",
     "ttgCount": 105,
-    "note": "TTF (78 names) and TTG (105 names, including channel labels ANT and SPCX which never get quote rows) are from Thesis Scout’s 2026-11-30 free-caption refresh. 12 of 31 new recaps (mostly Oct 16–Oct 31, 2026) could not be captioned because YouTube rate-limited timedtext. Titles and descriptions were still used for those videos. 19 of 31 have free auto-captions. TSM stays on its 2026-09-30 captioned pack; the 2026-11-30 title-only candidate was not swapped in."
+    "tsmCount": 172,
+    "note": "TTF (78 names) and TTG (105 names, including channel labels ANT and SPCX which never get quote rows) are from Thesis Scout’s 2026-11-30 free-caption refresh. 12 of 31 new recaps (mostly Oct 16–Oct 31, 2026) could not be captioned because YouTube rate-limited timedtext. Titles and descriptions were still used for those videos. 19 of 31 have free auto-captions. TSM (172 names) was refreshed Dec 2, 2026 and covers public lives from Oct 1 to Dec 1 — 43 public lives (25 captioned, 18 transcribed locally); 49 members-only streams skipped.",
+    "tsmWindowFrom": "2026-10-01",
+    "tsmWindowThrough": "2026-12-01",
+    "tsmWindowLabel": "Oct 1 to Dec 1",
+    "tsmCaptionCoverage": {
+      "total": 43,
+      "captions": 25,
+      "asr": 18,
+      "membersOnlySkipped": 49,
+      "windowFrom": "2026-10-01",
+      "windowThrough": "2026-12-01",
+      "asOf": "2026-12-02T00:51:24-06:00"
+    }
   },
   "stocks": [
+    {
+      "ticker": "AA",
+      "name": "Alcoa Corp",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=20140s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "you'll need a little bit more broadening out. Materials ALB starting to tick up. Alcoa is already up there, too. Again, I'm pretty sure every industry is green. I even think XLE XLE is barely red. That's the crazy part o",
+              "ts": "05:35:40"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=6647s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "that's XLI, but Albert Mall with a pop. I don't know when they have earnings. You had Alcoa earnings and they did very good. Albert Mall's on the fourth plant Netflix on the low. Netflix kind of dumping. I mean, see, so ",
+              "ts": "01:50:47"
+            },
+            {
+              "id": "1DXyZfrAuWA",
+              "title": "Bounce or Bust - OCT 19 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=1DXyZfrAuWA&t=12289s",
+              "bucket": "transcript",
+              "date": "20261019",
+              "snip": "still do it PRA. Uh, CLF had earnings. Yeah. And Alcoa materials were down coming into all this. they were kind of rated a little bit on the low end. So there's uh since last quarter there's a couple of",
+              "ts": "03:24:49"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=339s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "All right, not too bad. Uh, who was the earnings? I think it was Alcoa, Dude, dude. And then again, Apple's running off of the what's it called? I hope you're paying attention. Apple's running off of the uh pre-orders th",
+              "ts": "00:05:39"
+            },
+            {
+              "id": "wgfWvf1oCaA",
+              "title": "The Great Rotation - OCT 15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=wgfWvf1oCaA&t=5388s",
+              "bucket": "transcript",
+              "date": "20261015",
+              "snip": "Home Depot still up three. Spy, new high. Again, most of thisippery has been alcoa popping. UBS cuts Kimberly to 106 inciting after good guiding stay these guys Ileted I can't complain we got we got both big Kimberly now",
+              "ts": "01:29:48"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AAON",
+      "name": "AAON, Inc.",
+      "price": 79.85,
+      "changePct": 5.2042,
+      "change": 3.95,
+      "volume": 1195029,
+      "marketCap": 6584633344,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
     {
       "ticker": "AAPL",
       "name": "Apple Inc.",
@@ -133,48 +233,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 35,
-          "recentMentionCount": 3,
+          "mentionCount": 77,
+          "recentMentionCount": 42,
           "videos": [
             {
-              "id": "pOljx-s5LlE",
-              "title": "CHASE IN MAY AND GO AWAY  - MAY 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=pOljx-s5LlE",
-              "bucket": "description",
-              "date": "20260501",
-              "snip": "ITS THE FIRST OF THE MONTHHHH. AAPL earnings was good enough to keep the rally al"
-            },
-            {
-              "id": "Ek_OTJWLin8",
-              "title": "Tempered or Tantrum? - AAPL & AMZN EARNINGS - JULY 30 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Ek_OTJWLin8",
-              "bucket": "description",
-              "date": "20260730",
-              "snip": "ld yesterday as they prepare for AMZN & AAPL earnings. Stream Alerts, Stock & options Bo"
-            },
-            {
-              "id": "wqkXSmHejwk",
-              "title": "END OF MONTH REBALANCE  - APR 30 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=wqkXSmHejwk",
-              "bucket": "description",
-              "date": "20260430",
-              "snip": "Earnings saves the day. AAPL stock the last one left. Watch out for pensio"
-            },
-            {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=234s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "m more than a manufactured one. There's Apple again. New CEO if you're into that. That's all there were. Septe"
+              "date": "20261201",
+              "snip": "actually lead to a bounce. That's what you got here in the morning. Keep an eye on some of the energy plays, Bloom and Constellation, and then watch Apple. You got some uh Michael Bur headlines, but I think it's uh more ",
+              "ts": "00:03:54"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=881s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "top. I don't know where China's at. Uh, Apple and Google literally off of the bell. So, keep in mind some of t"
+              "date": "20261130",
+              "snip": "So, yeah, dude. Bloom. I'm surprised. Constellations the only one that didn't go green. [&nbsp;__&nbsp;] you. Tday announces partnership with Apple to integrate new content in Siri AI. Micron and Dell again. Remember som",
+              "ts": "00:14:41"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=373s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "to it. I got reason. [music] &gt;&gt; Yeah, you could watch Apple 2 again. Uh if they are gonna go any sort of risk off. I mean I was saying that yesterday where you know if you really looked at Apple it's like if we wan",
+              "ts": "00:06:13"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=457s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Uh Best Buy is only up one. Who was the other one? uh Meta and Apple. There was Kohl's and then somebody else Meta Apple Muse Partnership. Let's see. So again, I do think things are going to move a little slow here",
+              "ts": "00:07:37"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=826s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "see. I forgot the Apple puts are still low. Where is Apple? Amazon again. A couple of these already sold off. I don't even know where the NASDAQ is. I can't believe they halted the NASDAQ, bro. You just literally had a 7",
+              "ts": "00:13:46"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -221,6 +326,21 @@ window.WATCHLIST = {
       "hasTtf": true,
       "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "price": 291.1,
+      "changePct": -0.2672,
+      "change": -0.78,
+      "volume": 10035065,
+      "marketCap": 514553118720,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "ABNB",
@@ -289,12 +409,82 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 20,
+          "recentMentionCount": 20,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1740s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "I know Reddit started popping right now. Uh, who else is the other software? And there's Meta. Even Airbnb, Bubba. Wow. Carvana, Fizer, Netflix, BA, all of them. Everything. XLC, XLV, you name it. It's like a smaller mov",
+              "ts": "00:29:00"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=14744s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "I know. Isn't that fire? A lot of them, bro. We've had a lot. I mean, just even [&nbsp;__&nbsp;] Airbnb is up. But yeah, our top positions are very good. And then again, just like in this environment, like you see it jus",
+              "ts": "04:05:44"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=13418s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "people that downgraded Airbnb. [laughter] These are the same people that were",
+              "ts": "03:43:38"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=1640s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Microsoft remember Microsoft was a big recent for your software move yesterday spies still going lower same for Niveda a little weird. Here's a booking booking starting to go. I mean a watch if an Airbnb goal. Yeah, hone",
+              "ts": "00:27:20"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=1832s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "Amazon's coming back, but it's still down. You made more on day after the bounce. uh booking and Airbnb. Remember, they did this during all that. Take two. Well, again, Take Two's moved 10%. So, you got to keep in mind t",
+              "ts": "00:30:32"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "ABUS",
+      "name": "Arbutus Biopharma Corporation",
+      "price": 4.2,
+      "changePct": -1.1765,
+      "change": -0.05,
+      "volume": 2774509,
+      "marketCap": 643829888,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "ACN",
@@ -373,10 +563,65 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 28,
+          "recentMentionCount": 28,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=4591s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "near the highs, however, that's a pretty wild move. Even Pubmatic watch if shitty software goes up. Yeah, look at Adobe and into it. They got watch there. Zcaler is a buyout, so be careful on that one. Just I mean, prett",
+              "ts": "01:16:31"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2020s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Even Nike is up blah blah again Costco, XLP again. Couple software names, CRM, Workday, into it now. Snow, Adobe software starting to wake up. Alny, that's another biotech. Remember, they haven't been doing too hot. They",
+              "ts": "00:33:40"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1446s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "and then NiveDA still climbing. Uh I don't know actually Yeah, again, Biotech, IBB, IBM, and then Adobe. There's Walmart again. Again, they started off a little weaker. [music] I know AMD and Broadcom. I mean, think abou",
+              "ts": "00:24:06"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=6644s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "I mean,play keeps climbing. Workday, Adobe. Couple of software names are coming down. and",
+              "ts": "01:50:44"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1954s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Well, well, where did sell? SAP still NVIDIA expense. Yeah, Adobe, Software is getting merked right now. Again, even Cyber as well, all of them, big dogs to little dogs. Uh yeah, even Sentinel. Sentinel is doing pretty g",
+              "ts": "00:32:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false,
       "hasNpack": true
     },
@@ -412,28 +657,69 @@ window.WATCHLIST = {
       "packs": [],
       "packIds": [],
       "packCount": 0,
-      "sources": [
-        {
-          "id": "tsm",
-          "label": "TSM",
-          "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 0,
-          "videos": [
-            {
-              "id": "yIQyPbdQFKk",
-              "title": "ADP Private Payrolls & ISM Services -  Stock Market LIVE, Live Trading , Stock News",
-              "url": "https://www.youtube.com/watch?v=yIQyPbdQFKk",
-              "bucket": "streams-title",
-              "date": null,
-              "snip": "ADP Private Payrolls & ISM Services - Stock Market LIVE, Live Trading , Stock News"
-            }
-          ],
-          "channelUrl": "https://www.youtube.com/@TheStockMarket"
-        }
-      ],
+      "sources": [],
       "hasTtf": false,
-      "hasTsm": true,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ADSK",
+      "name": "Autodesk, Inc.",
+      "price": 241.56,
+      "changePct": -4.0972,
+      "change": -10.32,
+      "volume": 3324274,
+      "marketCap": 50244481024,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AEM",
+      "name": "Agnico Eagle Mines Limited",
+      "price": 169.95,
+      "changePct": -1.9331,
+      "change": -3.35,
+      "volume": 3814419,
+      "marketCap": 85917622272,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AGEN",
+      "name": "Agenus Inc.",
+      "price": 7.25,
+      "changePct": 15.63,
+      "change": 0.98,
+      "volume": 817383,
+      "marketCap": 328037216,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AGO",
+      "name": "Assured Guaranty Ltd.",
+      "price": 72.13,
+      "changePct": -3.0511,
+      "change": -2.27,
+      "volume": 529730,
+      "marketCap": 3172286208,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
       "hasTtg": false
     },
     {
@@ -505,11 +791,93 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Leader — new highs"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=12332s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "It's showing a positive change close, but when you chart it out, Amazon's biggest customer for ALAB. Yeah, that that one's not going to hit unless it goes like cuckoo for cocoa puffs. And then there's Google again. Jeez,",
+              "ts": "03:25:32"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=1921s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "free at 100%. Yalabi. Yala. ALAB. So again, at least Nvidia bounced up with it, but now all the other chips are going again. Even uh your boy uh even your boy what's it called? Intel. Then SpaceX Q are on the high. Coupl",
+              "ts": "00:32:01"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=22732s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "Oh, those are the ones after the bell. App is going to be another good one. But remember, even the app already moved up 11 today. But ALAB, that one had a lot of juice, but that one didn't go. But app Dolingo did good. I",
+              "ts": "06:18:52"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "ALEC",
+      "name": "Alector, Inc.",
+      "price": 2.84,
+      "changePct": 2.5271,
+      "change": 0.07,
+      "volume": 2090126,
+      "marketCap": 422810880,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ALGT",
+      "name": "Allegiant Travel Company",
+      "price": 95.65,
+      "changePct": 0.5995,
+      "change": 0.57,
+      "volume": 477128,
+      "marketCap": 2611958272,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AMAL",
+      "name": "Amalgamated Financial Corp.",
+      "price": 47.94,
+      "changePct": -1.1954,
+      "change": -0.58,
+      "volume": 171212,
+      "marketCap": 1424055296,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "AMC",
@@ -576,10 +944,65 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 10,
+          "recentMentionCount": 10,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=4955s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "depend. I was dog I was one of the first people in the world on AMC. That's where they, you know, they don't put enough respect on my name. You know what I'm saying? I was at I was in AMC at the end of 2020 before all th",
+              "ts": "01:22:35"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=8458s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "AMD went up a little. eBay sold off. Why is eBay? I was thinking Best Buy. AMC is on the high. Dude, I saw the craziest comment. I thought it was fascinating. Uh but somebody uh somebody told me they're like this game uh",
+              "ts": "02:20:58"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=7372s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "and then we'll see where it leads us. Baba AMC on the high. You guys don't remember. I thought, dude, that's why like even some of the longterm questions we've had today, I thought we got to the bottom of it, guys. Remem",
+              "ts": "02:02:52"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=10560s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "like, well with new biotech advancements and you'll live to a hundred mm-hmm. Oh yeah, then by that logic I will buy AMC because nobody wants it. You're a dumb motherfucker. I'm only saying that because I read the rest o",
+              "ts": "02:56:00"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=13554s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "the stocks you've gotten on principles this year. CLX, Bros, HRL, KDP, Adobe, and Nike, and AMC. I would like to congratulate you, but I think something is seriously wrong. You're like close, but you're you're very far o",
+              "ts": "03:45:54"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false,
       "hasNpack": true
     },
@@ -657,48 +1080,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 25,
-          "recentMentionCount": 4,
+          "mentionCount": 57,
+          "recentMentionCount": 32,
           "videos": [
             {
-              "id": "atNOzEbEsPY",
-              "title": "Trump PAUSES Project Freedom - MAY 6 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=atNOzEbEsPY",
-              "bucket": "description",
-              "date": "20260506",
-              "snip": "hip & memory stock bubble after blowout AMD earnings. Stream Alerts, Stock & options Bo"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1593s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Check Rubric in a second. AMD kind of bit again. All of the chips, they just started moving there again. There's a couple of laggers. It just needs to hold up. China plays on the high. Oh, and then Zoom. Look who it is. ",
+              "ts": "00:26:33"
             },
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=972s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "ussian ambassador and spy going and now AMD they weren't playing along a lot of this is chips right now chips "
+              "date": "20261130",
+              "snip": "these lung cancers and then these therapeutics related to it. They've gotten a little better. AMD on the low and then Rubric you still have the Iron and the Nib Nibiuses of the world they are doing very good if they hold",
+              "ts": "00:16:12"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=3107s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": " dizzle. It's not bad. Again, Intel and AMD were just chilling. Something's going on with the gambling stocks."
+              "date": "20261124",
+              "snip": "know where it is relative to the morning. Pretty much right near its open. AMD's lower than last week. That's crazy. AMD is down 10. So, it kind of suffered a little bit more than uh than Nvidia. I mean, it's a mix of Nv",
+              "ts": "00:51:47"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=784s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": " looking pretty strong. Again, you have AMD Intel, I know what's good. I mean, so far I'm grateful. I think th"
+              "date": "20261123",
+              "snip": "It's crazy. We'll see. I mean, we have a long day ahead and how these are going to move. And like I'm saying, some of them I mean AMD, where's Broadcom? Yeah, like AMD and Broadcom didn't really do too much. And then the",
+              "ts": "00:13:04"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=713s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "bigger uh move. But who else was there? AMD Diesel, Intel, AMD. Remember, you got earnings right around the co"
+              "date": "20261119",
+              "snip": "you're getting a decent bid off of the uh chips in the morning. Again, AMD, Broadcom, uh even Nvidia, Zoom. So is SKM. I mean, again, every",
+              "ts": "00:11:53"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -745,6 +1173,108 @@ window.WATCHLIST = {
       "hasTtf": true,
       "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "AMGN",
+      "name": "AMGEN Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 10,
+          "recentMentionCount": 10,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=8796s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Yeah, the tariff target. We had that one. It was right here. I think it was one of these little candles. We played that Amgen going up again. Actually, a couple more biotechs moved. And then like I said, software and cyb",
+              "ts": "02:26:36"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=14647s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "And then Apple now. So that's going to give you a little bit more lift here on the spy. It was Amgen and Regen and I think biogen. No gen bio. Come on Bubba. Take two. Still chilling after some release speculation number",
+              "ts": "04:04:07"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=14206s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "know as those progress what is that opening up for the organization? &gt;&gt; Yeah so we have three large pharma partnerships um with Novartis Amgen and now Zealand pharmaceuticals which we announced about a month ago or",
+              "ts": "03:56:46"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=6904s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "I'll mic this off. BBY, Best Buy, Amgen, uh K KMBB, and dude, McCormick is kind of [&nbsp;__&nbsp;] nuts. Like I said, those even those options are going crazy. But I am uh what was it? Oh, Microsoft. We see where Micros",
+              "ts": "01:55:04"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=5719s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "some of the bigger guys are starting to play along SMCI, Nividish booking, Amgen, A-Lab. The Qualcomm's on Wednesday. At least Oscar went up.",
+              "ts": "01:35:19"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AMP",
+      "name": "Ameriprise Financial, Inc.",
+      "price": 504.38,
+      "changePct": -0.5403,
+      "change": -2.74,
+      "volume": 1039229,
+      "marketCap": 43786473472,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AMRC",
+      "name": "Ameresco, Inc.",
+      "price": 21.99,
+      "changePct": 3.191,
+      "change": 0.68,
+      "volume": 382376,
+      "marketCap": 1167919104,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "AMZN",
@@ -818,48 +1348,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 32,
-          "recentMentionCount": 4,
+          "mentionCount": 73,
+          "recentMentionCount": 41,
           "videos": [
             {
-              "id": "W6Dt4_fYcQY",
-              "title": "The LAST Jerome Powell LIVE @ 2PM  - APR 29 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=W6Dt4_fYcQY",
-              "bucket": "description",
-              "date": "20260429",
-              "snip": "al FOMC of his Fed tenure. MSFT, GOOGL, AMZN, META EARNINGS. Stream Alerts, Stock & opti"
-            },
-            {
-              "id": "Ek_OTJWLin8",
-              "title": "Tempered or Tantrum? - AAPL & AMZN EARNINGS - JULY 30 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Ek_OTJWLin8",
-              "bucket": "description",
-              "date": "20260730",
-              "snip": "kish hold yesterday as they prepare for AMZN & AAPL earnings. Stream Alerts, Stock & opt"
-            },
-            {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=759s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "d, uh Apple, Google, I don't know where Amazon is, but Max 7 is leading you along Banks and Staples. Other tha"
+              "date": "20261201",
+              "snip": "Apple on the high. So, Apple's catching the bid a little bit again. Still down.7. I Amazon came up a little bit, but they did a 13 billion offering or something. Oh, Bitcoin. I forgot about that one. Let's see where that",
+              "ts": "00:12:39"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1401s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": " Yeah, chips are looking good now. Even Amazon, see if that one continues. But yeah, Google and Apple off of t"
+              "date": "20261130",
+              "snip": "go again. I think kind of led the way there. We'll see where it is. SPY still holding up. Apple not doing much. Amazon's going. Tesla's on the low. Still green by 1.8. And then Google and Meta. Meta's a little bit lower ",
+              "ts": "00:23:21"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=1605s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "But I'm going to be watching Microsoft, Amazon, Apple, all the ones from last week. Keep an eye on IGV both th"
+              "date": "20261125",
+              "snip": "a very quick uh 4% on the NASDAQ, my friends. Microsoft, Apple, Amazon. Where's Energy? Energyy's coming back up. Like I was saying, that's kind of why the VIX was uh running a little bit more than the SQ. Just remember ",
+              "ts": "00:26:45"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=544s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Yeah, Dell's reacting to your boy uh your boy HPE. There's Guild, a couple of biotechs, Tesla, Amazon. Again, most of the Mag 7 uh is into the red right now. There's Googly again. Apple even too. Uh Take Two getting a bi",
+              "ts": "00:09:04"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=796s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Sandis. They really went. So again, you got a couple of different pockets. And then again, uh, software and all these other ones are up. Amazon popped up for a little bit. Let's",
+              "ts": "00:13:16"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -955,6 +1490,36 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "ANF",
+      "name": "Abercrombie & Fitch Company",
+      "price": 186.12,
+      "changePct": 0.9163,
+      "change": 1.69,
+      "volume": 2177527,
+      "marketCap": 7897885696,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ANGX",
+      "name": "Angel Studios, Inc.",
+      "price": 4.67,
+      "changePct": 8.1019,
+      "change": 0.35,
+      "volume": 2672280,
+      "marketCap": 917684928,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "AOS",
       "name": "A.O. Smith Corporation",
       "price": 66.38,
@@ -995,6 +1560,51 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "APAM",
+      "name": "Artisan Partners Asset Manageme",
+      "price": 35.37,
+      "changePct": 1.4339,
+      "change": 0.5,
+      "volume": 957503,
+      "marketCap": 2511945728,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "APH",
+      "name": "Amphenol Corporation",
+      "price": 83.5625,
+      "changePct": 5.4017,
+      "change": 4.2825,
+      "volume": 6963290,
+      "marketCap": 206337654784,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "APP",
+      "name": "Applovin Corporation",
+      "price": 408.9,
+      "changePct": 2.4273,
+      "change": 9.69,
+      "volume": 7959393,
+      "marketCap": 135477600256,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "AR",
@@ -1160,6 +1770,21 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "AS",
+      "name": "Amer Sports, Inc.",
+      "price": 31.18,
+      "changePct": -0.2559,
+      "change": -0.08,
+      "volume": 5674863,
+      "marketCap": 18141210624,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "ASC",
       "name": "Ardmore Shipping Corporation",
       "price": 18.85,
@@ -1213,48 +1838,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 8,
-          "recentMentionCount": 5,
+          "mentionCount": 16,
+          "recentMentionCount": 8,
           "videos": [
             {
-              "id": "y9n7bM7a3yk",
-              "title": "SK HYNIX IPO LIVE - SKHYV STOCK  - JULY 10 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=y9n7bM7a3yk",
-              "bucket": "description",
-              "date": "20260710",
-              "snip": " purchase chip-making equipment such as ASML's extreme ultraviolet scanners, according to "
-            },
-            {
-              "id": "FNrLqErgnqk",
-              "title": "Moody Monday  - JULY 13 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=FNrLqErgnqk",
-              "bucket": "description",
-              "date": "20260713",
-              "snip": " purchase chip-making equipment such as ASML's extreme ultraviolet scanners, according to "
-            },
-            {
-              "id": "dtt_psrYkZU",
-              "title": "AI FEAR EVERYWHERE - SEP 14 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dtt_psrYkZU",
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=14674s",
               "bucket": "transcript",
-              "date": "20260914",
-              "snip": "d. So see if everything else goes down. ASML, Nvidia, a lot of the chip oriented stuff is going up. momentum d"
+              "date": "20261117",
+              "snip": "Dutch government pushes back against US bid to tighten chip controls. Is that good, baba? Check ASML. Again, above TWOP here, a couple things are going up. Cruise lines, Vic. Again, NVO and a few others started popping.",
+              "ts": "04:04:34"
             },
             {
-              "id": "L2I0F9OTHxs",
-              "title": "Sorry September - SEP 2 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=L2I0F9OTHxs",
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=2641s",
               "bucket": "transcript",
-              "date": "20260902",
-              "snip": " know if he's still speaking. EU callis ASML. Oh, where's Broadcom? ASML going up and now chips. SMH is really"
+              "date": "20261102",
+              "snip": "No, it's still down widespread but unless you went close to the money. Oh yeah, ASML then Boeing again. Industrials. Industrials keep climbing. Home builders chilled out for a second and then healthc care biotech still d",
+              "ts": "00:44:01"
             },
             {
-              "id": "Cb7lSU1N80o",
-              "title": "Sleeping Giant - AUG 13 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Cb7lSU1N80o",
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=395s",
               "bucket": "transcript",
-              "date": "20260813",
-              "snip": "orning. But you got a lot of chips now. ASML $15 pop as why is check uh check cadence check cadence or any of "
+              "date": "20261016",
+              "snip": "kind of wild. I know, bro. You got flying cars on the bonds. Isn't that terrifying? We'll talk about it. We will talk about it. ASML. There's Elijah Lily. So again, IBB hasn't moved as much as healthcare. Healthcare doin",
+              "ts": "00:06:35"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=437s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "yeah. No, that won't work. Bank of America, biggest drop since April 25. And then ASML, their earnings wasn't bad. I mean, people were a little bit clouded on the uh guidance and then it um uh what's it called? It was th",
+              "ts": "00:07:17"
+            },
+            {
+              "id": "bb-oHhEeklo",
+              "title": "Flight To Quality - OCT 13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=bb-oHhEeklo&t=6869s",
+              "bucket": "transcript",
+              "date": "20261013",
+              "snip": "but it is, I'm assuming it's for advanced traders, ideally. Where I am at ASML, hold on. Then why did that look so much bigger? AMAT was already dumping.",
+              "ts": "01:54:29"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -1295,6 +1925,21 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "ASND",
+      "name": "Ascendis Pharma A/S",
+      "price": 277.41,
+      "changePct": -0.7407,
+      "change": -2.07,
+      "volume": 500471,
+      "marketCap": 18196766720,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "ASO",
       "name": "Academy Sports and Outdoors, In",
       "price": 71.15,
@@ -1318,6 +1963,135 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "ASTS",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=9472s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Brand engagement network. Yeah, probably. Rocket Lab, ASTS. I am not a fan of the space stocks. Uh we talked about it uh beginning of this year being the bubble ahead of SpaceX and we we made flips on it, but until uh it",
+              "ts": "02:37:52"
+            },
+            {
+              "id": "wgfWvf1oCaA",
+              "title": "The Great Rotation - OCT 15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=wgfWvf1oCaA&t=15563s",
+              "bucket": "transcript",
+              "date": "20261015",
+              "snip": "yeah travel names are starting to pop now ASTS but there's a lot moving what is this?",
+              "ts": "04:19:23"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=2379s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "Again, Verizonンジ as well. That's how part of the low-key the T-Mobile ASTS, you name them, they're all kind of doing their thing. MDT still.",
+              "ts": "00:39:39"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ATEN",
+      "name": "A10 Networks, Inc.",
+      "price": 33.35,
+      "changePct": 2.9957,
+      "change": 0.97,
+      "volume": 1449749,
+      "marketCap": 2402918656,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ATI",
+      "name": "ATI Inc.",
+      "price": 186.16,
+      "changePct": 2.624,
+      "change": 4.76,
+      "volume": 2158232,
+      "marketCap": 25284755456,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ATRO",
+      "name": "Astronics Corporation",
+      "price": 64.3,
+      "changePct": 4.4679,
+      "change": 2.75,
+      "volume": 157518,
+      "marketCap": 2773047552,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AU",
+      "name": "AngloGold Ashanti PLC",
+      "price": 79.38,
+      "changePct": -3.2187,
+      "change": -2.64,
+      "volume": 4261546,
+      "marketCap": 40156975104,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AUGO",
+      "name": "Aura Minerals Inc.",
+      "price": 67.62,
+      "changePct": -0.6903,
+      "change": -0.47,
+      "volume": 920458,
+      "marketCap": 5670264320,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "AVGO",
@@ -1353,48 +2127,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 18,
-          "recentMentionCount": 5,
+          "mentionCount": 47,
+          "recentMentionCount": 29,
           "videos": [
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=4118s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "nk it moved you too much or too little. Broadcom. I'm think it's just going to play. I mean, it might do a lit"
+              "date": "20261201",
+              "snip": "software cyber is even about to go green. They just went green. There is a Broadcom again. Dell then Photonix by Hello, not all of them. And then AMD just hit a high too. Bubba, look at that. It's sad. I really think ant",
+              "ts": "01:08:38"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=716s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "ething to improve on. &gt;&gt; You have Broadcom, Alphabet, Cisco, you know, Microsoft, Apple, all in your top"
+              "date": "20261130",
+              "snip": "interesting. Okay. A couple more cyber starting to go up right now and then Broadcom. So yeah, you're getting I mean again a lot of things related to the uh AI but even like software trade uh but really the chips and all",
+              "ts": "00:11:56"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=2529s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "talking about crisper gene therapeutics broadcom. McDonald's has earnings and then again all the food plays ju"
+              "date": "20261125",
+              "snip": "ideas. Broadcom now Brazil. Hello. TLT and Bond still kind of in their own little zone. Oh, Zitis. I was wondering about that. BSX starting to come back, too.",
+              "ts": "00:42:09"
             },
             {
-              "id": "dtt_psrYkZU",
-              "title": "AI FEAR EVERYWHERE - SEP 14 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dtt_psrYkZU",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1996s",
               "bucket": "transcript",
-              "date": "20260914",
-              "snip": "ng the most actively traded, down 2.3%, Broadcom down 4.4%. Intel tumbling now by 4.6% and Micron down by 4.8%"
+              "date": "20261124",
+              "snip": "at the breakdown or the breakout, the premiums will still be lower. Again, Broadcom, couple of others started to move actually. Broadcom really strong off the bottom. And then you're still getting your health care and th",
+              "ts": "00:33:16"
             },
             {
-              "id": "L2I0F9OTHxs",
-              "title": "Sorry September - SEP 2 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=L2I0F9OTHxs",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=784s",
               "bucket": "transcript",
-              "date": "20260902",
-              "snip": "but they did not move as much. And then Broadcom, Snow, and Endtap, uh, and HPE, they all report after the bel"
+              "date": "20261123",
+              "snip": "It's crazy. We'll see. I mean, we have a long day ahead and how these are going to move. And like I'm saying, some of them I mean AMD, where's Broadcom? Yeah, like AMD and Broadcom didn't really do too much. And then the",
+              "ts": "00:13:04"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -1435,6 +2214,108 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "AVPT",
+      "name": "AvePoint, Inc.",
+      "price": 17.67,
+      "changePct": -0.3384,
+      "change": -0.06,
+      "volume": 2994160,
+      "marketCap": 3712055040,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AXGN",
+      "name": "AxoGen, Inc.",
+      "price": 61.11,
+      "changePct": 0.8083,
+      "change": 0.49,
+      "volume": 1082473,
+      "marketCap": 3650144000,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "AXP",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=2937s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "But yeah, Dell, Adele, BNO, AXP on the low, too. Are Staples dropping more? They are. See, they hope that's why I didn't want to [&nbsp;__&nbsp;] play that game, though. I knew what they were going to do, blah blah. But ",
+              "ts": "00:48:57"
+            },
+            {
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=7776s",
+              "bucket": "transcript",
+              "date": "20261126",
+              "snip": "supper. [music] With the American Express Platinum card, you can be rewarded across dining, entertainment, and travel. Apply now and find out your welcome offer, which could be as high as 175,000 membership rewards point",
+              "ts": "02:09:36"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=665s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "Okay, I sold the HPE put. AXP. Yeah, watch financials did decent. I don't know where they're going to fully hold up. XYZ, they had good earnings, but in general, they've financials did lag for a little bit. I mean, those",
+              "ts": "00:11:05"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=1076s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "just you have 44% of the S&amp;P reporting. This is a very very big week for earnings. There's EWZ on the high. AXP is post earnings from Friday. Interesting. AXP is going up. The rest of them are kind of getting clobbed",
+              "ts": "00:17:56"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=4114s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "SpaceX chilled out a little bit. Who's the other one as MCI? Oh rubric. That's only 18 eyes. I mean it gapped up for an AXP they report on Friday IBM brother get involved in it Mark even",
+              "ts": "01:08:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "AZN",
       "name": "AstraZeneca PLC",
       "price": 180.63,
@@ -1460,6 +2341,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "B",
+      "name": "Barrick Mining Corporation",
+      "price": 35.71,
+      "changePct": -1.8012,
+      "change": -0.655,
+      "volume": 10990272,
+      "marketCap": 58158481408,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "BA",
@@ -1533,40 +2429,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 4,
-          "recentMentionCount": 4,
+          "mentionCount": 37,
+          "recentMentionCount": 33,
           "videos": [
             {
-              "id": "Jbq_6hfhlFU",
-              "title": "Korea Kollapse- JULY 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Jbq_6hfhlFU",
-              "bucket": "description",
-              "date": "20260728",
-              "snip": "erscaler earnings & The Fed decision. BA, UPS & KO Earnings in the morning Stream Aler"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=2508s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "uh you have the dollar just it just rocketed up a quarter% in uh in two minutes, a minute. And then Boeing Reddit competition for meta expands into threads communities sim again. Boeing's kind of waking up here too.",
+              "ts": "00:41:48"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1101s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "calm down. AAT, uh, into it, Microsoft, Boeing, Netflix, all on the low All righty. Do you sell meta? I sold s"
+              "date": "20261130",
+              "snip": "starting to chill out. Spy on the low. SpaceX, Tesla, Lionic, Yang, China plays again. Boeing just got a a bid. I don't know where industrials are at. And Nvidia, everything going to zero except anthropic. I mean, that i",
+              "ts": "00:18:21"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=828s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "ny things. Intel again. Intel, Bitcoin, Boeing, High Ticker, fully maxed out almost. You went through AI psych"
+              "date": "20261125",
+              "snip": "is already down four. Boeing plane defects could lead to engine losses. Excuse me. proposes 757 over defect. That might move. I mean, Boeing's only down 17. It's actually kind of doing better than the rest of the market.",
+              "ts": "00:13:48"
             },
             {
-              "id": "NXY7lXyT3iI",
-              "title": "BULL MARKET BUFFETT  - AUG 10 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=NXY7lXyT3iI",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=495s",
               "bucket": "transcript",
-              "date": "20260810",
-              "snip": "indeed, baby. Hey man, get Boowbo. Boa. Boeing. I think uh they bought a steak and then they sold a stake. I t"
+              "date": "20261124",
+              "snip": "high? Again, Staples are very good today. So, I mean, yesterday they were a little weak and then came up towards the end of the day. Uh, you got Boeing moving again. HPE, Dell's reacting in simple reports today. Aam, Pep",
+              "ts": "00:08:15"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1913s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Oxy and energy. I mean, I don't know where is oil. Oil's at 82 bucks. Then ZBH. Uh Boeing on the high. Let's see what TLT does. Making something free. We sell to get our initial investment back. 50% maybe",
+              "ts": "00:31:53"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -1630,48 +2539,242 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 8,
-          "recentMentionCount": 4,
+          "mentionCount": 13,
+          "recentMentionCount": 5,
           "videos": [
             {
-              "id": "umE8Tjlj4FE",
-              "title": "JENSEN IS GOING TO CHINA - MAY 13 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=umE8Tjlj4FE",
-              "bucket": "description",
-              "date": "20260513",
-              "snip": "Traders react to BABA earnings and potential for a China deal as Je"
-            },
-            {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
-              "bucket": "description",
-              "date": "20260928",
-              "snip": " deal, traders come back with rumors of BABA & Bytedance being allowed to buy NVDA chips. "
-            },
-            {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=14448s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "y woke up with updates out of China and Alibaba and new chips. I think even Tencent was mentioned as well. Eve"
+              "date": "20261117",
+              "snip": "ticker. Spy went up too. Microsoft unveils Decision One built on Alibaba's QN expanding capabilities. Dude, China got rocked today as well. This is again, even ahead of this meeting. Some people thought this China",
+              "ts": "04:00:48"
             },
             {
-              "id": "Cb7lSU1N80o",
-              "title": "Sleeping Giant - AUG 13 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Cb7lSU1N80o",
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=2377s",
               "bucket": "transcript",
-              "date": "20260813",
-              "snip": "od. Is that Palant on the low? And then Alibaba's on the low. Uh there was not a watch list yesterday. New. An"
+              "date": "20261112",
+              "snip": "That's what we were talking about. You know, it's straight up uh what's it called? We're talking about uh her and the deep the Alibaba thing. That's why I keep bringing up the whole uh slanging chips. The black market. L",
+              "ts": "00:39:37"
             },
             {
-              "id": "9NqVaZzpDNg",
-              "title": "Retail Earnings & 13F's - AUG 17 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=9NqVaZzpDNg",
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=8071s",
               "bucket": "transcript",
-              "date": "20260817",
-              "snip": "if it still exists. If you want, you go Alibaba. Go Alibaba in Elcohone if you want some good [ __ ] kufta and"
+              "date": "20261111",
+              "snip": "The conundrum would literally be he was selling chips illegally. Cuz this lady in Megape, Mega Speed's money is just it's Alibaba. So like 80% of their funding is Alibaba. So they were using this lady to pretty much sell",
+              "ts": "02:14:31"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=8053s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "then the other part is that like Jensen vouched for the company. So this company Mega Speed, it's like they arguably got their funding from China, Alibaba, and like they have they had some weird deposits on their books. ",
+              "ts": "02:14:13"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=10294s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "to go with the ETF. Yeah, there's like EWM for emerging markets. It just depends what you want. But at the same time, I don't like ETFs if they're high. But at the right time, like I said, just like how we bought Alibaba",
+              "ts": "02:51:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BAC",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 15,
+          "recentMentionCount": 15,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=14224s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "surged. Microsoft is having some problems. McDonald's app Bank of America was earlier, but nothing too. World of Warcraft went down a little bit ago. I don't know. For some of you,",
+              "ts": "03:57:04"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1927s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "into them and would prosecute them. So it was very vague with how it how it all played out. Bank of America. Again, financials are trying to go. Like I said, staples went green. IP, I mean I feel like you've gotten rumor",
+              "ts": "00:32:07"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=12934s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "We back to the full scale. It's going to be a bank of America going down to Anzel. There's to be a category of jobs that doesn't exist anymore. The cyber financial related things are happening right now.",
+              "ts": "03:35:34"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=11798s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "him still going down. CRM is on the high and then more banks. Nvidia or Nvidia, Bank of America and Wells Fargo. CRM just got a candle and Morgan Stanley and JP Morgan. Banks are all going Um, I have one thing I like for",
+              "ts": "03:16:38"
+            },
+            {
+              "id": "viqOruC9cVU",
+              "title": "Midterm Hangover - 11/5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=viqOruC9cVU&t=689s",
+              "bucket": "transcript",
+              "date": "20261105",
+              "snip": "again. Nvidia's drilling. Uh where's your boy Microsoft? They're holding up a little bit more. Oh, Bank of America. Damn. Financials low key. That was your runner. And then uh Lenar as well. Those have gapped up. So not ",
+              "ts": "00:11:29"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BAM",
+      "name": "Brookfield Asset Management Inc",
+      "price": 54.3,
+      "changePct": 2.3418,
+      "change": 1.2425,
+      "volume": 3223240,
+      "marketCap": 86764781568,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BB",
+      "name": "BlackBerry Limited",
+      "price": 9.55,
+      "changePct": 5.5249,
+      "change": 0.5,
+      "volume": 11471156,
+      "marketCap": 5606158336,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BBIO",
+      "name": "BridgeBio Pharma, Inc.",
+      "price": 89.11,
+      "changePct": -2.2059,
+      "change": -2.01,
+      "volume": 3382895,
+      "marketCap": 17358698496,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BBY",
+      "name": "Best Buy Co Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=8639s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "so needles are still hot, but electronics was a top category. We saw a rush at Best Buy over the Black Friday weekend, and it remains a top category that consumers are seeking for the holidays in addition to apparel. &gt",
+              "ts": "02:23:59"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=240s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "a half. I'd be watching Nvidia, the Q's, the chips, uh Burlington, uh DKS, uh Best Buy, ANF. Those were the earnings. You even had ADI and HPE on the downside. And then keep an eye on some of the real estate plays or any",
+              "ts": "00:04:00"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=21287s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "correlate. Yeah, you have Jacobs after the bell, Symbiotic after the bell, HPE, Zoom, and then uh Best Buy tomorrow morning, then Dick Sporting Goods, ANF, Burlington, Dollar Tree, and then Medtronic,",
+              "ts": "05:54:47"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=7434s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "100% it's still mad fucking early So we got many many hours ahead and then again tomorrow is gonna be one of your events best buy on the high Because of GTA they say so many people came to buy a box with no discs so big ",
+              "ts": "02:03:54"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=6873s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "E I E I O I'll mic this off. BBY, Best Buy, Amgen, uh K KMBB, and dude, McCormick is kind of [&nbsp;__&nbsp;] nuts. Like I said, those even those options are going crazy.",
+              "ts": "01:54:33"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -1703,6 +2806,77 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "price": 225.27,
+      "changePct": 17.072,
+      "change": 32.85,
+      "volume": 27961745,
+      "marketCap": 66602586112,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 21,
+          "recentMentionCount": 21,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=342s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "&gt;&gt; Round one, fight. &gt;&gt; All righty. So there's Nvidia Mr. Bloom and Oh my gosh, they made the bloom energy go higher. Bubba, amazing. Amazing. Oh, I'm hitting the wrong [&nbsp;__&nbsp;] order. Nice. Awesome, ",
+              "ts": "00:05:42"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=420s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "Okay, perfect. Perfect. All right, give it a sec. Coherent, where's Bloom Energy? Yeah, Bloom Energy and VRT. Those started to pop up. VRT lagged a little bit. Oh, and then Constellation got merckked. Dang, bro. It's alr",
+              "ts": "00:07:00"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=14130s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Textron 8 billion army contract delayed indefinitely amid funding setbacks. Oh, Bloom Energy took another one. Yeah, a lot of these [&nbsp;__&nbsp;] moved. SB Axen Apple. No something. The junk bonds are kind of",
+              "ts": "03:55:30"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=284s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "think we have a crowd still. And then Bloom Energy, they got to upgrade, but watch Energy. There was a headline on data centers in Texas today. I think it",
+              "ts": "00:04:44"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=15069s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "But based on the last 13 F all those sand is double dip calls got fucked All he was left with was like bloom energy and I think some shaz or something out there one of the energy names too, but No, he like low-key He blo",
+              "ts": "04:11:09"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "BEKE",
       "name": "KE Holdings Inc",
       "price": 18.2013,
@@ -1722,6 +2896,90 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "BGC",
+      "name": "BGC Group, Inc.",
+      "price": 11.76,
+      "changePct": 0.3413,
+      "change": 0.04,
+      "volume": 2447336,
+      "marketCap": 5533947392,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BIDU",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1476s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Damn, I'm still up 17% on Baba. But yeah, at least it's cheap. I think Baidu finally went down. But you know, maybe maybe that'll be our draft class. Who knows? You just can't put too much into it. There's HD. Again, I e",
+              "ts": "00:24:36"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=21616s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "Where I know Sam has a fucking coin sack. Okay? I know what Sam wants. I knowSourceFile that greedy guy is a lot easier to read than fucking Baidu. How the fuck you not know about this? How did you scrub everything from ",
+              "ts": "06:00:16"
+            },
+            {
+              "id": "8ztEO1qKCGY",
+              "title": "EARNINGS HANGOVER - OCT 22 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8ztEO1qKCGY&t=4490s",
+              "bucket": "transcript",
+              "date": "20261022",
+              "snip": "should be up right now I think I'm pretty I'm break even on the long term we still we got still got some tech Baba and Baidu those aren't I mean Baidu is not as bad but even then you know China is like really underperfor",
+              "ts": "01:14:50"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BKE",
+      "name": "Buckle, Inc. (The)",
+      "price": 43.4,
+      "changePct": -2.2743,
+      "change": -1.01,
+      "volume": 554593,
+      "marketCap": 2235635712,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "BKSY",
@@ -1759,6 +3017,21 @@ window.WATCHLIST = {
       "hasTtf": false,
       "hasTsm": false,
       "hasTtg": true
+    },
+    {
+      "ticker": "BLBD",
+      "name": "Blue Bird Corporation",
+      "price": 55.83,
+      "changePct": -2.0182,
+      "change": -1.15,
+      "volume": 617293,
+      "marketCap": 1900969344,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "BLCO",
@@ -1828,6 +3101,21 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "BLK",
+      "name": "BlackRock, Inc.",
+      "price": 1163.8,
+      "changePct": -0.2708,
+      "change": -3.1599,
+      "volume": 846210,
+      "marketCap": 179717996544,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "BLLN",
       "name": "BillionToOne, Inc.",
       "price": 105.66,
@@ -1880,6 +3168,36 @@ window.WATCHLIST = {
         }
       ],
       "hasTtf": true,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BNY",
+      "name": "The Bank of New York Mellon Cor",
+      "price": 148.28,
+      "changePct": -0.9221,
+      "change": -1.38,
+      "volume": 4338712,
+      "marketCap": 99777388544,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BOOT",
+      "name": "Boot Barn Holdings, Inc.",
+      "price": 141.94,
+      "changePct": 1.3785,
+      "change": 1.93,
+      "volume": 803937,
+      "marketCap": 4244642304,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
       "hasTsm": false,
       "hasTtg": false
     },
@@ -2052,6 +3370,153 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "BTSG",
+      "name": "BrightSpring Health Services, I",
+      "price": 66.22,
+      "changePct": 2.0103,
+      "change": 1.305,
+      "volume": 1849547,
+      "marketCap": 13176761344,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BW",
+      "name": "Babcock & Wilcox Enterprises, I",
+      "price": 4.77,
+      "changePct": 9.9078,
+      "change": 0.43,
+      "volume": 3296339,
+      "marketCap": 693777408,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BX",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=15977s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "was in the world of finance with Blackstone. He has kind of been in a business development and finance role at other technology companies, Airbnb. But",
+              "ts": "04:26:17"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=21515s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Just randomly but I never told anybody about it anymore Chevron is kneeling 5 billion deal for Blackstone back producer beacon offshore Oh, why does that sound familiar is it beckon? I think it's halted. Yeah, What I'm s",
+              "ts": "05:58:35"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=10331s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "the beginning but you know once you once you realize this you'll love it. It's good for you. Apollo Blackstalk, Blackstone and talks for NFL approval to buy team stakes please know and see if Apollo Moon, Morgan Stanley ",
+              "ts": "02:52:11"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=19896s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "&gt;&gt; You know why? &gt;&gt; Because I do things because I do things that &gt;&gt; nobody else can do. from Blackstone. &gt;&gt; Watch what happens. We have been focused. &gt;&gt; I think I think they were related to ",
+              "ts": "05:31:36"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=10578s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "BX is quality. They got some things going on. Oh, no. Oh, I'm thinking BSX. Blackstone. I don't like I don't They mean they might survive. They're very well connected, but at the same time, Blackstone and their real esta",
+              "ts": "02:56:18"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "BXP",
+      "name": "BXP, Inc.",
+      "price": 62.93,
+      "changePct": -2.0392,
+      "change": -1.31,
+      "volume": 1570477,
+      "marketCap": 11367747584,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CALY",
+      "name": "Callaway Golf Company",
+      "price": 16.21,
+      "changePct": 0.0,
+      "change": 0.0,
+      "volume": 2217209,
+      "marketCap": 2839603712,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CARG",
+      "name": "CarGurus, Inc.",
+      "price": 32.37,
+      "changePct": -2.0279,
+      "change": -0.67,
+      "volume": 1038857,
+      "marketCap": 2893747968,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "CARS",
       "name": "Cars.com Inc.",
       "price": 12.97,
@@ -2066,6 +3531,147 @@ window.WATCHLIST = {
         "micro-insider-compounders"
       ],
       "packCount": 1,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CAT",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 14,
+          "recentMentionCount": 14,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=5244s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "themes as of late, you don't need to go for SoFi, you don't need to go for nuclear, you don't need to go for electricity, energy, caterpillar. like you're better off SanDisk, Micron, Nvidia, if that makes any. Do you guy",
+              "ts": "01:27:24"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=7530s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "I think I remember Josh saying they do well in a recession. Who? Cat or into it? I think both. Uh, but Caterpillar would be great if it just didn't have such a high forward value. Just keep in mind a lot of people uh, yo",
+              "ts": "02:05:30"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=4109s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "&gt;&gt; Yeah, deer is going up on that automatically have, you know, caterpillar is already suggested that China, but I know how good China is, how professional they are, how cunning they are that hasn't been announced.",
+              "ts": "01:08:29"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1748s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "to some of the photonic stuff. There's materials. Dog, where's Caterpillar? Yeah, XLB on the high. And then Apple, baba. Apple want to play along. All right, you got one move. You UPS, baba. All right, I mean if we",
+              "ts": "00:29:08"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=6134s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "last one to move and then it just started [&nbsp;__&nbsp;] moving. And then Bloom Energy still check constellation too. Those are going now. Even Caterpillar. Caterpillar is actually ripping off the bottom. Ab again, Cat",
+              "ts": "01:42:14"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CAVA",
+      "name": "Cava Group Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=2382s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "again. Apple, where's Meta? Meta was really strong there a second ago. Cava food plays sells. I'm seeing consumer oil still going again. Ant kind of sticks out right now. I don't know how long that's going to last for th",
+              "ts": "00:39:42"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=20447s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "And then some chips in Mag 7 a little bit. Can you go again? Cava now food place. Lulu, Nike. What will they sell? Maybe they already did. Remember people were talking about that even last week but I don't know how big t",
+              "ts": "05:40:47"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=824s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "server is now starting to go again. That's earnings. Here's VRT. Those are still doing their thing. Again, Cava, you had Wing do good. It looks like Cava. Check any of the other food plays. They're actually kind of up th",
+              "ts": "00:13:44"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CBOE",
+      "name": "Cboe Global Markets, Inc.",
+      "price": 358.255,
+      "changePct": 2.2826,
+      "change": 7.995,
+      "volume": 246828,
+      "marketCap": 37376827392,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -2111,10 +3717,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Long trade; took a quick target ~76"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=8018s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "to the bad. Uh, Invitus, CCJ, couple of biotechs actually. So, biotechs are green by six. Kind of nuts. The cyber. Oh, there's MNA again. So, that one even continued from the first one. It was just very choppy.",
+              "ts": "02:13:38"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=5419s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "remains. I I can't stress it enough, my friends. I can't stress it enough. Is CCJ something you'd consider? No, I wouldn't buy any of the uranium. I don't like energy in the long term. Actually, where is it?",
+              "ts": "01:30:19"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=7492s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "do you want me to just leave it as is? Constellation CCJ Uranium. Whoa. Bubba, check. Con. Something's happening with uranium. Hi All right. I bought a CEG, a cheap one. I don't know if they're going to hit.",
+              "ts": "02:04:52"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=14893s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "I don't know what it is. CCJ owns 49% of Westinghouse. They hold the private robot companies. Is it a ETF or is it a is it one of those DXYZ things?",
+              "ts": "04:08:13"
+            },
+            {
+              "id": "tP69U--a7hs",
+              "title": "Oui Oui Wobble - OCT 8 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=tP69U--a7hs&t=17074s",
+              "bucket": "transcript",
+              "date": "20261008",
+              "snip": "do do do do do do do do action on the high all right time for feeler time for feeler era still going out from earlier then CCJ on the low on your mark Get set. Water.",
+              "ts": "04:44:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -2174,6 +3835,93 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "CEG",
+      "name": "Constellation Energy Corp",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=4905s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "anything the only one not playing along is Microsoft at the Mag 7 and Dell. That was a nice move. uh Bloommy, CEG, and then those biotechs and then Cyber again. Cyber is red. Cyber's back up to the highs and that's after",
+              "ts": "01:21:45"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=2207s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "tickers almost fully maxed. Oil stopped moving. Some of those other again, uh, Bloom, CEG, all of those, they just kind of [&nbsp;__&nbsp;] vomited from yesterday. Is that take two? I saw something. TWW now SanDisk again",
+              "ts": "00:36:47"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=4876s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "But so far, bro, just been straight up. CEG, you made it free. I went I went like mid a little closer, but those are B I sold way too early. Those are like literally 500%. Depending on which ones you got. Yeah, that was ",
+              "ts": "01:21:16"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=7502s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "happening with uranium. Hi All right. I bought a CEG, a cheap one. I don't know if they're going to hit. They're 580ing it, but they gave me one. Uh, literally constellation. I think we I don't know if the bloom is going",
+              "ts": "02:05:02"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=12557s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "I was a little rough, but I was being honest, I was like, dude, why do we... Oh, VST and CEG again. Those started going on the first pop. The first pop, that's always like utilities for some reason, even Talon.",
+              "ts": "03:29:17"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CENX",
+      "name": "Century Aluminum Company",
+      "price": 32.04,
+      "changePct": 2.2989,
+      "change": 0.72,
+      "volume": 1849862,
+      "marketCap": 3171745280,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "CF",
       "name": "CF Industries Holdings, Inc.",
       "price": 119.81,
@@ -2193,6 +3941,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "CGAU",
+      "name": "Centerra Gold Inc.",
+      "price": 19.34,
+      "changePct": 1.5223,
+      "change": 0.29,
+      "volume": 251479,
+      "marketCap": 3745612800,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "CHA",
@@ -2279,11 +4042,126 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Bullish — said he bought / added"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 20,
+          "recentMentionCount": 20,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=784s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "Where's the other one? Yeah, net scope. Net scope is not bad, Bubba. And then where's your board? Checkpoint. Checkpoint's good guy. All righty. Uh yeah, aunt got options on like day two. They sucked again. I'm glad I go",
+              "ts": "00:13:04"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=10949s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Oh, even Pepsi and then Moranthropic. Whoa, even Checkpoint. I think that one's funny. But even then, Pepsi XLP's ripping. See, everything went up on that. That was the weirdest part. That was just",
+              "ts": "03:02:29"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2679s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Who's the other one? Baba. Uh, Asian names are kind of picking up here. Your boy Checkpoint, dog. Checkpoint is breaking out now. Stop it. Oh, Chad. I think that's the new Zcaler. I think Zcaler is a way better company, ",
+              "ts": "00:44:39"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=9471s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "box you've you've dealt with all all summer. Oh, wow. Checkpoint. Thank you. Checkpoint securityization. Wow. Risk and reward in harmony.",
+              "ts": "02:37:51"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=14950s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "&gt;&gt; Uh checkpoint and then boil. So literally uh I don't know why Checkpoint's actually getting a bid. Woo! You know, I'm pretty sure that play we're still up from when we got the shares, [&nbsp;__&nbsp;] So that la",
+              "ts": "04:09:10"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "CHRD",
+      "name": "Chord Energy Corporation",
+      "price": 136.16,
+      "changePct": 1.6119,
+      "change": 2.16,
+      "volume": 607662,
+      "marketCap": 7241423872,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CHRW",
+      "name": "C.H. Robinson Worldwide, Inc.",
+      "price": 143.675,
+      "changePct": -2.2486,
+      "change": -3.305,
+      "volume": 3368434,
+      "marketCap": 16657913856,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CHYM",
+      "name": "Chime Financial, Inc.",
+      "price": 33.66,
+      "changePct": 0.0297,
+      "change": 0.01,
+      "volume": 6247367,
+      "marketCap": 12918093824,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CIB",
+      "name": "Grupo Cibest S.A.",
+      "price": 83.83,
+      "changePct": -1.0155,
+      "change": -0.86,
+      "volume": 413462,
+      "marketCap": 19797753856,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "CIBR",
@@ -2339,6 +4217,252 @@ window.WATCHLIST = {
       "hasTtf": true,
       "hasTsm": false,
       "hasTtg": true
+    },
+    {
+      "ticker": "CL",
+      "name": "Colgate-Palmolive Co",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=3830s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Yeah, I don't see anything on Wayfair. Premiums are nuts. Pepsi, Whirlpool, Colgate, Campbell, all staples on the low. Oh, Bloom is just holding Q's right there. I mean, been just shy of an hour. Again, you have like sli",
+              "ts": "01:03:50"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=21975s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Co not ca Colette. Sounds like Colgate Crest. Dude, you're onto something. You're onto something. Should we go long Colgate? Colette Crest, Colgate Crest. Man, well, that's not bad. Toothpaste is",
+              "ts": "06:06:15"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=22363s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "are they? Enterprise. Oh, what is it in millions? Who am I think is it Colgate then? I swear CLX was smaller. It says Colgate. CL CLX is at 18 billion. Market cap right now is at like 13, but Enterprise is 18 billion. So",
+              "ts": "06:12:43"
+            },
+            {
+              "id": "8ztEO1qKCGY",
+              "title": "EARNINGS HANGOVER - OCT 22 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8ztEO1qKCGY&t=6003s",
+              "bucket": "transcript",
+              "date": "20261022",
+              "snip": "You missed the first harvest. Tell me about the second one. Coca-Cola 50 two-week guy. Again, these are all Coca-Cola what Colgate Walmart Costco Proctor Gamble. These are all the main components like top five top 10 eve",
+              "ts": "01:40:03"
+            },
+            {
+              "id": "wgfWvf1oCaA",
+              "title": "The Great Rotation - OCT 15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=wgfWvf1oCaA&t=10256s",
+              "bucket": "transcript",
+              "date": "20261015",
+              "snip": "Homsstand medical device. I know a Chad brought it up and they were they were they think they were really really cheap. Yeah Red. That was►, a value rotation. Colgate, Palm, frivol, and oil is just climbing away. Japan M",
+              "ts": "02:50:56"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CLF",
+      "name": "Cleveland-Cliffs Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=2715s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "giving they're not giving you more or less. CLF or CLX. Who else is there? Kimberly. Kimberly, why you sell Kimberly, Bubba? How about the Bibsy Cola? Coca-Cola's at 52-W week highs are right under there again.",
+              "ts": "00:45:15"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=1523s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "You might We're going to probably miss one of them depending on how it plays out. CLF, remember that was uh sensitive to the uh to the candles uh or the Canada stuff yesterday. 810. Where are these other guys moving? Cyb",
+              "ts": "00:25:23"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=22049s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "[music] and autoimp imports. KDP, how the [&nbsp;__&nbsp;] are they going up? Interesting. Oh, CLF react. All right, we got our headlines finally, bro. We did nothing and then we just got three backtoback ones. It feels ",
+              "ts": "06:07:29"
+            },
+            {
+              "id": "1DXyZfrAuWA",
+              "title": "Bounce or Bust - OCT 19 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=1DXyZfrAuWA&t=270s",
+              "bucket": "transcript",
+              "date": "20261019",
+              "snip": "Russell as we've been talking about. I made some of the shorter term average downs, but the ones with time I'm still waiting. And then CLF had earnings. They're doing good with materials. And then MKC and GIS. Uh we talk",
+              "ts": "00:04:30"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=22573s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "Twop [&nbsp;__&nbsp;] Is that bad if I make Okay. Wow. Do you think this is legit or no? I just had it [&nbsp;__&nbsp;] coded for me. CLF takeover note. Canada threatens [music] to force them to sell Stelco assets over m",
+              "ts": "06:16:13"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CLNE",
+      "name": "Clean Energy Fuels Corp.",
+      "price": 1.58,
+      "changePct": 10.4895,
+      "change": 0.15,
+      "volume": 1982474,
+      "marketCap": 348383904,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CMBT",
+      "name": "CMB.TECH NV",
+      "price": 18.17,
+      "changePct": 2.0213,
+      "change": 0.36,
+      "volume": 983644,
+      "marketCap": 5272384512,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CMCSA",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=4158s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "No, there's Kimberly. Hi Kimberly. How are you? Comcast again. communications. That's Google and Meta mainly. I don't know what airlines and cruise lines are doing. We're just It's a weird day again. We're just oil final",
+              "ts": "01:09:18"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=5788s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Tesla. All right. Uh oil spiking. Comcast more biotech. You got little ones just starting to pop up. Dollar Tree even going up. My goodness. Dicks did good. Abby Vi is kind of ripping. Is Abby Vi at a 52 week yet or no? ",
+              "ts": "01:36:28"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=3076s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "relating to. Spy reacting though again, Charter, Comcast, communications actually aren't too bad. Again, XLC, but you're going to need Google and Meta, which again, I guess they aren't too bad.",
+              "ts": "00:51:16"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=20547s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "money come from China. I don't really like the communications, but Comcast isn't too [music] bad. Same thing with T-Mobile. I don't know where they're at. Big on debt.",
+              "ts": "05:42:27"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=23485s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "go. Oh, Comcast Disney White House first discuss antirust probe of TV networks. That's weird. Disney's going up. I don't know if that just ended the day, but yeah, only a couple more minutes remaining.",
+              "ts": "06:31:25"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "CMG",
@@ -2419,11 +4543,81 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 24,
+          "recentMentionCount": 24,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=7547s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Oh, even Apple came up again. Nvidia, a couple consumer plays. I mean, Chipotle's in the green, dog. Kagra, that was one of the only names that was up on the algo this morning and that just ripped. Good for you, buddy. G",
+              "ts": "02:05:47"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=4220s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "with tenable keeps ripping CMG in the food who was it earlier Celsius? Oh Kualus I wanted those Kualus ones, but they were too wonky Those options are weird",
+              "ts": "01:10:20"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=2814s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Again, a couple biotechs are holding but then they gave it up again, bros You had Starbucks, bros Chipotle, a couple consumer plays with nothing insane I don't know how long it'll last and then McDonald's Walmart those a",
+              "ts": "00:46:54"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=14150s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "You kind of got some uh some things. Look at take two sold off. They're done with that. Abivasious Biotech. I just saw CMG. So, those were down in the morning. Oh, there go some Door Dash. Take Two. 1 billion in pre-orde",
+              "ts": "03:55:50"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=4957s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "Where was the other one? Chipotle ripping. What do we got here? A little Chipotle pop. GPN. Those actually move the same day if you remember. Low ticker is very active. Nvidia starting to drill now down to 5.5. This time",
+              "ts": "01:22:37"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "CNO",
+      "name": "CNO Financial Group, Inc.",
+      "price": 56.39,
+      "changePct": -0.4062,
+      "change": -0.23,
+      "volume": 873335,
+      "marketCap": 5151190528,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "CNX",
@@ -2445,6 +4639,51 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "COCO",
+      "name": "The Vita Coco Company, Inc.",
+      "price": 60.525,
+      "changePct": 2.083,
+      "change": 1.235,
+      "volume": 363938,
+      "marketCap": 3453790208,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CODI",
+      "name": "D/B/A Compass Diversified Holdi",
+      "price": 14.13,
+      "changePct": 1.8745,
+      "change": 0.26,
+      "volume": 943818,
+      "marketCap": 1063084224,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 265.6,
+      "changePct": 9.4626,
+      "change": 22.96,
+      "volume": 5086519,
+      "marketCap": 52312223744,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "COIN",
@@ -2545,11 +4784,87 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Leader — methodical new highs"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=6095s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "up saying no to the whole deal. That was either this year or last year. Oh [&nbsp;__&nbsp;] Coinbase is at a 52 week. Why is Bitcoin dumping? So, Bitcoin's not moving, but the Bitcoin companies Is MPT really dying? I mea",
+              "ts": "01:41:35"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=24226s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "Fourth quarter 80 cents above seven. Revenue slightly lower 91 versus 92. Oh, revenue MSTR. Oh, what is Coinbase coming out? I don't know if they're out. Reddit beat below guidance. Damn, that's down 15, bro. You just ha",
+              "ts": "06:43:46"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=9054s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "That's funny as [&nbsp;__&nbsp;] Coinbase, I remember the bar is so low on Coinbase. So, but last time that didn't do [&nbsp;__&nbsp;] And then there is a weird thing like once somebody got hacked related to Coinbase, pe",
+              "ts": "02:30:54"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=6023s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "And besides Tesla, Microsoft woke up a little bit, but they don't have too much of MAG 7. Coinbase. Some users may not be able to convert Brazilian currency on Coinbase. Iran says nuclear activities to continue within MP",
+              "ts": "01:40:23"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "COLD",
+      "name": "Americold Realty Trust, Inc.",
+      "price": 15.96,
+      "changePct": -0.4988,
+      "change": -0.08,
+      "volume": 6915255,
+      "marketCap": 4578897920,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CON",
+      "name": "Concentra Group Holdings Parent",
+      "price": 43.03,
+      "changePct": -1.2847,
+      "change": -0.56,
+      "volume": 1285772,
+      "marketCap": 5409633792,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "COP",
@@ -2588,16 +4903,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
+          "mentionCount": 27,
+          "recentMentionCount": 26,
           "videos": [
             {
-              "id": "rf4FJMJ9S_k",
-              "title": "GLND, GRML & MINERALS - SEP 21 - Stock Market LIVE, Live Trading, Stock News #fed #fomc",
-              "url": "https://www.youtube.com/watch?v=rf4FJMJ9S_k",
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=5193s",
               "bucket": "transcript",
-              "date": "20260921",
-              "snip": "ow. Oh [ __ ] That can't be. Oh, Zcaler Costco. Uh, they give updates prior. So, usually Costco earnings don't"
+              "date": "20261126",
+              "snip": "for that, but you know, hold on. I dropped my soda. It's not even a soda. It's a carbo. &gt;&gt; Costco. Costco, you know. guys at the barb know what I'm talking about. You know what I'm saying? It's my first caffeine.",
+              "ts": "01:26:33"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=21509s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "one anymore. You know what I'm saying? I'm over it. I got over it. I got deep in the game. I got the Costco familysiz bag. I ripped them, bro. I just I ran it up. I ran it up. And I got so sick of them. I said, \"I don't ",
+              "ts": "05:58:29"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1092s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "I'm surprised that one's going like that. Again, they didn't even mention the ship. Astroenica, more biotech, Abby, Costco. I think uh Costco, this might be the cut off date for that uh special dividend as well. Bristol ",
+              "ts": "00:18:12"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=11950s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "That had a lot of a big effect above us Costco back up to Oh it's still kind of lagging on the day, but a sideways market on chips for the next three years What time is in 940 it's still early",
+              "ts": "03:19:10"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=1362s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "out what takes the lead or the lag this morning. Good morning there's SpaceX. Oh yeah and CVS a couple more healthcare they're starting to move up to... Oh Eli Lilly that reminds me of Costco. Hobbybee Costco even go up ",
+              "ts": "00:22:42"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -2635,6 +4987,21 @@ window.WATCHLIST = {
       "hasTtf": false,
       "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "CPRI",
+      "name": "Capri Holdings Limited",
+      "price": 17.84,
+      "changePct": -3.0435,
+      "change": -0.56,
+      "volume": 4247221,
+      "marketCap": 1843758720,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "CRDO",
@@ -2685,10 +5052,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Traded long (re-entry on reclaim of 5-day MA)"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=22355s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "year. The diversified account is up 22 I think still. So, you know, and consistent. It just keeps growing. CRDO on the low. Uh oh, hot dog. Where would I be without my lawn term? Sorry. All right, Chad. Well, wrap up you",
+              "ts": "06:12:35"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=23704s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "yeah, we're going to find out where this leads us. Big turkey turkey. Okay, I'm sorry. CRDO Micron. Oh, Micron. Oh, Micron. That one. I think that would would have been 2,000 now. I know. Nvidia is still down 4%. That's ",
+              "ts": "06:35:04"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=22156s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "going up. What was the other one? Court or something? It's Credo. Uh I don't think Do we have details on that one? AppLovin amongst companies July that Vista was potentially",
+              "ts": "06:09:16"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=4405s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "I don't know why they gave us no day off. They closed the bomb market. AOI light CRDO again. Photonix plays. Didn't Lmentum get bought out? And then data cal data dog. Where's brother Fastley? Oh my gosh. Wow. Even a cyb",
+              "ts": "01:13:25"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=10632s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "that one time we talked about this a couple months ago and I was pretty fascinated by it. So CRDO is 34 billion. That's pretty Which one was [&nbsp;__&nbsp;] Yeah, dude. A AOI is $6 billion, which is crazy because that m",
+              "ts": "02:57:12"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -2707,16 +5129,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
+          "mentionCount": 22,
+          "recentMentionCount": 21,
           "videos": [
             {
-              "id": "PGBixTRd0qc",
-              "title": "AI LUNCH & OIL ALGO HEADLINES - SEP 29 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=PGBixTRd0qc",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=21939s",
               "bucket": "transcript",
-              "date": "20260929",
-              "snip": " this. Thank you. Slack is owned by CRM Salesforce. &gt;&gt; I have personally been waiting for this product f"
+              "date": "20261130",
+              "snip": "traffic uh increased 126% based on uh over people that didn't use AI. Now, if you to look at Salesforce numbers, they say over the Cyber Weekend, sales of people using AI assistance increased 20% over people not using AI",
+              "ts": "06:05:39"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=2016s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "way up. Not as much. Couple names again now Meta. Meta is kind of ripping. Hello. There's CRM, even Oracle. But yeah, a couple of software names. Who was the one who reported? Workday. Workday might even go green again. ",
+              "ts": "00:33:36"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2014s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "some of that China stuff. We did have a tariff headlines this morning. Even Nike is up blah blah again Costco, XLP again. Couple software names, CRM, Workday, into it now. Snow, Adobe software starting to wake up. Alny, ",
+              "ts": "00:33:34"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=14831s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "videos on the trading fraternity, the recent CRM. What just happened there? I don't know if that's a headline or",
+              "ts": "04:07:11"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=6499s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "I love it when you long term step CRM for and and iGv I maybe it just depends on what they come out with So it's going to be one thing about where the money goes and crowding and",
+              "ts": "01:48:19"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -2745,6 +5204,93 @@ window.WATCHLIST = {
       "hasTtf": false,
       "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "CRMD",
+      "name": "CorMedix Inc.",
+      "price": 5.32,
+      "changePct": -6.993,
+      "change": -0.4,
+      "volume": 2028517,
+      "marketCap": 423140160,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CROX",
+      "name": "Crocs Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2294s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "more of the staples, but generally Nvidia and Anthropic and then China event those are going to be your big ones. Crocs again more consumer names. Well, we're coming back down. So again, I think you're getting led lower ",
+              "ts": "00:38:14"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=8113s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "and then they reactederennial to that one headline. Crocs. See if the more consumer names go up a path even? That one's a little surprising.",
+              "ts": "02:15:13"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=1939s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "then Estee Lauder was already leading up there. Even Crocs from the other day. Yeah. No, XLP is going crazy. your thoughts on net. Um, I mean, if you added it from the first video we made this year, you would have got it",
+              "ts": "00:32:19"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=8144s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "sold off and then came back up. Answers like AI baby Crocs still going up. Crocs and wing. Those are some uh real runners from last week that have came into today's relief doing great. The booze Kimber I don't know. I he",
+              "ts": "02:15:44"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=8203s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "It's chips. Chips are literally on the loam. So big tech helped stop it, but yeah the chip route and then crocs I got hoes in my stocks. I got hoes in my shoes Oh, you're okay. Why this doc selling off. I thought it was ",
+              "ts": "02:16:43"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "CRWD",
@@ -2795,10 +5341,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Trimmed — 'I was long and I trimmed CrowdStrike quite a bit' (2026-10-28)"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=4604s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "not a buyout. It is, but all you're doing is like it's like arbitrage between that like you're buying Crowd Strike essentially. So, just keep that in mind. Quantum",
+              "ts": "01:16:44"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2220s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "a little bit of room. Not a recommendation. Yeah, Crowd Strike and Zcaler was from Friday. What month is it right now? It's November. We won once. We've had a good Yeah, I guess we did. We had a couple, but",
+              "ts": "00:37:00"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=8023s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "SPY going a little lower again. Even Nvidia down $7 from the high six. Crowd Strike. No, that's Net Cloudflare. They use the lava lamps for their like their encryption thing. It's pretty trippy if it's solved. Well, that",
+              "ts": "02:13:43"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=13136s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "11 days. CrowdStrike says 140 were hacked in first AI run state hacking. And then Microsoft had that one. Vietnam, 220 million airline travel records with names and passport numbers.",
+              "ts": "03:38:56"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=608s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "just in case and then maybe I help him out. You know what I'm saying? You get a put. Maybe we save them just a little bit. Oh, there is a crowd strike. Not a recommendation. Uh Tesla's doing very good. Tesla's up five an",
+              "ts": "00:10:08"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -2875,10 +5476,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Bearish — cautious or selling language in new clips"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 33,
+          "recentMentionCount": 33,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=4645s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "That one was a weird one. core weave. So again, anthropic watch the uh fun bunch until that stops. I'd assume it's going to keep doing it. I know who is that SMCI. How bullish are people feeling? Bubba,",
+              "ts": "01:17:25"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=504s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "nibbus. Oh, I didn't even look at the neoclouds. Again, watch out for those. Actually, coreweave, neoclouds, all of those are ripping. Like I was telling you, chips are up only two, but uh in Korea and other places, they",
+              "ts": "00:08:24"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=3545s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "massive. 1.2 is what you move the whole entire Friday. You move like5. Yeah. Core weave. Remember yesterday core weave uh prices were hitting a new high. Apple off the low right below T-W into the lows of the day. I mean",
+              "ts": "00:59:05"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1279s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Now is green. I know software didn't really get hit too much. The premiums are down, but not as much as I thought compared to yesterday. Coreweave got slammed a little harder. And then again, the meta premiums from yeste",
+              "ts": "00:21:19"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=1678s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "Mhm. Google Core Weave. Oh, I forgot about the Neoclouds. They're actually killing it.",
+              "ts": "00:27:58"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -2921,11 +5577,167 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Leader — new high"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 23,
+          "recentMentionCount": 23,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=3963s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "K&amp;TK was, we saw that earlier, but yeah, you have a lot kind of moving there. Uh, now Cisco and Dell and then Boeing is just staples on the low. And like I said, you just had Meta. I mean, Google's kind of lagging be",
+              "ts": "01:06:03"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=1885s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "but you got within one point of it. Nvidia, DraftKings, you got a couple names starting to go. I mean, Cisco, Cisco is a very weird one. I mean, it's still down, too. And then where's Dell?",
+              "ts": "00:31:25"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=7112s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "They're conducting diagnostics with HPE and Cisco. Hova H today is O. B today is A. That 10% y'all don't feel me. H today is O. Sup Hov?",
+              "ts": "01:58:32"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=6338s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Where am I biotech? Cisco on the low. I mean Spy, high load ticker is kind of like balanced out here. Everything's down over 1 except the Dow.",
+              "ts": "01:45:38"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=1093s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "Nibes, wasn't there another earnings? Oh, Cisco. Yeah, Cisco even sold. Again, Cisco was up what?",
+              "ts": "00:18:13"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "CSGP",
+      "name": "CoStar Group, Inc.",
+      "price": 33.34,
+      "changePct": -4.5246,
+      "change": -1.58,
+      "volume": 6326940,
+      "marketCap": 13413926912,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CSX",
+      "name": "CSX Corporation",
+      "price": 51.26,
+      "changePct": 0.039,
+      "change": 0.02,
+      "volume": 11792294,
+      "marketCap": 94492590080,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=6616s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "OK. Again, these energy neocloud ones are doing good. LYV CSX you again you have the other guys moving earlier the railroad zoom still going SKM picked up a little bit those options weren't even good at the low I looked",
+              "ts": "01:50:16"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=1849s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "So, yeah. But that again, if that headline is new, I mean, it might have the ability to all you, buddy. All you CSX, what about CLX? And then Verizon comms, XLC. XLV is dumping right now. XLC is trying to go up. So again",
+              "ts": "00:30:49"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=5488s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "Micron, CSX, and then Bloom again.\" And then I need to go to the bathroom. Follow me on Instagram at the trading fraternity. Good morning, Chattadone. Not too bad. I mean, again, yesterday was relief. You're getting a li",
+              "ts": "01:31:28"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=5070s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "Chips already moved 2 and a half%. That's the craziest part about this. Then J&amp;J, you're getting another round of healthcare. CSX on the high. I mean, that might be the only uh Oh, no. That's railroads. I was going t",
+              "ts": "01:24:30"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=3117s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "Packer I debilitating Transport are waking up. Yeah, CSX interest remember we had those old headlines about a Whatザ",
+              "ts": "00:51:57"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CTRI",
+      "name": "Centuri Holdings, Inc.",
+      "price": 21.76,
+      "changePct": -3.2889,
+      "change": -0.74,
+      "volume": 16389654,
+      "marketCap": 2197054720,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "CTS",
@@ -2970,6 +5782,36 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "CTVA",
+      "name": "Corteva, Inc.",
+      "price": 8.12,
+      "changePct": -1.6949,
+      "change": -0.14,
+      "volume": 56863439,
+      "marketCap": 5418662912,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CVLT",
+      "name": "Commvault Systems, Inc.",
+      "price": 164.74,
+      "changePct": -0.0303,
+      "change": -0.05,
+      "volume": 987430,
+      "marketCap": 6739940864,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "CVNA",
       "name": "Carvana Co.",
       "price": 72.78,
@@ -3000,11 +5842,255 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Watching — deeper pullback in a leader"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1740s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "I know Reddit started popping right now. Uh, who else is the other software? And there's Meta. Even Airbnb, Bubba. Wow. Carvana, Fizer, Netflix, BA, all of them. Everything. XLC, XLV, you name it. It's like a smaller mov",
+              "ts": "00:29:00"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=10860s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "follow next. So keep that in mind. And then your boy SanDisk, it was up a lot more but kind of lagging. And then the Carvana, huh? You guys want to [&nbsp;__&nbsp;] Carvana? You guys are Was it Carvana or CarMax? Remembe",
+              "ts": "03:01:00"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=11972s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "Not bad at all. LNT Carvana and then Teemo on the low now. Oh, I don't know if they'll fill those. I mean, Adobe did anything software related.",
+              "ts": "03:19:32"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=14967s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "Hi, man! Bro, my platform! Carvana's on the low, but my shit won't load Oh man. Oh he's and settlement boys and gals. He's araviolet philosophy. Are you ready? Are you ready for it my friends? Oh you got a good one. So C",
+              "ts": "04:09:27"
+            },
+            {
+              "id": "N0pXKBsrwCI",
+              "title": "Bonds VS. OIL - OCT 6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N0pXKBsrwCI&t=13944s",
+              "bucket": "transcript",
+              "date": "20261006",
+              "snip": "They hold that they even appreciate do you understand you could use a tractor and it doesn't depreciate carvana on the low. Oh guys that was fun. Bonds and oil now. The tractors are great.",
+              "ts": "03:52:24"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "CVS",
+      "name": "CVS Health Corp",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 14,
+          "recentMentionCount": 14,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=3909s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "on. CVS. So, not a recommendation. But yeah, this is what I was going to show you. Sorry, I had to move that play around.",
+              "ts": "01:05:09"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=9334s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "&gt;&gt; Oracle. TRocks, $2 stock dying. CVS on the high. Is that fresh? That says 20 high. I guess it's just struggled today. Is CSGP another obesity one?",
+              "ts": "02:35:34"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=1356s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "up there but uh last like five or so minutes they kind of gave up and now we're still trying to find out what takes the lead or the lag this morning. Good morning there's SpaceX. Oh yeah and CVS a couple more healthcare ",
+              "ts": "00:22:36"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=12126s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "were lagging in the morning a little and then they picked up CVS UNH is moving actually a lot more. UNH and Humanana Microsoft, brother, what are they doing? How big is [&nbsp;__&nbsp;] Microsoft Office, dude? What the [",
+              "ts": "03:22:06"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=1099s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "Otherwise, it's still again 5.7 on the ships. Bubba CVS again, that could be reacting to Humanana and earnings. Otherwise, generally XLV is a little weaker today by 1%. kind of sucks cuz uh like we were saying yesterday,",
+              "ts": "00:18:19"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corp",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=18689s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "today. WDC Chevron on the low. I don't know if that's something with the oil names or not. Zoom is getting clobbered. [&nbsp;__&nbsp;] you antropic",
+              "ts": "05:11:29"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=21515s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Just randomly but I never told anybody about it anymore Chevron is kneeling 5 billion deal for Blackstone back producer beacon offshore Oh, why does that sound familiar is it beckon? I think it's halted. Yeah, What I'm s",
+              "ts": "05:58:35"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=6005s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "It is down now by 6/10 of 1%. Interestingly, it's top three holdings. Exon Mobile, Chevron, KICO Phillips, all three of those are down. Exon Mobile is down 1.1%. [music] Chevron down 1%, Kico Phillips down now by 4/10en ",
+              "ts": "01:40:05"
+            },
+            {
+              "id": "viqOruC9cVU",
+              "title": "Midterm Hangover - 11/5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=viqOruC9cVU&t=10326s",
+              "bucket": "transcript",
+              "date": "20261105",
+              "snip": "Jones? Only three names are green on the Dow. Chevron, Coke, and Proctor Gamble 27 in the red. NASDAQ 16 in the green, 84 in the red. So now you're 80% even again that Dow is even 80% red. SPY 415 in the red, 85 in the g",
+              "ts": "02:52:06"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=7131s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "the checkup looks like? Dow Jones 25 in the green, five in the red. What's down is literally Caterpillar, Chevron, Nvidia, Cisco, then UNH, I'm surprised because that should be a winner. Uh, but again, they're not the sa",
+              "ts": "01:58:51"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CX",
+      "name": "Cemex, S.A.B. de C.V. Sponsored",
+      "price": 10.21,
+      "changePct": 0.6903,
+      "change": 0.07,
+      "volume": 9395860,
+      "marketCap": 14732545024,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "CXW",
+      "name": "CoreCivic, Inc.",
+      "price": 30.5,
+      "changePct": 0.6601,
+      "change": 0.2,
+      "volume": 1739973,
+      "marketCap": 2638191360,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DAL",
+      "name": "Delta Air Lines, Inc.",
+      "price": 84.5557,
+      "changePct": -0.3116,
+      "change": -0.2643,
+      "volume": 1152597,
+      "marketCap": 55630241792,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "DAVE",
@@ -3045,6 +6131,36 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "DCTH",
+      "name": "Delcath Systems, Inc.",
+      "price": 20.21,
+      "changePct": -0.296,
+      "change": -0.06,
+      "volume": 231397,
+      "marketCap": 703066816,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DD",
+      "name": "DuPont de Nemours, Inc.",
+      "price": 154.58,
+      "changePct": -1.3403,
+      "change": -2.1,
+      "volume": 1826892,
+      "marketCap": 20486848512,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "DDOG",
       "name": "Datadog, Inc.",
       "price": 169.08,
@@ -3080,6 +6196,59 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "DECK",
+      "name": "Deckers Outdoor Corporation",
+      "price": 83.42,
+      "changePct": -4.0488,
+      "change": -3.52,
+      "volume": 18552240,
+      "marketCap": 11134900224,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=774s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "actually higher. So, some of the puts are slightly higher than the pre-market. Again, NVO and more biotech deckers, too. I think that was the other one. So, yeah, again, Staples, consumer retail plays are doing good. Bio",
+              "ts": "00:12:54"
+            },
+            {
+              "id": "jf8LgGqEENM",
+              "title": "Cyber vs. Credit - OCT 23 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jf8LgGqEENM&t=1266s",
+              "bucket": "transcript",
+              "date": "20261023",
+              "snip": "lows yesterday but if memory and chips get a bid again part of yesterday was even the meta the credit all that bullshit oh deckers I forgot about that's earnings earnings and stapes again little bit of the unwind again h",
+              "ts": "00:21:06"
+            },
+            {
+              "id": "1DXyZfrAuWA",
+              "title": "Bounce or Bust - OCT 19 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=1DXyZfrAuWA&t=4655s",
+              "bucket": "transcript",
+              "date": "20261019",
+              "snip": "that effect. Deckers again spy a little bit off tap. Load ticker still very active though. So again I do think your bigger names are kind of holding you up. There's Amazon again. You uh you actually has very big volume.",
+              "ts": "01:17:35"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "DELL",
       "name": "Dell Technologies Inc.",
       "price": 334.585,
@@ -3095,16 +6264,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 0,
+          "mentionCount": 37,
+          "recentMentionCount": 36,
           "videos": [
             {
-              "id": "GFTdOGv54fM",
-              "title": "END OF THE MONTH - MAY 29 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=GFTdOGv54fM",
-              "bucket": "description",
-              "date": "20260529",
-              "snip": "Not much data, just DELL going crazy. Stream Alerts, Stock & options"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=2912s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "lot. There's all this volatility and it's a sizable move, but dollar and bonds just have not really agreed with anything. Now, Dell, Dell's actually waking up. What happened there? Five buck pop. Dell, I mean, you are po",
+              "ts": "00:48:32"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=884s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "go green. [&nbsp;__&nbsp;] you. Tday announces partnership with Apple to integrate new content in Siri AI. Micron and Dell again. Remember some of those on Friday? Those are very crazy, Bubba. SpaceX starting to go again",
+              "ts": "00:14:44"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=65s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "bounce fails and then we start looking like 2018. So, we're going to find out even after good earnings, Dell is on the low, we are going to have a couple more things to be looking out for. So, Chad, I hope you're ready f",
+              "ts": "00:01:05"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=499s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "little weak and then came up towards the end of the day. Uh, you got Boeing moving again. HPE, Dell's reacting in simple reports today. Aam, Pepsi, Aola, thank you. Baba and China. They were going up there from the morni",
+              "ts": "00:08:19"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=6551s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "we'll see where other additional headlines come into play. Yeah, biotech Meta. Oh, is Dell earnings tomorrow? Well, [&nbsp;__&nbsp;] I like Dell a lot, too, but they were looking scary. I think that the videos were easie",
+              "ts": "01:49:11"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -3142,6 +6348,60 @@ window.WATCHLIST = {
       "hasTtf": false,
       "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "DG",
+      "name": "Dollar General Corp",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=7572s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "leads us. Dollar General, BSX, O section 8. I mean, section 8 is good and bad. It just depends. Uh be it's not as easy as the internet romanticizes them. And like uh the best example I gave is",
+              "ts": "02:06:12"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=13455s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "[laughter] That's crazy. Yeah, Dollar General is getting popped now. So again, I don't know. It's going to impact Staples a little bit. But yeah, DG had that one headline about the uh the probe on the 99 cents or the pri",
+              "ts": "03:44:15"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=20389s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "Depot is a depot for homes. And I love homes. How could I not like it? Dollar General higher quality, but it's way off of its lows. At least it's down on the year, but at the same time, it's even moved. This thing is goi",
+              "ts": "05:39:49"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "DHI",
@@ -3220,6 +6480,108 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "DIOD",
+      "name": "Diodes Incorporated",
+      "price": 89.32,
+      "changePct": 7.2526,
+      "change": 6.04,
+      "volume": 143819,
+      "marketCap": 4081951232,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Co",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 17,
+          "recentMentionCount": 17,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1386s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "The other one then Rubric still dancing around the Disney Jen. I keep seeing Jen and then Bitcoin and then there's Ant still I mean Palanter hit another high and then there's Microsoft not doing much",
+              "ts": "00:23:06"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=22316s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "Bessent UK Chancellor Healey discussed advancing shared economic priorities. Disney I mean high ticker is pretty good in the close. I mean we're right off the highs. I just think arguably you know debatable but the the v",
+              "ts": "06:11:56"
+            },
+            {
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=3362s",
+              "bucket": "transcript",
+              "date": "20261126",
+              "snip": "look back one day and realize how special it was. You're truly I'm not saying this as no Disney cliche, man. You're going to look back, you're going to remember your first long term. You're going to remember the first st",
+              "ts": "00:56:02"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=20863s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "bounce, as crazy as that sounds. Disney, this did this last time. Disney's at a 52- week high. Sarah Boss IPOed in May and has traded red every month since. Now on pace for its sixth red month. You hear that, Daario?",
+              "ts": "05:47:43"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=7807s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "one winner today but you're not getting that uh that correlation we have more cyber they're fucking gone my WM Honeywell 3m Disney 2 that was leading from the morningidavit still up target again spy working I mean you ju",
+              "ts": "02:10:07"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DK",
+      "name": "Delek US Holdings, Inc.",
+      "price": 54.14,
+      "changePct": 1.3099,
+      "change": 0.7,
+      "volume": 1802879,
+      "marketCap": 3281650176,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "DKNG",
       "name": "DraftKings Inc.",
       "price": 17.725,
@@ -3270,9 +6632,166 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=1885s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "but you got within one point of it. Nvidia, DraftKings, you got a couple names starting to go. I mean, Cisco, Cisco is a very weird one. I mean, it's still down, too. And then where's Dell?",
+              "ts": "00:31:25"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=702s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "XBI biotechs are actually getting a bid. Chron. Hello Angelie. I know DraftKing or not DraftKings DKS. The thing was Foot Locker. That's what people liked about it cuz remember they bought Foot Locker for a [&nbsp;__&nbs",
+              "ts": "00:11:42"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=10513s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "is that eventually the second leg of it when it got really in the doldrums, you started bringing down everybody. Damn, DraftKings is dying. Uh what is it? They've already jacked up the contracts. Yeah, DraftKings. I mean",
+              "ts": "02:55:13"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=6013s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "little now. They're chilling. &gt;&gt; See the benefits of that investment. So [music] shares definitely lower for DraftKings today. &gt;&gt; How much of that? &gt;&gt; And lastly, Ionis Sparma. &gt;&gt; Yeah, shares dow",
+              "ts": "01:40:13"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=1656s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "But even if I can communications up. Hello. Yeah, DraftKings did not have good earnings. Celsius upstart. Celsius sold off after their earnings. Okay, couple value on the high now, but they got a long way to go.",
+              "ts": "00:27:36"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DLTR",
+      "name": "Dollar Tree Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 9,
+          "recentMentionCount": 9,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=5802s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Comcast more biotech. You got little ones just starting to pop up. Dollar Tree even going up. My goodness. Dicks did good. Abby Vi is kind of ripping. Is Abby Vi at a 52 week yet or no? It's about to be. I feel like we d",
+              "ts": "01:36:42"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=21296s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "morning, then Dick Sporting Goods, ANF, Burlington, Dollar Tree, and then Medtronic, Mini Med, and then Analog Devices. You actually got a lot tomorrow morning. So, you'll get a little bit more",
+              "ts": "05:54:56"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=296s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "we might get some more followup there. and then Dollar Tree and Ross, they are going to be reporting here in the next couple of days. So, we'll see. But if we",
+              "ts": "00:04:56"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=11376s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "by the accident. We need to drive by the accident and see what what is the full scope and damage of all this. FDC charges Dollar Tree over shelf pricing. Yeah, I remember even they were saying DG. It was one of these day",
+              "ts": "03:09:36"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=5714s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "to move up here. FMC Dollar Tree on the high. Just had DG go down. It's interesting. Oh, now CBOE. Are we getting volatility? They're going to have to price it in. Axon 290. I need a flock on my block.",
+              "ts": "01:35:14"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DMC",
+      "name": "Del Monte Corporation",
+      "price": 24.7,
+      "changePct": -1.3578,
+      "change": -0.34,
+      "volume": 494397,
+      "marketCap": 1164547328,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DNLI",
+      "name": "Denali Therapeutics Inc.",
+      "price": 21.37,
+      "changePct": 1.9075,
+      "change": 0.4,
+      "volume": 1835520,
+      "marketCap": 3425409024,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
       "hasTsm": false,
       "hasTtg": false
     },
@@ -3291,6 +6810,84 @@ window.WATCHLIST = {
         "cyclical-quality"
       ],
       "packCount": 1,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DPZ",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "8ztEO1qKCGY",
+              "title": "EARNINGS HANGOVER - OCT 22 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8ztEO1qKCGY&t=6692s",
+              "bucket": "transcript",
+              "date": "20261022",
+              "snip": "There's a we move a forward right there Domino's just isn't the same quality, but they're move almost very similar But just McDonald's is next level in terms of like asset Okay, you're doing the software move again",
+              "ts": "01:51:32"
+            },
+            {
+              "id": "1DXyZfrAuWA",
+              "title": "Bounce or Bust - OCT 19 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=1DXyZfrAuWA&t=13011s",
+              "bucket": "transcript",
+              "date": "20261019",
+              "snip": "things, those will probably benefit. But if not, then you're done. Yeah, domone at Domino's 2023 lows. See, that's what I'm saying. You couldn't even get Domino. Domino's is already there a little bit, but you if you rea",
+              "ts": "03:36:51"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=9995s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "chips calm down unless you get anything else going crazyTopic you get Domino's food. Those will be interesting. Again, you► a lot of bank earnings.",
+              "ts": "02:46:35"
+            },
+            {
+              "id": "OIh6aL-3ioQ",
+              "title": "RECORD HIGHS RECORD PESSIMISM - OCT 7 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=OIh6aL-3ioQ&t=4993s",
+              "bucket": "transcript",
+              "date": "20261007",
+              "snip": "these long terms we've built. Tell any man, I legitimately have people who have worked at McDonaldgifs, worked at Domino's, worked at normal minimum wage jobs that have literally purchased homes in this environment, all ",
+              "ts": "01:23:13"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "DRH",
+      "name": "Diamondrock Hospitality Company",
+      "price": 14.23,
+      "changePct": -1.5225,
+      "change": -0.22,
+      "volume": 2919070,
+      "marketCap": 2921989632,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -3377,11 +6974,82 @@ window.WATCHLIST = {
         "mid-momentum-pullback"
       ],
       "packCount": 3,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=5545s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Axen now picking up crude Dexcom another round of [&nbsp;__&nbsp;] biotech even fizer and then again it's like biotech and then bigger healthcare companies and then spy came back up All right. Chips a little off the bott",
+              "ts": "01:32:25"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1142s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "good. Good morning. SW, Vale, DXCM, a couple of biotechs are waking up. Again, healthcare and biotech still lagging. Every single one of your favorite rotations. Utilities fought a",
+              "ts": "00:19:02"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=21968s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "you. So here's my long term. Dexcom. That was a good game dude. That was UKIP. Good game. World at war. That was when like the first Xbox locs 360. That was a good time. That was the last time I tripped out about graphic",
+              "ts": "06:06:08"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=10268s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "And then again, these little um these smaller cyber plays, those are going up. And now a couple more BIOS Dexcom that made a move yesterday, too. A little pop on the spy. I mean, Nvidia's chilling. Apple's meandering a",
+              "ts": "02:51:08"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=10198s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "beginning. It's only just beginning. It's going to go on forever. &gt;&gt; NXPI, Oracle, Dexcom. &gt;&gt; We have to be strong. Qualcomed like we are right now. We've never been any any more respected. I would say we wer",
+              "ts": "02:49:58"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false,
+      "hasNpack": true
+    },
+    {
+      "ticker": "EAT",
+      "name": "Brinker International, Inc.",
+      "price": 209.45,
+      "changePct": -0.3758,
+      "change": -0.79,
+      "volume": 1228273,
+      "marketCap": 8701118464,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
-      "hasTtg": false,
-      "hasNpack": true
+      "hasTtg": false
     },
     {
       "ticker": "EEM",
@@ -3460,6 +7128,92 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "EL",
+      "name": "Estee Lauder Companies, Inc. (T",
+      "price": 114.94,
+      "changePct": 2.9283,
+      "change": 3.27,
+      "volume": 4914564,
+      "marketCap": 41646264320,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1326s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "CLSK. Another Neocloud. I actually haven't looked at the Neoclouds yet. Who is it? Estee Lauder again. you're doing kind of see staples are going down and then like one or two of the laggers start going up and then there",
+              "ts": "00:22:06"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=8902s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "for a decent amount in the morning, but yeah, I just don't think it's going to be uh a real event. Estee Lauder, [&nbsp;__&nbsp;] Kevin Walsh. Sorry. and then Claio and then VKTX as well. I mean, again, some of these oth",
+              "ts": "02:28:22"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=9457s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "rotation, but deer got to pop. Boy, a little off the bottom. Estee Lauder on the low. That's interesting. Even googly woogly did Amazon, all of them. Anything with a slight bid this",
+              "ts": "02:37:37"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=1572s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "healthcare plays, I mean, XLV is trying to go up green, but you have a couple now. Estee Lauder, Staples are trying to fight back a little bit. So, see what this spy does. And then again, Chips and everything else. Where",
+              "ts": "00:26:12"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=592s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "Oracle I think Oracle is going to have a little bit more of a bumpy ride with all this. Estee Lauder again. Anything in the staples is like lowkey killing it. So again, I don't know if it's already up 2%. I don't know if",
+              "ts": "00:09:52"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ELAN",
+      "name": "Elanco Animal Health Incorporat",
+      "price": 26.33,
+      "changePct": 0.7654,
+      "change": 0.2,
+      "volume": 7722156,
+      "marketCap": 13160446976,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "ELF",
       "name": "e.l.f. Beauty, Inc.",
       "price": 113.57,
@@ -3523,6 +7277,21 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "ENTG",
+      "name": "Entegris, Inc.",
+      "price": 152.265,
+      "changePct": 4.0559,
+      "change": 5.935,
+      "volume": 899616,
+      "marketCap": 23266091008,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "EOG",
       "name": "EOG Resources, Inc.",
       "price": 152.26,
@@ -3542,6 +7311,36 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "EQH",
+      "name": "Equitable Holdings, Inc.",
+      "price": 55.04,
+      "changePct": 1.0094,
+      "change": 0.55,
+      "volume": 3006577,
+      "marketCap": 14677919744,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "EQPT",
+      "name": "EquipmentShare.com Inc",
+      "price": 16.74,
+      "changePct": 2.7624,
+      "change": 0.45,
+      "volume": 2596988,
+      "marketCap": 4247611648,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "EQT",
@@ -3583,10 +7382,56 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Was long (sector leader)"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=6347s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "Oh, those are not cheap, Baba. Exe EQT again. Cyber. How off? So Cyber like a dollar still or half a dollar? No, a dollar 20 from the highs. The other one's gone. That was moved up.",
+              "ts": "01:45:47"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=13957s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "Visa Mastercard made top views as FinTech released results this week. Coherent EQT a bloom energy. Wow. again even the SK high neck. All right, man. Then AMD and Intel.",
+              "ts": "03:52:37"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=11467s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "beat earnings record results and increases fullear profit outlook. QGN advanced talks to buy testing firm or EQT. Oh [&nbsp;__&nbsp;] we just saw QGN earlier. Is that why it was tweaking out? That one didn't have any con",
+              "ts": "03:11:07"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=1501s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "shipping lanes EQT and I don't know is again there's a lot of fun on the of",
+              "ts": "00:25:01"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -3625,6 +7470,21 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "ETD",
+      "name": "Ethan Allen Interiors Inc.",
+      "price": 14.96,
+      "changePct": -0.2001,
+      "change": -0.03,
+      "volume": 1726492,
+      "marketCap": 377058080,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "ETON",
       "name": "Eton Pharmaceuticals, Inc.",
       "price": 65.255,
@@ -3644,6 +7504,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "EVER",
+      "name": "EverQuote, Inc.",
+      "price": 29.05,
+      "changePct": 4.9115,
+      "change": 1.36,
+      "volume": 787090,
+      "marketCap": 1030465408,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "EWZ",
@@ -3731,6 +7606,51 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "EXPE",
+      "name": "Expedia Group, Inc.",
+      "price": 248.7,
+      "changePct": 0.8434,
+      "change": 2.08,
+      "volume": 1510577,
+      "marketCap": 29489428480,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "EXTR",
+      "name": "Extreme Networks, Inc.",
+      "price": 26.42,
+      "changePct": 2.5223,
+      "change": 0.65,
+      "volume": 1681735,
+      "marketCap": 3466063360,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "FA",
+      "name": "First Advantage Corporation",
+      "price": 21.94,
+      "changePct": -0.3633,
+      "change": -0.08,
+      "volume": 1770885,
+      "marketCap": 3773027840,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "FANG",
       "name": "Diamondback Energy, Inc.",
       "price": 184.44,
@@ -3777,6 +7697,78 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "FCX",
+      "name": "Freeport-McMoRan Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=4288s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "you know, I'm not I'm not used to this whole options pre-market [&nbsp;__&nbsp;] All right. Well, high ticker gas in another round FCX. That one's odd. Our materials up, I guess. And then a little bit of Bitcoin. Bitcoin",
+              "ts": "01:11:28"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=503s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "And then oil down a [&nbsp;__&nbsp;] ton. FCX not open again. Commodities are going to be interesting. commodities usually like November. Again, even gold and silver, even off of the uh the war headlines in the morning, ",
+              "ts": "00:08:23"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=3154s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "little bit more. You're doing a lot better on chips. A little bit of a earnings hangover, even though most of them were good. Uh Freeport, FCX, they had good earnings, too. Uh CEO Kathleen expects Q4 sales to be stronges",
+              "ts": "00:52:34"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=6680s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "This is kind of like the consumer names and XLP. Yeah, Spotify, Netflix, and then more materials. FCX climbing, then Alber Mall. I mean, then you got Brazil on the high, too. AXTI. Oh, didn't we just see that one aerospa",
+              "ts": "01:51:20"
+            },
+            {
+              "id": "8ztEO1qKCGY",
+              "title": "EARNINGS HANGOVER - OCT 22 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8ztEO1qKCGY&t=15610s",
+              "bucket": "transcript",
+              "date": "20261022",
+              "snip": "will probably be equivalent to the upside of TLT. Why?Ironically this is a violent\\) move. I didn't think we were gonna bottom ticket that hard bro. You mentioned FCX on Instagram post down 5% to the 200 DMA you bought s",
+              "ts": "04:20:10"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "FDS",
       "name": "FactSet Research Systems Inc.",
       "price": 319.48,
@@ -3800,6 +7792,78 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "FDX",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 17,
+          "recentMentionCount": 17,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=9943s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Uh, tap just flushed and bud. I don't know if this is from the conferences, but and then FedEx and UPS. FedEx had a headline with the Boeing stuff and then your boy uh UPS was moving a second ago. What's up with that? An",
+              "ts": "02:45:43"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=18930s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "RTX under investigation for transferring China. Is that with the FedEx thing? Trump says Putin wants to make a deal. Hopefully Zalinski does too.",
+              "ts": "05:15:30"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=19913s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "If I find Jensen on here dog, I'm not going to pull in all support. line b and y still going xlv finally woke up fdxf isn't that the FedEx spin-off crisp umm by ah my long term boom boom boom boom",
+              "ts": "05:31:53"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=13971s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "Hormuz. I ri FedEx, LVS, you just had McDonald or McDonald's. We had MGM just running up. Binance warns of iPhone security flaw. No [&nbsp;__&nbsp;] Well, that was what I was just telling you guys about. There's team aga",
+              "ts": "03:52:51"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=580s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "Apple did very good. There's UPS as well. UPS actually getting a real big bid. And FedEx again. Utilities went down. That they are catching some of the data center trade. I'm surprised Oracle's green. I think Oracle I th",
+              "ts": "00:09:40"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "FFIV",
@@ -3858,6 +7922,51 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "FIGR",
+      "name": "Figure Technology Solutions, In",
+      "price": 26.88,
+      "changePct": 0.7119,
+      "change": 0.19,
+      "volume": 3726289,
+      "marketCap": 6062472192,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "FIGS",
+      "name": "FIGS, Inc.",
+      "price": 22.72,
+      "changePct": 0.5755,
+      "change": 0.13,
+      "volume": 5595827,
+      "marketCap": 3766330880,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "FLYW",
+      "name": "Flywire Corporation - Voting",
+      "price": 23.38,
+      "changePct": -1.5164,
+      "change": -0.36,
+      "volume": 2786093,
+      "marketCap": 2908849408,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "FNV",
       "name": "Franco-Nevada Corporation",
       "price": 258.69,
@@ -3876,6 +7985,36 @@ window.WATCHLIST = {
         "mid-momentum-pullback"
       ],
       "packCount": 3,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "FOR",
+      "name": "Forestar Group Inc",
+      "price": 22.63,
+      "changePct": -3.5379,
+      "change": -0.83,
+      "volume": 206320,
+      "marketCap": 1155748224,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "FOSL",
+      "name": "Fossil Group, Inc.",
+      "price": 9.25,
+      "changePct": 7.4332,
+      "change": 0.64,
+      "volume": 1421952,
+      "marketCap": 553214464,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -3924,6 +8063,84 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "FROG",
+      "name": "JFrog Ltd.",
+      "price": 116.885,
+      "changePct": 4.8108,
+      "change": 5.365,
+      "volume": 2740602,
+      "marketCap": 14566502400,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "FSLR",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=19600s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "According to your muse, the stocks down year today and have higher cash than debt. Reddit, coin, first solar, Dash, ISRG, Deck, Copart, Echo, Tesla, TPO, Planter, Eerie, and RMD. Nice. See, there you go. start hunting th",
+              "ts": "05:26:40"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=10491s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "on India in Laos in Indonesia. Wouldn't first solar benefit off of that? AXP sinking is weird. They should be in the high quality basket. Honestly, they haven't gotten [&nbsp;__&nbsp;] Maybe because their earnings are ar",
+              "ts": "02:54:51"
+            },
+            {
+              "id": "bb-oHhEeklo",
+              "title": "Flight To Quality - OCT 13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=bb-oHhEeklo&t=9953s",
+              "bucket": "transcript",
+              "date": "20261013",
+              "snip": "They feel me bro. I hope they feel me. Dear and then first solar. So see whenever chips stop, see if anything else goes up with it but other than that if they don't. I wish there was a song that summarized.",
+              "ts": "02:45:53"
+            },
+            {
+              "id": "N0pXKBsrwCI",
+              "title": "Bonds VS. OIL - OCT 6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N0pXKBsrwCI&t=1717s",
+              "bucket": "transcript",
+              "date": "20261006",
+              "snip": "Dell in the deep, in the deep, I tell. Good work, I tell. I'm proud of you, I tell. I'm in the call. And then IGV first solar, IGV still up a lot, but those kind of lag, bro.355NULL. Those filled. All right, so the IGV s",
+              "ts": "00:28:37"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "FSLY",
       "name": "Fastly, Inc.",
       "price": 17.9742,
@@ -3968,10 +8185,65 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 32,
+          "recentMentionCount": 32,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1671s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "mer Google. It's all I see on high ticker bubba. All I see I'm telling you, brother Fastly. Honestly though, Cyber's not doing too bad all things considered. And then Bitcoin still up by 49. That's with the dollar up aga",
+              "ts": "00:27:51"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=749s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "Interesting. Tenable. Where is Brother Fastley? You know, you still have a free play. I haven't looked at where those are at. Oh, will those fail? I don't think those fail. Meta is",
+              "ts": "00:12:29"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=5479s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Yeah, those are up 100%. I sold them at like 30. I know Cyber, they got Brother Fastly, all of them. I think Crowd and Z sucks. Zcaler got the little buyout premium still. But again, I think Paul Alto was down five today",
+              "ts": "01:31:19"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=6584s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "starting to track with the chips and whatnot. Now, software is coming down. Your boy Fastly and a few others. Where is it? Cybe Bubba. And dude, ant's getting murdered, dude. It's like actually murdered. It's that 10% al",
+              "ts": "01:49:44"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1162s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Software already gave up a little bit. Cyber's on the up. Where's Brother Fastly Bubba? He's still a little low Bubba after all of that. And then I think a zoom they still get. Anthropic came up a little bit. Interesting",
+              "ts": "00:19:22"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false
     },
     {
@@ -4053,10 +8325,47 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=3133s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Z-scalers still going up. I mean, Broadcom's at the high, Fortinet, 10, it's all cyber bro. For now, that's what I'm saying. I may have monetized them too quickly, but I don't mind.",
+              "ts": "00:52:13"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=2412s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "Where's the longterm? I forgot we got Intel Fortinet on the high now. or they spy on the high almost. But again, it's moving with oil, dog. And then there's in it, didn't it? They do again. Remember when in it and Adobe,",
+              "ts": "00:40:12"
+            },
+            {
+              "id": "jf8LgGqEENM",
+              "title": "Cyber vs. Credit - OCT 23 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jf8LgGqEENM&t=3549s",
+              "bucket": "transcript",
+              "date": "20261023",
+              "snip": "Yeah, the bonds are tied into all of this or they will be Fortinet Sentinel Vix is vix is still climbing again crowds still at the high",
+              "ts": "00:59:09"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -4146,6 +8455,285 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "GDYN",
+      "name": "Grid Dynamics Holdings, Inc.",
+      "price": 14.47,
+      "changePct": 0.3467,
+      "change": 0.05,
+      "volume": 1416112,
+      "marketCap": 1162966144,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=20465s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "What's up, baby? Welcome GEV Pecore. Where did this go? Bubba Qualcomm. you want to add to the long term.",
+              "ts": "05:41:05"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=3359s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "if it's all uh Nvidia. That's what you want to pay attention for. Who's eating each other's lunch or not? Or who gets to keep it. Uh GEV on the high. Uh, USAR constellation again. Bloom already got washed a little bit. A",
+              "ts": "00:55:59"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=2625s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "We went over I just I got distracted by all the other ones and now I'm paying 10% more for it. GEV was on one of the list, too. Or no, GHC. Hold on. Which one's this one? IBM to be official AI cloud partner of US Open.",
+              "ts": "00:43:45"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=3764s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "Getting TLT on the high. GEV with a flush again. GE is actually doing good. Utilities going back to that level they sold to yesterday. Then healthcare. Healthcare and drugs, bro. Those are your only one that are",
+              "ts": "01:02:44"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GFI",
+      "name": "Gold Fields Limited",
+      "price": 35.6,
+      "changePct": -2.1978,
+      "change": -0.8,
+      "volume": 3699356,
+      "marketCap": 31494823936,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GIII",
+      "name": "G-III Apparel Group, LTD.",
+      "price": 31.22,
+      "changePct": -1.4209,
+      "change": -0.45,
+      "volume": 657194,
+      "marketCap": 1338604544,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GIS",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=3366s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Yeah, Dell does keep going. Those premiums are very interesting. McKessan now too. So watch if the shittier the General Mills and McKessan start going up. Uh oh. Hot dog. Amazon too that made that move earlier. Healthc c",
+              "ts": "00:56:06"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2461s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Good morning. General Mills, couple of value names on the high. Huang to testify to congressional panels December 1st. Is that going to be public? Chip stocks are dumping on that. I don't",
+              "ts": "00:41:01"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=22831s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "gave a last call on it cuz we already hit the bottom on a lot of the good quality plays. And then there was like McKessen, CLX, and General Mills, and they were lagging, but now they've gone crazy up. So, I like the comp",
+              "ts": "06:20:31"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=12341s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "But the ones that are more like funding related and all of the other shit we've dealt with those are getting chopped right now Well, you've got some slight look general Mills UPS you're getting the rotation those still S",
+              "ts": "03:25:41"
+            },
+            {
+              "id": "jf8LgGqEENM",
+              "title": "Cyber vs. Credit - OCT 23 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jf8LgGqEENM&t=862s",
+              "bucket": "transcript",
+              "date": "20261023",
+              "snip": "were being nitpicky about, but it genuinely was not bad. General Mills, I did. I called out General Mills as the shitty lager. We talked General Mills in MKC.",
+              "ts": "00:14:22"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GKOS",
+      "name": "Glaukos Corporation",
+      "price": 262.21,
+      "changePct": -0.7006,
+      "change": -1.85,
+      "volume": 917502,
+      "marketCap": 15522011136,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GLBE",
+      "name": "Global-E Online Ltd.",
+      "price": 37.91,
+      "changePct": -0.7072,
+      "change": -0.27,
+      "volume": 1633353,
+      "marketCap": 6367643648,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GLD",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=13827s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "too, Intel, GLD, RPD. There's Tesla. So yala bubba we get a little Microsoft maybe you know we're a [&nbsp;__&nbsp;] a meta metaverse energy. Well it just depends. I think you got one more you get one more final",
+              "ts": "03:50:27"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=1172s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "winner. Kimberly GLD gold is even climbing up. Oh, Angelie. What's up, baby? Good morning. Uh, plus the chat. SMH now. Chips are starting to bounce. Should we listen to lowfi study? I don't know. You guys ready to know t",
+              "ts": "00:19:32"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=12949s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "was definitely down and we definitely print money. What looks like GLD and silver get a long-term save 10%. Otis in them elevators. LMT as well. High ticker actually got a little bit of juice right now. At least better a",
+              "ts": "03:35:49"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GM",
+      "name": "General Motors Company",
+      "price": 84.43,
+      "changePct": -0.9038,
+      "change": -0.77,
+      "volume": 8809947,
+      "marketCap": 71220879360,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "GME",
       "name": "GameStop Corporation",
       "price": 25.5766,
@@ -4210,10 +8798,65 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 16,
+          "recentMentionCount": 16,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=8476s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "somebody told me they're like this game uh this Nvidia move Nvidia is exactly like GameStop. I said what? I said I've never heard that take ever in my life in my life. But I said wow that's a good way to look at it. They",
+              "ts": "02:21:16"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=7646s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "the hour. OM GME on the high and Nintendo. What's happening with games? Yo, GME and Nintendo.",
+              "ts": "02:07:26"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=9144s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "those are all either up or the same price. Cyber itself went down, but some of those laggards are still doing very good. Yeah, Unity's still going up and then GME, everybody in games except take two. Come on, Bubba. Echo",
+              "ts": "02:32:24"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=6614s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "you name it. So and then if I could give you something all of you all of you who have kids if your children are going to play GameStop you should have them understand this. You know what I'm saying? If your kids like buy",
+              "ts": "01:50:14"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=18506s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "heavens, awesome. If not, you're not going to be uh, you know, [&nbsp;__&nbsp;] attached to it and then turn into one of these GME bros five, six years later. No, camp was a flip. I flipped that early. I brought it up ea",
+              "ts": "05:08:26"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false
     },
     {
@@ -4272,48 +8915,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 42,
-          "recentMentionCount": 4,
+          "mentionCount": 84,
+          "recentMentionCount": 42,
           "videos": [
             {
-              "id": "WL5H5t_ddZs",
-              "title": "Earnings Tension  - JULY 21 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WL5H5t_ddZs",
-              "bucket": "description",
-              "date": "20260721",
-              "snip": "ets in the way of the big earnings like GOOGL, INTC, TSLA & NOW this week. Stream Alert"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1009s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "gave an update on stuff. No guidance, but it was decent. Again, Net Scope. I didn't know that one sold pre-market again. High taker. Now, Google. Oh, I forgot. Do you guys remember Google? And then Bloom Energy again. [&",
+              "ts": "00:16:49"
             },
             {
-              "id": "W6Dt4_fYcQY",
-              "title": "The LAST Jerome Powell LIVE @ 2PM  - APR 29 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=W6Dt4_fYcQY",
-              "bucket": "description",
-              "date": "20260429",
-              "snip": "l's final FOMC of his Fed tenure. MSFT, GOOGL, AMZN, META EARNINGS. Stream Alerts, Stock"
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=338s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "two. One, [bell] &gt;&gt; round one, fight. All righty. See what we got. Google. Okay, a couple big tech again. We were up, I want to say, near 1% in the pre-market. Actually, I want to try something here. We're going to",
+              "ts": "00:05:38"
             },
             {
-              "id": "TgB-y55ojnk",
-              "title": "CAPEX CONTINUES - INTC EARNINGS LIVE - JULY 23 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=TgB-y55ojnk",
-              "bucket": "description",
-              "date": "20260723",
-              "snip": "GOOGL beats and guides CAPEX higher, sending chips"
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=1223s",
+              "bucket": "transcript",
+              "date": "20261126",
+              "snip": "It's actually really funny. So, cuz Neon, so like the new like like Google Neon, it's been like pretty uh pretty powerful at certain tasks. Uh it's been very good for like agents and if you're trying to do like [&nbsp;__",
+              "ts": "00:20:23"
             },
             {
-              "id": "psuIs5EJLwQ",
-              "title": "TSLA, GOOGL, NOW, IBM & TXN EARNINGS  - JULY 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=psuIs5EJLwQ",
-              "bucket": "description",
-              "date": "20260722",
-              "snip": "THE BIG DAY OF EARNINGS! TSLA, GOOGL, NOW, IBM & TXN report after hours with a fe"
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=5522s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "like April just at a higher point. Yeah, Google. I brought that one up yesterday, too. I forgot what somebody asked me. But like I said, if you really insist, I mean, at least there's there's names down on the year. That",
+              "ts": "01:32:02"
             },
             {
-              "id": "OGoK19posS8",
-              "title": "CHINESE AI  - JULY 18 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=OGoK19posS8",
-              "bucket": "description",
-              "date": "20260720",
-              "snip": "ets in the way of the big earnings like GOOGL, INTC, TSLA & NOW this week. Stream Alert"
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2886s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "taking turns. Oh, I guess XLC, too. And then Amazon's about to go green. Yeah, communications. Uh that's even with Google down by 0.5 J Mike. I mean just watch if any of the consumer names start going up. What do I think",
+              "ts": "00:48:06"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -4362,6 +9010,36 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "GPRE",
+      "name": "Green Plains, Inc.",
+      "price": 11.11,
+      "changePct": 2.3963,
+      "change": 0.26,
+      "volume": 1780179,
+      "marketCap": 784582464,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GRDN",
+      "name": "Guardian Pharmacy Services, Inc",
+      "price": 51.89,
+      "changePct": -1.7607,
+      "change": -0.93,
+      "volume": 1059147,
+      "marketCap": 3287434752,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "GRMN",
       "name": "Garmin Ltd.",
       "price": 286.72,
@@ -4406,6 +9084,164 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "GS",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 17,
+          "recentMentionCount": 17,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=583s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Uh, where's the homebuilders? I forgot Kimberly got initiated at uh at what's it called at Goldman again. Apple coming down. Kb on the high. Microsoft down two. IGV down two. Cyber. There's Dell off the open again. Nvidi",
+              "ts": "00:09:43"
+            },
+            {
+              "id": "jOSpwPiLIzw",
+              "title": "NVDA In Correlation Land",
+              "url": "https://www.youtube.com/watch?v=jOSpwPiLIzw&t=1344s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "&gt;&gt; uh &gt;&gt; uh the product fading and fading in a keynote fireside chat at the Goldman Sachs Communicaopia and Technology Conference [music] in San Francisco on September 10th. You'll also uh we were probably, y",
+              "ts": "00:22:24"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=7310s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "still in the lead I mean again a lot of people gave up leads here there's been a real capitulation I talked about it this morning but that's the weird part this is from Goldman they said dh the deleveraging has been big ",
+              "ts": "02:01:50"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=23280s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "that this is not what I think, but this is what I hear from from a lot of &gt;&gt; he said like one thing in like 2 hours. &gt;&gt; Schneider, Goldman Sachs. Thanks for uh &gt;&gt; Terrifying. Yeah, maybe. That might be ",
+              "ts": "06:28:00"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=1901s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "know that everything lagging. Uh, spy getting a candle. And then you also got your boy uh uh oil moving up. Goldman predicts Anthropic will not turn free cash flow positive until 2030 when it projects the company will ge",
+              "ts": "00:31:41"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "GTX",
+      "name": "Garrett Motion Inc.",
+      "price": 20.99,
+      "changePct": 0.2388,
+      "change": 0.05,
+      "volume": 2084624,
+      "marketCap": 3874872576,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HAS",
+      "name": "Hasbro, Inc.",
+      "price": 112.06,
+      "changePct": 2.7225,
+      "change": 2.97,
+      "volume": 2802934,
+      "marketCap": 15673001984,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=3199s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "uh out of the clear just yet. Hasbro again, we saw that again. Toast is going up. I don't see anything on it. I mean, financials, I've seen some on the high, some on the low. And then just watch I mean if mag seven Googl",
+              "ts": "00:53:19"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=6571s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "to get a headliner. Yo, check Mattel. I haven't looked at any of the other toy makers. Who is Hasbro? Yeah, Mattel with a pop. Actually, are they in that buyout? No, they had that rumor earlier. T E R. You don't see any ",
+              "ts": "01:49:31"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=10434s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "oath that you have kept We will never take for granted &gt;&gt; Hasbro on the high again. Qualcomm too. They just got a little active. &gt;&gt; Will never we will never ever forsake &gt;&gt; the flag ever so high. We wil",
+              "ts": "02:53:54"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=21282s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "years old still going to Disneyland. So don't even I think we're past that. You understand Hasbro and Mattel have made a [&nbsp;__&nbsp;] segment of growth based on adults. No 27. You can't trickor treat, but you got [&n",
+              "ts": "05:54:42"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=2859s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "again a lot of biotech still bro IBB just straight into the high up 15 after already being at the [&nbsp;__&nbsp;] high. And then defense RTX going up. Uh Hasbro Sweet Greens is at 11. That's kind of insane, too, though.",
+              "ts": "00:47:39"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "HD",
       "name": "Home Depot, Inc. (The)",
       "price": 360.97,
@@ -4434,10 +9270,65 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 28,
+          "recentMentionCount": 28,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=550s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Apple, they're hoing the premiums, but your boy, again, your boy Bur started shorting them, Home Depot, and I think Staples, which I can't say I don't disagree with the idea. I can't believe they hold me on that. Well, t",
+              "ts": "00:09:10"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1224s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "focus on it too much, but if that could hold up, that'd be nice. Target, Home Depot, you got a little round of XLP on the high. A lot of these staple names, even Tapestry, Consumer as well. AN&amp;F still chilling. DIX i",
+              "ts": "00:20:24"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=11959s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "those. I don't know if there's anything happening now. Home Depot, couple of staples are catching a move right now. So, that's not bad.",
+              "ts": "03:19:19"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=13253s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Right on the screws, so it came in in line and that's after being up .70 day Home Depot going up TJX target, I ripped those targets too early, I don't even wanna look Yo, wait",
+              "ts": "03:40:53"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1827s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "as well. Uh JP Morgan at TJ Max. Yeah, Home Depot recovered. So right under break even. Again, I think is helping some of the broader index.",
+              "ts": "00:30:27"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false
     },
     {
@@ -4462,6 +9353,93 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "HII",
+      "name": "Huntington Ingalls Industries, ",
+      "price": 304.39,
+      "changePct": -0.0296,
+      "change": -0.09,
+      "volume": 405614,
+      "marketCap": 11994811392,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HIMS",
+      "name": "Hims & Hers Health Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=10927s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "effect or just trying to buy some of the dip from yesterday. Hims is even on the high. Couple of these laggers are all anything that was like down yesterday at this time. It's literally popping up on the high right now.",
+              "ts": "03:02:07"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=4141s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "know, either or dog CLX. That one just still blows my mind. Again, eBay keeps getting candles as well. Yeah, hims had bad earnings again. I forgot the other day. I remember it being in like the 30s and 40s, but it did hi",
+              "ts": "01:09:01"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=10827s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "Damn, son. Where'd you find this? I didn't see him. I don't Did Hims react more to the Vakan ompic headline than anybody else? And then, bro, what the [&nbsp;__&nbsp;] happened to Octa? Why did they give me money on thos",
+              "ts": "03:00:27"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=13790s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "You got a great hairline. Okay. What about erectile dysfunction? [laughter] I'm just going down the HIMS portfolio. So, but like I'm saying, it's not uh Yeah, I'm sure there's something for everybody. It just depends wha",
+              "ts": "03:49:50"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=7278s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "other [&nbsp;__&nbsp;] goes there. Yeah, I like it. HIMS clears new peptide compounding. FDA could publish new rules at any time. Yeah. Well, Nvidia hasn't moved in a minute, dude. Flex post earnings",
+              "ts": "02:01:18"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "HIPO",
       "name": "Hippo Holdings Inc.",
       "price": 35.84,
@@ -4479,6 +9457,165 @@ window.WATCHLIST = {
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HLIT",
+      "name": "Harmonic Inc.",
+      "price": 10.655,
+      "changePct": 4.0527,
+      "change": 0.415,
+      "volume": 211005,
+      "marketCap": 1144882816,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HLT",
+      "name": "Hilton Worldwide Holdings Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=8287s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "&gt;&gt; We spent our 9 months now or so. working hard to make sure that we preserve and maintain our facilities. Remember I I brought up the Hilton [&nbsp;__&nbsp;] last week that was very surpris I think it speaks to t",
+              "ts": "02:18:07"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=5137s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "telling you guys even earlier, you know, I said just don't don't be buying them high names, man. Uh, and you know it'll come to HLT. Why is Hilton dying? That's random as [&nbsp;__&nbsp;] Check travel with oil coming dow",
+              "ts": "01:25:37"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=3105s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "little bit. That's opening up the door to bring back some of the rotations that sell off. So here we are. Bubba Hilton. See if Airbnb goes. They're already up 10. Oh, where's Nap?",
+              "ts": "00:51:45"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=6255s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "GM trying to go and then McDonald's on the high. Even travel Hilton. Jeez. Yeah, oil still oil stopped going down too. I would argue in that last 40 minutes you haven't had a new low on oil either.",
+              "ts": "01:44:15"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=4918s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "Kavichi now, again, a lot of lagers, Hilton in travel doing good, and then GFS. and we've seen them in the past where... All right, follow me on Twitter.",
+              "ts": "01:21:58"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HON",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=18990s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "a little bit? and Honeywell and Industrial still clobbered. Spies coming down. I mean, this time Spyy's",
+              "ts": "05:16:30"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=7807s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "one winner today but you're not getting that uh that correlation we have more cyber they're fucking gone my WM Honeywell 3m Disney 2 that was leading from the morningidavit still up target again spy working I mean you ju",
+              "ts": "02:10:07"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=12215s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "That's the crazy part. Honeywell. Who detects if down detector goes down? That I don't know. Actually. It's a very good question.",
+              "ts": "03:23:35"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=3264s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "some of those on low time, they should have died. I mean, hence even those Nvidas Honeywell now. Interesting. No. Yeah, MNA and all the biotechs again. You had biogen. I think you had regen earlier. That one came down. G",
+              "ts": "00:54:24"
+            },
+            {
+              "id": "jf8LgGqEENM",
+              "title": "Cyber vs. Credit - OCT 23 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jf8LgGqEENM&t=8585s",
+              "bucket": "transcript",
+              "date": "20261023",
+              "snip": "Lock me in the stew. Honeywell Cerberus spy with a pop. NVS was a trial. Small pop again.",
+              "ts": "02:23:05"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
       "hasTtg": false
     },
     {
@@ -4550,9 +9687,339 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=18734s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "I'm so caddier. But yeah, I think my real production. Cauchy to launch stock in ETF trading in the next two months. So is Robinhood Calsheer is Calshe Robinhood? Well that's so sad. I don't like Robinhood but at least Ro",
+              "ts": "05:12:14"
+            },
+            {
+              "id": "jf8LgGqEENM",
+              "title": "Cyber vs. Credit - OCT 23 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jf8LgGqEENM&t=14983s",
+              "bucket": "transcript",
+              "date": "20261023",
+              "snip": "��buying and holding Yeah, I think it's not that if you're trading but I just personally would get off Robinhood. I think it's very simple But especially when there's pretty other good legacy options out368 But they don'",
+              "ts": "04:09:43"
+            },
+            {
+              "id": "bb-oHhEeklo",
+              "title": "Flight To Quality - OCT 13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=bb-oHhEeklo&t=6301s",
+              "bucket": "transcript",
+              "date": "20261013",
+              "snip": "all you really have is the big text kind of holding you up. Robinhood kind of ripping right now. What's up with that? I don't know if it's offormons the other financials.",
+              "ts": "01:45:01"
+            },
+            {
+              "id": "NBFqHGwP6C4",
+              "title": "France, Brazil & BANKS - OCT 9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=NBFqHGwP6C4&t=11595s",
+              "bucket": "transcript",
+              "date": "20261009",
+              "snip": "And then, I mean, again, what happened when Robinhood offered free commissions? Two years later, everybody competed for that once they saw it. That's what I'm saying.",
+              "ts": "03:13:15"
+            },
+            {
+              "id": "tP69U--a7hs",
+              "title": "Oui Oui Wobble - OCT 8 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=tP69U--a7hs&t=4528s",
+              "bucket": "transcript",
+              "date": "20261008",
+              "snip": "human trafficking. The best time to cancel Robinhood yesterday. Because again, I mean, I think it's a good week to, I'm already moving it. It takes, it just takes a minute.",
+              "ts": "01:15:28"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HPQ",
+      "name": "HP Inc.",
+      "price": 30.66,
+      "changePct": -4.6345,
+      "change": -1.49,
+      "volume": 18116697,
+      "marketCap": 27648911360,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=3977s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Google's kind of lagging behind. And then there's Amazon and then Apple, but Microsoft's the one drilling now. HPQ, you got a couple of these running up, man. Again, uh even like data center to computer uh side of the wh",
+              "ts": "01:06:17"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=1317s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "All right, Apple. Check what Costco does because Staples started running up, but Costco went down when that happened. HPQ, feel like I haven't seen one of those in a minute. And then SAP, again, you had a lot of strong s",
+              "ts": "00:21:57"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=11086s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "the House. House Democrats will win at least 255 seats in the House and just watch chips. HPQ popping. That one's kind of random. That's consumer actually. H data center stock went down. The consumer side went up. Kind o",
+              "ts": "03:04:46"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=6520s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "normal rotation here today. We're kind of on ice and HP is going up. Not HP or HPQ. Different. More of those utilities and energy as well. Again, biotech's like slowed down. They're just holding now. But there's a couple",
+              "ts": "01:48:40"
+            },
+            {
+              "id": "OIh6aL-3ioQ",
+              "title": "RECORD HIGHS RECORD PESSIMISM - OCT 7 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=OIh6aL-3ioQ&t=17587s",
+              "bucket": "transcript",
+              "date": "20261007",
+              "snip": "I know, it's amazing. HPQ might be on the Microsoft thing, I don't know. Shinzo that's personal computing. You understand that, right?",
+              "ts": "04:53:07"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HRB",
+      "name": "H&R Block, Inc.",
+      "price": 46.02,
+      "changePct": -2.3966,
+      "change": -1.13,
+      "volume": 2082678,
+      "marketCap": 5593873408,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HUBG",
+      "name": "Hub Group, Inc.",
+      "price": 21.74,
+      "changePct": -4.67,
+      "change": -1.065,
+      "volume": 1941469,
+      "marketCap": 1329477376,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HUM",
+      "name": "Humana Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2267s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Nvidia in the low. Uh Walmart again, just more staples, dude. Where is a McDonald? Where is a Bibsy Colola? Humana, Sigma. So again, remember all of these, dude, these names are all down 5%. If anything, UNH, they had a ",
+              "ts": "00:37:47"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=22323s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Pauli Alty Humana you it all health care there was one thing on the CMS yesterday, but I think today was kind of I think they put the money in the Cyber and then waiting for the other one, but I think it's just the whole",
+              "ts": "06:12:03"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=425s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "crush rules. Molina was up earlier. Just reacted at the bell. Again, you had like UNH, Humana, those all got hit a little bit harder and then TEM was considered the winner. TEM",
+              "ts": "00:07:05"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=5256s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "lower. Chips have gone to the same price in the morning, but they've given up that rotation. Why is Humana running? Molina, none of those other ones moved. DG farm agency to cut more than six million people from food sta",
+              "ts": "01:27:36"
+            },
+            {
+              "id": "viqOruC9cVU",
+              "title": "Midterm Hangover - 11/5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=viqOruC9cVU&t=22925s",
+              "bucket": "transcript",
+              "date": "20261105",
+              "snip": "Airbnb, and Iron. And then a Ma Okllo, Charter, Terowolf, Humana. All in the morning. You say good morning. What will the stock market do? net getting greens net. I mean people definitely rushed to net in October like",
+              "ts": "06:22:05"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HWM",
+      "name": "Howmet Aerospace Inc.",
+      "price": 221.29,
+      "changePct": 1.7846,
+      "change": 3.88,
+      "volume": 3688718,
+      "marketCap": 87998283776,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "HYG",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=235s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "that have been coming out. Even over the weekend, you had Elon talking cyber rumors. And then keep an eye there on HYG. The bonds are still in play. And then watch gold and silver as well. But pretty much biotech, commod",
+              "ts": "00:03:55"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=648s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "only thing gapped up right now, I think. I think for sure. Utilities right at the cusp. HYG new low. That's not good. So, yeah, that's what I was saying. If anything, the high yield is pointing towards we are going to ta",
+              "ts": "00:10:48"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=10300s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "is one thing. The dollar is changing how currencies and gold are reacting compared to 2018. And then again, uh, HYG, uh, and just credit. So, there's still other factors. That's why I'm saying I mean, a lot of this is fa",
+              "ts": "02:51:40"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=13238s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "so we really want stuff we're going to need more of bonds with HYG. I did a good clap. You just get oil numbers a minute ago. Every time I long term Tom Clancy would have stopped Lindsey Clancy. What happened to that? I ",
+              "ts": "03:40:38"
+            },
+            {
+              "id": "N0pXKBsrwCI",
+              "title": "Bonds VS. OIL - OCT 6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N0pXKBsrwCI&t=3709s",
+              "bucket": "transcript",
+              "date": "20261006",
+              "snip": "you are reaching a record on fixed income ETF volumes of options, aka TLT. There's a couple of others like HYG,igans and IF, but most of this is TLT. Sohh, they once again are getting everybody to pile into TLT options, ",
+              "ts": "01:01:49"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "IAG",
+      "name": "Iamgold Corporation",
+      "price": 17.14,
+      "changePct": -1.1534,
+      "change": -0.2,
+      "volume": 5084206,
+      "marketCap": 9713238016,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
       "hasTsm": false,
       "hasTtg": false
     },
@@ -4623,10 +10090,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Bullish — leader / new highs language"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 26,
+          "recentMentionCount": 26,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=222s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "yesterday. They moved. I think they're down 15% right now. PCVX. So, keep an eye on the biotech IBB. Watch Bitcoin again. We talked about that yesterday. It could have been very bad or like we said, if nothing happened, ",
+              "ts": "00:03:42"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=207s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "Oh, wait. Where's my screen? Go back to bed. So, we got a couple of things to look at. There was a ton of biotech activity this morning. So, I'd watch IBB at Summit with the lung cancer drug. There was another one with t",
+              "ts": "00:03:27"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=10784s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "is the president of Iran. Pelaton with a pop. Uh, another round of biotech. Damn it. Yeah, IBB's killing it again. Microsoft doing good, too. That's your only Mag 7. It's 2% almost, but like I'm saying, besides, I guess,",
+              "ts": "02:59:44"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1360s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "plays, but I mean, these premiums are insane. Some of them aren't too bad, but again, there's many things lagging. IBB, Biotech. That one's kind of a little weird. And then there's Niva. There's GMA. A couple of these ca",
+              "ts": "00:22:40"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=7392s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "Caterpillar again. NVO, a couple of healthc care and drug plays. Interesting. Yeah, even Gen B came back up, but most of the IBB. Where's Fizer? They chilled again. MNA, not anything. Google again. Google and Meta. I thi",
+              "ts": "02:03:12"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -4682,24 +10204,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 4,
-          "recentMentionCount": 1,
+          "mentionCount": 28,
+          "recentMentionCount": 24,
           "videos": [
             {
-              "id": "UwZw1t6KwRM",
-              "title": "Unilateral Ceasefire EXTENSION - APR 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=UwZw1t6KwRM",
-              "bucket": "description",
-              "date": "20260422",
-              "snip": " negotiation is technically over. TSLA, IBM, STX, & NOW report earnings after the bell. "
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=2019s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "TXT bio actually where are the biotechs IBM uh biotech came down so they hit a 52- week high sold off again gold so that gold silver is lagging behind it by a decent amount. Gold is already ripped like 2% right now. So a",
+              "ts": "00:33:39"
             },
             {
-              "id": "psuIs5EJLwQ",
-              "title": "TSLA, GOOGL, NOW, IBM & TXN EARNINGS  - JULY 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=psuIs5EJLwQ",
-              "bucket": "description",
-              "date": "20260722",
-              "snip": " BIG DAY OF EARNINGS! TSLA, GOOGL, NOW, IBM & TXN report after hours with a few others. Af"
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1446s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "and then NiveDA still climbing. Uh I don't know actually Yeah, again, Biotech, IBB, IBM, and then Adobe. There's Walmart again. Again, they started off a little weaker. [music] I know AMD and Broadcom. I mean, think abou",
+              "ts": "00:24:06"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=5223s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "the TJX's financials are enthus coming down and healthcare and IBM and beta. What's beta? This thing just dropped 10%, one candle.",
+              "ts": "01:27:03"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=924s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "87. Spy still within the opening candle, only down by a quarter. IGV. Where's IBM? That's down. Where's Quali World? Quali's another one, but again, a little smaller. INO. I mean, biotechs aren't too hot today. If you ca",
+              "ts": "00:15:24"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=5772s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "oh yeah, Fermi, remember I'm Friday, I'm not gonna pop. Navidia and IBM partner with Fermilab to advance quantum computing. Is that the sameXMY?",
+              "ts": "01:36:12"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -4739,6 +10290,21 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "IBN",
+      "name": "ICICI Bank Limited",
+      "price": 36.48,
+      "changePct": 0.5236,
+      "change": 0.19,
+      "volume": 5925809,
+      "marketCap": 131064094720,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "IGV",
       "name": "iShares Expanded Tech-Software ",
       "price": 99.6,
@@ -4754,48 +10320,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 27,
-          "recentMentionCount": 5,
+          "mentionCount": 66,
+          "recentMentionCount": 39,
           "videos": [
             {
-              "id": "GrYlnzg6NTg",
-              "title": "Software Vs. Chips Vs. Staples - SEP 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=GrYlnzg6NTg",
-              "bucket": "description",
-              "date": "20260903",
-              "snip": "od earnings on the 2 dominant fields of IGV & SMH will play out interesting. Stream Ale"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=834s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "are down. Utilities are about to go red. Industrials, I get I think it's probably chips and software, but it's not too bad. IGV just went red to green there. It was already a small pre-market. Uh, who's the other one? Cy",
+              "ts": "00:13:54"
             },
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1391s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "are a little later. Pantier. Yeah, even IGV down 15. Chips are down 2-1. Staples got a nice bid. Hello. Where'"
+              "date": "20261130",
+              "snip": "your boy Leopold. And then more chips now. I mean, chips are still holding up. IGV even held as well. There's Cyber now. TSM starting to go again. I think kind of led the way there. We'll see where it is. SPY still holdi",
+              "ts": "00:23:11"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=591s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "nd then I do think you are getting more IGV than not. Cyber, they started off good and then actually look cash"
+              "date": "20261125",
+              "snip": "I forgot Kimberly got initiated at uh at what's it called at Goldman again. Apple coming down. Kb on the high. Microsoft down two. IGV down two. Cyber. There's Dell off the open again. Nvidia still into the low 200% on t",
+              "ts": "00:09:51"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=6360s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "ings beat rate. Mag 7, chips, the tech, IGV starting off very good. But I'm ranting right now to just let you "
+              "date": "20261124",
+              "snip": "what was it a couple weeks ago when they went down. IGV, it's still mad early, dog. I want another play, but we're going to wait here cuz it is uh what's it called? It's not even euro close. We got 20 minutes till Euro.",
+              "ts": "01:46:00"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=700s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "chilled out software and Cyber actually IGV came back a decent amount. Cyber is doing pretty good. Amazing. He"
+              "date": "20261123",
+              "snip": "Good morning indeed. And then where's software again? You got the Zscaler buyout. IGV is up three, man. And then again, it's good if Core Wee and his other ones. So pretty much uh if like you get chips up and then the Ne",
+              "ts": "00:11:40"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -4846,6 +10417,21 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "IMKTA",
+      "name": "Ingles Markets, Incorporated",
+      "price": 70.91,
+      "changePct": -3.7726,
+      "change": -2.78,
+      "volume": 213525,
+      "marketCap": 1346891264,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "INFY",
       "name": "Infosys Limited",
       "price": 12.85,
@@ -4865,6 +10451,36 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "INSW",
+      "name": "International Seaways, Inc.",
+      "price": 104.39,
+      "changePct": 1.7843,
+      "change": 1.83,
+      "volume": 685584,
+      "marketCap": 5340106752,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "INTA",
+      "name": "Intapp, Inc.",
+      "price": 45.36,
+      "changePct": -1.5839,
+      "change": -0.73,
+      "volume": 512419,
+      "marketCap": 3476906496,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "INTC",
@@ -4940,48 +10556,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 44,
-          "recentMentionCount": 4,
+          "mentionCount": 87,
+          "recentMentionCount": 43,
           "videos": [
             {
-              "id": "WL5H5t_ddZs",
-              "title": "Earnings Tension  - JULY 21 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WL5H5t_ddZs",
-              "bucket": "description",
-              "date": "20260721",
-              "snip": "the way of the big earnings like GOOGL, INTC, TSLA & NOW this week. Stream Alerts, Sto"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=44s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "government may take a stake in Nvidia. It's operating a little different than when we last heard that one with Intel, but all in all, it's setting up for a very interesting market here because again, last couple days we'",
+              "ts": "00:00:44"
             },
             {
-              "id": "zK2abiRy9p4",
-              "title": "Fake Attacks + INTC Earnings - APR 23 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=zK2abiRy9p4",
-              "bucket": "description",
-              "date": "20260423",
-              "snip": "raders will also be focusing heavily on INTC as their quarterly report will justify or not"
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1083s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "headline related to Neoclow. There's more Staples Communications on the low as well. Again, a couple of chip names. I mean, Intel is already selling off. ARM is selling off. These are in the green, but they are going dow",
+              "ts": "00:18:03"
             },
             {
-              "id": "AjogdCxLYmM",
-              "title": "INTEL SAVED THE MARKET!!! (For an hour) - JULY 24 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=AjogdCxLYmM",
-              "bucket": "description",
-              "date": "20260724",
-              "snip": "INTC keeps the momentum AI dream alive but oil vol"
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=1532s",
+              "bucket": "transcript",
+              "date": "20261126",
+              "snip": "completely different environment. I mean we were excited you ended uh first year with Donald Trump stocks Intel I don't even think Intel went too crazy by then either but then yeah as we got as we were looking ahead for ",
+              "ts": "00:25:32"
             },
             {
-              "id": "TgB-y55ojnk",
-              "title": "CAPEX CONTINUES - INTC EARNINGS LIVE - JULY 23 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=TgB-y55ojnk",
-              "bucket": "description",
-              "date": "20260723",
-              "snip": "t they want to reward the demand chase. INTC stock reports after hours. Stream Alerts, "
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=2921s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "stock and concerns about it. The president has floated this idea before about maybe taking a stake in Nvidia much like Intel. Is that something seriously being considered at the moment? &gt;&gt; That's not something that",
+              "ts": "00:48:41"
             },
             {
-              "id": "OGoK19posS8",
-              "title": "CHINESE AI  - JULY 18 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=OGoK19posS8",
-              "bucket": "description",
-              "date": "20260720",
-              "snip": "the way of the big earnings like GOOGL, INTC, TSLA & NOW this week. Stream Alerts, Sto"
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2568s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "again. Socks on the low now. So again, chips are hitting a new low. Nvidia, I might have ripped that one a little too early. Intel's even going down again. Some of these Dell's going lower. They were already there again.",
+              "ts": "00:42:48"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -5055,28 +10676,109 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
-        },
+        }
+      ],
+      "hasTtf": true,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "IPI",
+      "name": "Intrepid Potash, Inc",
+      "price": 31.42,
+      "changePct": -1.0082,
+      "change": -0.32,
+      "volume": 123571,
+      "marketCap": 419911616,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "IRWD",
+      "name": "Ironwood Pharmaceuticals, Inc.",
+      "price": 5.38,
+      "changePct": 1.3183,
+      "change": 0.07,
+      "volume": 4192852,
+      "marketCap": 890663040,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ISRG",
+      "name": "Intuitive Surgical Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
         {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 0,
+          "mentionCount": 3,
+          "recentMentionCount": 3,
           "videos": [
             {
-              "id": "PcLZ4-Z8_Rg",
-              "title": "Anthropic Enterprise Event, AMD, META, INTU - Feb 24 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=PcLZ4-Z8_Rg",
-              "bucket": "streams-title",
-              "date": null,
-              "snip": "Anthropic Enterprise Event, AMD, META, INTU - Feb 24 - Stock Market LIVE, Live Trading, Stock News"
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=3885s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "have got checkpoint Bubba for free.99, baba. I tell you, very cheap. ISRG. I mean, see if we could br coin in crypto on the low. Whoa. Yeah. I don't know if it's bit. Yeah, it's Bitcoin, but coin MSTR and then uh circle.",
+              "ts": "01:04:45"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=1318s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "Capital One, that's a post earnings continuation. So they had good earnings and then ISRG trying to wake up. I met at getting some bigger candles here at the high. and",
+              "ts": "00:21:58"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=325s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "going to go. That's the last one for today. And then you got a ISRG after the bell, too. Uh they're moving them up a little bit. I don't know if they're going to hold. That is going to be the hot pot. Uh the RTX is held ",
+              "ts": "00:05:25"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
-      "hasTtf": true,
+      "hasTtf": false,
       "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "IT",
+      "name": "Gartner, Inc.",
+      "price": 183.96,
+      "changePct": -1.3937,
+      "change": -2.6,
+      "volume": 878643,
+      "marketCap": 11604446208,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
       "hasTtg": false
     },
     {
@@ -5244,10 +10946,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Bearish — cautious or selling language in new clips"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 32,
+          "recentMentionCount": 32,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=5341s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "decent amount IWM Russell. I mean still behind SPY again. Dow is still up. Uh NASDAQ's leading the way. You're getting another move here. Bitcoin's up, I think, just holding, but it hasn't really moved on this, which is ",
+              "ts": "01:29:01"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=14631s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "and those. Oh, I should have just stuck to it. I just moved so much. But yeah, those are all great. Even [&nbsp;__&nbsp;] IWM is in the green. Spies about to gap fill. I mean, you're half a percent away. I just put two o",
+              "ts": "04:03:51"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=668s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "they were talking or something from employees saying they're scared about releasing future models because of the risk. IWM is about to go green. So again, Dow's only down by 0.29. Uh Russell's only down by.14, but oh, Ab",
+              "ts": "00:11:08"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=939s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "We'll hold that. Okay. IWM NDA is doing great. Where is IWM? Actually though, I want to say IWM's actually in the red. I wanted to",
+              "ts": "00:15:39"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1058s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Uh where's the one more biotech? IWM, there's Broadcom again. But I like it with the related to both optical as well as uh some of the energy side of things. It could do good blah blah.",
+              "ts": "00:17:38"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -5331,28 +11088,10 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
-        },
-        {
-          "id": "tsm",
-          "label": "TSM",
-          "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
-          "videos": [
-            {
-              "id": "0nr7zfWeOJw",
-              "title": "KEVIN WARSH LIVE BEFORE SENATE - JULY 15 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=0nr7zfWeOJw",
-              "bucket": "description",
-              "date": "20260715",
-              "snip": "PPI data in the morning & earnings from JNJ & MS will be the highlight. Stream Alerts, "
-            }
-          ],
-          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": true,
+      "hasTsm": false,
       "hasTtg": false
     },
     {
@@ -5435,48 +11174,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 16,
-          "recentMentionCount": 4,
+          "mentionCount": 44,
+          "recentMentionCount": 28,
           "videos": [
             {
-              "id": "XX6jECeCE5E",
-              "title": "The BIG week - MAY 11 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=XX6jECeCE5E",
-              "bucket": "description",
-              "date": "20260511",
-              "snip": "opolitics, potential trade deals, CPI & JPM global markets conference. Stream Alerts, S"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=892s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "or slightly down. You at quite the interesting spot. Oh my gosh. Aet Celsius. Celsius I think got an upgrade this morning. JP Morgan I think it was a conviction buy again. Max 7 kind of catching a bid for the most part e",
+              "ts": "00:14:52"
             },
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=4910s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "nge is a is a great way to describe it. JP Morgan rising yields won't kill stock rally bullish on global equit"
+              "date": "20261125",
+              "snip": "that I didn't really like, like uh Robin Hood, that went down to nine bucks again. And I grabbed JP Morgan with a one handle on it. I think at one point with a below 100, but it's still uh yeah, I if it ever gotten so ab",
+              "ts": "01:21:50"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=21698s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "acle layoffs again. Biogen on the high. JP Morgan and Banks are just getting knocked. But yeah, you're getting"
+              "date": "20261124",
+              "snip": "They would charge you 50x. I mean, I think it'd be fine. I wasn't expecting a gold ad there. JP Morgan sees S&amp;P ending at 8,200. Nice. on the next 30 minutes. We don't have much time remaining. Our day has gone throu",
+              "ts": "06:01:38"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=5462s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "'s like? So, what Ken did was like when JP Morgan bought First Republic. That's what h that's the type of deal"
+              "date": "20261119",
+              "snip": "is going to move. Visa, Mastercard, JP Morgan leak customer data. Met. Yeah, keep dollar and UVXY up for now.",
+              "ts": "01:31:02"
             },
             {
-              "id": "ALWCPDE6pIM",
-              "title": "FOMC KEVIN WARSH LIVE- SEP 16 - Stock Market LIVE, Live Trading, Stock News #fed #fomc",
-              "url": "https://www.youtube.com/watch?v=ALWCPDE6pIM",
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1827s",
               "bucket": "transcript",
-              "date": "20260916",
-              "snip": "ello. Yeah, financials ain't hot today. JP Morgan had all that data move yesterday at the close. They're selli"
+              "date": "20261117",
+              "snip": "as well. Uh JP Morgan at TJ Max. Yeah, Home Depot recovered. So right under break even. Again, I think is helping some of the broader index.",
+              "ts": "00:30:27"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -5507,6 +11251,195 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "KDK",
+      "name": "Kodiak AI, Inc.",
+      "price": 1.585,
+      "changePct": 8.5616,
+      "change": 0.125,
+      "volume": 5383834,
+      "marketCap": 323472512,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KE",
+      "name": "Kimball Electronics, Inc.",
+      "price": 19.02,
+      "changePct": 0.158,
+      "change": 0.03,
+      "volume": 237223,
+      "marketCap": 456028096,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KGC",
+      "name": "Kinross Gold Corporation",
+      "price": 19.45,
+      "changePct": -1.2189,
+      "change": -0.24,
+      "volume": 9372922,
+      "marketCap": 22912843776,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KHC",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=4539s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "have been a great lagger. And then Kagra, that was just one of the only ones off the morning. Again, KHC, I'm surprised Staples aren't up more. They're only up by.3, but a lot of these names again, utility, industrials, ",
+              "ts": "01:15:39"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=3728s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "Hey, oh, I mean, watch if consumer names start to go up like consumer food, Macy's, KHC, someone with slightly lower quality than the staples. Data Cal, but all the cyber brother, all cyber.",
+              "ts": "01:02:08"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=5034s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "You know your friend at Corsair CNC as well. UNH both of those more value though. KHC couple again. Pepsi just had volume. It didn't move too much. shippers again. You only thing down right now is energy, but watch if oi",
+              "ts": "01:23:54"
+            },
+            {
+              "id": "N0pXKBsrwCI",
+              "title": "Bonds VS. OIL - OCT 6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N0pXKBsrwCI&t=8842s",
+              "bucket": "transcript",
+              "date": "20261006",
+              "snip": "But especially with how well Coca-Cola is doing. But then Pepsi has the snack business and that food business, you know, think of like KHC and all that. change the trajectory. Thank you in the chat for everything.Deliver",
+              "ts": "02:27:22"
+            },
+            {
+              "id": "N64WULKo_O0",
+              "title": "ITS THE FIRST OF THE MONTH (ISM MANUFACTURING) - OCT 1 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N64WULKo_O0&t=1802s",
+              "bucket": "transcript",
+              "date": "20261001",
+              "snip": "KDP Honestly a lot of staples are getting washed. I don't know why they're going up. Check KHC next. Oh, yeah, that's weird Yeah, literally that's the only soda maker going up young KDP And then data here in two",
+              "ts": "00:30:02"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KKR",
+      "name": "KKR & Co Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=7556s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "Intel Meta. Yeah. Well, I don't think Intel needs more debt. Autoesk on the high. KKR, you had Aries and Owl up too again. Spies right above open Euro close in one minute here. So, let's see where it leads us.",
+              "ts": "02:05:56"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=22653s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "exploring a sale. Ben and Jerry's founders have been discussing an employeeowned structure with KKR. Isn't that Unilever? Isn't Unilever getting bought by McKessen?",
+              "ts": "06:17:33"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=22697s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "And again, this was the one from yesterday. Someone was saying 55 yesterday. binding offer exceeding $50 per share while KKR is entered with a competing bid so yeah you don't have a real buyout price 50 minimum so any op",
+              "ts": "06:18:17"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=4693s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "Check. Apollo could have been a fluke. Check Owl in the other one. Check Owl and KKR. Uh, they didn't tweak out the same way. Don't see anything yet. Keep eyes up. It's going. It's only 1.9 with that",
+              "ts": "01:18:13"
+            },
+            {
+              "id": "N64WULKo_O0",
+              "title": "ITS THE FIRST OF THE MONTH (ISM MANUFACTURING) - OCT 1 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N64WULKo_O0&t=4313s",
+              "bucket": "transcript",
+              "date": "20261001",
+              "snip": "the doomers and the narratives come out, and then before you know it, you know, it goes crazy, but then it also could stop as well. Thomas Reuters and KKR complete joint venture for global print business. I don't know if",
+              "ts": "01:11:53"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "KMB",
       "name": "Kimberly-Clark Corporation",
       "price": 106.74,
@@ -5522,48 +11455,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 6,
-          "recentMentionCount": 5,
+          "mentionCount": 36,
+          "recentMentionCount": 30,
           "videos": [
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=999s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "g. Like, I'm telling you, bro. I [ __ ] Kimberly Clark. I want whatever that food we need it. We need it here,"
+              "date": "20261201",
+              "snip": "still red. Where's Wall-E World? Some of these staples, you had Kimberly. They had a conference this morning. They gave an update on stuff. No guidance, but it was decent. Again, Net Scope. I didn't know that one sold pr",
+              "ts": "00:16:39"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=9438s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": " [ __ ] uncontrollably. Well, what does Kimberly Clark make? [ __ ] paper for [ __ ] No way. I mean, this is a"
+              "date": "20261130",
+              "snip": "So Staples did just hit a low right here. See what Apple does. Apple's just trailing with them sadly. Oh, Kimberly, they bring it down. Kimberly. A cam again.",
+              "ts": "02:37:18"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=583s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "out that. Kroger. So, now let's look at Kimberly Clark and MNA even over the last like 20 years, right? Or eve"
+              "date": "20261125",
+              "snip": "Uh, where's the homebuilders? I forgot Kimberly got initiated at uh at what's it called at Goldman again. Apple coming down. Kb on the high. Microsoft down two. IGV down two. Cyber. There's Dell off the open again. Nvidi",
+              "ts": "00:09:43"
             },
             {
-              "id": "WQbXzqiF8iQ",
-              "title": "The PIVOTAL Week - JULY 27 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WQbXzqiF8iQ",
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=15418s",
               "bucket": "transcript",
-              "date": "20260727",
-              "snip": "te. So any products related to paper is Kimberly Clark. So like paper towels, Bounty, you know what I'm saying"
+              "date": "20261118",
+              "snip": "growth name or a good value name to buy by January. Then I will be stuck with Kimberly TAP or anything else that's kind of remaining there. That's kind of how I'm viewing it. Bar supports raising rates of economy1979 as ",
+              "ts": "04:16:58"
             },
             {
-              "id": "NXY7lXyT3iI",
-              "title": "BULL MARKET BUFFETT  - AUG 10 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=NXY7lXyT3iI",
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=2513s",
               "bucket": "transcript",
-              "date": "20260810",
-              "snip": " discovered things recently just like a Kimberly Clark. I'm telling you, the world's crazy. But it's like, dud"
+              "date": "20261115",
+              "snip": "Yeah, I still, those are McDonald's actually cheaper than where they were a couple weeks ago. Interestingly and uh, Kimberly, oh, even Kimberly, I don't know if I saw those three ones. I think I do. Those are down actual",
+              "ts": "00:41:53"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -5571,6 +11509,51 @@ window.WATCHLIST = {
       ],
       "hasTtf": false,
       "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KMI",
+      "name": "Kinder Morgan, Inc.",
+      "price": 32.715,
+      "changePct": 2.2983,
+      "change": 0.735,
+      "volume": 4836336,
+      "marketCap": 72879710208,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals Interna",
+      "price": 102.2,
+      "changePct": -0.993,
+      "change": -1.025,
+      "volume": 591643,
+      "marketCap": 8030027776,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KNX",
+      "name": "Knight-Swift Transportation Hol",
+      "price": 63.52,
+      "changePct": 1.1948,
+      "change": 0.75,
+      "volume": 2459149,
+      "marketCap": 10339594240,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
       "hasTtg": false
     },
     {
@@ -5589,48 +11572,155 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 25,
-          "recentMentionCount": 5,
+          "mentionCount": 43,
+          "recentMentionCount": 18,
           "videos": [
             {
-              "id": "Jbq_6hfhlFU",
-              "title": "Korea Kollapse- JULY 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Jbq_6hfhlFU",
-              "bucket": "description",
-              "date": "20260728",
-              "snip": "arnings & The Fed decision. BA, UPS & KO Earnings in the morning Stream Alerts, Stock"
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1846s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "limit up halt again. Coca-Cola, Costco, Kroger, just all staple plays, dog. Again, even Walmart, that last free Walmart is back up. Yeah, Walmart might even break out. Where the [&nbsp;__&nbsp;] are they Staples, dude?",
+              "ts": "00:30:46"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1792s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "know, push and shove, spill popcorn and coke down your neck, leaving early? Who are these people? They're the "
+              "date": "20261117",
+              "snip": "Yeah, so you got a couple of names starting to move. Again, Staples did find a way. Pepsi got downgraded, but then I think Coca-Cola is going green. O'Reilly. And then doesn't Target have earnings too?",
+              "ts": "00:29:52"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=2728s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "ow priorities though. Got the wagon, no coke. You getting mad at my [music] fruit cuz it don't happen to you. "
+              "date": "20261112",
+              "snip": "Who else is there? Kimberly. Kimberly, why you sell Kimberly, Bubba? How about the Bibsy Cola? Coca-Cola's at 52-W week highs are right under there again. Booking, travel, those are starting to go. Fed bar should be prep",
+              "ts": "00:45:28"
             },
             {
-              "id": "ALWCPDE6pIM",
-              "title": "FOMC KEVIN WARSH LIVE- SEP 16 - Stock Market LIVE, Live Trading, Stock News #fed #fomc",
-              "url": "https://www.youtube.com/watch?v=ALWCPDE6pIM",
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=20309s",
               "bucket": "transcript",
-              "date": "20260916",
-              "snip": "n't this going to be exciting? I'm in a coke. So yeah, man. Seven minutes. Checking everything else. I think w"
+              "date": "20261111",
+              "snip": "That's what I'm saying, though. Give him something to think about. Hims came up again. Coca-Cola and Bibsy. Oh, Bibsy Cola Ba. So, won't the real lawn term please stand up? We're going to have a problem here.",
+              "ts": "05:38:29"
             },
             {
-              "id": "L2I0F9OTHxs",
-              "title": "Sorry September - SEP 2 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=L2I0F9OTHxs",
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=10497s",
               "bucket": "transcript",
-              "date": "20260902",
-              "snip": "ving. You already had Canada again. KDP Coke is even moving a little, but then I don't know if it's individual"
+              "date": "20261104",
+              "snip": "going to be your challenge. We went Pepsi over Coca-Cola because it was a lagger. It was a big lagger comparatively and I don't like buying, you know, for the long term. I have bought names that have been up on the year ",
+              "ts": "02:54:57"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KRT",
+      "name": "Karat Packaging Inc.",
+      "price": 34.1,
+      "changePct": 3.4901,
+      "change": 1.15,
+      "volume": 389448,
+      "marketCap": 682144128,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "KVYO",
+      "name": "Klaviyo, Inc. Series A",
+      "price": 24.02,
+      "changePct": 1.393,
+      "change": 0.33,
+      "volume": 7253226,
+      "marketCap": 6763128320,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LCID",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=9842s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Where was it? Lucid, bro, the high ticker is still extremely active. I think that's been the uh more surprising part. ARWR, another biotech. So I think the big biotechs aren't moving as much. Hence IBB not reacting",
+              "ts": "02:44:02"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=12771s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "cheaper but it's still up hundreds of percent from the first time that's the shitty part oh oh oh Riley Disney I don't see anything on Lucid I think you're getting you and G boil moves again to 20-year-oxygen in five min",
+              "ts": "03:32:51"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=20047s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "I do think it is quite interesting. I think you're more clearer risk-off than not. Lucid Chinese town car could save us. Yeah, LHX a little bit.",
+              "ts": "05:34:07"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=2820s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "solution is diplomacy and compliance with Iran's conditions. Lucid is ripping. I don't know why. Bubba, don't you guys like a Lucid, a Chinese town car? You can now install the GTA 6 preload starting today. Wow.",
+              "ts": "00:47:00"
+            },
+            {
+              "id": "N0pXKBsrwCI",
+              "title": "Bonds VS. OIL - OCT 6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N0pXKBsrwCI&t=5639s",
+              "bucket": "transcript",
+              "date": "20261006",
+              "snip": "Like, they partner with Waymo in two cities. But then in other cities, they partner with companies like Lucid or Nuro and other parts of the world, some Chinese firms as well. But these are very small.",
+              "ts": "01:33:59"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -5672,6 +11762,21 @@ window.WATCHLIST = {
         }
       ],
       "hasTtf": true,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LEN",
+      "name": "Lennar Corporation",
+      "price": 82.28,
+      "changePct": -4.4256,
+      "change": -3.81,
+      "volume": 5898927,
+      "marketCap": 19574431744,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
       "hasTsm": false,
       "hasTtg": false
     },
@@ -5731,6 +11836,66 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "LFST",
+      "name": "LifeStance Health Group, Inc.",
+      "price": 13.99,
+      "changePct": -4.2437,
+      "change": -0.62,
+      "volume": 32494400,
+      "marketCap": 5318867968,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LINC",
+      "name": "Lincoln Educational Services Co",
+      "price": 22.33,
+      "changePct": 1.5,
+      "change": 0.33,
+      "volume": 615009,
+      "marketCap": 687351872,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LIND",
+      "name": "Lindblad Expeditions Holdings I",
+      "price": 40.56,
+      "changePct": 24.8384,
+      "change": 8.07,
+      "volume": 13600297,
+      "marketCap": 2661638656,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LION",
+      "name": "Lionsgate Studios Corp",
+      "price": 14.39,
+      "changePct": 4.8834,
+      "change": 0.67,
+      "volume": 2985493,
+      "marketCap": 4286168576,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "LLY",
       "name": "Eli Lilly and Company",
       "price": 1380.825,
@@ -5746,16 +11911,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 2,
-          "recentMentionCount": 1,
+          "mentionCount": 13,
+          "recentMentionCount": 11,
           "videos": [
             {
-              "id": "_dV2hSTgIjI",
-              "title": "CHINA & USA MEETING - META MUSE CHARM - SEP 24 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=_dV2hSTgIjI",
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=556s",
               "bucket": "transcript",
-              "date": "20260924",
-              "snip": " of China and the United States. again. Eli Lilly and bios [music] &gt;&gt; [music] &gt;&gt; Ladies and gentle"
+              "date": "20261118",
+              "snip": "Russell is down by 0.1 and then Dow is down. Eli Lilly and XBI, hello. How are you? Again, Staple, who's the other one, TJX was the other really?",
+              "ts": "00:09:16"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=590s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Those ways are still down post midterms, the free ones. Uh Eli Lilly and NVO. BSX on the high. So yeah, a lot of them gapped down and then are just going up. Couple of staples are trying to fight here. Nvidia is coming d",
+              "ts": "00:09:50"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=1362s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "out what takes the lead or the lag this morning. Good morning there's SpaceX. Oh yeah and CVS a couple more healthcare they're starting to move up to... Oh Eli Lilly that reminds me of Costco. Hobbybee Costco even go up ",
+              "ts": "00:22:42"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=14016s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "but that was the weird part. The OGs of back they love their fucking multi-level marketing. Apple's moving and then Eli Lilly zoom at a high hasn't hit that pre-market high I think you'll get a little bit moves power hou",
+              "ts": "03:53:36"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=2027s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "Healthcare and bios that are holding for now. And the Eli Lilly's already up. Now Abbe, a couple more of these are starting to climb. those are holding. Itcision more than drug companies not necessarily the insurers. Mat",
+              "ts": "00:33:47"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -5834,11 +12036,318 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 19,
+          "recentMentionCount": 19,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=4508s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "beta and the LMT low again. These real estate related stocks are going up. It could be short covering on anthropic because again I mean this was already the stupid pop but",
+              "ts": "01:15:08"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=13581s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "BAE Systems a couple of hours ago with they got a contract, but yeah, Boeing's dumping. I don't see anything. Check RTX and LMT. It looks to be just Boeing and then Embrier had good earnings yesterday, but yeah, I don't ",
+              "ts": "03:46:21"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=2627s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "Nvidia. NOV LMT defense is on the high. That one's interesting. Iran foreign minister claims about meeting between security Razi and Vance are baseless media speculation. Nvidia extends spy scandal pullback.",
+              "ts": "00:43:47"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=4835s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "Cisco now. I mean, again, Nvidia is still holding up. LG and LHX defense names are coming up. So literally LMT, LHX, NOOCC, those are all on the high again. XBI now Eli Liy Biotech again. There's everything, bro. Telling",
+              "ts": "01:20:35"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=20094s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "IBM unveils new quantum computing advanced 120 cubit in Chicago. Did you hear about it the other day? Apparently, I think it was Lockheed and NASA or NASA at the very least they said that they um they like did they could",
+              "ts": "05:34:54"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "LOPE",
+      "name": "Grand Canyon Education, Inc.",
+      "price": 109.65,
+      "changePct": -4.892,
+      "change": -5.64,
+      "volume": 464626,
+      "marketCap": 2797228032,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LOW",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 14,
+          "recentMentionCount": 14,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=5311s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "[&nbsp;__&nbsp;] I don't know. Is Lowe's down? I know they had earnings, but no, dude. Again, we were I was telling you I was screaming lows at 180. All of those. That's why I can't touch any of these anymore. I don't th",
+              "ts": "01:28:31"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=6694s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "So this is now your first time that's happened. I bit that's all I'm contemcly with all the hacking stuff Mag sevens kind of holding me the still at the Lowe's though same with Google and then Amazon's just chilling Then",
+              "ts": "01:51:34"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1427s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Yeah, see if Staples could go. There's Celsius. So again, every consumer food play. Lowe's, HD is starting to pick back up. So again, HD was the earnings wasn't bad. It wasn't good. I mean, they also have a CEO transitio",
+              "ts": "00:23:47"
+            },
+            {
+              "id": "viqOruC9cVU",
+              "title": "Midterm Hangover - 11/5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=viqOruC9cVU&t=15894s",
+              "bucket": "transcript",
+              "date": "20261105",
+              "snip": "problem with what we're getting here. I would argue [laughter] I right. It's not like he wants it to hit Lowe's and buy it up all by himself. Thank you, brother. [laughter] They're like, \"Nah, D, he working with Net and ",
+              "ts": "04:24:54"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=5268s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "some nice ones. And I think we we deployed first window perfectly. Uh you know, I'm glad whether you grab Pepsi, McDonald's, Home Depot, Walmart, Lowe's, Waste Management, if you were able to deploy at window one, beauti",
+              "ts": "01:27:48"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LPG",
+      "name": "Dorian LPG Ltd.",
+      "price": 47.45,
+      "changePct": 2.5502,
+      "change": 1.18,
+      "volume": 137296,
+      "marketCap": 2038607488,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research Corp",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=6200s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "Whoa. I don't know if these are AAT, FN, a couple LRCX. You just had a little chip algo turn on. Spy with a big candle, too. I don't know if this is the Nvidia reaction. Something just happened. Even Apple off the bottom",
+              "ts": "01:43:20"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=22178s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "Cyber LRCX still going. IGV blah blah. Not bad. Even a rackle. What is it? A bibola",
+              "ts": "06:09:38"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=6624s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "oil, LRCX, AAT, VB, WDC, Micron, the Sandy, she said, not bad. Larger healthcare, they're very bubbly though. That's the problem. So, like I'm",
+              "ts": "01:50:24"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=240s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "We'll find out. Then you got TXN, LRCX earnings today. Keep an eye on crowd and then watch XLV, XLP. But see if they kind of unwind a little bit.",
+              "ts": "00:04:00"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LSCC",
+      "name": "Lattice Semiconductor Corporati",
+      "price": 114.41,
+      "changePct": 10.413,
+      "change": 10.79,
+      "volume": 3674679,
+      "marketCap": 16272041984,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "LULU",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=8969s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "happen on the ninth, what long-term plays to make. I mean, so many things. Lululemon faces boycott over founder Chip Wilson's controversial remarks about Tai Brides. [&nbsp;__&nbsp;] You know why I say [&nbsp;__&nbsp;] C",
+              "ts": "02:29:29"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1418s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Fermi was one of them. Nike and Lululemon, TJX, DG, XLY, consumer names are coming up. Yeah, see if Staples could go. There's Celsius. So again, every consumer food play. Lowe's, HD is starting to pick back up.",
+              "ts": "00:23:38"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=21790s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "towards it, bro. They literally think that [&nbsp;__&nbsp;] Batman is trading stocks right now. buying Lululemon. Do you understand what I'm saying? They legitimately think Batman is the one who bet against the stock mar",
+              "ts": "06:03:10"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=4390s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "time, you know, the timing of making that purchase uh on a lot, whether it's them, Google, Nike, uh Lululemon, what other I feel like there's a lot of value names people have brought up or names that are trading lower. B",
+              "ts": "01:13:10"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=16242s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "I'm assuming we're going to have the you know, that's what I always say like Nike, Whirlpool, Lululemon, even Clorox to a degree. These are going to be the ugly girls that are left at the when the lights come on. Do you ",
+              "ts": "04:30:42"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "LUV",
@@ -5860,6 +12369,288 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "LYV",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=23075s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "uh, you let me know. You let me know. Ly V. Live Nation. Ly V. No. P R A. Y, dog. Uncle said you don't need a preform to get a live nation. Banger",
+              "ts": "06:24:35"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=13099s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "musica Let musica live nation sell 52 million they've earnings tomorrow morning But yeah, I don't see anything again little pop-in lock TLT climbing you're about to have a bond auction or it should be happening. You'll g",
+              "ts": "03:38:19"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=6616s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "OK. Again, these energy neocloud ones are doing good. LYV CSX you again you have the other guys moving earlier the railroad zoom still going SKM picked up a little bit those options weren't even good at the low I looked",
+              "ts": "01:50:16"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=24659s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "Why you think I keep on telling y'all it's taking? Listen little nephew. Can't you feel the vibration? You don't need a preform to get [music] a live nation. Bar was hella hard. You only get it if you playing. L Y B no n",
+              "ts": "06:50:59"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Incorporated",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 12,
+          "recentMentionCount": 12,
+          "videos": [
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=5462s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "high, so that might be it. One of these is going to move. Visa, Mastercard, JP Morgan leak customer data. Met.",
+              "ts": "01:31:02"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=2022s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "And even then with everything that's happened yesterday and leading in the last two days leading in it today I'm seeing a couple of Visa mastercard, but some of the safety rotations are triggering again Nice little $10 d",
+              "ts": "00:33:42"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=3631s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "Is it BLLLN? It's one the chat brought up yesterday. Oh, Mastercard. I forgot. Mastercard and Visa, eBay on the high. And then again, you just had a couple of banks sell off. When is Oracle's earnings usually later later",
+              "ts": "01:00:31"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=13660s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "Lenar to come down cuz Lenar was late. I don't think we were early. Getting J&amp;J now. Mastercard. More XLV. Yeah, booking. I I like it. I don't think you're thinking the wrong way. You could have given me way worse pl",
+              "ts": "03:47:40"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=5532s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "Uh, check IGV. Actually, I'm seeing a couple. Yeah, IGV off the bottom. All the space stocks already today were going up. And then Visa, Mastercard, Bioteex, I like. You should watch the video I made on him. We'll talk a",
+              "ts": "01:32:12"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MAIR",
+      "name": "Madison Air Solutions Corporati",
+      "price": 23.95,
+      "changePct": 1.8282,
+      "change": 0.43,
+      "volume": 3717167,
+      "marketCap": 14179633152,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MAN",
+      "name": "ManpowerGroup",
+      "price": 45.18,
+      "changePct": -1.4183,
+      "change": -0.65,
+      "volume": 174628,
+      "marketCap": 2101121536,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MAR",
+      "name": "Marriott International Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=5162s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "it just came back up. That's random as [&nbsp;__&nbsp;] Like, I'm telling you. I mean, uh, yeah. All of the travel names are doing well. Marriott took one too. There might be something. I don't know. Check hotel leisure ",
+              "ts": "01:26:02"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=6099s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "high quality is uh helped us out tremendously this year. Your friend runs a Marriott and says their property management system is down for the entire company. Who is it? Was it CoStar?",
+              "ts": "01:41:39"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=217s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "But either way, off the jump, I would be watching Staples, Lonard's, Homebuilder. We talked about that on Friday for one of our laggers, Marriott, and Estee Lauder. They had good earnings. McDonald's and Walmart, their e",
+              "ts": "00:03:37"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=1365s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "Did they somebody I mean maybe they did get to keep the Papa John's one or they lost Marriott. I mean and then they lost Costco, you know. Pepsi used to be Costco, Dina Proctor Gamble, too. They finally broke out of thei",
+              "ts": "00:22:45"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=3874s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "depending on what's going on there. Oh yeah, and Marriott got a candle, and then healthcare, and then HCA, V adherent, that was the other one, paying.",
+              "ts": "01:04:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MATW",
+      "name": "Matthews International Corporat",
+      "price": 19.52,
+      "changePct": -2.9339,
+      "change": -0.59,
+      "volume": 693361,
+      "marketCap": 609281152,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MAX",
+      "name": "MediaAlpha, Inc.",
+      "price": 13.59,
+      "changePct": 4.2978,
+      "change": 0.56,
+      "volume": 1231427,
+      "marketCap": 789222976,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MBUU",
+      "name": "Malibu Boats, Inc.",
+      "price": 19.71,
+      "changePct": -0.4545,
+      "change": -0.09,
+      "volume": 612872,
+      "marketCap": 387366752,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "MCD",
@@ -5906,10 +12697,65 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 42,
+          "recentMentionCount": 42,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=9124s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "by fast, but this year just even quicker. Visa on the low now. McDonald's. I don't know. Stay whatever that gem thing is. Holy crap. But yeah, I mean Dow's good. Let me get you guys a checkup.",
+              "ts": "02:32:04"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=11045s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "another checkup. Let me check one more thing. Pepsi and McDonald's law of the day. Heresy. That sucks. There's some decent group on.",
+              "ts": "03:04:05"
+            },
+            {
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=392s",
+              "bucket": "transcript",
+              "date": "20261126",
+              "snip": "what's going on, baby? Good morning. How are you? How are you feeling? Humble business. Sean, Tim Whitman in the house. Mr. McDonald, Mos Dalt, Jackson, Alex. What's going on, baby? Are y'all ready? I don't know. I think",
+              "ts": "00:06:32"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=4264s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "high. HY recovered a little bit. Otis, Abbott, the Fun Bunch, McDonald's, Dash, Pepsi. It's all value waste management, railroads, utilities. So high industrials high ticker [music] starting the pass.",
+              "ts": "01:11:04"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2267s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Nvidia in the low. Uh Walmart again, just more staples, dude. Where is a McDonald? Where is a Bibsy Colola? Humana, Sigma. So again, remember all of these, dude, these names are all down 5%. If anything, UNH, they had a ",
+              "ts": "00:37:47"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false
     },
     {
@@ -5934,6 +12780,78 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "MDB",
+      "name": "MongoDB Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 15,
+          "recentMentionCount": 15,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1639s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "move or something. Wally world XLP MDB. I mean again software is doing decent. Yeah, bio more of these healthcare companies, bro. It's weird how the XLV came down a little bit",
+              "ts": "00:27:19"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=4546s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "like Rhett syndrome. I forgot what it was. It was a something. Bubba googly woo again. Cyber, Sentinel, uh, and now more software, Octa, Snow, MDB, IGV for crying out loud. So, yeah, I mean, that started off good. If any",
+              "ts": "01:15:46"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=10614s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "bad is if you got caught selling chips illegally. MDB released security updates addressing critical use vulnerability. Dexcom still and oil. I think we're due for an oil headline eventually. There's a second person Jense",
+              "ts": "02:56:54"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=2781s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "Oh, wait. Twilio on the high. Remember Twilio? That's software. I feel like we haven't seen too many of those yet. Check MDB and a few others. Hut 34 billion cloud deal. Risk of termination. Oh, that's not good. So again",
+              "ts": "00:46:21"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=3407s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "election, that that would be a very good sign. Uh otherwise very bad sign Twilio MDB. Oh, Twilio's ripping. Are they still down on earnings? Oh, they came up a decent amount. China can invade to get ahead of AI. Our syst",
+              "ts": "00:56:47"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "MDLZ",
       "name": "Mondelez International, Inc.",
       "price": 66.645,
@@ -5953,6 +12871,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "MEOH",
+      "name": "Methanex Corporation",
+      "price": 63.61,
+      "changePct": 1.1449,
+      "change": 0.72,
+      "volume": 404056,
+      "marketCap": 4921140736,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "META",
@@ -6028,48 +12961,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 24,
-          "recentMentionCount": 4,
+          "mentionCount": 62,
+          "recentMentionCount": 38,
           "videos": [
             {
-              "id": "_dV2hSTgIjI",
-              "title": "CHINA & USA MEETING - META MUSE CHARM - SEP 24 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=_dV2hSTgIjI",
-              "bucket": "description",
-              "date": "20260924",
-              "snip": "le result very low. Analysts digest the META connect meeting as the team uses the Muse mom"
-            },
-            {
-              "id": "W6Dt4_fYcQY",
-              "title": "The LAST Jerome Powell LIVE @ 2PM  - APR 29 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=W6Dt4_fYcQY",
-              "bucket": "description",
-              "date": "20260429",
-              "snip": "C of his Fed tenure. MSFT, GOOGL, AMZN, META EARNINGS. Stream Alerts, Stock & options Bo"
-            },
-            {
-              "id": "A-MwA2i9XBU",
-              "title": "THE NEW AI NARRATIVE & META CONNECT  - SEP 23 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=A-MwA2i9XBU",
-              "bucket": "description",
-              "date": "20260923",
-              "snip": "Traders get ready for the META connect event after hours as wall street cont"
-            },
-            {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
-              "bucket": "description",
-              "date": "20260922",
-              "snip": "n the outperformance of Memory, chips & META. China event and META connect in focus. Str"
-            },
-            {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=803s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": " you have, you know, I do you have like Facebook? You should post a Facebook status and maybe inform as many p"
+              "date": "20261201",
+              "snip": "Microsoft, keep going. Uh Microsoft, yeah, down 14. They started dumping yesterday. Where's Meta? Meta's decent. Spy still at the low. Eli Liy. Oh, where are they? Let's see. Healthcare. Healthc care's up.3. Staples are ",
+              "ts": "00:13:23"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=615s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "the uh ETF of that one, but yeah, Anthropic is finally going, Bubba. And then Meta, I ripped those too early. It did come down a little bit. Uh Oracle, I didn't look at software. Oracle is actually running right here aga",
+              "ts": "00:10:15"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=2010s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "we've only been open for 20 but you spent half on the way down half on the way up. Not as much. Couple names again now Meta. Meta is kind of ripping. Hello. There's CRM, even Oracle. But yeah, a couple of software names.",
+              "ts": "00:33:30"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=457s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Uh Best Buy is only up one. Who was the other one? uh Meta and Apple. There was Kohl's and then somebody else Meta Apple Muse Partnership. Let's see. So again, I do think things are going to move a little slow here",
+              "ts": "00:07:37"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=6551s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "we'll see where other additional headlines come into play. Yeah, biotech Meta. Oh, is Dell earnings tomorrow? Well, [&nbsp;__&nbsp;] I like Dell a lot, too, but they were looking scary. I think that the videos were easie",
+              "ts": "01:49:11"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -6140,6 +13078,21 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "MGNI",
+      "name": "Magnite, Inc.",
+      "price": 27.66,
+      "changePct": 2.1418,
+      "change": 0.58,
+      "volume": 2389162,
+      "marketCap": 3970854912,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "MHK",
       "name": "Mohawk Industries, Inc.",
       "price": 150.97,
@@ -6159,6 +13112,51 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "MHO",
+      "name": "M/I Homes, Inc.",
+      "price": 129.01,
+      "changePct": -2.2429,
+      "change": -2.96,
+      "volume": 282121,
+      "marketCap": 3229278976,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MITK",
+      "name": "Mitek Systems, Inc.",
+      "price": 17.87,
+      "changePct": -1.6511,
+      "change": -0.3,
+      "volume": 1194325,
+      "marketCap": 806336896,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MO",
+      "name": "Altria Group, Inc.",
+      "price": 76.43,
+      "changePct": -0.5983,
+      "change": -0.46,
+      "volume": 6312465,
+      "marketCap": 127136481280,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "MP",
@@ -6205,6 +13203,21 @@ window.WATCHLIST = {
       "hasTtf": false,
       "hasTsm": false,
       "hasTtg": true
+    },
+    {
+      "ticker": "MPC",
+      "name": "Marathon Petroleum Corporation",
+      "price": 371.64,
+      "changePct": 3.2907,
+      "change": 11.84,
+      "volume": 3357733,
+      "marketCap": 101190983680,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "MPW",
@@ -6299,6 +13312,21 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "MRCY",
+      "name": "Mercury Systems Inc",
+      "price": 79.435,
+      "changePct": 3.1623,
+      "change": 2.435,
+      "volume": 145279,
+      "marketCap": 4839354880,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "MRNA",
       "name": "Moderna, Inc.",
       "price": 233.52,
@@ -6314,9 +13342,36 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 2,
-          "recentMentionCount": 1,
+          "mentionCount": 5,
+          "recentMentionCount": 3,
           "videos": [
+            {
+              "id": "8ztEO1qKCGY",
+              "title": "EARNINGS HANGOVER - OCT 22 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8ztEO1qKCGY&t=16095s",
+              "bucket": "transcript",
+              "date": "20261022",
+              "snip": "10% of every dollar you touch, you put it in there. No, Moderna is off of the cancer trial is gonna come out on Saturday. FCC blocks two devices from US markets that contain Chinese made surveillance chip produced by Hua",
+              "ts": "04:28:15"
+            },
+            {
+              "id": "NBFqHGwP6C4",
+              "title": "France, Brazil & BANKS - OCT 9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=NBFqHGwP6C4&t=2760s",
+              "bucket": "transcript",
+              "date": "20261009",
+              "snip": "but I don't like I'm so I don't know man I don't know Moderna best S&P stock up six Uncommon here today is whole for you're not listening bro do whatever you want mr. Caesar",
+              "ts": "00:46:00"
+            },
+            {
+              "id": "qXHeRjvzdsM",
+              "title": "B-B-B-BEAR BREAKER - OCT 5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qXHeRjvzdsM&t=3077s",
+              "bucket": "transcript",
+              "date": "20261005",
+              "snip": "However, you need to price it and then you got to be right on time us a little bit and then let's check yourturnal andObjisels. I mean Moderna we talked about it at the beginning of the year I I ripped a leap way too ear",
+              "ts": "00:51:17"
+            },
             {
               "id": "s9NoKgTOx_w",
               "title": "MRNA BREAKTHROUGH & BESSENT PUMP  - AUG 19 - Stock Market LIVE, Live Trading, Stock News",
@@ -6324,6 +13379,147 @@ window.WATCHLIST = {
               "bucket": "title",
               "date": "20260819",
               "snip": "MRNA BREAKTHROUGH & BESSENT PUMP - AUG 19 - Stock Market LIVE, Live Trading, Stock News"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MRP",
+      "name": "Millrose Properties, Inc.",
+      "price": 25.77,
+      "changePct": -1.3777,
+      "change": -0.36,
+      "volume": 2014499,
+      "marketCap": 4279054848,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "bb-oHhEeklo",
+              "title": "Flight To Quality - OCT 13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=bb-oHhEeklo&t=8966s",
+              "bucket": "transcript",
+              "date": "20261013",
+              "snip": "they report November 27 Marvell Sundar teases new Gemini I know bro, people were hyping that one up, let's see, I mean, it might, it's already up, so Google's already up point A, maybe it could go a little more but what'",
+              "ts": "02:29:26"
+            },
+            {
+              "id": "tP69U--a7hs",
+              "title": "Oui Oui Wobble - OCT 8 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=tP69U--a7hs&t=12672s",
+              "bucket": "transcript",
+              "date": "20261008",
+              "snip": "the AMD's, the Broadcom's chip equipment names, There's a Marvell, which is down as well. Kind of anything that noises so acutely into that story is getting hit on this news.",
+              "ts": "03:31:12"
+            },
+            {
+              "id": "N0pXKBsrwCI",
+              "title": "Bonds VS. OIL - OCT 6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N0pXKBsrwCI&t=5591s",
+              "bucket": "transcript",
+              "date": "20261006",
+              "snip": "Tomorrow don't miss the CEO of Marvell. Matt Murphy will be with us at 9 a.m.",
+              "ts": "01:33:11"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "MS",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=3350s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "earlier. I don't know. A couple of staples are trying to catch a bid too. Broadcom named Top Pick by Morgan Stanley. Tropic plans announcement around security of postquantum. Where is Poly Alty? Okay. Spy back to Va. It'",
+              "ts": "00:55:50"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=20986s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "you. Sigma. Uh Sigma kind of with a big one. There's a price target cut. Morgan Stanley cut it to 70, but there's I don't see anything. very fascinating.",
+              "ts": "05:49:46"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=2082s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "company. So, it just all depends on whether or not this leads to a succession. S&amp;P sees S&amp;P or Morgan Stanley sees S&amp;P correction nearing its end. GMAB. Remember on Friday I say it's been a while since we've ",
+              "ts": "00:34:42"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=3788s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "spending. Iwhile mean big tech firms continue to tap the markets even today. It was interesting I heard a comment this morning with Ted Pick at Morgan Stanley. He said AI CapEx could reach 15 trillion dollars. I wonder w",
+              "ts": "01:03:08"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=19041s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "Okay. Spy going a little lower. Is Morgan Stanley. I didn't say what the [&nbsp;__&nbsp;] is bringing up XLF though. There's a lot that are like lagging. But that's why I'm kind of uh I'm a little shocked cuz some of the",
+              "ts": "05:17:21"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -6428,48 +13624,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 56,
-          "recentMentionCount": 4,
+          "mentionCount": 97,
+          "recentMentionCount": 41,
           "videos": [
             {
-              "id": "W6Dt4_fYcQY",
-              "title": "The LAST Jerome Powell LIVE @ 2PM  - APR 29 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=W6Dt4_fYcQY",
-              "bucket": "description",
-              "date": "20260429",
-              "snip": " Powell's final FOMC of his Fed tenure. MSFT, GOOGL, AMZN, META EARNINGS. Stream Alerts, "
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=796s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "it around. I would have made the call side free. Microsoft, keep going. Uh Microsoft, yeah, down 14. They started dumping yesterday. Where's Meta? Meta's decent. Spy still at the low. Eli Liy. Oh, where are they? Let's s",
+              "ts": "00:13:16"
             },
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=729s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "nt this week or Thursday. And there's a Microsoft. Hello. Who's the other one? Dell, that's your other reporte"
+              "date": "20261130",
+              "snip": "pretty good. You got Mag 7 playing along. There's Meta. Even Google's at the high Microsoft is doing good in the morning SMMT Google Net Scope. That's another No, why does it say 52 week high? It was higher pre-market.",
+              "ts": "00:12:09"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=591s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": " did chill out, but then you heard from Microsoft, they were even talking some in-house chips and a couple of "
+              "date": "20261125",
+              "snip": "I forgot Kimberly got initiated at uh at what's it called at Goldman again. Apple coming down. Kb on the high. Microsoft down two. IGV down two. Cyber. There's Dell off the open again. Nvidia still into the low 200% on t",
+              "ts": "00:09:51"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=836s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": " leads us. But I'm going to be watching Microsoft, Amazon, Apple, all the ones from last week. Keep an eye on "
+              "date": "20261124",
+              "snip": "up as well. Again, all the staples are still holding. Abberrombie, XLP's taking a candle. And then again, Apple. So Apple is now green. Microsoft in the red. Meta's down by 08. Oh, and the peach is here. I knew it was a ",
+              "ts": "00:13:56"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1870s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": " insane. But if you're into that, Meta, Microsoft, Nvidia is actually doing good, too. So, again, Nvidia and c"
+              "date": "20261123",
+              "snip": "happens next. Microsoft. All right. Spy is working its way up. I mean, you got to get Maybe I sold that nift too early. Friday stream. I don't think it did. I had to delete the first one, but it's on",
+              "ts": "00:31:10"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -6557,11 +13758,81 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Exited — sold, too short-term extended"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 12,
+          "recentMentionCount": 12,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=3911s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "crypto on the low. Whoa. Yeah. I don't know if it's bit. Yeah, it's Bitcoin, but coin MSTR and then uh circle. Naked shorting will be permitted during offmarket. So, it could be larger than we think. Yeah. I mean, I'm op",
+              "ts": "01:05:11"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=19886s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "earlier. MSTR call spread. I have no thoughts on [music] that. I have not even I have not even looked. Where's Bitcoin?",
+              "ts": "05:31:26"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2793s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "uh-oh, hot dog. Monster. I haven't looked at monster. I haven't looked Where's MSTR? I feel like uh even with Bitcoin, Homeboy has Actually MSTR is going down a little bit.",
+              "ts": "00:46:33"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=1613s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "seen move here. And then another uh Genie. Again, these like crypto plays, Circle, uh MSTR, anything Bitcoin related. Honestly, Bitcoin is not even moving. 10",
+              "ts": "00:26:53"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=1732s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "advanced quantum computing new Toyota quantum my camera quantum edition do do do do do do a HR FM those are the ones MSTR and coin on the high is Bitcoin running again dollars actually up today and then where's TOT oh TO",
+              "ts": "00:28:52"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "MTH",
+      "name": "Meritage Homes Corporation",
+      "price": 64.59,
+      "changePct": -3.1053,
+      "change": -2.07,
+      "volume": 792053,
+      "marketCap": 4161095680,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "MU",
@@ -6579,48 +13850,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 21,
-          "recentMentionCount": 5,
+          "mentionCount": 55,
+          "recentMentionCount": 34,
           "videos": [
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1311s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": " Staples got a nice bid. Hello. Where's Micron was down a lot more in the earlier Lake America. I saw it, but "
+              "date": "20261201",
+              "snip": "morning. And then Am Dizzle. Well, hello Am Dizzle. SanDisk, Micron, uh where are the uh what's it called? What were they? Uh the coherence, the photonics plays. There was something. CLSK. Another Neocloud. I actually ha",
+              "ts": "00:21:51"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=884s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": " Okay, Apple and Meta Habibi, where's a micron? So, see Korea. So yeah, every everything's barely moved and un"
+              "date": "20261130",
+              "snip": "go green. [&nbsp;__&nbsp;] you. Tday announces partnership with Apple to integrate new content in Siri AI. Micron and Dell again. Remember some of those on Friday? Those are very crazy, Bubba. SpaceX starting to go again",
+              "ts": "00:14:44"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=5215s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "re going to be like, \"Hey, should I buy Micron? Hey yo, Joshua, Micron, how do I get in Micron? Hey Joshua, wh"
+              "date": "20261125",
+              "snip": "why you should just play SanDisk in Nvidia? Does that does that make sense? Or Micron? I mean, [&nbsp;__&nbsp;] they're down 70 80% some of them. So, it's like, you know, instead of nuclear, I'd rather take SanDisk. Uh a",
+              "ts": "01:26:55"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=3547s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "ou out. TLT on the high and then Korea. Micron. Oh, I don't know if our Micron that last one's going to be dea"
+              "date": "20261124",
+              "snip": "off. Do you not? What the [&nbsp;__&nbsp;] is happening? Okay. So, no. I don't like anything up on the ear. Okay. I was nice to the Micron and Sandis guys, but like come on, man. Come on. Why do you want What have you no",
+              "ts": "00:59:07"
             },
             {
-              "id": "dtt_psrYkZU",
-              "title": "AI FEAR EVERYWHERE - SEP 14 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dtt_psrYkZU",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=787s",
               "bucket": "transcript",
-              "date": "20260914",
-              "snip": "e thing you guys had in the morning. Uh micron. Oh, one cent below. All right, I got filled. I made the IGV fr"
+              "date": "20261123",
+              "snip": "to move. And like I'm saying, some of them I mean AMD, where's Broadcom? Yeah, like AMD and Broadcom didn't really do too much. And then there's Micron and Sandis. They really went. So again, you got a couple of differen",
+              "ts": "00:13:07"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -6745,6 +14021,108 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "NEM",
+      "name": "Newmont Corporation",
+      "price": 105.56,
+      "changePct": -1.2258,
+      "change": -1.31,
+      "volume": 8401411,
+      "marketCap": 109697236992,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "NEO",
+      "name": "NeoGenomics, Inc.",
+      "price": 18.245,
+      "changePct": 11.6585,
+      "change": 1.905,
+      "volume": 1273777,
+      "marketCap": 2360710912,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "NET",
+      "name": "Cloudflare Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 9,
+          "recentMentionCount": 9,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=9278s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "obese. I would call that strategic cloud flare. I I do think it is, but Cloudflare is just up a lot. I mean, that's the problem. I mean, even how all this played out. I'll tell you what I said on the watch list yesterday",
+              "ts": "02:34:38"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=8023s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "SPY going a little lower again. Even Nvidia down $7 from the high six. Crowd Strike. No, that's Net Cloudflare. They use the lava lamps for their like their encryption thing. It's pretty trippy if it's solved. Well, that",
+              "ts": "02:13:43"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=11553s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "flashing on Down Detector now. I think the weird one is when Cloudflare goes down. That's what happened the other day. Yesterday Cloudflare went down for a little bit. That one didn't get reported. I had people sending m",
+              "ts": "03:12:33"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=18086s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Somebody sent me this, they were like, it's not on the wire, but they said CloudFlare went down. But then I checked, you're having, it doesn't show up on the main page,",
+              "ts": "05:01:26"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=16347s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "chilling, but Gmail's out, AWS, Microsoft Teams, that's why AWS gets worse, Cloudflare gets worse, and then uh then Claude, those will pretty much be it. But a lot of things are down today. Verizon, I don't know. Are you",
+              "ts": "04:32:27"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "NFLX",
       "name": "Netflix, Inc.",
       "price": 61.335,
@@ -6810,48 +14188,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 37,
-          "recentMentionCount": 4,
+          "mentionCount": 71,
+          "recentMentionCount": 34,
           "videos": [
             {
-              "id": "VKBJE_t72Mg",
-              "title": "NFLX EARNINGS - JULY 16 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=VKBJE_t72Mg",
-              "bucket": "description",
-              "date": "20260716",
-              "snip": "NFLX earnings after hours to kick off the first bi"
-            },
-            {
-              "id": "6iCrKo6EZWo",
-              "title": "POST NFLX CARNAGE - JULY 17 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=6iCrKo6EZWo",
-              "bucket": "description",
-              "date": "20260717",
-              "snip": "reen light. But traders react to a poor NFLX guidance and more wobbly trading out of Korea"
-            },
-            {
-              "id": "vUlHedVP_u8",
-              "title": "THE LONGEST RALLY SINCE 2017 - APR 17 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=vUlHedVP_u8",
-              "bucket": "description",
-              "date": "20260417",
-              "snip": "table and traders are waiting for more. NFLX stock missed earnings, but it shouldn't disru"
-            },
-            {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1740s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "he same price you got them at. And then Netflix, good morning. I would keep an eye out on move. Yes, cuz again"
+              "date": "20261201",
+              "snip": "I know Reddit started popping right now. Uh, who else is the other software? And there's Meta. Even Airbnb, Bubba. Wow. Carvana, Fizer, Netflix, BA, all of them. Everything. XLC, XLV, you name it. It's like a smaller mov",
+              "ts": "00:29:00"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1870s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "n. AAT, uh, into it, Microsoft, Boeing, Netflix, all on the low All righty. Do you sell meta? I sold some yest"
+              "date": "20261130",
+              "snip": "dude. They were killing it. Yeah, pre-market low. It's just a little bit higher from that Friday. App Netflix starting to go now. Home again, home builders, every single like rotational play down. SpaceX ripping now. So ",
+              "ts": "00:31:10"
+            },
+            {
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=2018s",
+              "bucket": "transcript",
+              "date": "20261126",
+              "snip": "it all before. I got the numbers. Check the score. That's a letter. That's a Netflix. [music] Somebody please hit the horn. From the moment I was born, I could notice how they scoring, but I focused on the Lord. [music] ",
+              "ts": "00:33:38"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=2575s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "the opening right now. So, yeah, this holds. Holy [&nbsp;__&nbsp;] Netflix. I mean, if anything points to consumer discretionary, I mean, Netflix is one of your better quality ones. It's still up a lot on the multi-year,",
+              "ts": "00:42:55"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=480s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "They got him. Okay, we'll wait a little bit. Is that Netflix on the high? Again, Staples are very good today. So, I mean, yesterday they were a little weak and then came up towards the end of the day. Uh, you got Boeing",
+              "ts": "00:08:00"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -6901,6 +14284,93 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "NKE",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 26,
+          "recentMentionCount": 26,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=17494s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "You want a weapon to use? Wisdom is better than any weapon of war. Oh, stop playing with it. Nike's popping. Didn't somebody say something about Nike recently? I swear there was somebody who tied it into Nike, one of the",
+              "ts": "04:51:34"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2014s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "some of that China stuff. We did have a tariff headlines this morning. Even Nike is up blah blah again Costco, XLP again. Couple software names, CRM, Workday, into it now. Snow, Adobe software starting to wake up. Alny, ",
+              "ts": "00:33:34"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=1229s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "I'm not even raising some of those premiums. Nike still on the high Wow right away Bubba Right away I'm not a recommendation",
+              "ts": "00:20:29"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=345s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Nvidia three. Why the [&nbsp;__&nbsp;] is meta going nuts? Meta looks way crazier on the high ticker. Again, Nike is reacting to the they had investor day and they came out with guidance and they guided a little higher. ",
+              "ts": "00:05:45"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=3800s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "Your boy Appel, you know Appel. I mean, even Nike's up. A CAM off the bottom. Is that still up? All right. Aam's about to recover again. when they did the offering and then SMH Amazon selling off now. So,",
+              "ts": "01:03:20"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "NN",
+      "name": "NextNav Inc.",
+      "price": 11.2,
+      "changePct": 3.7998,
+      "change": 0.41,
+      "volume": 1286572,
+      "marketCap": 1903790080,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "NOW",
       "name": "ServiceNow, Inc.",
       "price": 91.14,
@@ -6916,48 +14386,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 8,
-          "recentMentionCount": 4,
+          "mentionCount": 22,
+          "recentMentionCount": 14,
           "videos": [
             {
-              "id": "UwZw1t6KwRM",
-              "title": "Unilateral Ceasefire EXTENSION - APR 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=UwZw1t6KwRM",
-              "bucket": "description",
-              "date": "20260422",
-              "snip": " is technically over. TSLA, IBM, STX, & NOW report earnings after the bell. Stream Alert"
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=2440s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "without realizing it. Micron's again service now. A couple of others are moving ax in but yeah again software and then",
+              "ts": "00:40:40"
             },
             {
-              "id": "WL5H5t_ddZs",
-              "title": "Earnings Tension  - JULY 21 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WL5H5t_ddZs",
-              "bucket": "description",
-              "date": "20260721",
-              "snip": "e big earnings like GOOGL, INTC, TSLA & NOW this week. Stream Alerts, Stock & options "
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=8183s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Molina and then bitcoin again add that to the deflationary dollar effect we've been talking a little bit better. Where's CRM? Where's ServiceNow? What was the price on ServiceNow? Uh, 80 McMaster. Oh wait, it's at 90? Ye",
+              "ts": "02:16:23"
             },
             {
-              "id": "sqEfLvN41_U",
-              "title": "Non Farm Vigilantes  - SEP 4 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=sqEfLvN41_U",
-              "bucket": "description",
-              "date": "20260904",
-              "snip": "tive since rate hike odds chilled...for now. Stream Alerts, Stock & options Bootcamp: "
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=7687s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "from a boomer. They just won't it's like they're like no, I want a million dollars for service now. I'm like [&nbsp;__&nbsp;] I'll give you 500. You give you could sell this house so fast if you just bring them down lowe",
+              "ts": "02:08:07"
             },
             {
-              "id": "Hmwyo88rkNQ",
-              "title": "All About The Earnings - AUG 4 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Hmwyo88rkNQ",
-              "bucket": "description",
-              "date": "20260804",
-              "snip": "nd weaker dollar to drive the moves for now. Stream Alerts, Stock & options Bootcamp: h"
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=1402s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "I wasconstitutional)]. Remember, they've been kind of seen as one of the beneficiaries here as well. Microsoft now read to Green. I-G-V service now. Again, Adobe, see if you get more software into it. I think into it as ",
+              "ts": "00:23:22"
             },
             {
-              "id": "psuIs5EJLwQ",
-              "title": "TSLA, GOOGL, NOW, IBM & TXN EARNINGS  - JULY 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=psuIs5EJLwQ",
-              "bucket": "description",
-              "date": "20260722",
-              "snip": "THE BIG DAY OF EARNINGS! TSLA, GOOGL, NOW, IBM & TXN report after hours with a few other"
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=2033s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "again. Fastly, a couple financials software doing very good too. Service now. Oh, off the hund rope. The peach. Oh, Bradley. Good morning. See the man the peach was bouncing before even the video before any chip. I've ha",
+              "ts": "00:33:53"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -6965,6 +14440,21 @@ window.WATCHLIST = {
       ],
       "hasTtf": false,
       "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "NRIX",
+      "name": "Nurix Therapeutics, Inc.",
+      "price": 14.7,
+      "changePct": -0.1359,
+      "change": -0.02,
+      "volume": 4795618,
+      "marketCap": 1605972224,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
       "hasTtg": false
     },
     {
@@ -7124,10 +14614,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Bullish — constructive language in new clips"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 10,
+          "recentMentionCount": 10,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=3853s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "too. Blink, blink, blink, blink, blink. You know, relax. Maybe stretch out your face a little bit. NTSK. Oh, dude. That's what I was checkpoint dog. 170. I just noticed that, dude. Checkpoint's",
+              "ts": "01:04:13"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=4967s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "CBOE GIS where's what who's it Net Scope on the low? Why the [&nbsp;__&nbsp;] are they flushing? Yo check Net Scope NTSK. That's weird. I don't see anything, but again, I mean, they're cyber and they've kind of uh held u",
+              "ts": "01:22:47"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=1237s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "You make a good money, Baba, you know. Oh, NTSK, too. some of those other uh cyber plays. Brother Fastley,",
+              "ts": "00:20:37"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=5796s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "about Octa, Fortinet, Snow is chilling, hanging out there. So yeah, again, NTSK, there is a potential opportunity, but that one's just too high. I don't want to buy any of them anymore.",
+              "ts": "01:36:36"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=660s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "the dead offerings. Good morning, NTSK. That one sold off a little bit. Remember, those were on fire. You have time. Those UPS's are still up. I think I'm going to ride those out a",
+              "ts": "00:11:00"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -7231,48 +14776,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 47,
-          "recentMentionCount": 1,
+          "mentionCount": 85,
+          "recentMentionCount": 38,
           "videos": [
             {
-              "id": "svx4yW9KkuE",
-              "title": "Post NVDA Clarity - MAY 21- Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=svx4yW9KkuE",
-              "bucket": "description",
-              "date": "20260521",
-              "snip": "Traders digest the NVDA earnings. Stream Alerts, Stock & options B"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=15s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "last couple of days, even from the holiday, we've been bouncing up. Even today, you had a lot of activity in chips. Nvidia made a bunch of announcements, but then Jensen, everybody is prepared for that. You might get the",
+              "ts": "00:00:15"
             },
             {
-              "id": "O7LyPP_ZUQY",
-              "title": "Bonds & Breakouts - MAY 18 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=O7LyPP_ZUQY",
-              "bucket": "description",
-              "date": "20260518",
-              "snip": "ds as the market gets ready for the big NVDA earnings. Stream Alerts, Stock & options B"
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=461s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "biotech again. Anthropics looking good. some of the morning headlines. And then again, chips, Nvidia right off of the open again, they were they were literally just down 3%. Proctor Gamble got an upgrade this morning. St",
+              "ts": "00:07:41"
             },
             {
-              "id": "m1ipx_kL4k0",
-              "title": "GLOBAL BONDS COLLAPSING - Final Day Of CHINA - MAY 15 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=m1ipx_kL4k0",
-              "bucket": "description",
-              "date": "20260515",
-              "snip": "NVDA carries the torch as the Final day of Trump i"
+              "id": "liJ3dwdstaw",
+              "title": "7TH ANNUAL Stock Market LIVE THANKSGIVING!",
+              "url": "https://www.youtube.com/watch?v=liJ3dwdstaw&t=1128s",
+              "bucket": "transcript",
+              "date": "20261126",
+              "snip": "the mask, but it kind of changes my voice a little bit. It's funny because I didn't know it was a Nvidia mask until later. Somebody kept saying that. They're like, \"It's Nvidia.\" And I was like, \"Oh, I see it. I see it.\"",
+              "ts": "00:18:48"
             },
             {
-              "id": "xOZPUsiIAXY",
-              "title": "NVDA EARNINGS!!! - MAY 20- Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=xOZPUsiIAXY",
-              "bucket": "title",
-              "date": "20260520",
-              "snip": "NVDA EARNINGS!!! - MAY 20- Stock Market LIVE, Live Trading, Stock News"
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=17s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "NASDAQ, down 2% on the SPY. You had a lot of things to digest. Uh, not only was there drama with Nvidia, although it sounded like good news of Donald Trump pardoning Jensen, I think it brought up a lot of other questions",
+              "ts": "00:00:17"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
-              "bucket": "description",
-              "date": "20260928",
-              "snip": "f BABA & Bytedance being allowed to buy NVDA chips. Stream Alerts, Stock & options Bootc"
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=236s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "whole family. So Chad, we got 2 minutes. A little less than that. You got one and a half. I'd be watching Nvidia, the Q's, the chips, uh Burlington, uh DKS, uh Best Buy, ANF. Those were the earnings. You even had ADI and",
+              "ts": "00:03:56"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -7337,16 +14887,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
+          "mentionCount": 24,
+          "recentMentionCount": 23,
           "videos": [
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=879s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "anybody talked about it, it was Look at NVO stock, right? Same thing with AI, right? By th"
+              "date": "20261201",
+              "snip": "confused now. Unity NVO I mean you guys are saying Eli Lily. Yeah, NVO2. Where does your draws draw? Everything's kind of at break even again. Slightly up or slightly down. You at quite the interesting spot.",
+              "ts": "00:14:39"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=21893s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "when they were cheap, but so as long as you end up in the money, you'll be fine. If you don't end up in the money, it's NVO. I mean, again, it's been a day already of all of these of all of these little GLP1s. Bye-bye. A",
+              "ts": "06:04:53"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=13421s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "there. I mean, then you got Apple leading the way too. That's going to help. But again, a couple more biotechs, NVO, VKTX, all those Oh. Oh. Okay. Where was the other one I wanted?",
+              "ts": "03:43:41"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=586s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Otherwise, I still think it's just the uh Nvidia digestion. So, not bad. He gave up 2% out of uh seven. NVO going up again. Qualcomm, a couple of other chip names, but otherwise, Healthcare and uh Healthcare and Staples ",
+              "ts": "00:09:46"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=590s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Those ways are still down post midterms, the free ones. Uh Eli Lilly and NVO. BSX on the high. So yeah, a lot of them gapped down and then are just going up. Couple of staples are trying to fight here. Nvidia is coming d",
+              "ts": "00:09:50"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -7354,6 +14941,21 @@ window.WATCHLIST = {
       ],
       "hasTtf": false,
       "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "NVST",
+      "name": "Envista Holdings Corporation",
+      "price": 24.59,
+      "changePct": -0.6063,
+      "change": -0.15,
+      "volume": 2700776,
+      "marketCap": 3942882304,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
       "hasTtg": false
     },
     {
@@ -7417,6 +15019,51 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "O",
+      "name": "Realty Income Corporation",
+      "price": 59.62,
+      "changePct": -1.0227,
+      "change": -0.616,
+      "volume": 11539041,
+      "marketCap": 56858333184,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ODFL",
+      "name": "Old Dominion Freight Line, Inc.",
+      "price": 182.535,
+      "changePct": 3.7779,
+      "change": 6.645,
+      "volume": 610358,
+      "marketCap": 37609492480,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "OIS",
+      "name": "Oil States International, Inc.",
+      "price": 8.29,
+      "changePct": 3.1095,
+      "change": 0.25,
+      "volume": 126330,
+      "marketCap": 495809632,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "OKTA",
@@ -7492,6 +15139,36 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "OPRT",
+      "name": "Oportun Financial Corporation",
+      "price": 11.14,
+      "changePct": 0.27,
+      "change": 0.03,
+      "volume": 586183,
+      "marketCap": 513329216,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "OPY",
+      "name": "Oppenheimer Holdings, Inc.",
+      "price": 86.14,
+      "changePct": -1.5543,
+      "change": -1.36,
+      "volume": 125299,
+      "marketCap": 922663168,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "ORCL",
       "name": "Oracle Corporation",
       "price": 110.89,
@@ -7555,48 +15232,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 28,
-          "recentMentionCount": 5,
+          "mentionCount": 66,
+          "recentMentionCount": 38,
           "videos": [
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1281s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "FRVO. Hey, Paulo Alto dipping more now. Oracle. So software is getting clapped, but then SanDisk and chips are"
+              "date": "20261201",
+              "snip": "starting to go up. Apple, Amazon, NiveDA, they're kind of chilling where Dude, where's Oracle in all of this now that I think about it, bro? Bloom Energy again. Ay, and then MP and more of those uh mineral or material pl",
+              "ts": "00:21:21"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=621s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "maz Amazon starting to go a little bit. Oracle actually surprisingly. And then just see what Meta does. Again,"
+              "date": "20261130",
+              "snip": "then Meta, I ripped those too early. It did come down a little bit. Uh Oracle, I didn't look at software. Oracle is actually running right here again. Cyber was doing pretty decent. Damn, we only have two weeks left on t",
+              "ts": "00:10:21"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=865s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "light helps explain that. But yeah, the Oracle, we broke the curse if you still have those. So, I made them fr"
+              "date": "20261125",
+              "snip": "I don't know where those will go. Yeah, Oracle, none of none of the credit looks good. That's kind of the the problem. Got to give it a second. ADI, they got clobbered yesterday.",
+              "ts": "00:14:25"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=1404s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "the exact same thing that happened with Oracle and some of you guys got to see it uh the Trump announcement to"
+              "date": "20261119",
+              "snip": "Where's Pauline? Where's Oracle in all of this? You know, you got to think Oracle, Open AI. I don't know. I don't think Oracle has a",
+              "ts": "00:23:24"
             },
             {
-              "id": "ALWCPDE6pIM",
-              "title": "FOMC KEVIN WARSH LIVE- SEP 16 - Stock Market LIVE, Live Trading, Stock News #fed #fomc",
-              "url": "https://www.youtube.com/watch?v=ALWCPDE6pIM",
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=4083s",
               "bucket": "transcript",
-              "date": "20260916",
-              "snip": "g to be a negative change. Close. Okay. Oracle on the high. Good luck. HPQ's going. And there's Dell. I like i"
+              "date": "20261118",
+              "snip": "It's gonna be a fun time If you have been waiting should you unsuccessful oracle do you have a lot of cash? So the thing is instead of buying Oracle you could get some other names right now But I wouldn't be against that",
+              "ts": "01:08:03"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -7675,10 +15357,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 5,
+          "recentMentionCount": 5,
+          "videos": [
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1796s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "find a way. Pepsi got downgraded, but then I think Coca-Cola is going green. O'Reilly. And then doesn't Target have earnings too? And then Disney, I think that one's the most surprising. Software is just",
+              "ts": "00:29:56"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=21406s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "INSM. Is that a biotech too in inmat or whatever? Yeah, these bio or medical device plays and O'Reilly and XLV and [&nbsp;__&nbsp;] energy. That's what I'm saying, bro. Even energy, I guess they're still technically &gt;",
+              "ts": "05:56:46"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=13403s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "A DVR check. O'Reilly. O'Reilly had great earnings. Remember that was the one that scammed us yesterday. I had a earnings. popped then faded. Alta.",
+              "ts": "03:43:23"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=22887s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "it's not AI, it's not videos, it's not YouTube, it's literally app games, which I think is fascinating. Oh. Oh. Oh. O'Reilly popping now. Hey, O'Reilly Auto Pops. Oh, what? I think this someone just left the ask there.",
+              "ts": "06:21:27"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=1190s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "even though I'm like break even on it. O'Reilly. I There's a couple of things in the way of O'Reilly, but it's it's not a bad company. It's not going to go away. But you have like certain trends in autos. But honestly, i",
+              "ts": "00:19:50"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -7785,11 +15522,159 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=12724s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "second. But yeah, not bad. Yeah, Tesla's getting ready there too again. Palo Alto, some of these cyber ones, they're really going. Yeah, Tesla. Where's SpaceX? SpaceX going up. Anthropic going up again. You got Apple and",
+              "ts": "03:32:04"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=874s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "open shenanigans. I mean even [ __ ] even Palo Alto and then there's crowd doing well. We have what? We have one more day.",
+              "ts": "00:14:34"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=1728s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "a little weird. Here's a booking booking starting to go. I mean a watch if an Airbnb goal. Yeah, honestly travel's pretty fire GE and then there is more Palo Alto. Uh where's the other ones that Palo Alto yeah Palo Alto ",
+              "ts": "00:28:48"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=9023s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Again, NVIDIA reacting to the rest of this stuff. Okay, low decay. There's Palo Alto and Crowd, like I was saying. Those are Palo Alto first. But that little Oracle headline you got, it brought down Oracle, but it was st",
+              "ts": "02:30:23"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=219s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Fastly. Palo Alto. Take two. Then Posto and NPO.",
+              "ts": "00:03:39"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "PAR",
+      "name": "PAR Technology Corporation",
+      "price": 23.99,
+      "changePct": -1.3163,
+      "change": -0.32,
+      "volume": 1643050,
+      "marketCap": 992481664,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PARA",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=1781s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "men is going up part is that the same para or my tripping this is up 400 100% this isn't paramount is it? No, parabolic technologies. I have no idea what it is Files s1",
+              "ts": "00:29:41"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=11731s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "Is that halted? I think it is. Lion halted. Check any of the other ones. Paramount or anything else. I don't even remember Paramount. What is it? Sky Dance. Legendary revives Lion's Gate takeover talks.",
+              "ts": "03:15:31"
+            },
+            {
+              "id": "N0pXKBsrwCI",
+              "title": "Bonds VS. OIL - OCT 6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N0pXKBsrwCI&t=21014s",
+              "bucket": "transcript",
+              "date": "20261006",
+              "snip": "This is great for the launch today. The march of Paramount and Warner. You're a part of it. You're a part of it.",
+              "ts": "05:50:14"
+            },
+            {
+              "id": "qXHeRjvzdsM",
+              "title": "B-B-B-BEAR BREAKER - OCT 5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qXHeRjvzdsM&t=1424s",
+              "bucket": "transcript",
+              "date": "20261005",
+              "snip": "Where's our boy? On the Paramount YORK deal? I thinkSourceFile it's too big Mel. I don't really care about it too much.",
+              "ts": "00:23:44"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PARR",
+      "name": "Par Pacific Holdings, Inc. Comm",
+      "price": 61.85,
+      "changePct": 1.5266,
+      "change": 0.93,
+      "volume": 900181,
+      "marketCap": 3097259776,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "PATH",
@@ -7863,6 +15748,66 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "PBA",
+      "name": "Pembina Pipeline Corp.",
+      "price": 49.94,
+      "changePct": 0.7464,
+      "change": 0.37,
+      "volume": 945759,
+      "marketCap": 29044553728,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PBF",
+      "name": "PBF Energy Inc.",
+      "price": 59.05,
+      "changePct": 2.7671,
+      "change": 1.59,
+      "volume": 3832068,
+      "marketCap": 7164249088,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PCOR",
+      "name": "Procore Technologies, Inc.",
+      "price": 75.46,
+      "changePct": -0.0265,
+      "change": -0.02,
+      "volume": 2089614,
+      "marketCap": 11288722432,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PCTY",
+      "name": "Paylocity Holding Corporation",
+      "price": 177.845,
+      "changePct": -1.7594,
+      "change": -3.185,
+      "volume": 126552,
+      "marketCap": 9241415680,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "PEP",
       "name": "Pepsico, Inc.",
       "price": 142.19,
@@ -7899,9 +15844,151 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 38,
+          "recentMentionCount": 38,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=3818s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "I mean, again, technically SPY, NASDAQ still up. Yeah, I don't see anything on Wayfair. Premiums are nuts. Pepsi, Whirlpool, Colgate, Campbell, all staples on the low. Oh, Bloom is just holding Q's right there. I mean, b",
+              "ts": "01:03:38"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=11045s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "another checkup. Let me check one more thing. Pepsi and McDonald's law of the day. Heresy. That sucks. There's some decent group on.",
+              "ts": "03:04:05"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=4264s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "high. HY recovered a little bit. Otis, Abbott, the Fun Bunch, McDonald's, Dash, Pepsi. It's all value waste management, railroads, utilities. So high industrials high ticker [music] starting the pass.",
+              "ts": "01:11:04"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=503s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "moving again. HPE, Dell's reacting in simple reports today. Aam, Pepsi, Aola, thank you. Baba and China. They were going up there from the morning again. Spy down one. Wait, where's my need? What's it called? It's not sh",
+              "ts": "00:08:23"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=22584s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "in October, the beginning of October, buy Pepsi. And that was it. I have not we're not doing anything else. We don't need a",
+              "ts": "06:16:24"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=2436s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "a draft class of different plays. So in the meantime, all you got to do is be patient. Pfizer did good. Pfizer did be and raise. But then again, I mean, they also kind of ran up into the earnings. Yeah, that's still anot",
+              "ts": "00:40:36"
+            },
+            {
+              "id": "8ztEO1qKCGY",
+              "title": "EARNINGS HANGOVER - OCT 22 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8ztEO1qKCGY&t=940s",
+              "bucket": "transcript",
+              "date": "20261022",
+              "snip": "In Me I don't know if it's private or public Pfizer excel v again a couple more software now IGV But I'm trying to get that chain I'm either trying to get that or another one, but I",
+              "ts": "00:15:40"
+            },
+            {
+              "id": "wgfWvf1oCaA",
+              "title": "The Great Rotation - OCT 15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=wgfWvf1oCaA&t=1189s",
+              "bucket": "transcript",
+              "date": "20261015",
+              "snip": "The rotator. I mean, for the most part again, even Pfizer at 30. and on the low to watch. I don't know if we're about to play the core weave game and everything",
+              "ts": "00:19:49"
+            },
+            {
+              "id": "OIh6aL-3ioQ",
+              "title": "RECORD HIGHS RECORD PESSIMISM - OCT 7 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=OIh6aL-3ioQ&t=2500s",
+              "bucket": "transcript",
+              "date": "20261007",
+              "snip": "So that's what we're gonna start to to figure out with it when it's all said and done. I I like Pfizer and I don't I don't like them morally but I have them in the long term But then again, we haven't it's up from the la",
+              "ts": "00:41:40"
+            },
+            {
+              "id": "qXHeRjvzdsM",
+              "title": "B-B-B-BEAR BREAKER - OCT 5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qXHeRjvzdsM&t=12275s",
+              "bucket": "transcript",
+              "date": "20261005",
+              "snip": "FICO Pfizer why didn't you buy any why I would what are you into bro? I don't know, I won't judge, I'm not here to shame you,",
+              "ts": "03:24:35"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PFGC",
+      "name": "Performance Food Group Company",
+      "price": 110.03,
+      "changePct": -1.4863,
+      "change": -1.66,
+      "volume": 1200595,
+      "marketCap": 17361031168,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
       "hasTsm": false,
       "hasTtg": false
     },
@@ -7949,6 +16036,21 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "PGNY",
+      "name": "Progyny, Inc.",
+      "price": 36.7,
+      "changePct": 0.7965,
+      "change": 0.29,
+      "volume": 1354143,
+      "marketCap": 2702857216,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "PHG",
       "name": "Koninklijke Philips N.V. NY Reg",
       "price": 29.52,
@@ -7989,6 +16091,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "PIPR",
+      "name": "Piper Sandler Companies",
+      "price": 61.88,
+      "changePct": -1.7466,
+      "change": -1.1,
+      "volume": 773200,
+      "marketCap": 4349173760,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "PKG",
@@ -8039,6 +16156,21 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "PLMR",
+      "name": "Palomar Holdings, Inc.",
+      "price": 163.96,
+      "changePct": -2.1543,
+      "change": -3.61,
+      "volume": 443024,
+      "marketCap": 4311320064,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "PLTR",
       "name": "Palantir Technologies Inc.",
       "price": 168.39,
@@ -8069,11 +16201,150 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned as an example that 'market leadership changes'; 'Palantir was not a market leader, was not showing any strength. And it comes and goes' (2026-10-24) — not a buy statement in this clip"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2281s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "the headlines this time, but then uh you still are you're waiting on like one or two more of the big earnings this week for that for uh Crowd and uh Palantir. So you still got a couple of other earnings and then you stil",
+              "ts": "00:38:01"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=5559s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "Pepsi as you should have. As you should have. Oh the stock, yes, that would be terrible if you just went and bought a bunch of big Macs. Yeah, Palantir, Microsoft, if the big tech starts moving, we'll move up. Oh, don't ",
+              "ts": "01:32:39"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=7529s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "You know, oil down, spy likes it a little bit. Bigger oil drops the more upside you'll get. Palantir on the high. Okay, it's all oil. That's it. I mean again, it's either gonna be a new headline, a Bullshitty Ron rumor o",
+              "ts": "02:05:29"
+            },
+            {
+              "id": "wgfWvf1oCaA",
+              "title": "The Great Rotation - OCT 15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=wgfWvf1oCaA&t=11766s",
+              "bucket": "transcript",
+              "date": "20261015",
+              "snip": "decide which side you want to be at but I mean usually what everybody does isn't always the answer I bought Palantir on the IPOictionary because it meant theDigeria that was it honest I didn't even know I don't even know",
+              "ts": "03:16:06"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=3574s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "but then you got a decent amount of rotation elsewhere. Costco, Palantir, Walmart, again, staples, staples and stores are doing great. Paper trade for. That's one of the best thing I'm making. You spend a couple monthset",
+              "ts": "00:59:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "PM",
+      "name": "Philip Morris International Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2484s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "What happened? Uh, Philip Morris, are we doing the [&nbsp;__&nbsp;] staple move again, dude? Nvidia about to go to the low. Yeah, Mo, Philip Morris, all of the again XLP very strong, dog. I'm telling you, little again. X",
+              "ts": "00:41:24"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=5336s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "Welcome back. Take a look at Cheers Up, Philip Morris, the company behind brands like Mulbrough and Zinn, lower this morning despite reporting a beat",
+              "ts": "01:28:56"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=15022s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "I tell you, even though it's a staple, come on. No cigarette today. But Philip Morris. Oh, but they want Big Mac. Sigma is running up a little bit again. Cost PG. All of XLP, bro. XLP is very juicy. 16, man. That's very ",
+              "ts": "04:10:22"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "POWL",
+      "name": "Powell Industries, Inc.",
+      "price": 181.64,
+      "changePct": 10.3792,
+      "change": 17.08,
+      "volume": 350366,
+      "marketCap": 6622317056,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "POWW",
+      "name": "Outdoor Holding Company",
+      "price": 2.7,
+      "changePct": -2.1739,
+      "change": -0.06,
+      "volume": 1005686,
+      "marketCap": 303917984,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "PPG",
@@ -8097,6 +16368,156 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "PRCH",
+      "name": "Porch Group, Inc.",
+      "price": 21.63,
+      "changePct": -2.6553,
+      "change": -0.59,
+      "volume": 1604335,
+      "marketCap": 2472998400,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PRME",
+      "name": "Prime Medicine, Inc.",
+      "price": 4.36,
+      "changePct": 5.569,
+      "change": 0.23,
+      "volume": 6357967,
+      "marketCap": 972248768,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PRVA",
+      "name": "Privia Health Group, Inc.",
+      "price": 25.9,
+      "changePct": -0.2695,
+      "change": -0.07,
+      "volume": 1495989,
+      "marketCap": 3309198592,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PTEN",
+      "name": "Patterson-UTI Energy, Inc.",
+      "price": 11.26,
+      "changePct": 6.9359,
+      "change": 0.73,
+      "volume": 4860123,
+      "marketCap": 4272255488,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PTGX",
+      "name": "Protagonist Therapeutics, Inc.",
+      "price": 140.66,
+      "changePct": 4.5022,
+      "change": 6.06,
+      "volume": 875559,
+      "marketCap": 9180894208,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PTON",
+      "name": "Peloton Interactive, Inc.",
+      "price": 5.65,
+      "changePct": 0.713,
+      "change": 0.04,
+      "volume": 11648031,
+      "marketCap": 2519055104,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PTRN",
+      "name": "Pattern Group Inc. - Series A",
+      "price": 20.22,
+      "changePct": 3.5861,
+      "change": 0.7,
+      "volume": 1172804,
+      "marketCap": 3572888064,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PUBM",
+      "name": "PubMatic, Inc.",
+      "price": 20.59,
+      "changePct": 2.2852,
+      "change": 0.46,
+      "volume": 771444,
+      "marketCap": 943819904,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PURR",
+      "name": "Hyperliquid Strategies Inc",
+      "price": 7.74,
+      "changePct": -0.7692,
+      "change": -0.06,
+      "volume": 6006072,
+      "marketCap": 2144047360,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services, Inc.",
+      "price": 632.995,
+      "changePct": 6.1627,
+      "change": 36.745,
+      "volume": 473256,
+      "marketCap": 95377883136,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "PYPL",
       "name": "PayPal Holdings, Inc.",
       "price": 58.75,
@@ -8111,11 +16532,139 @@ window.WATCHLIST = {
         "cyclical-quality"
       ],
       "packCount": 1,
-      "sources": [],
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 21,
+          "recentMentionCount": 21,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=19722s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "American. Doesn't American Eagle have earnings? Uh, they're on the low. PayPal. Oh, did we ever see what happened to Mattel? You have Hasbro going up all day. Gas. Oh, Copart. They split it. I remember Mosby was talking ",
+              "ts": "05:28:42"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=9302s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Oh, Meta and take two. Meta is remember Meta was the first one to try to go green and then financials, Visa, PayPal, even interest rate sensitive ones like real estate, Arite. See,",
+              "ts": "02:35:02"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1360s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "I know cyber and software doing good. There's Amazon now. Couple of financial names like PayPal even moving too. But yeah, I do think uh Chip still kind of got you in a bind here. Other than that, I mean, everything's gr",
+              "ts": "00:22:40"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=2729s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "had SAP and a few others. I think SAP and PayPal. Did SAP just have earnings? Sap just got merckked again. Micron in the fun bunch. Sandis",
+              "ts": "00:45:29"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2581s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "testimonies versus these uh closed door ones. Uh PayPal. Again, Klarna had earnings, but yeah, you're starting to go down. Bloom Energy, all the energy plays. A lot of the photonics ones are all slipping now. So that pho",
+              "ts": "00:43:01"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 31,
+          "recentMentionCount": 31,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=2369s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "A bar. Uh, why are the cruise lines going up? You have oil on the high. Qualcomm on the low again. BSX and uh you had Edwards earlier. I don't think MDT played along now. KDP, a couple of these staple names are picking u",
+              "ts": "00:39:29"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1066s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "hundred%. Uh he just gave up a big majority of the profits. So that's why you secure the bag, Bubba. You must secure it. Qualcomm arm. No. Neoc clouds look very good right now. Again, every sing I mean you even had speak",
+              "ts": "00:17:46"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=8522s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Hey Matt, I'm looking through all of SMH real quick. I don't think any of them are uh Texas Qualcomm's down. No one talks about SK Highix anymore. More. They're all down 10, dude. It's actually kind of disgusting. Yeah, ",
+              "ts": "02:22:02"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=586s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Otherwise, I still think it's just the uh Nvidia digestion. So, not bad. He gave up 2% out of uh seven. NVO going up again. Qualcomm, a couple of other chip names, but otherwise, Healthcare and uh Healthcare and Staples ",
+              "ts": "00:09:46"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=444s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "Yeah, they just move poly a [ __ ] ton right now. Qualcomm net again. Watch any of the other cyers, too. Overall, cyber is doing good. There's your boy.",
+              "ts": "00:07:24"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "QGEN",
@@ -8219,48 +16768,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 17,
-          "recentMentionCount": 2,
+          "mentionCount": 33,
+          "recentMentionCount": 16,
           "videos": [
             {
-              "id": "y2b3cTn0tp4",
-              "title": "THE LONGEST RALLY IN 5 YEARS!?!? - APR 14 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=y2b3cTn0tp4",
-              "bucket": "description",
-              "date": "20260414",
-              "snip": "with Lebanon talks beginning in the US. QQQ is on a 9-day winning streak. A green trading "
-            },
-            {
-              "id": "6MagFivq3i4",
-              "title": "WAIT OR CHASE - APR 15 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=6MagFivq3i4",
-              "bucket": "description",
-              "date": "20260415",
-              "snip": "with Lebanon talks beginning in the US. QQQ is on a 9-day winning streak. A green trading "
-            },
-            {
-              "id": "vUlHedVP_u8",
-              "title": "THE LONGEST RALLY SINCE 2017 - APR 17 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=vUlHedVP_u8",
-              "bucket": "description",
-              "date": "20260417",
-              "snip": "ongest stock market rally since 2017 as QQQ/NASDAQ/S&P have gone up 12 days in a row conse"
-            },
-            {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=598s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "e boxwise? Oh, still out of it. But the QQQ the pseudo box McDonald's XD divas today. No. Yeah. Even if you bu"
+              "date": "20261201",
+              "snip": "and then TLT I think was even down today you have oil there's this spy was a QQQ and spy are the name. Where are the cues? Is Rubric unhalted? These guys are scammer",
+              "ts": "00:09:58"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=22339s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": " for one more move. It's right near the QQQ. Remember, QQQ hasn't gotten out of a box. So, spies already there"
+              "date": "20261130",
+              "snip": "The future's volume is the same. QQQ volume's about the same at least. I don't know why mine looks like that. It shows 40 million, but then the other one does say 24 or 29. Uh, hot dog. I think that's a fun fact. 23 minu",
+              "ts": "06:12:19"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=432s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Army Iran says tankers hit mines a few hours ago. Woo! Oh, round one fight. All right, that remember that QQQ put from the other day. That one came back up. Let's check some value. I think those fizers might have hit. It",
+              "ts": "00:07:12"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1304s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "to stay like that. Mie again. SPY hitting a high. Oil's at the high. QQQ starting to follow along a little bit. ACN is up four. Oh no, it was was it I think it was ADI. Analog devices did bad. I don't know if that would ",
+              "ts": "00:21:44"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=9101s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "lower. Is that QQQ on that? That has to be a glitch candle, right? Yeah.",
+              "ts": "02:31:41"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -8307,6 +16861,78 @@ window.WATCHLIST = {
       "hasTtf": false,
       "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "RBLX",
+      "name": "Roblox Corp",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 6,
+          "recentMentionCount": 6,
+          "videos": [
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=21893s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "I need to go to the bathroom, too. All right. Follow me on Instagram at the trading fraternity. What is this? Roblox engagement hasn't been materially affected by GTA. Oppenheimer says those railroads again travel and th",
+              "ts": "06:04:53"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=7614s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "was invented. I might be aging myself. Well, see, I mean, if they do like Roblox, if they make it where I think it'll be good monetization for them if they allow you to make servers within the game and that's how they mo",
+              "ts": "02:06:54"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=24187s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "You just joined to tell me to get Minecraft. I bro, I haven't. I like Roblox more, but like I'm I'm a big gamer, but like I was I was like young but too old when I started gaming for Minecraft, if that makes sense. I was",
+              "ts": "06:43:07"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=7513s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "make sense with rogue agents kind of being the problem. Someone's been trying to get into your Roblox. Yeah, bro. It's crazy. The back end. Yeah, I have one. I had a guy I talked to. He wouldn't tell me the",
+              "ts": "02:05:13"
+            },
+            {
+              "id": "jPCYKu8CS34",
+              "title": "Energy Ceasefire - OCT 12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=jPCYKu8CS34&t=10583s",
+              "bucket": "transcript",
+              "date": "20261012",
+              "snip": "Yeah, listening. I just think the Roblox game editor is pretty coollandish. The AI stuff. And I think that's going to, you know, again, it has its own economy built around it.",
+              "ts": "02:56:23"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "RBRK",
@@ -8412,10 +17038,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Leader — riding 5-day MA"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 19,
+          "recentMentionCount": 19,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1733s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "broadening out moving in the same way. CVE. Wow. People trade. I know Reddit started popping right now. Uh, who else is the other software? And there's Meta. Even Airbnb, Bubba. Wow. Carvana, Fizer, Netflix, BA, all of t",
+              "ts": "00:28:53"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=19600s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "According to your muse, the stocks down year today and have higher cash than debt. Reddit, coin, first solar, Dash, ISRG, Deck, Copart, Echo, Tesla, TPO, Planter, Eerie, and RMD. Nice. See, there you go. start hunting th",
+              "ts": "05:26:40"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=565s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Uh Take Two getting a bid. And then Robo, a couple software and gaming. And then Reddit. You guys know Reddit is the lowest name on the S&amp;P right now. So, they are down the most year to date. There's PG. Where the [&",
+              "ts": "00:09:25"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2173s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "you had to execute kind of at perfect times to to exit. Reddit on the high and then Verizon, Watch Telecom actually. I haven't seen Yeah, XLC is up. Again, Meta is starting to move now and Google and Amazon, it seems lik",
+              "ts": "00:36:13"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=3048s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "Wow. Sweet green go down. McDonald air. They take all of them down. Bubba Reddit's on the high. Who else did I want to see? Take two. Tesla's going up. V-Net, whatever that is. But yeah, Tesla's starting to go.",
+              "ts": "00:50:48"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -8491,6 +17172,66 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "REAL",
+      "name": "The RealReal, Inc.",
+      "price": 12.35,
+      "changePct": 6.3738,
+      "change": 0.74,
+      "volume": 6274709,
+      "marketCap": 1540205952,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "REGN",
+      "name": "Regeneron Pharmaceuticals, Inc.",
+      "price": 969.6,
+      "changePct": -2.2719,
+      "change": -22.54,
+      "volume": 971954,
+      "marketCap": 100303036416,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "RELY",
+      "name": "Remitly Global, Inc.",
+      "price": 23.55,
+      "changePct": 5.1339,
+      "change": 1.15,
+      "volume": 2034440,
+      "marketCap": 5039995904,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "RERE",
+      "name": "ATRenew Inc.",
+      "price": 4.16,
+      "changePct": -2.1176,
+      "change": -0.09,
+      "volume": 675610,
+      "marketCap": 921401984,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "REYN",
       "name": "Reynolds Consumer Products Inc.",
       "price": 25.26,
@@ -8560,6 +17301,93 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "RIGL",
+      "name": "Rigel Pharmaceuticals, Inc.",
+      "price": 46.4,
+      "changePct": 1.5762,
+      "change": 0.72,
+      "volume": 253053,
+      "marketCap": 873710720,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "RIVN",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 9,
+          "recentMentionCount": 9,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=11182s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "a lot out there. Again, Groupon, remember that was a short squeeze stock at the beginning of the year. No one's going up. And then Rivian and then let's see throw up one googly. All right. Google's chilling out. But wher",
+              "ts": "03:06:22"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=7012s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "though, we'll get some more signals coin Rivian. Rivian was the last big like gigantic IPO. companies had a big stake in it and then again that one went",
+              "ts": "01:56:52"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=8746s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Uh, yeah, sell before the IPO or the day of. Day of will let you know, but then, like the example in that video, after Rivian IPO'd, then the market starts discounting the full valuation and then taxes and everything els",
+              "ts": "02:25:46"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=3904s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "it stopped about three days ahead of the release. Whereas the IPO plays like the Rivian compared to Ford. Those lasted every day in a row up until the day IPO. That's why, too, I mean, again, I think Zoom is still up.",
+              "ts": "01:05:04"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=6742s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "I check Ford Motor Company. Is it Do they still own part of Rivian or is that Amazon? Is it both of them? Visa again, Paint, PPG. So yeah, all of these effect. Again, XHV is a weirdass",
+              "ts": "01:52:22"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "RJF",
       "name": "Raymond James Financial, Inc.",
       "price": 164.57,
@@ -8585,6 +17413,171 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "RKLB",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=9472s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Brand engagement network. Yeah, probably. Rocket Lab, ASTS. I am not a fan of the space stocks. Uh we talked about it uh beginning of this year being the bubble ahead of SpaceX and we we made flips on it, but until uh it",
+              "ts": "02:37:52"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=10150s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "got a little pop. Couple other names flushed, but then like I'm saying, you triggered XLV, XLP, XLF. Uh, Rocket Lab, isn't that post earnings? That one was negative and then held up. Now, Constellation even had tap up. O",
+              "ts": "02:49:10"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=3356s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "away. How about Rocket Lab? The space companies for the long term? [&nbsp;__&nbsp;] no. I would never. You could trade them if you'd like, but I've like I I've never been to space. I don't know how these companies operat",
+              "ts": "00:55:56"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=5936s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "nice again. You got a rocket lab. Who else was moving earlier? It was Nibbus. Nibbus and Core Weave. XLC.",
+              "ts": "01:38:56"
+            },
+            {
+              "id": "1DXyZfrAuWA",
+              "title": "Bounce or Bust - OCT 19 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=1DXyZfrAuWA&t=11123s",
+              "bucket": "transcript",
+              "date": "20261019",
+              "snip": "like it's just an odd one. But yeah, we'll see with these earnings. Defend RKLB Starbucks. Wow. Getting a couple other Yeah, Shake Shack had that little pop there. What time is it? 930 Daddy. Dow is actually",
+              "ts": "03:05:23"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "RKT",
+      "name": "Rocket Companies, Inc.",
+      "price": 14.61,
+      "changePct": -2.988,
+      "change": -0.45,
+      "volume": 32578977,
+      "marketCap": 41461665792,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "RMD",
+      "name": "ResMed Inc.",
+      "price": 239.2,
+      "changePct": -1.5314,
+      "change": -3.72,
+      "volume": 1979344,
+      "marketCap": 33645170688,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "ROKU",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=21966s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "looking for deals. Target put out their Cyber Monday deals earlier. Broad range of deals. Get about 15% off of Roku TV. 60% off Beats headphones and also various other deals when it comes to beauty items or toys or other",
+              "ts": "06:06:06"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=13805s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "everyone's been kind of chill what is this Newsmax announces antitrust lawsuit Against Fox and Roku and there's the pump play they can't even from yesterday a small cap pumper We made a lot of brother fastly free or sold",
+              "ts": "03:50:05"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=21628s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "but they are low probability, so just keep that in mind. Roku DJ closes antirust investigation in the merger. Oh, that sucks though. You might not get any more mergers now. I didn't think about that with the blue wave.",
+              "ts": "06:00:28"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=15407s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "Okay. Come on, Donald. I don't see a Donald. I don't see anything. Fox and Roku. That's not it. No. Something just something snapped. If that's just a [&nbsp;__&nbsp;] move, that's just [&nbsp;__&nbsp;] [&nbsp;__&nbsp;] ",
+              "ts": "04:16:47"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "RPM",
@@ -8622,6 +17615,21 @@ window.WATCHLIST = {
         "lynch-fast-grower-garp"
       ],
       "packCount": 1,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "RSKD",
+      "name": "Riskified Ltd.",
+      "price": 10.5,
+      "changePct": 0.1908,
+      "change": 0.02,
+      "volume": 3784633,
+      "marketCap": 1402870016,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -8683,6 +17691,77 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "RTX",
+      "name": "RTX Corporation",
+      "price": 199.02,
+      "changePct": 0.2721,
+      "change": 0.54,
+      "volume": 4551050,
+      "marketCap": 268565659648,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 14,
+          "recentMentionCount": 14,
+          "videos": [
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=18904s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "responded. RTX under investigation for transferring China. Is that with the FedEx thing? Trump says Putin wants to make a deal.",
+              "ts": "05:15:04"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=15346s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Big Poly Poly. RTX, Taps, Ursa and Avio to develop Tomahawk Motors. I don't know what those companies are. Ursa and AvioDisclaimer, that's not Avav, is it?",
+              "ts": "04:15:46"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=13581s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "BAE Systems a couple of hours ago with they got a contract, but yeah, Boeing's dumping. I don't see anything. Check RTX and LMT. It looks to be just Boeing and then Embrier had good earnings yesterday, but yeah, I don't ",
+              "ts": "03:46:21"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=21758s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "graveyards. RTX Hi. And then who's the other one? Take two. TGEN. Sounds familiar. TGEN. I had a pop this year. Other one's not",
+              "ts": "06:02:38"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=11118s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "into it, too. And then don't forget about some of the travel defense is on the high. RTX LMT. There's Seni now.7. I don't have a headline on Seni. Seni, do you love me? Are you holding? So you'll never ever sell because ",
+              "ts": "03:05:18"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "SB",
       "name": "Safe Bulkers, Inc",
       "price": 8.21,
@@ -8702,6 +17781,195 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "SBUX",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 19,
+          "recentMentionCount": 19,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=16080s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "make another decision. Uh UNF down 5%. I mean, you just had a couple of food plays like Starbucks and a bunch of others. Or no, is this food or not? I think I made this mistake last time. Yeah, it's unif. My bad. I alway",
+              "ts": "04:28:00"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=8560s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "You haven't you've been chilling, haven't placed a single trade. You got some Starbucks. [music] I play GTA right now, but then I just go hang out with my girlfriend. That's it. I don't know. I can't wait till we get som",
+              "ts": "02:22:40"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=23353s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Sometimes the long term hypnotize me. Starbucks in the club. But yeah, finalized Zoom. If you're going to play any of the other ones, again, a couple names report tomorrow. Come on.",
+              "ts": "06:29:13"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1372s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "7. Tesla, Starbucks, I'm saying some consumer names are doing good. Fermi. I think Fermi is one of the only things that Leopold has. And then you guys know Leopold pretty much blew up again.",
+              "ts": "00:22:52"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=2770s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "but again, just kind of all the other rotations. Starbucks on the high. Again, I don't know, consumer names, those might start going up.",
+              "ts": "00:46:10"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SCHW",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 23,
+          "recentMentionCount": 23,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=10186s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Google Google chilled out too but yeah people are still loving oh brokers. All right. Did something else come out? No. IBKR and Schwab. Something might have happened in the financial side. I don't know. Did Ant release s",
+              "ts": "02:49:46"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=475s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Oh man. Schwab is very lag. Again, they just lagged me on the AMDs. I just moved to the other ones. I said, \"Fuck it. We'll get what we can.\" Again, make sure you get paid off of this. I've sold a decent amount. I'm tell",
+              "ts": "00:07:55"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=3640s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "Yeah, Thinker Swim is ripping on down detector and Schwab and Amazon. on IPO day, on new issue day, uh Target, some of those other ones. I",
+              "ts": "01:00:40"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2631s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "the post earnings. Schwab is dead apparently. I I made a trade a little bit ago. I haven't had an issue, but usually when one of you starts saying it, we start to hear it. So we'll find out. Again, a couple more",
+              "ts": "00:43:51"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=18810s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "Inventory drop 12% mark in the sharpest decline in three years hood and Schwab got a cheek way off of that. Yeah, I didn't even think about that. I just it's kind of crazy. So that sucks all these so all these companies ",
+              "ts": "05:13:30"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SCSC",
+      "name": "ScanSource, Inc.",
+      "price": 43.23,
+      "changePct": -4.7168,
+      "change": -2.14,
+      "volume": 539936,
+      "marketCap": 878651904,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SD",
+      "name": "SandRidge Energy, Inc.",
+      "price": 12.18,
+      "changePct": 0.8278,
+      "change": 0.1,
+      "volume": 495260,
+      "marketCap": 451966208,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SEI",
+      "name": "Solaris Energy Infrastructure, ",
+      "price": 70.745,
+      "changePct": 9.3262,
+      "change": 6.035,
+      "volume": 1253866,
+      "marketCap": 7064666112,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "SEIC",
@@ -8798,6 +18066,21 @@ window.WATCHLIST = {
         }
       ],
       "hasTtf": true,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SHLS",
+      "name": "Shoals Technologies Group, Inc.",
+      "price": 8.07,
+      "changePct": 6.746,
+      "change": 0.51,
+      "volume": 1466804,
+      "marketCap": 1359568256,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
       "hasTsm": false,
       "hasTtg": false
     },
@@ -8899,11 +18182,96 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 10,
+          "recentMentionCount": 10,
+          "videos": [
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=7511s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "It's like insurance is because again insurance doesn't get monetized. Yo why Shopify going nuts? Why do I feel like they're gonna have an anthropic integration or something? But yeah, Shopify is starting to go.",
+              "ts": "02:05:11"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=1467s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "but I'm throwing them in the list of they have less to gain off Nvidia, but we'll see how those factor in. Shopify, a couple more software names, like I'm saying, uh, healthcare or is it utilities and financials? We need",
+              "ts": "00:24:27"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=10531s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "both chips and Nvidia faded and then the rotation started to kick back up again. Anthropic reveals Shopify is building deeper claude integration expands third party screening tools. Flutter uh chop and pop. It's normal. ",
+              "ts": "02:55:31"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=4633s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "But yeah, cuz usually 10% is in small if it moved 20% every quarter than yeah but if I don't know the average there and -----------------I can't pull it up. Shop hack storefront hit by cybers fake checkout. Dude I know t",
+              "ts": "01:17:13"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=5682s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "if you have all your money and you put all your hope into that what the fuck just sold? Oh I forgot I put a fat ask on those spot a Shopify puts those filled Okay, Bubba His shop dumping that's weird",
+              "ts": "01:34:42"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "SIBN",
+      "name": "SI-BONE, Inc.",
+      "price": 24.95,
+      "changePct": -0.3196,
+      "change": -0.08,
+      "volume": 452109,
+      "marketCap": 1125571584,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK hynix Inc.",
+      "price": 127.46,
+      "changePct": 6.6611,
+      "change": 7.96,
+      "volume": 26184223,
+      "marketCap": 898813853696,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "SMCI",
@@ -8955,16 +18323,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 0,
+          "mentionCount": 20,
+          "recentMentionCount": 19,
           "videos": [
             {
-              "id": "GtAfp5HWtlY",
-              "title": "AMD, SMCI & CMG EARNINGS - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=GtAfp5HWtlY",
-              "bucket": "streams-title",
-              "date": null,
-              "snip": "AMD, SMCI & CMG EARNINGS - Stock Market LIVE, Live Trading, Stock News"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=4684s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "assume it's going to keep doing it. I know who is that SMCI. How bullish are people feeling? Bubba, that will tell you. All right, you're making a climb back to highs and celis and more biotechs again a couple of them. C",
+              "ts": "01:18:04"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=15248s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "another round now. Qualcomm. It's more chip related or tech, but I even see [&nbsp;__&nbsp;] SMCI up there. So SMCI just went red to green. Chips are running a little harder. Let's see if Nvidia goes. The US Forest Servi",
+              "ts": "04:14:08"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=6416s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Kroger uh TJX SMCI dumping. Uh oh, hot dog. SMCI on big volume. What's going to happen? Did we find out that they're selling chips illegally?",
+              "ts": "01:46:56"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=19472s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "elevate you and your family. Nvidia mega speed to be added to US commerce entity list. SMCI started going down and SanDisk. Why is Sandis dumping? So that's what I'm saying. And I think it's weird that so many people cho",
+              "ts": "05:24:32"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=2188s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "Depend how you look to it. SMCI, AMD, Broadcom, they came down a little bit. Still kind of holding. Low ticker is pretty active right now. Watch",
+              "ts": "00:36:28"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -8990,16 +18395,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
+          "mentionCount": 29,
+          "recentMentionCount": 28,
           "videos": [
             {
-              "id": "GrYlnzg6NTg",
-              "title": "Software Vs. Chips Vs. Staples - SEP 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=GrYlnzg6NTg",
-              "bucket": "description",
-              "date": "20260903",
-              "snip": "nings on the 2 dominant fields of IGV & SMH will play out interesting. Stream Alerts, "
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=11844s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Google again, Google, Anthropic, uh, Watch Micron, Broadcom, SMH. I mean, I feel like Nvidia has been kind of quiet throughout all this. It's literally Nvidia just looks like an opposite of Apple, sadly.",
+              "ts": "03:17:24"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=6537s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "reading longterm. Uh Shaz Energy, there's SMH. So again, Cyber was leading the way or software, but honestly, they're both up 22. Chips are up by a quarter. And then Cyber is still a big leader again. I mean, Paulo Alto ",
+              "ts": "01:48:57"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=3345s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "right in the middle. A lot of things look like this. So, go pull up uh IGV, go pull up SMH. You know, they obviously have their own percentages, but they've all kind of had this sell quick sell off in the morning, bounce",
+              "ts": "00:55:45"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1179s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "me, uh, software. So, they're kind of chilling. Uh, even cyber hasn't really moved. Again, SMH is down. NIVDA still within the doldrums here. And do I'm surprised Zoom is moving. Like I'm saying, I mean, your premiums",
+              "ts": "00:19:39"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=365s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "even think about that. Is it glitching? Because it literally will not film me on some of these AMDs. Oh, I forgot about these scammers. Your SMH. Oh my goodness. Oh my goodness, dude. Nothing's filling. Is my thing tweak",
+              "ts": "00:06:05"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -9096,11 +18538,63 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Long (said 'I've been long SMR' at new high)"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=20440s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "a row or you like back-to-back nine thousand percent or something something just stupid stupid portable date that was a NNE and I was a SMR I think SMR is a it's an interesting I don't like I like the product I don't lik",
+              "ts": "05:40:40"
+            },
+            {
+              "id": "1DXyZfrAuWA",
+              "title": "Bounce or Bust - OCT 19 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=1DXyZfrAuWA&t=22682s",
+              "bucket": "transcript",
+              "date": "20261019",
+              "snip": "how does that even all of it man? Yeah cororeweave they kind of coming up but again you had a new scale did a $40 billion deal I think with anthropic but then how is anthropic doing all this remember that was another par",
+              "ts": "06:18:02"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=3373s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "and then it dropped another 10 bucks and then you spent a month and a half there. Alo and SMR I like nuclear but I do think they've already went a lot and then I mean S both of those are not really confirmed. SMR I don't",
+              "ts": "00:56:13"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja, Inc.",
+      "price": 235.7,
+      "changePct": -0.5401,
+      "change": -1.28,
+      "volume": 1790341,
+      "marketCap": 33212841984,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "SNAP",
@@ -9198,11 +18692,137 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Bullish — constructive language in new clips"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 9,
+          "recentMentionCount": 9,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=12621s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "the lesson. So like don't sell the runners 10 years [music] minimum. The people who sold like Snapchat, they were like, \"Fuck that rule.\" And it worked for them, but they learned the wrong thing early. So it worked in th",
+              "ts": "03:30:21"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=12075s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "none of them had a board structured like that where you could remove the founder so easily I wish we could have done that with Snapchat for crying out loud then that [&nbsp;__&nbsp;] would be at 100 bucks still but yeah ",
+              "ts": "03:21:15"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=2296s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "shares. Apple [&nbsp;__&nbsp;] a Snapchat bubba. Where's MNA and Fizer? Fiser still chilling. Bradley Airlines, Boeing on the high. So, just watch chips. Again, more",
+              "ts": "00:38:16"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=19501s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "sister. But yeah, it's super super simple. We stick to the same plan. I mean you guys, you know, I still hold Snapchat. I still have everything, every single name. So like we said, I mean, at this point, uh our losses ar",
+              "ts": "05:25:01"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=13470s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "you take your 10 years minimum and hold it for 10 years minimum. Even if they were dog [&nbsp;__&nbsp;] you know why I say that? I still have Snapchat. I have one share of Beyond Meat. You have to live with it. Do not fa",
+              "ts": "03:44:30"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "SNDK",
+      "name": "Sandisk Corporation",
+      "price": 89.83,
+      "changePct": 5.2366,
+      "change": 4.47,
+      "volume": 141297172,
+      "marketCap": 102254829568,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 28,
+          "recentMentionCount": 28,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1311s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "morning. And then Am Dizzle. Well, hello Am Dizzle. SanDisk, Micron, uh where are the uh what's it called? What were they? Uh the coherence, the photonics plays. There was something. CLSK. Another Neocloud. I actually ha",
+              "ts": "00:21:51"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=10855s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "here when we started triggering more of the chips. And then Micron will probably follow next. So keep that in mind. And then your boy SanDisk, it was up a lot more but kind of lagging. And then the Carvana, huh? You guys",
+              "ts": "03:00:55"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=3693s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "IPO? Tada. Dude, SanDisk is getting insane. You guys know that? So, like I've even seen bearish people get excited about SanDisk. SanDisk has given up a lot of that rally, dude. So, now SanDisk is back at 60 bucks.",
+              "ts": "01:01:33"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=3170s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "[snorts] Not too cheap to play all this SanDisk. I like it as a company, but I mean I'm not, you know, I'm been the same you guys. I'm not any of these names that it's crazy because like you've just went through this wil",
+              "ts": "00:52:50"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=2442s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "liquidity if you get upside momentum that holds it'll be better than not again Micron and SanDisk actually SanDisk lagging a little I forgot Sanis split it. No, the timeline on the bounce is very quick. It doesn't It's n",
+              "ts": "00:40:42"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTsm": true,
+      "hasTtf": false,
+      "hasTtg": false
     },
     {
       "ticker": "SNOW",
@@ -9253,11 +18873,153 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Trade added (20-day MA catch-up)"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=2928s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "earnings, but more of the some of the other chips are on the low. And now there's Snowflake. That's earnings getting ready. But yeah, Dell, Adele, BNO, AXP on the low, too. Are Staples dropping more? They are. See, they ",
+              "ts": "00:48:48"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=3428s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "again, a couple more cyers and polyalti and brother fastly so proud of you. Snowflake has earnings too. I believe they're coming up there. Google again, Google on the high. Apple, Google and Apple are inversing at a very",
+              "ts": "00:57:08"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=2205s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "doing their thing. Checkpoint, Lidos, Snowflake, TCT. Is Radwware still at? Radwear is a banger, dude. STX big bounce too. Yeah, a little bit. I think all the chips I mean again even",
+              "ts": "00:36:45"
+            },
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=11580s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "innovation services which is a set of forward deployed engineers that are there to help you implement these systems faster. Now, uh, Snowflake has been investing very heavily into AI for many years across products like C",
+              "ts": "03:13:00"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=2974s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "Oh, I forgot about Microsoft. Don't forget about them. Even your boy Snowflake now. So, again, the big dogs in Cyber are going. And then the Laggers, they're already up, too. But you're kind of getting a bigger move on t",
+              "ts": "00:49:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "SOFI",
+      "name": "SoFi Technologies Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=4733s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "a fan. I told you I'm a bigot towards XRP. I'm very That's the That's the one thing that's one of the ones like I think I hate XRP more than SoFi. Actually, nobody's even asked me about SoFi in a minute now that I think ",
+              "ts": "01:18:53"
+            },
+            {
+              "id": "0GbXIyyKG6E",
+              "title": "2018 or 2016? - 11/6 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=0GbXIyyKG6E&t=1526s",
+              "bucket": "transcript",
+              "date": "20261106",
+              "snip": "today. They say this one's a banger, bro. It's a banger. SoFi Gold again win and a couple of other uh who else was there for earnings and unity had that offer. I don't know if they're going up as much.",
+              "ts": "00:25:26"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=667s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "pretty well. There's one more. And then they're all just benefiting off of low oil. Baba, Sofi, Schwab, where's financials? Financials are going up, too. That's another one. So, some of your rotation pockets are holding ",
+              "ts": "00:11:07"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=1252s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "wicked level. That's why I was like, damn. So, again, even some of these statements SoFi. Oh, sorry. XLF Boeing on the high. So, again, industrials too. Take a look at those. Those are kind of leading. XLU.",
+              "ts": "00:20:52"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=16297s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "decider with it. I do not f with Sofi. No, don't. I don't. I don't get down with Sofi, the play. I mean, if you missed it already today, I'll go over it uh",
+              "ts": "04:31:37"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SOLS",
+      "name": "Solstice Advanced Materials Inc",
+      "price": 65.59,
+      "changePct": 2.5004,
+      "change": 1.6,
+      "volume": 1852612,
+      "marketCap": 10311471104,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "SONY",
@@ -9320,6 +19082,21 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "SPB",
+      "name": "Spectrum Brands Holdings, Inc.",
+      "price": 80.63,
+      "changePct": -0.604,
+      "change": -0.49,
+      "volume": 481091,
+      "marketCap": 1855922560,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "SPLV",
       "name": "Invesco S&P 500 Low Volatility ",
       "price": 77.87,
@@ -9355,6 +19132,78 @@ window.WATCHLIST = {
       "hasTtf": false,
       "hasTsm": false,
       "hasTtg": true
+    },
+    {
+      "ticker": "SPOT",
+      "name": "Spotify Technology SA",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 19,
+          "recentMentionCount": 19,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=8231s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "identities. So, at least you're safe. Spotify. That's weird. Again, like I'm saying, every single one of these just got to do the opposite. Again, spy started going",
+              "ts": "02:17:11"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=12863s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "of uh you know staying consistent with it. It's a good day when you press shuffle and Spotify and Uncle Place. It's a glorious day. The Spotify gods have blessed you. All right, man. They don't I think they're all at bat",
+              "ts": "03:34:23"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=798s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "I mean it's the expectations are low like all of the other ones spotify billionaire Daniel Ek joins nuclear fusion startup dope dope dope dope Bitcoin sell and tell again all the chips kind of I mean when you look at it ",
+              "ts": "00:13:18"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=1111s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "So again, more consumer names. Spotify, Baba. Yeah, consumer discretionary is actually doing pretty well. Oh servers came back servers still up 12, but damn And then your boy Microsoft remember Wally world has earnings n",
+              "ts": "00:18:31"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=6309s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "Listen for five minute audio reports on the biggest winners and losers in the stock market. Subscribe to Stock Movers on Apple Podcast, Spotify, and anywhere you [music] listen. So, Scott, I I think one of the more impor",
+              "ts": "01:45:09"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "SPY",
@@ -9430,48 +19279,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 35,
-          "recentMentionCount": 4,
+          "mentionCount": 60,
+          "recentMentionCount": 25,
           "videos": [
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
-              "bucket": "description",
-              "date": "20260922",
-              "snip": "e after finally getting a 1% day on the SPY & 3% move on the NASDAQ. All eyes are on the o"
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=482s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "I think it's kind of funny. Kind of sad. where it leads us. Where are we? We're at 0.5 on the SPY, 0.55 on the NASDAQ,.16 on the Dow, three on the Russell. All right, Wolf. Uh, let's go to Nvidia again. XLP, those were t",
+              "ts": "00:08:02"
             },
             {
-              "id": "U-PjbFcykoU",
-              "title": "The Rumor Mill  - Stocks to Watch/MORNING PREP",
-              "url": "https://www.youtube.com/watch?v=U-PjbFcykoU",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1396s",
               "bucket": "transcript",
-              "date": "20250805",
-              "snip": "ive. As good as cash. No. Mhm. You like spy calls better. That's good. That's That's a statement, but I feel I"
+              "date": "20261130",
+              "snip": "are still holding up. IGV even held as well. There's Cyber now. TSM starting to go again. I think kind of led the way there. We'll see where it is. SPY still holding up. Apple not doing much. Amazon's going. Tesla's on t",
+              "ts": "00:23:16"
             },
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=10s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": " to visit visit. And then Dow down 0.5. SPY down or NASDAQ down 11 one. Spy down 6. Well, Sandis, Commander, a"
+              "date": "20261125",
+              "snip": "supposed to be higher. However, you are coming into this morning. Down 3% on the NASDAQ, down 2% on the SPY. You had a lot of things to digest. Uh, not only was there drama with Nvidia, although it sounded like good news",
+              "ts": "00:00:10"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=530s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": "look, it already came back up. So look, Spy did half a percent down, half a percent up. I was going to say if "
+              "date": "20261124",
+              "snip": "list. There it is. There it is. Where are we? Down 2.1 on the NASDAQ. Dow down by.3. Russell down.3. And SPY down one one and some change. Yeah, Dell's reacting to your boy uh your boy HPE. There's Guild, a couple",
+              "ts": "00:08:50"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=657s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "ing to have to get around this.4 on the SPY, 6 on the Russell, 6 on the NASDAQ, and then 7 on the boy uh the D"
+              "date": "20261123",
+              "snip": "I literally moved 10% down already. All right, Nvidia even chilled out here. I mean, you just sold off 10 bucks on Nvidia. I mean, SPY gave up 1%. I don't know where the NASDAQ is at. I mean, it's kind of crazy. All you ",
+              "ts": "00:10:57"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -9520,6 +19374,51 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "STRA",
+      "name": "Strategic Education, Inc.",
+      "price": 50.79,
+      "changePct": -5.1009,
+      "change": -2.73,
+      "volume": 261415,
+      "marketCap": 1111393280,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SUPN",
+      "name": "Supernus, Inc.",
+      "price": 30.54,
+      "changePct": -0.7797,
+      "change": -0.24,
+      "volume": 2595297,
+      "marketCap": 6343894016,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SWBI",
+      "name": "Smith & Wesson Brands, Inc.",
+      "price": 15.53,
+      "changePct": 3.0524,
+      "change": 0.46,
+      "volume": 678230,
+      "marketCap": 836036544,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "SWK",
       "name": "Stanley Black & Decker, Inc.",
       "price": 110.885,
@@ -9539,6 +19438,108 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "SWKS",
+      "name": "Skyworks Solutions Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=2751s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "Baba. Baba should be ripping, dude. Who would have thought, bro? Baba got so many [&nbsp;__&nbsp;] Nvidia chips. [laughter] They should be very bullish. Skyworks. Interesting. Why are they catching the bid off that one? ",
+              "ts": "00:45:51"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=8540s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "All right, high ticker again. I mean, Nvidia chilled out a little bit there. SMH is still going. DRAM, there's NXPI. Where's Amberella and Skyworks? All of these names are up four to 5%, man. If they're doing better, the",
+              "ts": "02:22:20"
+            },
+            {
+              "id": "viqOruC9cVU",
+              "title": "Midterm Hangover - 11/5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=viqOruC9cVU&t=931s",
+              "bucket": "transcript",
+              "date": "20261105",
+              "snip": "XHP. Oh yeah, I forgot energy too. Auto Desk, Skyworks, Peak Car, eBay. I know app is still going. Okay, those Nvidia is ripped finally. But I don't know how long it's going to last.",
+              "ts": "00:15:31"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=8907s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "names are pulling down the spy but the other [&nbsp;__&nbsp;] should be outweighing it. Shark ninja home builder Skyworks. Aren't they down 15? Jeez. Jeez. Eco is doing very good. All right, there it is a little bit. The",
+              "ts": "02:28:27"
+            },
+            {
+              "id": "DHVj2XrRPYM",
+              "title": "Option Expiration Shenanigans  - OCT 16 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DHVj2XrRPYM&t=602s",
+              "bucket": "transcript",
+              "date": "20261016",
+              "snip": "Yeah, the schwaz have a wide spread. Uh, Skyworks, where's IWM? So, IWM is even up by 0.1. Dow's up by point4. Nazi down 0.5. And then SPY is only up by 008. XLP",
+              "ts": "00:10:02"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "SYM",
+      "name": "Symbotic Inc.",
+      "price": 39.99,
+      "changePct": 3.3333,
+      "change": 1.29,
+      "volume": 2489393,
+      "marketCap": 24245237760,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TAK",
+      "name": "Takeda Pharmaceutical Company L",
+      "price": 22.66,
+      "changePct": -1.5639,
+      "change": -0.36,
+      "volume": 3548944,
+      "marketCap": 72396390400,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "TAP",
@@ -9606,6 +19607,36 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "TBBB",
+      "name": "BBB Foods Inc.",
+      "price": 66.93,
+      "changePct": -0.5498,
+      "change": -0.37,
+      "volume": 1320161,
+      "marketCap": 8069266432,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TBLA",
+      "name": "Taboola.com Ltd.",
+      "price": 2.1,
+      "changePct": 4.4776,
+      "change": 0.09,
+      "volume": 2514396,
+      "marketCap": 559173888,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "TDC",
       "name": "Teradata Corporation",
       "price": 36.07,
@@ -9625,6 +19656,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "TDS",
+      "name": "Telephone and Data Systems, Inc",
+      "price": 31.89,
+      "changePct": -0.2814,
+      "change": -0.09,
+      "volume": 898754,
+      "marketCap": 3483631616,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "TDW",
@@ -9748,24 +19794,6 @@ window.WATCHLIST = {
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
         },
         {
-          "id": "tsm",
-          "label": "TSM",
-          "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
-          "videos": [
-            {
-              "id": "s9NoKgTOx_w",
-              "title": "MRNA BREAKTHROUGH & BESSENT PUMP  - AUG 19 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=s9NoKgTOx_w",
-              "bucket": "description",
-              "date": "20260819",
-              "snip": "TJX & TGT earnings will define staples and the consumer,"
-            }
-          ],
-          "channelUrl": "https://www.youtube.com/@TheStockMarket"
-        },
-        {
           "id": "ttg",
           "label": "TTG",
           "name": "Tribeca Trade Group (Christian Fromhertz)",
@@ -9805,8 +19833,125 @@ window.WATCHLIST = {
         }
       ],
       "hasTtf": true,
-      "hasTsm": true,
+      "hasTsm": false,
       "hasTtg": true
+    },
+    {
+      "ticker": "THC",
+      "name": "Tenet Healthcare Corporation",
+      "price": 281.63,
+      "changePct": -1.6277,
+      "change": -4.66,
+      "volume": 891503,
+      "marketCap": 22414368768,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "THO",
+      "name": "Thor Industries, Inc.",
+      "price": 75.83,
+      "changePct": -4.7003,
+      "change": -3.74,
+      "volume": 971978,
+      "marketCap": 3926341120,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TJX",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 15,
+          "recentMentionCount": 15,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=1845s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "You're only at 83 oil. Where is Dixon? TJX. Who was the other one? There's a couple yesterday. Oh, Abbercrombie and then Urban. They're still actually in the gutter. Uh BG, we had those plays yesterday, too.",
+              "ts": "00:30:45"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=612s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "go. Who was the There was another uh earnings. Is it TJX? No, Kohl's. Again, Cole's still holding up 10. There's Meta on the high, but again, they're down from yesterday. Oh, the Burlington That just has a wide spread.",
+              "ts": "00:10:12"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=21336s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "I thought Burlington already reported. Am I tripping? Why did remember Burlington sold off or was it with TJ Maxx? Why don't you [&nbsp;__&nbsp;] with the futures? Uh I I used to a lot more. It just right now uh like the",
+              "ts": "05:55:36"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=10108s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "not yet. Then dollar still up. Anthropic again. You got TJX. You have one of you have Ross after the bell. Actually, where are the earnings?",
+              "ts": "02:48:28"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=286s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "you'll get volatility as these announcements come out. imating holds then watch TJX and Ross again they were one of them hasn't reported yet. I think Ross is tomorrow butdebian TJX already reported or Burlington but you ",
+              "ts": "00:04:46"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TLS",
+      "name": "Telos Corporation",
+      "price": 8.76,
+      "changePct": 1.979,
+      "change": 0.17,
+      "volume": 1737974,
+      "marketCap": 644148800,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "TLT",
@@ -9882,48 +20027,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 24,
-          "recentMentionCount": 5,
+          "mentionCount": 63,
+          "recentMentionCount": 39,
           "videos": [
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=594s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "ot one minute. One minute. I'm watching TLT, TBT, Medronic, FRVO. Those are the ones with news and info this m"
+              "date": "20261201",
+              "snip": "are agreeing with it so it's a very fascinating situation that you have here and then TLT I think was even down today you have oil there's this spy was a QQQ and spy are the name. Where are the cues?",
+              "ts": "00:09:54"
             },
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=7564s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": " uh all of Mag 7 is green. It should be TLT is even on the high again. You even have Netflix green. Google aga"
+              "date": "20261130",
+              "snip": "Oil's coming down too. Where's a dollar? Dollar's up still, dog. TLT is even kind of moving a little bit. And then biotech starting to slip. Uh even a little bit of summit. Shout out the lawn term. Yeah. A couple of othe",
+              "ts": "02:06:04"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=499s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": " So, yeah, that DVR might help you out. TLT on the high and then Korea. Micron. Oh, I don't know if our Micron"
+              "date": "20261125",
+              "snip": "Those should be down. Hey, man, I'll take it for now. TLT. Well, again, I mean, next level down. We might again, that's a bigger gap up on TLT today uh than you saw the uh other day on Friday. Remember it moved all day F",
+              "ts": "00:08:19"
             },
             {
-              "id": "ALWCPDE6pIM",
-              "title": "FOMC KEVIN WARSH LIVE- SEP 16 - Stock Market LIVE, Live Trading, Stock News #fed #fomc",
-              "url": "https://www.youtube.com/watch?v=ALWCPDE6pIM",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=5063s",
               "bucket": "transcript",
-              "date": "20260916",
-              "snip": "Like we said, it's leaning to green and TLT and oil on the low. So yeah, again, we saw it a little bit earlier"
+              "date": "20261124",
+              "snip": "liquidation [&nbsp;__&nbsp;] you were seeing last week is uh is is kind of doing it now. TLT R. Uhoh, hot dog. Oh, DKS kept going. Abivire keeps going. SEO on the high. We need to allocate more into health care for the l",
+              "ts": "01:24:23"
             },
             {
-              "id": "dtt_psrYkZU",
-              "title": "AI FEAR EVERYWHERE - SEP 14 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dtt_psrYkZU",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1913s",
               "bucket": "transcript",
-              "date": "20260914",
-              "snip": "wn. Get your 100% at the very least. Uh TLT, are we at 5% on the 10-year? And then again, you guys don't think"
+              "date": "20261123",
+              "snip": "Oxy and energy. I mean, I don't know where is oil. Oil's at 82 bucks. Then ZBH. Uh Boeing on the high. Let's see what TLT does. Making something free. We sell to get our initial investment back. 50% maybe",
+              "ts": "00:31:53"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -10018,6 +20168,147 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "KzJ4fH9sTU8",
+              "title": "THE EARNINGS ARE GOING CRAZY - OCT 27- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=KzJ4fH9sTU8&t=5253s",
+              "bucket": "transcript",
+              "date": "20261027",
+              "snip": "A blooming energy. Wow. Bubba TMO. Yeah, it's healthcare now. So, healthcare back to green that was stronger in the morning. Staples not as much. Chips are still holding up, but then uh IGV and uh Cyber caught up a littl",
+              "ts": "01:27:33"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=1303s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "And then you woke up to more of that today, and now some of these companies are making changes. Twist, again, TMO, these medical devices, and just like medical companies and drug companies. Abbot, Tana here, again they s",
+              "ts": "00:21:43"
+            },
+            {
+              "id": "qXHeRjvzdsM",
+              "title": "B-B-B-BEAR BREAKER - OCT 5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qXHeRjvzdsM&t=22965s",
+              "bucket": "transcript",
+              "date": "20261005",
+              "snip": "to kind of insane thermo fisher and then everybody's watching britter to see it all comes back to britterton",
+              "ts": "06:22:45"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TMUS",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=14947s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "now is not the time. Zoom. Yeah, Salesforce. I think the internet's going down, you guys. Little by little. AT&amp;T, T-Mobile. A good thing Panera resolved it. That was great. YouTube, Twitter, even Wells Fargo, Claude.",
+              "ts": "04:09:07"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=6619s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "Google, do you love me? Are you riding? Uh, T-Mobile on the high again. Nvidia starting to sell a little bit more. Kind of taking down SMH, but I want to say some of these other guys are still holding on. Yeah, that's fi",
+              "ts": "01:50:19"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=1226s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "So again, it could be some of these slower earnings until one of them does good. About T-Mobile, I don't think they're too bad. I have to look a little bit more into their balance sheet, but I mean, generally, they've be",
+              "ts": "00:20:26"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=2365s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "I didn't get my early bathroom brake I was a little hyped T-Mobile, you know, XLC communications you know they're down cause of appalling Google and meta I know T-Mobile was down too, but",
+              "ts": "00:39:25"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=21763s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "Now. That's the other one. Service Now, Clack, FedEx might do what UPS did. And then Chipotle. T-Mobile is an exciting one as well, just cuz they're down a lot. Communications have been mollywapped. And then Fortnite. Oh",
+              "ts": "06:02:43"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TNDM",
+      "name": "Tandem Diabetes Care, Inc.",
+      "price": 17.77,
+      "changePct": -8.0228,
+      "change": -1.55,
+      "volume": 2707629,
+      "marketCap": 1240236672,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "TOL",
       "name": "Toll Brothers, Inc.",
       "price": 150.1,
@@ -10039,6 +20330,51 @@ window.WATCHLIST = {
       "hasNpack": true
     },
     {
+      "ticker": "TOST",
+      "name": "Toast, Inc.",
+      "price": 34.26,
+      "changePct": -1.1826,
+      "change": -0.41,
+      "volume": 7105843,
+      "marketCap": 19905058816,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TRC",
+      "name": "Tejon Ranch Co",
+      "price": 16.66,
+      "changePct": -0.2992,
+      "change": -0.05,
+      "volume": 180078,
+      "marketCap": 450390624,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "TRGP",
+      "name": "Targa Resources, Inc.",
+      "price": 289.83,
+      "changePct": 3.3078,
+      "change": 9.28,
+      "volume": 3571366,
+      "marketCap": 62184185856,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "TROW",
       "name": "T. Rowe Price Group, Inc.",
       "price": 105.285,
@@ -10058,6 +20394,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "TRS",
+      "name": "TriMas Corporation",
+      "price": 37.81,
+      "changePct": -0.7351,
+      "change": -0.28,
+      "volume": 442026,
+      "marketCap": 1334128256,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "TS",
@@ -10154,48 +20505,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 39,
-          "recentMentionCount": 3,
+          "mentionCount": 75,
+          "recentMentionCount": 36,
           "videos": [
             {
-              "id": "UwZw1t6KwRM",
-              "title": "Unilateral Ceasefire EXTENSION - APR 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=UwZw1t6KwRM",
-              "bucket": "description",
-              "date": "20260422",
-              "snip": " first negotiation is technically over. TSLA, IBM, STX, & NOW report earnings after the be"
-            },
-            {
-              "id": "WL5H5t_ddZs",
-              "title": "Earnings Tension  - JULY 21 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WL5H5t_ddZs",
-              "bucket": "description",
-              "date": "20260721",
-              "snip": "y of the big earnings like GOOGL, INTC, TSLA & NOW this week. Stream Alerts, Stock & o"
-            },
-            {
-              "id": "psuIs5EJLwQ",
-              "title": "TSLA, GOOGL, NOW, IBM & TXN EARNINGS  - JULY 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=psuIs5EJLwQ",
-              "bucket": "description",
-              "date": "20260722",
-              "snip": "THE BIG DAY OF EARNINGS! TSLA, GOOGL, NOW, IBM & TXN report after hours wit"
-            },
-            {
-              "id": "OGoK19posS8",
-              "title": "CHINESE AI  - JULY 18 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=OGoK19posS8",
-              "bucket": "description",
-              "date": "20260720",
-              "snip": "y of the big earnings like GOOGL, INTC, TSLA & NOW this week. Stream Alerts, Stock & o"
-            },
-            {
-              "id": "U-PjbFcykoU",
-              "title": "The Rumor Mill  - Stocks to Watch/MORNING PREP",
-              "url": "https://www.youtube.com/watch?v=U-PjbFcykoU",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1297s",
               "bucket": "transcript",
-              "date": "20250805",
-              "snip": "h play number two. But play number one, Tesla, I got a good pickup on it this morning. Uh, they were up, came "
+              "date": "20261201",
+              "snip": "plays. You got S&amp;P Manufacturing PMI again. 15 minutes you'll get the ISM. And now Tesla, I think, and then Spy. Spy is at the high, my friends. Good morning. And then Am Dizzle. Well, hello Am Dizzle. SanDisk, Micro",
+              "ts": "00:21:37"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=34s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "we'll find out. It's been very historic. We actually got a lot to deal with this week. You're already hearing about Tesla mergers and SpaceX. You're going to get Jensen tomorrow. You're going to get data at the end of th",
+              "ts": "00:00:34"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=1726s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "early, you guys. It's only been 20 minutes. I mean, yeah, people were talking SpaceX Tesla that didn't helped. Anthropic back to its low of yesterday. I think everyone's still reacting to everything else. Then Nvidia at ",
+              "ts": "00:28:46"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=544s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Yeah, Dell's reacting to your boy uh your boy HPE. There's Guild, a couple of biotechs, Tesla, Amazon. Again, most of the Mag 7 uh is into the red right now. There's Googly again. Apple even too. Uh Take Two getting a bi",
+              "ts": "00:09:04"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=1523s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "detrimental, but that could be a little secondary. Tesla on the low. Where's SpaceX? If we're talking trillion dollar IPOs, I'm surprised this one's uh not",
+              "ts": "00:25:23"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -10293,40 +20649,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 5,
-          "recentMentionCount": 4,
+          "mentionCount": 25,
+          "recentMentionCount": 20,
           "videos": [
             {
-              "id": "n80EhIwXngU",
-              "title": "Greenlight - AUG 3 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=n80EhIwXngU",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=12427s",
               "bucket": "transcript",
-              "date": "20260803",
-              "snip": " Trump urges Chevron to cut oil prices. TSMC restores production at Kumamoto plant. Te. Are we just ripping? I"
+              "date": "20261201",
+              "snip": "on anything Bitcoin, but like I'm saying, both ways. Both ways for now or you wait. Time is of the essence. TSM, a couple more chips. Again, Amazon's continuing. I actually I made that free. I stopped looking at it. They",
+              "ts": "03:27:07"
             },
             {
-              "id": "i6h9ixyFwL0",
-              "title": "Bessent Wants A SQUEEZE (No Bessent) - SEP 10 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=i6h9ixyFwL0",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1391s",
               "bucket": "transcript",
-              "date": "20260910",
-              "snip": "erwise be upstream? You know, obviously TSMC would never tell you. I mean, they would never say something like"
+              "date": "20261130",
+              "snip": "your boy Leopold. And then more chips now. I mean, chips are still holding up. IGV even held as well. There's Cyber now. TSM starting to go again. I think kind of led the way there. We'll see where it is. SPY still holdi",
+              "ts": "00:23:11"
             },
             {
-              "id": "NXY7lXyT3iI",
-              "title": "BULL MARKET BUFFETT  - AUG 10 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=NXY7lXyT3iI",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=11843s",
               "bucket": "transcript",
-              "date": "20260810",
-              "snip": "idia. Uh but we didn't even mention yet Taiwan semi sales. &gt;&gt; You should talk about it at the high. It's"
+              "date": "20261125",
+              "snip": "Fill TSM meta again. I already got rid of those unfortunately. No, bro. That's a fat ass move. I'm telling you, I wish I I don't know. I'm going to chalk it up to the holidays, but yeah, dude. I wish we had a a good",
+              "ts": "03:17:23"
             },
             {
-              "id": "bAz1ZAzK3y0",
-              "title": "AI, Yen & Oil  - SEP 9 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=bAz1ZAzK3y0",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=14662s",
               "bucket": "transcript",
-              "date": "20260909",
-              "snip": "ces uh to secure AI chip test capacity. TSMC to qualify something with or without you. Ah, Nvidia popped off t"
+              "date": "20261124",
+              "snip": "I still have all that cash from SWVX. Yeah, I guess Asmill and TSM those are foreign names. So technically that's why you give a good enough price, Bubba. We can make a negotiation, you know. Not a problem.",
+              "ts": "04:04:22"
+            },
+            {
+              "id": "jOSpwPiLIzw",
+              "title": "NVDA In Correlation Land",
+              "url": "https://www.youtube.com/watch?v=jOSpwPiLIzw&t=1182s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Uh but yeah they people they brought up things they even mentioned like the people of TSMC. They had leadership there come in at the office again that was mainly because of uh you know the relationship with clients. They",
+              "ts": "00:19:42"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -10373,6 +20742,69 @@ window.WATCHLIST = {
       "hasTtf": true,
       "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "TTD",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=2940s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "but we will see. trade desk is also down. All right. Well, you're going a little lower. I don't know if that's uh why",
+              "ts": "00:49:00"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=6165s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "kind of affect their business model going forward. &gt;&gt; Uh okay, one more. Where'd you go? &gt;&gt; One more is the trade desk. That's ticker TTD. Trade desk shares are down as much as 2% this morning. Uh but those s",
+              "ts": "01:42:45"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=3844s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "TTD. Trade desk lost year won't be rescued by earnings, analysts say. I don't see anything on TTD. Yeah, it was up 8% on nothing this morning.",
+              "ts": "01:04:04"
+            },
+            {
+              "id": "wFjwsYUZUug",
+              "title": "NFP PAYROLLS (BOND VOLATILITY) - OCT 2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=wFjwsYUZUug&t=13823s",
+              "bucket": "transcript",
+              "date": "20261002",
+              "snip": "the Apple's latest update blocks trade desk highly probable they'll fix itWisconsin But that's easier again. This was reported older. Yeah, the driving force to get inflation below to oil",
+              "ts": "03:50:23"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "TTE",
@@ -10464,6 +20896,78 @@ window.WATCHLIST = {
       "hasTtg": false
     },
     {
+      "ticker": "TWLO",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 13,
+          "recentMentionCount": 13,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=5318s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "the same time. I love it. These guys have changed the world. God, we should vote him again to make more changes. IGV now Twilio too again. I mean, Panther I think is helping it. Polyalti. OMH Twilio is Twilio still down",
+              "ts": "01:28:38"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=15626s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "red again. Software sold off 4% [music] brothers. Yeah. And now you got Twilio, Snow, Crowd, again, some of the other smaller ones.",
+              "ts": "04:20:26"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=2765s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "other ones. Oh, wait. Twilio on the high. Remember Twilio? That's software. I feel like we haven't seen too many of those yet. Check MDB and a few others. Hut 34 billion cloud deal. Risk of termination. Oh, that's not go",
+              "ts": "00:46:05"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=3407s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "election, that that would be a very good sign. Uh otherwise very bad sign Twilio MDB. Oh, Twilio's ripping. Are they still down on earnings? Oh, they came up a decent amount. China can invade to get ahead of AI. Our syst",
+              "ts": "00:56:47"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=3715s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "XLV somehow up. I know I think you need a chip rip or everybody else goes you know one or anotherocolate we need something Twilio again Trember Twilio was the bad earnings FN that post earnings still going. Geez so yeah ",
+              "ts": "01:01:55"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "TXG",
       "name": "10x Genomics, Inc.",
       "price": 58.21,
@@ -10534,16 +21038,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 3,
-          "recentMentionCount": 1,
+          "mentionCount": 9,
+          "recentMentionCount": 6,
           "videos": [
             {
-              "id": "psuIs5EJLwQ",
-              "title": "TSLA, GOOGL, NOW, IBM & TXN EARNINGS  - JULY 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=psuIs5EJLwQ",
-              "bucket": "description",
-              "date": "20260722",
-              "snip": "AY OF EARNINGS! TSLA, GOOGL, NOW, IBM & TXN report after hours with a few others. After mo"
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=15201s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "again. All these chips. I mean some of Is that WDC green or what was that? Oh, I just pulled one up. Yeah, TXN is in the green for crying out loud. My goodness. But yeah, usually you just like slightly melt up during Tha",
+              "ts": "04:13:21"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1787s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "last week so that's big like I'm saying the amount of 6enters that I see in healthcare and biotech is massive WDC and uh TXN near the low memory watch out for that and then there's MNA into the thick of it into the thick",
+              "ts": "00:29:47"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=7542s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "You know, buying something cheaper and at a better price. I don't know what's going on with Shopify. That's kind of a皮 grip and then you got TXN on the high Ger. You're right. It is time to do push ups. So chatadonia we'",
+              "ts": "02:05:42"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=1239s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "ARM had a headline. Oh, remember you have core weave after the bell today. So Q's are on the high. SMH, TXN again. pretty much see what Nvidia does cuz see if you get a rotation of all the other chip makers, aka everybod",
+              "ts": "00:20:39"
+            },
+            {
+              "id": "9JUEM3ifi6c",
+              "title": "WEEBLE WOBBLE SMCI SPCX OIL - OCT 21 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9JUEM3ifi6c&t=240s",
+              "bucket": "transcript",
+              "date": "20261021",
+              "snip": "We'll find out. Then you got TXN, LRCX earnings today. Keep an eye on crowd and then watch XLV, XLP. But see if they kind of unwind a little bit.",
+              "ts": "00:04:00"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -10595,6 +21136,21 @@ window.WATCHLIST = {
         "mid-momentum-pullback"
       ],
       "packCount": 2,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "U",
+      "name": "Unity Software Inc.",
+      "price": 51.32,
+      "changePct": 2.0278,
+      "change": 1.02,
+      "volume": 7901131,
+      "marketCap": 22777288704,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -10665,10 +21221,65 @@ window.WATCHLIST = {
             }
           ],
           "channelUrl": "https://www.youtube.com/@Thetradingfraternity"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 31,
+          "recentMentionCount": 31,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=14719s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "guys uh like just It happens all the time with Mercury's. The tires always disinflate. Uber with a pop and Door Dash. A little bit on Lift, too. My Okay. On this channel, my top ones were Bloomberg, the White House, Uncl",
+              "ts": "04:05:19"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=9457s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "other moves. Uh Uber, you had Lyft popping up too again. Industrial had a move, but they're Yeah, Lift and Uber are kind of going crazy. turned 25 today. Oh, you mother effer. Thanks for the wisdom and knowledge.",
+              "ts": "02:37:37"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=7522s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "Trump Labor finalizes sweeping gig worker rule. Uh, check Uber and Door Dash and all that. Those didn't really move. Turn 27 today. Wow.",
+              "ts": "02:05:22"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=1354s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "So that's kind of the the problem with all of this. And he lived, you guys are calling uber, a couple of small caps are going, where's the staples? Again, the video lower. So that's not good. The Broadcoms came down.",
+              "ts": "00:22:34"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1451s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "new price, but VIX is hitting some new ones. You got a couple things lifting. Uber just dumped. Again, industrials are actually doing quite good. Baba. Ooh, Baba's back to 87. Hello, China. I think are we still up on it?",
+              "ts": "00:24:11"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": false
     },
     {
@@ -10726,16 +21337,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
+          "mentionCount": 23,
+          "recentMentionCount": 22,
           "videos": [
             {
-              "id": "VKBJE_t72Mg",
-              "title": "NFLX EARNINGS - JULY 16 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=VKBJE_t72Mg",
-              "bucket": "description",
-              "date": "20260716",
-              "snip": " Traders digest the retail sales data & UNH earnings. Stream Alerts, Stock & options "
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=6373s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Well, at least we're staying pinned here near the low. It's been uh just shy of two hours. 30 minutes till Euro close. A little less. again. UNH started running. You think bonds forced the feuds and now the only way to u",
+              "ts": "01:46:13"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2272s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "McDonald? Where is a Bibsy Colola? Humana, Sigma. So again, remember all of these, dude, these names are all down 5%. If anything, UNH, they had a little bit of a recovery yesterday, but yeah, they haven't moved as much ",
+              "ts": "00:37:52"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=1096s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "his resignation.\" All of that other [&nbsp;__&nbsp;] So, uh, yeah, it's kind of crazy. Elijah, Lily, uh, some of the again, healthcare, you got UNH and, uh, Sigma, the Star Medicare stuff was not good. Bradley [screaming",
+              "ts": "00:18:16"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=4970s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Microsoft's waiting on IGV and all those it has had some effect even pull and there's UNH getting clobbed Even Molina bro, fuck. I still kept that last Molina but that went upProsecut 500%",
+              "ts": "01:22:50"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=425s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "crush rules. Molina was up earlier. Just reacted at the bell. Again, you had like UNH, Humana, those all got hit a little bit harder and then TEM was considered the winner. TEM",
+              "ts": "00:07:05"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -10790,16 +21438,131 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 1,
-          "recentMentionCount": 1,
+          "mentionCount": 19,
+          "recentMentionCount": 18,
           "videos": [
             {
-              "id": "Jbq_6hfhlFU",
-              "title": "Korea Kollapse- JULY 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=Jbq_6hfhlFU",
-              "bucket": "description",
-              "date": "20260728",
-              "snip": "aler earnings & The Fed decision. BA, UPS & KO Earnings in the morning Stream Alerts, "
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=9943s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Uh, tap just flushed and bud. I don't know if this is from the conferences, but and then FedEx and UPS. FedEx had a headline with the Boeing stuff and then your boy uh UPS was moving a second ago. What's up with that? An",
+              "ts": "02:45:43"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=22716s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "years. And then if you were able to make money on it, like woohoo, even better. UPS And DJT on the low at three bucks. Oh no. VSTM Dell may pull a Intel. Wow. It's a good reminder.",
+              "ts": "06:18:36"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1755s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "And then Apple, baba. Apple want to play along. All right, you got one move. You UPS, baba. All right, I mean if we could get some direction here, it's not your favorite ones. Staples have gone green. Healthcare not much",
+              "ts": "00:29:15"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=6119s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "again. WDC memory is just still kind of doing good. UPS. What a fascinating time to be alive, Chad. Don't you think?",
+              "ts": "01:41:59"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=572s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "your NVOs. That's even post earnings. I know Amazon's killing it. Amazon. Apple did very good. There's UPS as well. UPS actually getting a real big bid. And FedEx again. Utilities went down. That they are catching some o",
+              "ts": "00:09:32"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "URI",
+      "name": "United Rentals, Inc.",
+      "price": 1079.76,
+      "changePct": 3.589,
+      "change": 37.41,
+      "volume": 772249,
+      "marketCap": 66855055360,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "USO",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 4,
+          "recentMentionCount": 4,
+          "videos": [
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=18924s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "Where's the Russell? So again, everything running with that. I know USO is getting murdered off of that. I want to see where the inverse oil plays. Yeah, oil's already down a lot.",
+              "ts": "05:15:24"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=9177s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "Brent oil reverses losses trading near 117 a barrel. Yeah, USO BNO on the high. SPY right above Ty. It sucks. I mean, if we dump here, you might your odds of 7 hours to nowhere will skyrocket. If I had to buy something r",
+              "ts": "02:32:57"
+            },
+            {
+              "id": "1DXyZfrAuWA",
+              "title": "Bounce or Bust - OCT 19 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=1DXyZfrAuWA&t=4718s",
+              "bucket": "transcript",
+              "date": "20261019",
+              "snip": "it's going to be either mag seven or it's going to be uh chips and then oil's on the high again at least USO futures look a little calmer Uh, see that's the other part of the equation and bonds. Kamico, uh, again, I don'",
+              "ts": "01:18:38"
+            },
+            {
+              "id": "N64WULKo_O0",
+              "title": "ITS THE FIRST OF THE MONTH (ISM MANUFACTURING) - OCT 1 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=N64WULKo_O0&t=5243s",
+              "bucket": "transcript",
+              "date": "20261001",
+              "snip": "Already October A.A.O.I again now USO This way we haven't even got one of those Senior official to channel 12 three carrier groups possible by end of November",
+              "ts": "01:27:23"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -10865,6 +21628,78 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "UVXY",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 20,
+          "recentMentionCount": 20,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=4381s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "it. I all everything's going to still show up at the same times. That's my take on it. So, it's very contrarian because Whoa, spy dog. You just had UVXY bottom out and literally where literally VIX just started hitting t",
+              "ts": "01:13:01"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=388s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "leading the way at high. So we'll see for now it is getting the safe haven bid but watch that watch the bonds watch UVXY just again the same rotation elements and then again your chips and video they're going to probably",
+              "ts": "00:06:28"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=3803s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "other names uh look like that. All right, Nvidia down, SPY, low ticker picking up, UVXY on the high. Uh, watch XLV and XLP. My G I ripped into video too early. I know I did yesterday too, even before the pop. But like I'",
+              "ts": "01:03:23"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=3122s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "Uh, where's the VIX? SQ on the high. So, low ticker. Welcome to Soggy Land. UVXY still down. Dollar came up a little bit. There's INSM.",
+              "ts": "00:52:02"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=11727s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Spied chills from there. So again, maybe watch the UVXY. That might give us some signals here, but unfortunately, stillricted the box then.",
+              "ts": "03:15:27"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
       "ticker": "V",
       "name": "Visa Inc.",
       "price": 425.09,
@@ -10883,6 +21718,66 @@ window.WATCHLIST = {
         "mid-momentum-pullback"
       ],
       "packCount": 3,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VCEL",
+      "name": "Vericel Corporation",
+      "price": 61.05,
+      "changePct": -0.5214,
+      "change": -0.32,
+      "volume": 760002,
+      "marketCap": 3115367424,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VFC",
+      "name": "V.F. Corporation",
+      "price": 20.8,
+      "changePct": -6.5169,
+      "change": -1.45,
+      "volume": 13532223,
+      "marketCap": 8187692544,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VIA",
+      "name": "Via Transportation, Inc.",
+      "price": 46.26,
+      "changePct": -3.9053,
+      "change": -1.88,
+      "volume": 1788658,
+      "marketCap": 3806822656,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VIRT",
+      "name": "Virtu Financial, Inc.",
+      "price": 58.13,
+      "changePct": 1.4839,
+      "change": 0.85,
+      "volume": 1341300,
+      "marketCap": 12599448576,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -10970,6 +21865,138 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "VLO",
+      "name": "Valero Energy Corporation",
+      "price": 339.65,
+      "changePct": 3.1148,
+      "change": 10.26,
+      "volume": 4538361,
+      "marketCap": 94723088384,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VLY",
+      "name": "Valley National Bancorp",
+      "price": 14.04,
+      "changePct": -1.6118,
+      "change": -0.23,
+      "volume": 8409147,
+      "marketCap": 7718711296,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VNOM",
+      "name": "Viper Energy, Inc.",
+      "price": 43.07,
+      "changePct": 2.8169,
+      "change": 1.18,
+      "volume": 1002175,
+      "marketCap": 22462251008,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv Holdings Co",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=432s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "All right, give it a sec. Coherent, where's Bloom Energy? Yeah, Bloom Energy and VRT. Those started to pop up. VRT lagged a little bit. Oh, and then Constellation got merckked. Dang, bro. It's already December, chat. I m",
+              "ts": "00:07:12"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=3114s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "Okay. See if we get another chip run. They're all kind of coming up. VRT the bloom down five. Without Jensen, they're nothing. Well, everyone's been saying that leading into",
+              "ts": "00:51:54"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=4190s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "Where does that put sprouts on the yearly? Damn, that's still their 2024 price. They just went nutty. VRT. So again, that one's continuing from yesterday. Again, check Bloom and all those other ones.",
+              "ts": "01:09:50"
+            },
+            {
+              "id": "htvZglldcVY",
+              "title": "FOMC LIVE @ 2:30PM EST - Kevin Warsh Sucks - OCT 28 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=htvZglldcVY&t=215s",
+              "bucket": "transcript",
+              "date": "20261028",
+              "snip": "good day. Go back to bed if you don't believe. Okay, we got three minutes. So, I'd watch VRT and then uh AP. Those were the good ones on earnings. There was a couple of other ones and keep an eye on utilities IBB and the",
+              "ts": "00:03:35"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=4196s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "do, my friend. So, don't if you're going to wait for me, you will you will fall behind. Do I think VRT is dead? No, I think they're good. Uh, was that the one? Somebody brought one energy play that dropped recently. I do",
+              "ts": "01:09:56"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "VSNT",
+      "name": "Versant Media Group, Inc.",
+      "price": 35.83,
+      "changePct": 0.2238,
+      "change": 0.08,
+      "volume": 2505684,
+      "marketCap": 4897699328,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "VST",
       "name": "Vistra Corp.",
       "price": 126.36,
@@ -11000,11 +22027,192 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Leader — 'continues to chug higher'"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 19,
+          "recentMentionCount": 19,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1096s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "right now. Where's the other energy ones like Vistra and then constellation? So yeah, these some of these are even lagging. A and then Bloom Energy is just ripping. It's crazy. See, the premiums were higher in the mornin",
+              "ts": "00:18:16"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=2471s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "be wrong. Uh and then again, Netflix and then SHA. See if just Bloom and Constellation and VST if those go up. Otherwise, keep an eye on chips. Chips are just holding. They're not coming down. Same thing with software an",
+              "ts": "00:41:11"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=2146s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "What was the other one? Is it VST again? Bloom just got the upgrade. Where's Aam?",
+              "ts": "00:35:46"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=4147s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "names. Talon, I think Bloom might still be up. Bloom just keeps going. Hab CG VST. Come on. A A That was the ghetto one. And then there's more Marvel. Microsoft looks horrendous, but we still ask why.",
+              "ts": "01:09:07"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=977s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "And then there's NIVA now off the bottom. Where's our boy Bloom? Where's VST again? Caterpillar. Remember, they killed that Caterpillar last week, too. I don't know if that's up. Yeah, those plays are still down, but the",
+              "ts": "00:16:17"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "VZ",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 19,
+          "recentMentionCount": 19,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=3341s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "now. Google on the high. You got a couple now couple of communications and then Poly Alti just ripped and then yeah, Verizon and all those are down earlier. I don't know. A couple of staples are trying to catch a bid too",
+              "ts": "00:55:41"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=7229s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Oh, I haven't looked at down detector today. That's funny Verizon went up but a couple of Microsoft issues blue sky. I don't know Some of you guys on blue sky you might be Yeah, it's nothing like yesterday or the last al",
+              "ts": "02:00:29"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2173s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "you had to execute kind of at perfect times to to exit. Reddit on the high and then Verizon, Watch Telecom actually. I haven't seen Yeah, XLC is up. Again, Meta is starting to move now and Google and Amazon, it seems lik",
+              "ts": "00:36:13"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=16360s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "pretty much be it. But a lot of things are down today. Verizon, I don't know. Are you on Verizon? Well, Verizon, AT&amp;T, and T-Mobile are all going down. And now Instagram. How will you get your sock updates? Oh no.",
+              "ts": "04:32:40"
+            },
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=1852s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "the ability to all you, buddy. All you CSX, what about CLX? And then Verizon comms, XLC. XLV is dumping right now. XLC is trying to go up. So again, watch Google and Meta Unity on the low. Take two still holding up. Wher",
+              "ts": "00:30:52"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "W",
+      "name": "Wayfair Inc",
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=3772s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "Where's your boy Niveda? Oh, Wayfair. That's a second random ass pop I've seen today. Again, Wayfair is 2.6 on one candle. Oh, very expensive option. They're jacking up the premiums, but the spreads",
+              "ts": "01:02:52"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=3585s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "[laughter] I was shocked when I looked at it. It's like [&nbsp;__&nbsp;] Wayfair, HomeGoods. I I bet you TJ Maxx is in that [&nbsp;__&nbsp;] But yeah, I mean, anything related to building a home, literally. Not just like",
+              "ts": "00:59:45"
+            },
+            {
+              "id": "fEnwZUmWdgM",
+              "title": "BRAZIL GOES BUST - OCT 26- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=fEnwZUmWdgM&t=2720s",
+              "bucket": "transcript",
+              "date": "20261026",
+              "snip": "They're not doing too hot. And then core we even nibbit started to stop moving. Wayfair on the low spy t are we about to I forgot that Mondays it was like three Mondays ago we had an exciting Monday but the last two Mond",
+              "ts": "00:45:20"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "WAB",
@@ -11030,6 +22238,132 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "WBD",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=10608s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "It opened at 110. All right, we're going Fastly. More cyber Netflix hires a Warner Bros. dude. Brother Fastly, good for you, man. Yes, new member. Get longterm. Why else would you be here? No long term, bro. Google. I th",
+              "ts": "02:56:48"
+            },
+            {
+              "id": "CRshDfpNvTk",
+              "title": "CPI (Bond Volatility) - OCT 14 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=CRshDfpNvTk&t=8062s",
+              "bucket": "transcript",
+              "date": "20261014",
+              "snip": "Wait, why do I have $100 in the long term? Oh, they got rid of our WBD. I thought they were going to give us Sky Dance. They just gave you cash for your WBD. TLT on the high.",
+              "ts": "02:14:22"
+            },
+            {
+              "id": "qXHeRjvzdsM",
+              "title": "B-B-B-BEAR BREAKER - OCT 5 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qXHeRjvzdsM&t=4587s",
+              "bucket": "transcript",
+              "date": "20261005",
+              "snip": "everything in the you know I'm sorry I'm very tempted to do the Iran voice P sky and Warner Bros you guys are asking about that it's on the high IBM with theーティ candle to actually double candles it's done this a couple t",
+              "ts": "01:16:27"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "WDAY",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 12,
+          "recentMentionCount": 12,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=2024s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Hello. There's CRM, even Oracle. But yeah, a couple of software names. Who was the one who reported? Workday. Workday might even go green again. They had earnings. You have Bank of England daily and then you have more ha",
+              "ts": "00:33:44"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2020s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Even Nike is up blah blah again Costco, XLP again. Couple software names, CRM, Workday, into it now. Snow, Adobe software starting to wake up. Alny, that's another biotech. Remember, they haven't been doing too hot. They",
+              "ts": "00:33:40"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=6644s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "I mean,play keeps climbing. Workday, Adobe. Couple of software names are coming down. and",
+              "ts": "01:50:44"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=8369s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "Yeah. I guess can't complain too much. Okay. Well, again, workday on the low. What the [&nbsp;__&nbsp;] is that? Workday dumping kind of random. And then again, you have a big oil move. That's what I'm saying. You know, ",
+              "ts": "02:19:29"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=9315s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "I made the conchaks free free free. Oh, yeah Workday on the high as well too That's either gonna be a dud or a rumor think it's just a dud It's not getting the big candles",
+              "ts": "02:35:15"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "WEAT",
@@ -11073,6 +22407,93 @@ window.WATCHLIST = {
         }
       ],
       "hasTtf": true,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "WFC",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=2549s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "habibi. Okay. Yen down. TTD banks or at least Wells Fargo and then oil still on the high. So there's Summit. I ripped those. But GG's if you want to push it on some bio",
+              "ts": "00:42:29"
+            },
+            {
+              "id": "RxbfHjofauw",
+              "title": "JENSEN IS COMING BACK!? - 11/15 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RxbfHjofauw&t=13006s",
+              "bucket": "transcript",
+              "date": "20261115",
+              "snip": "just skyrocketed individuals. Chase, Bank of America, Zell, Wells Fargo, Square Spaces down to... within the next 12 months. So you can build@@@@@@@@",
+              "ts": "03:36:46"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=14951s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "down, you guys. Little by little. AT&amp;T, T-Mobile. A good thing Panera resolved it. That was great. YouTube, Twitter, even Wells Fargo, Claude. Uh oh, you guys don't remember. You don't I don't want to even remind you",
+              "ts": "04:09:11"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=7404s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "just like he was kind of the last guy you would expect. That's why that's why I think it was more surprising. Uh Wells Fargo again. Spy coming down here to T-W. Nvidia still work. They're hoing the premium on Nvidia. So,",
+              "ts": "02:03:24"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=15704s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "Oh, is it NRXP? But even then they're clapped. Marvel on the low and then Wells Fargo. Wells Fargo getting a candle. I mean, banks have already been on fire today, but not necessarily any of them moving right now. Wells ",
+              "ts": "04:21:44"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "WGO",
+      "name": "Winnebago Industries, Inc.",
+      "price": 31.66,
+      "changePct": -3.6519,
+      "change": -1.2,
+      "volume": 647758,
+      "marketCap": 901558464,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
       "hasTsm": false,
       "hasTtg": false
     },
@@ -11133,48 +22554,53 @@ window.WATCHLIST = {
           "id": "tsm",
           "label": "TSM",
           "name": "Stock Market Live",
-          "mentionCount": 19,
-          "recentMentionCount": 5,
+          "mentionCount": 59,
+          "recentMentionCount": 40,
           "videos": [
             {
-              "id": "dgDvqBOYElQ",
-              "title": "THE FIRST OF THE MONTH  - SEP 1 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dgDvqBOYElQ",
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=8588s",
               "bucket": "transcript",
-              "date": "20260901",
-              "snip": "d now the spy chilling out. It's funny. Walmart's like one of the only staples going up. Microsoft down. IGV c"
+              "date": "20261201",
+              "snip": "put. Very fascinating. &gt;&gt; Very very fascinating. Well, give you some propaganda. &gt;&gt; Sparky for Walmart. You know, they they all have them and they're getting into uh consumers minds earlier through that. But ",
+              "ts": "02:23:08"
             },
             {
-              "id": "WO93Klrg7Uw",
-              "title": "CHINA, META, LEOPOLD, KOREA  - SEP 22 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=WO93Klrg7Uw",
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1558s",
               "bucket": "transcript",
-              "date": "20260922",
-              "snip": "ck program. What happened? Abby, Amgen, Walmart. Again, part of some of these staple rotations, man. Well, I w"
+              "date": "20261130",
+              "snip": "pretty good the free free ones are still down but if you played any on that one where We flipped it. Those are back up. Walmart down 24. What about McDon now? And again, this could be some of the window dressing end of t",
+              "ts": "00:25:58"
             },
             {
-              "id": "HGfQiCNwqmY",
-              "title": "UH OH BOND DOG - SEP 28 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=HGfQiCNwqmY",
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=16189s",
               "bucket": "transcript",
-              "date": "20260928",
-              "snip": "ly, but a few of them. And then you had Walmart. XLP now might be back in the green. And then SPY right back a"
+              "date": "20261125",
+              "snip": "and Micron again and Apple and BSX and everything. Uh, actually Walmart, McDonald's, some of the staples, they're chilling again. They're actually taking another leg, too. So, yeah, you got enough juice from the big dogs",
+              "ts": "04:29:49"
             },
             {
-              "id": "ALWCPDE6pIM",
-              "title": "FOMC KEVIN WARSH LIVE- SEP 16 - Stock Market LIVE, Live Trading, Stock News #fed #fomc",
-              "url": "https://www.youtube.com/watch?v=ALWCPDE6pIM",
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=804s",
               "bucket": "transcript",
-              "date": "20260916",
-              "snip": " AAL. That's it. They needed us to bite Walmart. And then McDonald's, too, off the bottom a little bit. Oh yea"
+              "date": "20261124",
+              "snip": "poles drop and pop. Oh, Walmart. Those old Walmarts are still up. Uh the Apple put premiums dropped to 20 and surprisingly the Metas are still up too. SQ on the high. So NASDAQ's into",
+              "ts": "00:13:24"
             },
             {
-              "id": "dtt_psrYkZU",
-              "title": "AI FEAR EVERYWHERE - SEP 14 - Stock Market LIVE, Live Trading, Stock News",
-              "url": "https://www.youtube.com/watch?v=dtt_psrYkZU",
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=862s",
               "bucket": "transcript",
-              "date": "20260914",
-              "snip": "re by your boy McDonald's or excuse me, Walmart, XLV, XLE, XLU. There's a lot down still. I mean, it's interes"
+              "date": "20261123",
+              "snip": "options. So that thing's going to be a little cuckoo. Cuckoo for Cocoa Puffs. Uh where are the staples? Like Walmart, there's Proctor Gamble. Yeah, we'll see. So far, you've only had a couple of green candles to start. S",
+              "ts": "00:14:22"
             }
           ],
           "channelUrl": "https://www.youtube.com/@TheStockMarket"
@@ -11223,6 +22649,21 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "WSE",
+      "name": "Wise Group plc",
+      "price": 11.73,
+      "changePct": -0.6774,
+      "change": -0.08,
+      "volume": 1849370,
+      "marketCap": 11285068800,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "WTS",
       "name": "Watts Water Technologies, Inc.",
       "price": 360.53,
@@ -11237,6 +22678,21 @@ window.WATCHLIST = {
         "lynch-fast-grower-garp"
       ],
       "packCount": 1,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "WWW",
+      "name": "Wolverine World Wide, Inc.",
+      "price": 26.03,
+      "changePct": 0.1539,
+      "change": 0.04,
+      "volume": 1435138,
+      "marketCap": 2136720256,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -11291,11 +22747,225 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=14316s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Intel even going up. Look at this guy. 355 XBI industrial is all looking everything, dude. Dog, we're only down half a percent right now. Do you guys understand that? You're about to gap fill. Maybe Wednesday is always g",
+              "ts": "03:58:36"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=694s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "bidding expense blah XBI biotechs are actually getting a bid. Chron. Hello Angelie. I know DraftKing or not DraftKings DKS. The thing was Foot Locker. That's what people liked about it",
+              "ts": "00:11:34"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=556s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "Russell is down by 0.1 and then Dow is down. Eli Lilly and XBI, hello. How are you? Again, Staple, who's the other one, TJX was the other really?",
+              "ts": "00:09:16"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=4849s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "are all on the high again. XBI now Eli Liy Biotech again. There's everything, bro. Telling you, Equal Weight, I'm surprised Equal Weight's not up more, but NASDAQ's 28, SPY's up two, Equal Weights up by 18, Russell 22, a",
+              "ts": "01:20:49"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=23575s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "a whole headline. XBI or BI again. Biotech's into the close low key. You know, the ones we have aren't moving as much. Actually, I have one, but yeah, IBB's ripping into the close. That one lagged a little bit today. Rem",
+              "ts": "06:32:55"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "XFOR",
+      "name": "X4 Pharmaceuticals, Inc.",
+      "price": 3.07,
+      "changePct": -0.6472,
+      "change": -0.02,
+      "volume": 674261,
+      "marketCap": 313488608,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "XLB",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1161s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "something with materials in the morning. I didn't think it was that big, but those are starting to go. I mean, keep in mind XLB it own little industry. XLP chilling. XLV again that came up nice.5 biotechs are green chips",
+              "ts": "00:19:21"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1748s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "to some of the photonic stuff. There's materials. Dog, where's Caterpillar? Yeah, XLB on the high. And then Apple, baba. Apple want to play along. All right, you got one move. You UPS, baba. All right, I mean if we",
+              "ts": "00:29:08"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=3786s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "homebuilders and staples that are kind of holding up. Where's materials and industrials? Industrials are down. XLB materials are still up. So yeah, you're going to let this work through and we'll find out because if chip",
+              "ts": "01:03:06"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=10166s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "I see a nut baba MDT. Yeah, XLB, XLI, uh even utilities. But yeah, industrial again, Clavio, bigger volume on that. I don't have a headline on it. I don't even have anything linked to it.",
+              "ts": "02:49:26"
+            },
+            {
+              "id": "F5ZGVJqzTa4",
+              "title": "EARNINGS BEGIN  - OCT 20 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=F5ZGVJqzTa4&t=1769s",
+              "bucket": "transcript",
+              "date": "20261020",
+              "snip": "forgot. XLF is the other part of today. I keep forgetting that. I mean, again, you still have XLB, XLU. There's SK Highix. MNA is on the low. So, biotech actually bounced on this too on Friday. They didn't. I know oil is",
+              "ts": "00:29:29"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "XLC",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 11,
+          "recentMentionCount": 11,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1744s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "there's Meta. Even Airbnb, Bubba. Wow. Carvana, Fizer, Netflix, BA, all of them. Everything. XLC, XLV, you name it. It's like a smaller move, but you have genuinely most more names up than not. That's what it feels like.",
+              "ts": "00:29:04"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=2882s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "yeah, it's [&nbsp;__&nbsp;] It's the whole fun bunch of XLP and then XLV. They're just taking turns. Oh, I guess XLC, too. And then Amazon's about to go green. Yeah, communications. Uh that's even with Google down by 0.5",
+              "ts": "00:48:02"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=9380s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Alab still going. That was moving when we started pushups. Uh who was the other one? XLC, XLV, XLF. They are all up. I want is everything in the green? Only thing red is consumer non-durables on the NASDAQ. Yeah. Who's c",
+              "ts": "02:36:20"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=2060s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "again, Staples, XLV, XLF's not too bad. XLC came down. I mean, again, that's Google and Meta. Oh my gosh, these are expensive, Bubba.",
+              "ts": "00:34:20"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=2177s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Reddit on the high and then Verizon, Watch Telecom actually. I haven't seen Yeah, XLC is up. Again, Meta is starting to move now and Google and Amazon, it seems like they all took a candle. Apple is leading the way. Micr",
+              "ts": "00:36:17"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "XLE",
@@ -11346,10 +23016,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Constructive — 'Made a new high' (2026-10-31); 'inside bullish type day for XLE' (2026-10-19)"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 22,
+          "recentMentionCount": 22,
+          "videos": [
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=1530s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "and then especially Neo cloud and energy. I mean technically I think your XLE is even just getting brought up by it but yeah those are fire to start and again from uh what happened uh from the cash open till now or like ",
+              "ts": "00:25:30"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=1835s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Oh my goodness. Okay, XLE starting to go up. I mean, that could help stabilize the spy. You're only at 83 oil. Where is Dixon? TJX. Who was the other one? There's a couple yesterday. Oh,",
+              "ts": "00:30:35"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1880s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "software names as well. It's not like software is doing the worst. But you got XLE, XLP, XLU, XLV, XLF. Everything but SMH is pretty much on the high. Oh, wow. A Fiser blah. Wow. Why you do these at Fiser Bur said he cov",
+              "ts": "00:31:20"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=12390s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "membersonly video that says real time. again. XLP and XL uh XLE are the only ones red. Wow, Chad. Well, wasn't that fun? Now you just got to sit through the rest of the day.",
+              "ts": "03:26:30"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=914s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "bit, but not today Baba. XLE. I mean, XLE is not even up that much. I guess granite oil still below 87. Spy still within the opening candle, only down by a quarter. IGV. Where's IBM? That's down. Where's Quali World?",
+              "ts": "00:15:14"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -11419,11 +23144,138 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 33,
+          "recentMentionCount": 33,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=5808s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "your boy TLT moves, city Russian ties investigation, watch the rest of XLF, see if they end up going down. Oh, too. Watch if oil comes down. So again, maybe the next move that is something to keep your eye out for. TLT",
+              "ts": "01:36:48"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1880s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "software names as well. It's not like software is doing the worst. But you got XLE, XLP, XLU, XLV, XLF. Everything but SMH is pretty much on the high. Oh, wow. A Fiser blah. Wow. Why you do these at Fiser Bur said he cov",
+              "ts": "00:31:20"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=9380s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Alab still going. That was moving when we started pushups. Uh who was the other one? XLC, XLV, XLF. They are all up. I want is everything in the green? Only thing red is consumer non-durables on the NASDAQ. Yeah. Who's c",
+              "ts": "02:36:20"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=2060s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "on anything that has strength. And again, Staples, XLV, XLF's not too bad. XLC came down. I mean, again, that's Google and Meta.",
+              "ts": "00:34:20"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=2523s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": ", the broad coms that's a lot of things kind of have that same move. Some just had it more than not. Crazy part is staples are still red. XLV is still red. XLF. So, with any of these chip names in software rotate, that's",
+              "ts": "00:42:03"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "XLI",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=7817s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "just in case. Spy came again. Energy is climbing subtly here. None of your literally XLI was your only rotation and then utilities. Utilities are actually really solid. Everything else kind of chilled out.",
+              "ts": "02:10:17"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=5237s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "All right, Bloom Energy. Now again, XOU might be getting clobbed off of this. No, they got a bid. It's going to be XLI. That one's down, too. And then again, watch if any of these come down. You're up on every play in th",
+              "ts": "01:27:17"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=4568s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "And then Google on the low. XLI is your early winner of the day. A couple things. XLV is trying to hold up two staples again, gave back yesterday.",
+              "ts": "01:16:08"
+            },
+            {
+              "id": "RqEgwvh2YZU",
+              "title": "Midterm Mania - 11/2 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=RqEgwvh2YZU&t=7654s",
+              "bucket": "transcript",
+              "date": "20261102",
+              "snip": "Where's McKessan? 3M was up. Industrials XLI is killing it, dude. Very fascinating. Do you make all these cheat sheets or did you research it? Uh, a mix of all of",
+              "ts": "02:07:34"
+            },
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=21934s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "And then Spy or Nasdaq set a record down day in terms of points, XLI, XLU. XLV went down, energy held, oil drop bad a dollar it's still green",
+              "ts": "06:05:34"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
     },
     {
       "ticker": "XLK",
@@ -11456,10 +23308,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 7,
+          "recentMentionCount": 7,
+          "videos": [
+            {
+              "id": "unZjpLdue0I",
+              "title": "CoreSAVE - 11/11 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=unZjpLdue0I&t=8743s",
+              "bucket": "transcript",
+              "date": "20261111",
+              "snip": "an extracurricular MP. All right. XLK Tech Chattonia. It's only a third higher than where we opened. NASDAQ only up by 6. We're still in the candle. 760 is good though. You're now you're into the first candle now. Best c",
+              "ts": "02:25:43"
+            },
+            {
+              "id": "DjfIcbkJ6rA",
+              "title": "Hold or fold - 11/10 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=DjfIcbkJ6rA&t=9572s",
+              "bucket": "transcript",
+              "date": "20261110",
+              "snip": "All right, Staples are really running. It's chips in technology pretty much. Uh what XLK Yeah, discretionaries are actually kind of holding up a little better. But yeah, I think it's your Amazon's, Google, even Meta migh",
+              "ts": "02:39:32"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=2973s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "but just Chinese spy does not that doesn't have a good ring to it. Uh Korea XLK chips are still going, dog. Hi. I like some of the chip play Bubba, but now some of these up a lot.",
+              "ts": "00:49:33"
+            },
+            {
+              "id": "9EIGJmLpUQc",
+              "title": "Weeping Wednesday - 11/4 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=9EIGJmLpUQc&t=1728s",
+              "bucket": "transcript",
+              "date": "20261104",
+              "snip": "down again. Homebuilders premium still up, but those chilled out now. Now there's Google. See if we do a XLK pop. Where's IWM? IWM chilled out too. So, if anything, the spy looks a little better. Keep in mind, you haven'",
+              "ts": "00:28:48"
+            },
+            {
+              "id": "mTGkKFdNQ4s",
+              "title": "MIDTERM MALARKEY - 11/3 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=mTGkKFdNQ4s&t=1141s",
+              "bucket": "transcript",
+              "date": "20261103",
+              "snip": "green now is gonna say. But yeah, IGV as well trying to come back up chips or the ones still leading XLK. Holy fuck we're back. I will see, blah blah. We have a lot in store, blah blah a lot in store, you know, we are go",
+              "ts": "00:19:01"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": false,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -11527,10 +23434,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 39,
+          "recentMentionCount": 39,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=492s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "NASDAQ,.16 on the Dow, three on the Russell. All right, Wolf. Uh, let's go to Nvidia again. XLP, those were those were also in the money and then they fell out there. Palanter, why is Palanter rocketing? Hello, Palant. Y",
+              "ts": "00:08:12"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=675s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "moved a bunch of biotechs. I don't know if you guys know. Again, technically you hit a new high here. A couple staples are running. XLP is dropping, but I swear I just saw a couple. No, I think it's just more Neocloud an",
+              "ts": "00:11:15"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=453s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "I think those fizers might have hit. It's only up 0.1. So again, just see some of the XLV if it's not too strong. Yeah, XLV is already down. XLP got a good bid in the morning by 04. Remember that was 2% yesterday. Where'",
+              "ts": "00:07:33"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=830s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "Russell's actually in the green. Uh into it again, Best Buy still going up as well. Again, all the staples are still holding. Abberrombie, XLP's taking a candle. And then again, Apple. So Apple is now green. Microsoft in",
+              "ts": "00:13:50"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=931s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Take two. They are. Yeah, take two already dumped off the morning again. XLP, XLV, they're actually all in the green for now. I don't I don't know if today is a more of a broader day. We'll find out here in a little bit.",
+              "ts": "00:15:31"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -11622,10 +23584,65 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 32,
+          "recentMentionCount": 32,
+          "videos": [
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=11581s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "Now everything everything's going up, though. This is not just chips again. XLP XLU just got a fat candle. I'm looking for some premiums. Again, we already got a good flip by being early to that, but yeah, if we get anot",
+              "ts": "03:13:01"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=1880s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "software names as well. It's not like software is doing the worst. But you got XLE, XLP, XLU, XLV, XLF. Everything but SMH is pretty much on the high. Oh, wow. A Fiser blah. Wow. Why you do these at Fiser Bur said he cov",
+              "ts": "00:31:20"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=15527s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "Apple holding Cyber didn't die. I mean, even XLV. XLU came up too and XLF. Oh, they cut me out. Hello.",
+              "ts": "04:18:47"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=12177s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "I still like that coming into next year, but then I don't know. Let me see where my remaining cyber plays go and maybe when I'm ready, maybe I moved some of that money into there because the XLU XLU stayed up, but the pr",
+              "ts": "03:22:57"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=1337s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "NASDAQ is only down 0.5. Dow is in the green. So again see if any of these rotations kick into gear. XLU is doing great. Uh healthcare is in the red. Staples are right at the break even. I mean financials even went red t",
+              "ts": "00:22:17"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -11703,11 +23720,153 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Mentioned — insufficient stance evidence"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 40,
+          "recentMentionCount": 40,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=1164s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "those are starting to go. I mean, keep in mind XLB it own little industry. XLP chilling. XLV again that came up nice.5 biotechs are green chips are still up by6 that's your leader and then uh software is right at break e",
+              "ts": "00:19:24"
+            },
+            {
+              "id": "S4am9uc_PM8",
+              "title": "The WORST November in DECADES - 11/30- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=S4am9uc_PM8&t=852s",
+              "bucket": "transcript",
+              "date": "20261130",
+              "snip": "year, even end of this year, how everything played out. Uh, literally, you know, just what the staples do, these rotations. You even have a XLV down right now as well. So, we'll find out. But it's actually 1% is not too ",
+              "ts": "00:14:12"
+            },
+            {
+              "id": "alA2BfWExWs",
+              "title": "PCE & TURKEY - 11/25- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=alA2BfWExWs&t=453s",
+              "bucket": "transcript",
+              "date": "20261125",
+              "snip": "I think those fizers might have hit. It's only up 0.1. So again, just see some of the XLV if it's not too strong. Yeah, XLV is already down. XLP got a good bid in the morning by 04. Remember that was 2% yesterday. Where'",
+              "ts": "00:07:33"
+            },
+            {
+              "id": "qhibPUcoSSc",
+              "title": "Is the Jensen Ban Enough? - 11/24- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=qhibPUcoSSc&t=904s",
+              "bucket": "transcript",
+              "date": "20261124",
+              "snip": "All right. Again, Zoitis, Biotech, Labu is on the high. Biotech are kind of going insane. So again, I mean, XLV kind of lagged the last few days. You got communications, you got some of these rotations. There's SPY. So a",
+              "ts": "00:15:04"
+            },
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=725s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Again, SPY is already sold off like what maybe 1% already. So you are getting some moves. XLV staples are down. I don't know where that other one is. Okay. I sold the staple puts from f I didn't fill all of them. All rig",
+              "ts": "00:12:05"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
+    },
+    {
+      "ticker": "XLY",
+      "name": null,
+      "price": null,
+      "changePct": null,
+      "change": null,
+      "volume": null,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 8,
+          "recentMentionCount": 8,
+          "videos": [
+            {
+              "id": "hyleKBqOq6U",
+              "title": "JENSEN PRIVATE TESTIMONY - 12/1- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=hyleKBqOq6U&t=5024s",
+              "bucket": "transcript",
+              "date": "20261201",
+              "snip": "bonds in the dollar have been very disagreeable with this rally. XLY some consumers Schumer elected majority leader Punch Bowl UNNG. Oh, I forgot. I didn't remember oil started chilling out but then it still",
+              "ts": "01:23:44"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=1549s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "KM Qualcomm Tapestry. That's a consumer name. Where's XLY? That's an interesting Bubba. Is the IPO after midday? It'll come in a",
+              "ts": "00:25:49"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=1418s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "Fermi was one of them. Nike and Lululemon, TJX, DG, XLY, consumer names are coming up. Yeah, see if Staples could go. There's Celsius. So again, every consumer food play. Lowe's, HD is starting to pick back up.",
+              "ts": "00:23:38"
+            },
+            {
+              "id": "sgSSmmIU13Y",
+              "title": "MORE Jensen Accusations - NVDA VOLATILITY - 11/12 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=sgSSmmIU13Y&t=13438s",
+              "bucket": "transcript",
+              "date": "20261112",
+              "snip": "normal. He kind of makes sense. XLY. Uh oh, hot dog. Why are consumer discretionary going down? That's weird. Again, low ticker starting to pick up.",
+              "ts": "03:43:58"
+            },
+            {
+              "id": "rvLr58fVd60",
+              "title": "Jensen Got Caught - 11/9 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=rvLr58fVd60&t=5017s",
+              "bucket": "transcript",
+              "date": "20261109",
+              "snip": "of the other days where I was saying if everything sold off no rotations you would know it was risk off today you're not only getting SMH not only XLK XLY it's literally everything XLP is barely green healthc care which ",
+              "ts": "01:23:37"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
+        }
+      ],
+      "hasTtf": false,
+      "hasTsm": true,
+      "hasTtg": false
+    },
+    {
+      "ticker": "XMTR",
+      "name": "Xometry, Inc.",
+      "price": 114.68,
+      "changePct": 3.1573,
+      "change": 3.51,
+      "volume": 461618,
+      "marketCap": 6609915904,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "XOM",
@@ -11782,10 +23941,47 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Bought a little (watching for weekly breakout)"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 3,
+          "recentMentionCount": 3,
+          "videos": [
+            {
+              "id": "FE6dxjUeY5Y",
+              "title": "SPOOKY SELL OFF - OCT 30 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=FE6dxjUeY5Y&t=4513s",
+              "bucket": "transcript",
+              "date": "20261030",
+              "snip": "That people with this weren down spy ripping ran ones. Exxon CEO, UAE production return to levels consistent. UAE being booked but sales is delayed by constraints. Binance rebuilding withdraw not switching it back till i",
+              "ts": "01:15:13"
+            },
+            {
+              "id": "8iFNtdos4iY",
+              "title": "Biotechs & Big Earnings - OCT 29 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=8iFNtdos4iY&t=11518s",
+              "bucket": "transcript",
+              "date": "20261029",
+              "snip": "Go do a push-up. But the best part about all of it, Tesla was not on the ESG index. And then Exxon was like one of the top [laughter] Oh, y'all really don't y'all don't even give a [&nbsp;__&nbsp;] about the evidence, hu",
+              "ts": "03:11:58"
+            },
+            {
+              "id": "tP69U--a7hs",
+              "title": "Oui Oui Wobble - OCT 8 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=tP69U--a7hs&t=12752s",
+              "bucket": "transcript",
+              "date": "20261008",
+              "snip": "recently. But haha, even before this news, top stocks in the S&P in terms of upside contribution were Apple, Exxon and Philip Okinawas. Okay, that's defense defense and defense and it sort of Arpaio in right now. We're r",
+              "ts": "03:32:32"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
     },
     {
@@ -11835,6 +24031,36 @@ window.WATCHLIST = {
       "hasTtg": true
     },
     {
+      "ticker": "XPRO",
+      "name": "Expro Ltd",
+      "price": 12.32,
+      "changePct": -0.565,
+      "change": -0.07,
+      "volume": 1098204,
+      "marketCap": 1377290880,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "XYZ",
+      "name": "Block, Inc.",
+      "price": 80.26,
+      "changePct": 4.1796,
+      "change": 3.22,
+      "volume": 10698665,
+      "marketCap": 48518934528,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
       "ticker": "YMM",
       "name": "Full Truck Alliance Co. Ltd.",
       "price": 9.165,
@@ -11849,6 +24075,21 @@ window.WATCHLIST = {
         "cyclical-quality"
       ],
       "packCount": 1,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
+    },
+    {
+      "ticker": "YOU",
+      "name": "Clear Secure, Inc.",
+      "price": 56.78,
+      "changePct": 1.9207,
+      "change": 1.07,
+      "volume": 1795383,
+      "marketCap": 8566704640,
+      "packIds": [],
+      "hasNpack": true,
       "sources": [],
       "hasTtf": false,
       "hasTsm": false,
@@ -11874,6 +24115,21 @@ window.WATCHLIST = {
       "hasTsm": false,
       "hasTtg": false,
       "hasNpack": true
+    },
+    {
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp.",
+      "price": 34.35,
+      "changePct": 2.8135,
+      "change": 0.94,
+      "volume": 4800340,
+      "marketCap": 8775015424,
+      "packIds": [],
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "ZM",
@@ -12040,330 +24296,66 @@ window.WATCHLIST = {
           ],
           "channelUrl": "https://www.youtube.com/@cfromhertz33",
           "stance": "Watching — monitoring / setup language"
+        },
+        {
+          "id": "tsm",
+          "label": "TSM",
+          "name": "Stock Market Live",
+          "mentionCount": 9,
+          "recentMentionCount": 9,
+          "videos": [
+            {
+              "id": "vuYWJq-PB2o",
+              "title": "Fake out or follow through - 11/22- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=vuYWJq-PB2o&t=692s",
+              "bucket": "transcript",
+              "date": "20261123",
+              "snip": "Where are the other ones? Good morning indeed. And then where's software again? You got the Zscaler buyout. IGV is up three, man. And then again, it's good if Core Wee and his other ones. So pretty much uh if like you ge",
+              "ts": "00:11:32"
+            },
+            {
+              "id": "Usw0Vlt0Dj4",
+              "title": "ANTHROPIC IPO - ANT STOCK - 11/19- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=Usw0Vlt0Dj4&t=12177s",
+              "bucket": "transcript",
+              "date": "20261119",
+              "snip": "standalone ones your PaloAltos your crowd strikes even zscaler which is much smaller in market size but it also has a pretty large platform by comparison to",
+              "ts": "03:22:57"
+            },
+            {
+              "id": "j5XXprJDak0",
+              "title": "Wobbly Wednesday - 11/18- Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=j5XXprJDak0&t=14970s",
+              "bucket": "transcript",
+              "date": "20261118",
+              "snip": "all right well again another like big round of cyber like the big guys net zscaler those are all starting to move now perfect financial times leopold ashenbrenner is plotting an audacious bid to revive situational awaren",
+              "ts": "04:09:30"
+            },
+            {
+              "id": "dPU-CfKeKJ8",
+              "title": "The BIGGEST EARNINGS IN DECADES - NVDA Q3 - 11/17 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=dPU-CfKeKJ8&t=3588s",
+              "bucket": "transcript",
+              "date": "20261117",
+              "snip": "dude, in [&nbsp;__&nbsp;] wild wild fashion. Oh, Zscaler. This was their earnings 160. See another Uh let's see. Yeah, waste connection. I don't see anything.",
+              "ts": "00:59:48"
+            },
+            {
+              "id": "-9zc2ltgk44",
+              "title": "The NVDA Polycule - 11/13 - Stock Market LIVE, Live Trading, Stock News",
+              "url": "https://www.youtube.com/watch?v=-9zc2ltgk44&t=5575s",
+              "bucket": "transcript",
+              "date": "20261113",
+              "snip": "that was probably the fastest one i like zscaler uh... astd actuallyanswered their kind of uh... i mean again they have a crazy valuation",
+              "ts": "01:32:55"
+            }
+          ],
+          "channelUrl": "https://www.youtube.com/@TheStockMarket"
         }
       ],
       "hasTtf": true,
-      "hasTsm": false,
+      "hasTsm": true,
       "hasTtg": true
-    },
-    {
-      "ticker": "CIB",
-      "name": "Grupo Cibest S.A.",
-      "price": 83.83,
-      "changePct": -1.0155,
-      "change": -0.86,
-      "volume": 413462,
-      "marketCap": 19797753856,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GLBE",
-      "name": "Global-E Online Ltd.",
-      "price": 37.91,
-      "changePct": -0.7072,
-      "change": -0.27,
-      "volume": 1633353,
-      "marketCap": 6367643648,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CGAU",
-      "name": "Centerra Gold Inc.",
-      "price": 19.34,
-      "changePct": 1.5223,
-      "change": 0.29,
-      "volume": 251479,
-      "marketCap": 3745612800,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AMAL",
-      "name": "Amalgamated Financial Corp.",
-      "price": 47.94,
-      "changePct": -1.1954,
-      "change": -0.58,
-      "volume": 171212,
-      "marketCap": 1424055296,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PLMR",
-      "name": "Palomar Holdings, Inc.",
-      "price": 163.96,
-      "changePct": -2.1543,
-      "change": -3.61,
-      "volume": 443024,
-      "marketCap": 4311320064,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "IBN",
-      "name": "ICICI Bank Limited",
-      "price": 36.48,
-      "changePct": 0.5236,
-      "change": 0.19,
-      "volume": 5925809,
-      "marketCap": 131064094720,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PIPR",
-      "name": "Piper Sandler Companies",
-      "price": 61.88,
-      "changePct": -1.7466,
-      "change": -1.1,
-      "volume": 773200,
-      "marketCap": 4349173760,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AEM",
-      "name": "Agnico Eagle Mines Limited",
-      "price": 169.95,
-      "changePct": -1.9331,
-      "change": -3.35,
-      "volume": 3814419,
-      "marketCap": 85917622272,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PCTY",
-      "name": "Paylocity Holding Corporation",
-      "price": 177.845,
-      "changePct": -1.7594,
-      "change": -3.185,
-      "volume": 126552,
-      "marketCap": 9241415680,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "B",
-      "name": "Barrick Mining Corporation",
-      "price": 35.71,
-      "changePct": -1.8012,
-      "change": -0.655,
-      "volume": 10990272,
-      "marketCap": 58158481408,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "RMD",
-      "name": "ResMed Inc.",
-      "price": 239.2,
-      "changePct": -1.5314,
-      "change": -3.72,
-      "volume": 1979344,
-      "marketCap": 33645170688,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "NEM",
-      "name": "Newmont Corporation",
-      "price": 105.56,
-      "changePct": -1.2258,
-      "change": -1.31,
-      "volume": 8401411,
-      "marketCap": 109697236992,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "WSE",
-      "name": "Wise Group plc",
-      "price": 11.73,
-      "changePct": -0.6774,
-      "change": -0.08,
-      "volume": 1849370,
-      "marketCap": 11285068800,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "IAG",
-      "name": "Iamgold Corporation",
-      "price": 17.14,
-      "changePct": -1.1534,
-      "change": -0.2,
-      "volume": 5084206,
-      "marketCap": 9713238016,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KGC",
-      "name": "Kinross Gold Corporation",
-      "price": 19.45,
-      "changePct": -1.2189,
-      "change": -0.24,
-      "volume": 9372922,
-      "marketCap": 22912843776,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LPG",
-      "name": "Dorian LPG Ltd.",
-      "price": 47.45,
-      "changePct": 2.5502,
-      "change": 1.18,
-      "volume": 137296,
-      "marketCap": 2038607488,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DECK",
-      "name": "Deckers Outdoor Corporation",
-      "price": 83.42,
-      "changePct": -4.0488,
-      "change": -3.52,
-      "volume": 18552240,
-      "marketCap": 11134900224,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AU",
-      "name": "AngloGold Ashanti PLC",
-      "price": 79.38,
-      "changePct": -3.2187,
-      "change": -2.64,
-      "volume": 4261546,
-      "marketCap": 40156975104,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GFI",
-      "name": "Gold Fields Limited",
-      "price": 35.6,
-      "changePct": -2.1978,
-      "change": -0.8,
-      "volume": 3699356,
-      "marketCap": 31494823936,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SKHY",
-      "name": "SK hynix Inc.",
-      "price": 127.46,
-      "changePct": 6.6611,
-      "change": 7.96,
-      "volume": 26184223,
-      "marketCap": 898813853696,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DK",
-      "name": "Delek US Holdings, Inc.",
-      "price": 54.14,
-      "changePct": 1.3099,
-      "change": 0.7,
-      "volume": 1802879,
-      "marketCap": 3281650176,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BKE",
-      "name": "Buckle, Inc. (The)",
-      "price": 43.4,
-      "changePct": -2.2743,
-      "change": -1.01,
-      "volume": 554593,
-      "marketCap": 2235635712,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KRT",
-      "name": "Karat Packaging Inc.",
-      "price": 34.1,
-      "changePct": 3.4901,
-      "change": 1.15,
-      "volume": 389448,
-      "marketCap": 682144128,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MPC",
-      "name": "Marathon Petroleum Corporation",
-      "price": 371.64,
-      "changePct": 3.2907,
-      "change": 11.84,
-      "volume": 3357733,
-      "marketCap": 101190983680,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PBF",
-      "name": "PBF Energy Inc.",
-      "price": 59.05,
-      "changePct": 2.7671,
-      "change": 1.59,
-      "volume": 3832068,
-      "marketCap": 7164249088,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "HPQ",
-      "name": "HP Inc.",
-      "price": 30.66,
-      "changePct": -4.6345,
-      "change": -1.49,
-      "volume": 18116697,
-      "marketCap": 27648911360,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "NRIX",
-      "name": "Nurix Therapeutics, Inc.",
-      "price": 14.7,
-      "changePct": -0.1359,
-      "change": -0.02,
-      "volume": 4795618,
-      "marketCap": 1605972224,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "IT",
-      "name": "Gartner, Inc.",
-      "price": 183.96,
-      "changePct": -1.3937,
-      "change": -2.6,
-      "volume": 878643,
-      "marketCap": 11604446208,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PARR",
-      "name": "Par Pacific Holdings, Inc. Comm",
-      "price": 61.85,
-      "changePct": 1.5266,
-      "change": 0.93,
-      "volume": 900181,
-      "marketCap": 3097259776,
-      "packIds": [],
-      "hasNpack": true
     },
     {
       "ticker": "ZVRA",
@@ -12374,2141 +24366,11 @@ window.WATCHLIST = {
       "volume": 909598,
       "marketCap": 556963200,
       "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EXPE",
-      "name": "Expedia Group, Inc.",
-      "price": 248.7,
-      "changePct": 0.8434,
-      "change": 2.08,
-      "volume": 1510577,
-      "marketCap": 29489428480,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ALEC",
-      "name": "Alector, Inc.",
-      "price": 2.84,
-      "changePct": 2.5271,
-      "change": 0.07,
-      "volume": 2090126,
-      "marketCap": 422810880,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VLO",
-      "name": "Valero Energy Corporation",
-      "price": 339.65,
-      "changePct": 3.1148,
-      "change": 10.26,
-      "volume": 4538361,
-      "marketCap": 94723088384,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LOPE",
-      "name": "Grand Canyon Education, Inc.",
-      "price": 109.65,
-      "changePct": -4.892,
-      "change": -5.64,
-      "volume": 464626,
-      "marketCap": 2797228032,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "INSW",
-      "name": "International Seaways, Inc.",
-      "price": 104.39,
-      "changePct": 1.7843,
-      "change": 1.83,
-      "volume": 685584,
-      "marketCap": 5340106752,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BLBD",
-      "name": "Blue Bird Corporation",
-      "price": 55.83,
-      "changePct": -2.0182,
-      "change": -1.15,
-      "volume": 617293,
-      "marketCap": 1900969344,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "APAM",
-      "name": "Artisan Partners Asset Manageme",
-      "price": 35.37,
-      "changePct": 1.4339,
-      "change": 0.5,
-      "volume": 957503,
-      "marketCap": 2511945728,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AMP",
-      "name": "Ameriprise Financial, Inc.",
-      "price": 504.38,
-      "changePct": -0.5403,
-      "change": -2.74,
-      "volume": 1039229,
-      "marketCap": 43786473472,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CARG",
-      "name": "CarGurus, Inc.",
-      "price": 32.37,
-      "changePct": -2.0279,
-      "change": -0.67,
-      "volume": 1038857,
-      "marketCap": 2893747968,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MO",
-      "name": "Altria Group, Inc.",
-      "price": 76.43,
-      "changePct": -0.5983,
-      "change": -0.46,
-      "volume": 6312465,
-      "marketCap": 127136481280,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AUGO",
-      "name": "Aura Minerals Inc.",
-      "price": 67.62,
-      "changePct": -0.6903,
-      "change": -0.47,
-      "volume": 920458,
-      "marketCap": 5670264320,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EVER",
-      "name": "EverQuote, Inc.",
-      "price": 29.05,
-      "changePct": 4.9115,
-      "change": 1.36,
-      "volume": 787090,
-      "marketCap": 1030465408,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CENX",
-      "name": "Century Aluminum Company",
-      "price": 32.04,
-      "changePct": 2.2989,
-      "change": 0.72,
-      "volume": 1849862,
-      "marketCap": 3171745280,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "HRB",
-      "name": "H&R Block, Inc.",
-      "price": 46.02,
-      "changePct": -2.3966,
-      "change": -1.13,
-      "volume": 2082678,
-      "marketCap": 5593873408,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GTX",
-      "name": "Garrett Motion Inc.",
-      "price": 20.99,
-      "changePct": 0.2388,
-      "change": 0.05,
-      "volume": 2084624,
-      "marketCap": 3874872576,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TRS",
-      "name": "TriMas Corporation",
-      "price": 37.81,
-      "changePct": -0.7351,
-      "change": -0.28,
-      "volume": 442026,
-      "marketCap": 1334128256,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MAX",
-      "name": "MediaAlpha, Inc.",
-      "price": 13.59,
-      "changePct": 4.2978,
-      "change": 0.56,
-      "volume": 1231427,
-      "marketCap": 789222976,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CXW",
-      "name": "CoreCivic, Inc.",
-      "price": 30.5,
-      "changePct": 0.6601,
-      "change": 0.2,
-      "volume": 1739973,
-      "marketCap": 2638191360,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AGEN",
-      "name": "Agenus Inc.",
-      "price": 7.25,
-      "changePct": 15.63,
-      "change": 0.98,
-      "volume": 817383,
-      "marketCap": 328037216,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "IRWD",
-      "name": "Ironwood Pharmaceuticals, Inc.",
-      "price": 5.38,
-      "changePct": 1.3183,
-      "change": 0.07,
-      "volume": 4192852,
-      "marketCap": 890663040,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "RIGL",
-      "name": "Rigel Pharmaceuticals, Inc.",
-      "price": 46.4,
-      "changePct": 1.5762,
-      "change": 0.72,
-      "volume": 253053,
-      "marketCap": 873710720,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SNDK",
-      "name": "Sandisk Corporation",
-      "price": 89.83,
-      "changePct": 5.2366,
-      "change": 4.47,
-      "volume": 141297172,
-      "marketCap": 102254829568,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ABUS",
-      "name": "Arbutus Biopharma Corporation",
-      "price": 4.2,
-      "changePct": -1.1765,
-      "change": -0.05,
-      "volume": 2774509,
-      "marketCap": 643829888,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CTVA",
-      "name": "Corteva, Inc.",
-      "price": 8.12,
-      "changePct": -1.6949,
-      "change": -0.14,
-      "volume": 56863439,
-      "marketCap": 5418662912,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DMC",
-      "name": "Del Monte Corporation",
-      "price": 24.7,
-      "changePct": -1.3578,
-      "change": -0.34,
-      "volume": 494397,
-      "marketCap": 1164547328,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AGO",
-      "name": "Assured Guaranty Ltd.",
-      "price": 72.13,
-      "changePct": -3.0511,
-      "change": -2.27,
-      "volume": 529730,
-      "marketCap": 3172286208,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FOR",
-      "name": "Forestar Group Inc",
-      "price": 22.63,
-      "changePct": -3.5379,
-      "change": -0.83,
-      "volume": 206320,
-      "marketCap": 1155748224,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TBLA",
-      "name": "Taboola.com Ltd.",
-      "price": 2.1,
-      "changePct": 4.4776,
-      "change": 0.09,
-      "volume": 2514396,
-      "marketCap": 559173888,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VSNT",
-      "name": "Versant Media Group, Inc.",
-      "price": 35.83,
-      "changePct": 0.2238,
-      "change": 0.08,
-      "volume": 2505684,
-      "marketCap": 4897699328,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PURR",
-      "name": "Hyperliquid Strategies Inc",
-      "price": 7.74,
-      "changePct": -0.7692,
-      "change": -0.06,
-      "volume": 6006072,
-      "marketCap": 2144047360,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "WGO",
-      "name": "Winnebago Industries, Inc.",
-      "price": 31.66,
-      "changePct": -3.6519,
-      "change": -1.2,
-      "volume": 647758,
-      "marketCap": 901558464,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GIII",
-      "name": "G-III Apparel Group, LTD.",
-      "price": 31.22,
-      "changePct": -1.4209,
-      "change": -0.45,
-      "volume": 657194,
-      "marketCap": 1338604544,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "STRA",
-      "name": "Strategic Education, Inc.",
-      "price": 50.79,
-      "changePct": -5.1009,
-      "change": -2.73,
-      "volume": 261415,
-      "marketCap": 1111393280,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "IMKTA",
-      "name": "Ingles Markets, Incorporated",
-      "price": 70.91,
-      "changePct": -3.7726,
-      "change": -2.78,
-      "volume": 213525,
-      "marketCap": 1346891264,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MBUU",
-      "name": "Malibu Boats, Inc.",
-      "price": 19.71,
-      "changePct": -0.4545,
-      "change": -0.09,
-      "volume": 612872,
-      "marketCap": 387366752,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "HUBG",
-      "name": "Hub Group, Inc.",
-      "price": 21.74,
-      "changePct": -4.67,
-      "change": -1.065,
-      "volume": 1941469,
-      "marketCap": 1329477376,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "IPI",
-      "name": "Intrepid Potash, Inc",
-      "price": 31.42,
-      "changePct": -1.0082,
-      "change": -0.32,
-      "volume": 123571,
-      "marketCap": 419911616,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SD",
-      "name": "SandRidge Energy, Inc.",
-      "price": 12.18,
-      "changePct": 0.8278,
-      "change": 0.1,
-      "volume": 495260,
-      "marketCap": 451966208,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MTH",
-      "name": "Meritage Homes Corporation",
-      "price": 64.59,
-      "changePct": -3.1053,
-      "change": -2.07,
-      "volume": 792053,
-      "marketCap": 4161095680,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KE",
-      "name": "Kimball Electronics, Inc.",
-      "price": 19.02,
-      "changePct": 0.158,
-      "change": 0.03,
-      "volume": 237223,
-      "marketCap": 456028096,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GPRE",
-      "name": "Green Plains, Inc.",
-      "price": 11.11,
-      "changePct": 2.3963,
-      "change": 0.26,
-      "volume": 1780179,
-      "marketCap": 784582464,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CHRD",
-      "name": "Chord Energy Corporation",
-      "price": 136.16,
-      "changePct": 1.6119,
-      "change": 2.16,
-      "volume": 607662,
-      "marketCap": 7241423872,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TDS",
-      "name": "Telephone and Data Systems, Inc",
-      "price": 31.89,
-      "changePct": -0.2814,
-      "change": -0.09,
-      "volume": 898754,
-      "marketCap": 3483631616,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LEN",
-      "name": "Lennar Corporation",
-      "price": 82.28,
-      "changePct": -4.4256,
-      "change": -3.81,
-      "volume": 5898927,
-      "marketCap": 19574431744,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "THO",
-      "name": "Thor Industries, Inc.",
-      "price": 75.83,
-      "changePct": -4.7003,
-      "change": -3.74,
-      "volume": 971978,
-      "marketCap": 3926341120,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "OPY",
-      "name": "Oppenheimer Holdings, Inc.",
-      "price": 86.14,
-      "changePct": -1.5543,
-      "change": -1.36,
-      "volume": 125299,
-      "marketCap": 922663168,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TRC",
-      "name": "Tejon Ranch Co",
-      "price": 16.66,
-      "changePct": -0.2992,
-      "change": -0.05,
-      "volume": 180078,
-      "marketCap": 450390624,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "XPRO",
-      "name": "Expro Ltd",
-      "price": 12.32,
-      "changePct": -0.565,
-      "change": -0.07,
-      "volume": 1098204,
-      "marketCap": 1377290880,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CRMD",
-      "name": "CorMedix Inc.",
-      "price": 5.32,
-      "changePct": -6.993,
-      "change": -0.4,
-      "volume": 2028517,
-      "marketCap": 423140160,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SCSC",
-      "name": "ScanSource, Inc.",
-      "price": 43.23,
-      "changePct": -4.7168,
-      "change": -2.14,
-      "volume": 539936,
-      "marketCap": 878651904,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MHO",
-      "name": "M/I Homes, Inc.",
-      "price": 129.01,
-      "changePct": -2.2429,
-      "change": -2.96,
-      "volume": 282121,
-      "marketCap": 3229278976,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MAN",
-      "name": "ManpowerGroup",
-      "price": 45.18,
-      "changePct": -1.4183,
-      "change": -0.65,
-      "volume": 174628,
-      "marketCap": 2101121536,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SPB",
-      "name": "Spectrum Brands Holdings, Inc.",
-      "price": 80.63,
-      "changePct": -0.604,
-      "change": -0.49,
-      "volume": 481091,
-      "marketCap": 1855922560,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ETD",
-      "name": "Ethan Allen Interiors Inc.",
-      "price": 14.96,
-      "changePct": -0.2001,
-      "change": -0.03,
-      "volume": 1726492,
-      "marketCap": 377058080,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SN",
-      "name": "SharkNinja, Inc.",
-      "price": 235.7,
-      "changePct": -0.5401,
-      "change": -1.28,
-      "volume": 1790341,
-      "marketCap": 33212841984,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CBOE",
-      "name": "Cboe Global Markets, Inc.",
-      "price": 358.255,
-      "changePct": 2.2826,
-      "change": 7.995,
-      "volume": 246828,
-      "marketCap": 37376827392,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ASND",
-      "name": "Ascendis Pharma A/S",
-      "price": 277.41,
-      "changePct": -0.7407,
-      "change": -2.07,
-      "volume": 500471,
-      "marketCap": 18196766720,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BAM",
-      "name": "Brookfield Asset Management Inc",
-      "price": 54.3,
-      "changePct": 2.3418,
-      "change": 1.2425,
-      "volume": 3223240,
-      "marketCap": 86764781568,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TRGP",
-      "name": "Targa Resources, Inc.",
-      "price": 289.83,
-      "changePct": 3.3078,
-      "change": 9.28,
-      "volume": 3571366,
-      "marketCap": 62184185856,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "APH",
-      "name": "Amphenol Corporation",
-      "price": 83.5625,
-      "changePct": 5.4017,
-      "change": 4.2825,
-      "volume": 6963290,
-      "marketCap": 206337654784,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LIND",
-      "name": "Lindblad Expeditions Holdings I",
-      "price": 40.56,
-      "changePct": 24.8384,
-      "change": 8.07,
-      "volume": 13600297,
-      "marketCap": 2661638656,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "COLD",
-      "name": "Americold Realty Trust, Inc.",
-      "price": 15.96,
-      "changePct": -0.4988,
-      "change": -0.08,
-      "volume": 6915255,
-      "marketCap": 4578897920,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MEOH",
-      "name": "Methanex Corporation",
-      "price": 63.61,
-      "changePct": 1.1449,
-      "change": 0.72,
-      "volume": 404056,
-      "marketCap": 4921140736,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ABBV",
-      "name": "AbbVie Inc.",
-      "price": 291.1,
-      "changePct": -0.2672,
-      "change": -0.78,
-      "volume": 10035065,
-      "marketCap": 514553118720,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LFST",
-      "name": "LifeStance Health Group, Inc.",
-      "price": 13.99,
-      "changePct": -4.2437,
-      "change": -0.62,
-      "volume": 32494400,
-      "marketCap": 5318867968,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "NVST",
-      "name": "Envista Holdings Corporation",
-      "price": 24.59,
-      "changePct": -0.6063,
-      "change": -0.15,
-      "volume": 2700776,
-      "marketCap": 3942882304,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TAK",
-      "name": "Takeda Pharmaceutical Company L",
-      "price": 22.66,
-      "changePct": -1.5639,
-      "change": -0.36,
-      "volume": 3548944,
-      "marketCap": 72396390400,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CMBT",
-      "name": "CMB.TECH NV",
-      "price": 18.17,
-      "changePct": 2.0213,
-      "change": 0.36,
-      "volume": 983644,
-      "marketCap": 5272384512,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KNX",
-      "name": "Knight-Swift Transportation Hol",
-      "price": 63.52,
-      "changePct": 1.1948,
-      "change": 0.75,
-      "volume": 2459149,
-      "marketCap": 10339594240,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CTRI",
-      "name": "Centuri Holdings, Inc.",
-      "price": 21.76,
-      "changePct": -3.2889,
-      "change": -0.74,
-      "volume": 16389654,
-      "marketCap": 2197054720,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ZETA",
-      "name": "Zeta Global Holdings Corp.",
-      "price": 34.35,
-      "changePct": 2.8135,
-      "change": 0.94,
-      "volume": 4800340,
-      "marketCap": 8775015424,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ZYME",
-      "name": "Zymeworks Inc.",
-      "price": 30.0,
-      "changePct": 2.9513,
-      "change": 0.86,
-      "volume": 1253718,
-      "marketCap": 2075149440,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BE",
-      "name": "Bloom Energy Corporation",
-      "price": 225.27,
-      "changePct": 17.072,
-      "change": 32.85,
-      "volume": 27961745,
-      "marketCap": 66602586112,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DCTH",
-      "name": "Delcath Systems, Inc.",
-      "price": 20.21,
-      "changePct": -0.296,
-      "change": -0.06,
-      "volume": 231397,
-      "marketCap": 703066816,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FA",
-      "name": "First Advantage Corporation",
-      "price": 21.94,
-      "changePct": -0.3633,
-      "change": -0.08,
-      "volume": 1770885,
-      "marketCap": 3773027840,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "RELY",
-      "name": "Remitly Global, Inc.",
-      "price": 23.55,
-      "changePct": 5.1339,
-      "change": 1.15,
-      "volume": 2034440,
-      "marketCap": 5039995904,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CNO",
-      "name": "CNO Financial Group, Inc.",
-      "price": 56.39,
-      "changePct": -0.4062,
-      "change": -0.23,
-      "volume": 873335,
-      "marketCap": 5151190528,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PTGX",
-      "name": "Protagonist Therapeutics, Inc.",
-      "price": 140.66,
-      "changePct": 4.5022,
-      "change": 6.06,
-      "volume": 875559,
-      "marketCap": 9180894208,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "RKT",
-      "name": "Rocket Companies, Inc.",
-      "price": 14.61,
-      "changePct": -2.988,
-      "change": -0.45,
-      "volume": 32578977,
-      "marketCap": 41461665792,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "HLIT",
-      "name": "Harmonic Inc.",
-      "price": 10.655,
-      "changePct": 4.0527,
-      "change": 0.415,
-      "volume": 211005,
-      "marketCap": 1144882816,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PTON",
-      "name": "Peloton Interactive, Inc.",
-      "price": 5.65,
-      "changePct": 0.713,
-      "change": 0.04,
-      "volume": 11648031,
-      "marketCap": 2519055104,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GDYN",
-      "name": "Grid Dynamics Holdings, Inc.",
-      "price": 14.47,
-      "changePct": 0.3467,
-      "change": 0.05,
-      "volume": 1416112,
-      "marketCap": 1162966144,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ATRO",
-      "name": "Astronics Corporation",
-      "price": 64.3,
-      "changePct": 4.4679,
-      "change": 2.75,
-      "volume": 157518,
-      "marketCap": 2773047552,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CALY",
-      "name": "Callaway Golf Company",
-      "price": 16.21,
-      "changePct": 0.0,
-      "change": 0.0,
-      "volume": 2217209,
-      "marketCap": 2839603712,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BGC",
-      "name": "BGC Group, Inc.",
-      "price": 11.76,
-      "changePct": 0.3413,
-      "change": 0.04,
-      "volume": 2447336,
-      "marketCap": 5533947392,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EL",
-      "name": "Estee Lauder Companies, Inc. (T",
-      "price": 114.94,
-      "changePct": 2.9283,
-      "change": 3.27,
-      "volume": 4914564,
-      "marketCap": 41646264320,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MAIR",
-      "name": "Madison Air Solutions Corporati",
-      "price": 23.95,
-      "changePct": 1.8282,
-      "change": 0.43,
-      "volume": 3717167,
-      "marketCap": 14179633152,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SYM",
-      "name": "Symbotic Inc.",
-      "price": 39.99,
-      "changePct": 3.3333,
-      "change": 1.29,
-      "volume": 2489393,
-      "marketCap": 24245237760,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CSGP",
-      "name": "CoStar Group, Inc.",
-      "price": 33.34,
-      "changePct": -4.5246,
-      "change": -1.58,
-      "volume": 6326940,
-      "marketCap": 13413926912,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SOLS",
-      "name": "Solstice Advanced Materials Inc",
-      "price": 65.59,
-      "changePct": 2.5004,
-      "change": 1.6,
-      "volume": 1852612,
-      "marketCap": 10311471104,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "OPRT",
-      "name": "Oportun Financial Corporation",
-      "price": 11.14,
-      "changePct": 0.27,
-      "change": 0.03,
-      "volume": 586183,
-      "marketCap": 513329216,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TLS",
-      "name": "Telos Corporation",
-      "price": 8.76,
-      "changePct": 1.979,
-      "change": 0.17,
-      "volume": 1737974,
-      "marketCap": 644148800,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LSCC",
-      "name": "Lattice Semiconductor Corporati",
-      "price": 114.41,
-      "changePct": 10.413,
-      "change": 10.79,
-      "volume": 3674679,
-      "marketCap": 16272041984,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EQPT",
-      "name": "EquipmentShare.com Inc",
-      "price": 16.74,
-      "changePct": 2.7624,
-      "change": 0.45,
-      "volume": 2596988,
-      "marketCap": 4247611648,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KVYO",
-      "name": "Klaviyo, Inc. Series A",
-      "price": 24.02,
-      "changePct": 1.393,
-      "change": 0.33,
-      "volume": 7253226,
-      "marketCap": 6763128320,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SUPN",
-      "name": "Supernus, Inc.",
-      "price": 30.54,
-      "changePct": -0.7797,
-      "change": -0.24,
-      "volume": 2595297,
-      "marketCap": 6343894016,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VNOM",
-      "name": "Viper Energy, Inc.",
-      "price": 43.07,
-      "changePct": 2.8169,
-      "change": 1.18,
-      "volume": 1002175,
-      "marketCap": 22462251008,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MITK",
-      "name": "Mitek Systems, Inc.",
-      "price": 17.87,
-      "changePct": -1.6511,
-      "change": -0.3,
-      "volume": 1194325,
-      "marketCap": 806336896,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "THC",
-      "name": "Tenet Healthcare Corporation",
-      "price": 281.63,
-      "changePct": -1.6277,
-      "change": -4.66,
-      "volume": 891503,
-      "marketCap": 22414368768,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DIOD",
-      "name": "Diodes Incorporated",
-      "price": 89.32,
-      "changePct": 7.2526,
-      "change": 6.04,
-      "volume": 143819,
-      "marketCap": 4081951232,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CPRI",
-      "name": "Capri Holdings Limited",
-      "price": 17.84,
-      "changePct": -3.0435,
-      "change": -0.56,
-      "volume": 4247221,
-      "marketCap": 1843758720,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DD",
-      "name": "DuPont de Nemours, Inc.",
-      "price": 154.58,
-      "changePct": -1.3403,
-      "change": -2.1,
-      "volume": 1826892,
-      "marketCap": 20486848512,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MRCY",
-      "name": "Mercury Systems Inc",
-      "price": 79.435,
-      "changePct": 3.1623,
-      "change": 2.435,
-      "volume": 145279,
-      "marketCap": 4839354880,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PRCH",
-      "name": "Porch Group, Inc.",
-      "price": 21.63,
-      "changePct": -2.6553,
-      "change": -0.59,
-      "volume": 1604335,
-      "marketCap": 2472998400,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BXP",
-      "name": "BXP, Inc.",
-      "price": 62.93,
-      "changePct": -2.0392,
-      "change": -1.31,
-      "volume": 1570477,
-      "marketCap": 11367747584,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EQH",
-      "name": "Equitable Holdings, Inc.",
-      "price": 55.04,
-      "changePct": 1.0094,
-      "change": 0.55,
-      "volume": 3006577,
-      "marketCap": 14677919744,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EXTR",
-      "name": "Extreme Networks, Inc.",
-      "price": 26.42,
-      "changePct": 2.5223,
-      "change": 0.65,
-      "volume": 1681735,
-      "marketCap": 3466063360,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "U",
-      "name": "Unity Software Inc.",
-      "price": 51.32,
-      "changePct": 2.0278,
-      "change": 1.02,
-      "volume": 7901131,
-      "marketCap": 22777288704,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PUBM",
-      "name": "PubMatic, Inc.",
-      "price": 20.59,
-      "changePct": 2.2852,
-      "change": 0.46,
-      "volume": 771444,
-      "marketCap": 943819904,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PTEN",
-      "name": "Patterson-UTI Energy, Inc.",
-      "price": 11.26,
-      "changePct": 6.9359,
-      "change": 0.73,
-      "volume": 4860123,
-      "marketCap": 4272255488,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GM",
-      "name": "General Motors Company",
-      "price": 84.43,
-      "changePct": -0.9038,
-      "change": -0.77,
-      "volume": 8809947,
-      "marketCap": 71220879360,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CHYM",
-      "name": "Chime Financial, Inc.",
-      "price": 33.66,
-      "changePct": 0.0297,
-      "change": 0.01,
-      "volume": 6247367,
-      "marketCap": 12918093824,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SWBI",
-      "name": "Smith & Wesson Brands, Inc.",
-      "price": 15.53,
-      "changePct": 3.0524,
-      "change": 0.46,
-      "volume": 678230,
-      "marketCap": 836036544,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VCEL",
-      "name": "Vericel Corporation",
-      "price": 61.05,
-      "changePct": -0.5214,
-      "change": -0.32,
-      "volume": 760002,
-      "marketCap": 3115367424,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AXGN",
-      "name": "AxoGen, Inc.",
-      "price": 61.11,
-      "changePct": 0.8083,
-      "change": 0.49,
-      "volume": 1082473,
-      "marketCap": 3650144000,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "WWW",
-      "name": "Wolverine World Wide, Inc.",
-      "price": 26.03,
-      "changePct": 0.1539,
-      "change": 0.04,
-      "volume": 1435138,
-      "marketCap": 2136720256,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ELAN",
-      "name": "Elanco Animal Health Incorporat",
-      "price": 26.33,
-      "changePct": 0.7654,
-      "change": 0.2,
-      "volume": 7722156,
-      "marketCap": 13160446976,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DNLI",
-      "name": "Denali Therapeutics Inc.",
-      "price": 21.37,
-      "changePct": 1.9075,
-      "change": 0.4,
-      "volume": 1835520,
-      "marketCap": 3425409024,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FLYW",
-      "name": "Flywire Corporation - Voting",
-      "price": 23.38,
-      "changePct": -1.5164,
-      "change": -0.36,
-      "volume": 2786093,
-      "marketCap": 2908849408,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BB",
-      "name": "BlackBerry Limited",
-      "price": 9.55,
-      "changePct": 5.5249,
-      "change": 0.5,
-      "volume": 11471156,
-      "marketCap": 5606158336,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KNSA",
-      "name": "Kiniksa Pharmaceuticals Interna",
-      "price": 102.2,
-      "changePct": -0.993,
-      "change": -1.025,
-      "volume": 591643,
-      "marketCap": 8030027776,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FROG",
-      "name": "JFrog Ltd.",
-      "price": 116.885,
-      "changePct": 4.8108,
-      "change": 5.365,
-      "volume": 2740602,
-      "marketCap": 14566502400,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FOSL",
-      "name": "Fossil Group, Inc.",
-      "price": 9.25,
-      "changePct": 7.4332,
-      "change": 0.64,
-      "volume": 1421952,
-      "marketCap": 553214464,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AAON",
-      "name": "AAON, Inc.",
-      "price": 79.85,
-      "changePct": 5.2042,
-      "change": 3.95,
-      "volume": 1195029,
-      "marketCap": 6584633344,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ENTG",
-      "name": "Entegris, Inc.",
-      "price": 152.265,
-      "changePct": 4.0559,
-      "change": 5.935,
-      "volume": 899616,
-      "marketCap": 23266091008,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "POWW",
-      "name": "Outdoor Holding Company",
-      "price": 2.7,
-      "changePct": -2.1739,
-      "change": -0.06,
-      "volume": 1005686,
-      "marketCap": 303917984,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "XMTR",
-      "name": "Xometry, Inc.",
-      "price": 114.68,
-      "changePct": 3.1573,
-      "change": 3.51,
-      "volume": 461618,
-      "marketCap": 6609915904,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PTRN",
-      "name": "Pattern Group Inc. - Series A",
-      "price": 20.22,
-      "changePct": 3.5861,
-      "change": 0.7,
-      "volume": 1172804,
-      "marketCap": 3572888064,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GKOS",
-      "name": "Glaukos Corporation",
-      "price": 262.21,
-      "changePct": -0.7006,
-      "change": -1.85,
-      "volume": 917502,
-      "marketCap": 15522011136,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CVLT",
-      "name": "Commvault Systems, Inc.",
-      "price": 164.74,
-      "changePct": -0.0303,
-      "change": -0.05,
-      "volume": 987430,
-      "marketCap": 6739940864,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PBA",
-      "name": "Pembina Pipeline Corp.",
-      "price": 49.94,
-      "changePct": 0.7464,
-      "change": 0.37,
-      "volume": 945759,
-      "marketCap": 29044553728,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PGNY",
-      "name": "Progyny, Inc.",
-      "price": 36.7,
-      "changePct": 0.7965,
-      "change": 0.29,
-      "volume": 1354143,
-      "marketCap": 2702857216,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BW",
-      "name": "Babcock & Wilcox Enterprises, I",
-      "price": 4.77,
-      "changePct": 9.9078,
-      "change": 0.43,
-      "volume": 3296339,
-      "marketCap": 693777408,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FIGS",
-      "name": "FIGS, Inc.",
-      "price": 22.72,
-      "changePct": 0.5755,
-      "change": 0.13,
-      "volume": 5595827,
-      "marketCap": 3766330880,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CODI",
-      "name": "D/B/A Compass Diversified Holdi",
-      "price": 14.13,
-      "changePct": 1.8745,
-      "change": 0.26,
-      "volume": 943818,
-      "marketCap": 1063084224,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PWR",
-      "name": "Quanta Services, Inc.",
-      "price": 632.995,
-      "changePct": 6.1627,
-      "change": 36.745,
-      "volume": 473256,
-      "marketCap": 95377883136,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KDK",
-      "name": "Kodiak AI, Inc.",
-      "price": 1.585,
-      "changePct": 8.5616,
-      "change": 0.125,
-      "volume": 5383834,
-      "marketCap": 323472512,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TBBB",
-      "name": "BBB Foods Inc.",
-      "price": 66.93,
-      "changePct": -0.5498,
-      "change": -0.37,
-      "volume": 1320161,
-      "marketCap": 8069266432,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VIRT",
-      "name": "Virtu Financial, Inc.",
-      "price": 58.13,
-      "changePct": 1.4839,
-      "change": 0.85,
-      "volume": 1341300,
-      "marketCap": 12599448576,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "REAL",
-      "name": "The RealReal, Inc.",
-      "price": 12.35,
-      "changePct": 6.3738,
-      "change": 0.74,
-      "volume": 6274709,
-      "marketCap": 1540205952,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PRVA",
-      "name": "Privia Health Group, Inc.",
-      "price": 25.9,
-      "changePct": -0.2695,
-      "change": -0.07,
-      "volume": 1495989,
-      "marketCap": 3309198592,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "INTA",
-      "name": "Intapp, Inc.",
-      "price": 45.36,
-      "changePct": -1.5839,
-      "change": -0.73,
-      "volume": 512419,
-      "marketCap": 3476906496,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ANGX",
-      "name": "Angel Studios, Inc.",
-      "price": 4.67,
-      "changePct": 8.1019,
-      "change": 0.35,
-      "volume": 2672280,
-      "marketCap": 917684928,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "GRDN",
-      "name": "Guardian Pharmacy Services, Inc",
-      "price": 51.89,
-      "changePct": -1.7607,
-      "change": -0.93,
-      "volume": 1059147,
-      "marketCap": 3287434752,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LION",
-      "name": "Lionsgate Studios Corp",
-      "price": 14.39,
-      "changePct": 4.8834,
-      "change": 0.67,
-      "volume": 2985493,
-      "marketCap": 4286168576,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "RSKD",
-      "name": "Riskified Ltd.",
-      "price": 10.5,
-      "changePct": 0.1908,
-      "change": 0.02,
-      "volume": 3784633,
-      "marketCap": 1402870016,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "YOU",
-      "name": "Clear Secure, Inc.",
-      "price": 56.78,
-      "changePct": 1.9207,
-      "change": 1.07,
-      "volume": 1795383,
-      "marketCap": 8566704640,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BTSG",
-      "name": "BrightSpring Health Services, I",
-      "price": 66.22,
-      "changePct": 2.0103,
-      "change": 1.305,
-      "volume": 1849547,
-      "marketCap": 13176761344,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TOST",
-      "name": "Toast, Inc.",
-      "price": 34.26,
-      "changePct": -1.1826,
-      "change": -0.41,
-      "volume": 7105843,
-      "marketCap": 19905058816,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "XFOR",
-      "name": "X4 Pharmaceuticals, Inc.",
-      "price": 3.07,
-      "changePct": -0.6472,
-      "change": -0.02,
-      "volume": 674261,
-      "marketCap": 313488608,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ALGT",
-      "name": "Allegiant Travel Company",
-      "price": 95.65,
-      "changePct": 0.5995,
-      "change": 0.57,
-      "volume": 477128,
-      "marketCap": 2611958272,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CLNE",
-      "name": "Clean Energy Fuels Corp.",
-      "price": 1.58,
-      "changePct": 10.4895,
-      "change": 0.15,
-      "volume": 1982474,
-      "marketCap": 348383904,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "APP",
-      "name": "Applovin Corporation",
-      "price": 408.9,
-      "changePct": 2.4273,
-      "change": 9.69,
-      "volume": 7959393,
-      "marketCap": 135477600256,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FIGR",
-      "name": "Figure Technology Solutions, In",
-      "price": 26.88,
-      "changePct": 0.7119,
-      "change": 0.19,
-      "volume": 3726289,
-      "marketCap": 6062472192,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ATI",
-      "name": "ATI Inc.",
-      "price": 186.16,
-      "changePct": 2.624,
-      "change": 4.76,
-      "volume": 2158232,
-      "marketCap": 25284755456,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "NEO",
-      "name": "NeoGenomics, Inc.",
-      "price": 18.245,
-      "changePct": 11.6585,
-      "change": 1.905,
-      "volume": 1273777,
-      "marketCap": 2360710912,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MGNI",
-      "name": "Magnite, Inc.",
-      "price": 27.66,
-      "changePct": 2.1418,
-      "change": 0.58,
-      "volume": 2389162,
-      "marketCap": 3970854912,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AMRC",
-      "name": "Ameresco, Inc.",
-      "price": 21.99,
-      "changePct": 3.191,
-      "change": 0.68,
-      "volume": 382376,
-      "marketCap": 1167919104,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "HAS",
-      "name": "Hasbro, Inc.",
-      "price": 112.06,
-      "changePct": 2.7225,
-      "change": 2.97,
-      "volume": 2802934,
-      "marketCap": 15673001984,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "NN",
-      "name": "NextNav Inc.",
-      "price": 11.2,
-      "changePct": 3.7998,
-      "change": 0.41,
-      "volume": 1286572,
-      "marketCap": 1903790080,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ADSK",
-      "name": "Autodesk, Inc.",
-      "price": 241.56,
-      "changePct": -4.0972,
-      "change": -10.32,
-      "volume": 3324274,
-      "marketCap": 50244481024,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TNDM",
-      "name": "Tandem Diabetes Care, Inc.",
-      "price": 17.77,
-      "changePct": -8.0228,
-      "change": -1.55,
-      "volume": 2707629,
-      "marketCap": 1240236672,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DRH",
-      "name": "Diamondrock Hospitality Company",
-      "price": 14.23,
-      "changePct": -1.5225,
-      "change": -0.22,
-      "volume": 2919070,
-      "marketCap": 2921989632,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "RERE",
-      "name": "ATRenew Inc.",
-      "price": 4.16,
-      "changePct": -2.1176,
-      "change": -0.09,
-      "volume": 675610,
-      "marketCap": 921401984,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "OIS",
-      "name": "Oil States International, Inc.",
-      "price": 8.29,
-      "changePct": 3.1095,
-      "change": 0.25,
-      "volume": 126330,
-      "marketCap": 495809632,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ANF",
-      "name": "Abercrombie & Fitch Company",
-      "price": 186.12,
-      "changePct": 0.9163,
-      "change": 1.69,
-      "volume": 2177527,
-      "marketCap": 7897885696,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "COHR",
-      "name": "Coherent Corp.",
-      "price": 265.6,
-      "changePct": 9.4626,
-      "change": 22.96,
-      "volume": 5086519,
-      "marketCap": 52312223744,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AS",
-      "name": "Amer Sports, Inc.",
-      "price": 31.18,
-      "changePct": -0.2559,
-      "change": -0.08,
-      "volume": 5674863,
-      "marketCap": 18141210624,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "POWL",
-      "name": "Powell Industries, Inc.",
-      "price": 181.64,
-      "changePct": 10.3792,
-      "change": 17.08,
-      "volume": 350366,
-      "marketCap": 6622317056,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BBIO",
-      "name": "BridgeBio Pharma, Inc.",
-      "price": 89.11,
-      "changePct": -2.2059,
-      "change": -2.01,
-      "volume": 3382895,
-      "marketCap": 17358698496,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CX",
-      "name": "Cemex, S.A.B. de C.V. Sponsored",
-      "price": 10.21,
-      "changePct": 0.6903,
-      "change": 0.07,
-      "volume": 9395860,
-      "marketCap": 14732545024,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CSX",
-      "name": "CSX Corporation",
-      "price": 51.26,
-      "changePct": 0.039,
-      "change": 0.02,
-      "volume": 11792294,
-      "marketCap": 94492590080,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SEI",
-      "name": "Solaris Energy Infrastructure, ",
-      "price": 70.745,
-      "changePct": 9.3262,
-      "change": 6.035,
-      "volume": 1253866,
-      "marketCap": 7064666112,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PAR",
-      "name": "PAR Technology Corporation",
-      "price": 23.99,
-      "changePct": -1.3163,
-      "change": -0.32,
-      "volume": 1643050,
-      "marketCap": 992481664,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VIA",
-      "name": "Via Transportation, Inc.",
-      "price": 46.26,
-      "changePct": -3.9053,
-      "change": -1.88,
-      "volume": 1788658,
-      "marketCap": 3806822656,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PCOR",
-      "name": "Procore Technologies, Inc.",
-      "price": 75.46,
-      "changePct": -0.0265,
-      "change": -0.02,
-      "volume": 2089614,
-      "marketCap": 11288722432,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "HWM",
-      "name": "Howmet Aerospace Inc.",
-      "price": 221.29,
-      "changePct": 1.7846,
-      "change": 3.88,
-      "volume": 3688718,
-      "marketCap": 87998283776,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SHLS",
-      "name": "Shoals Technologies Group, Inc.",
-      "price": 8.07,
-      "changePct": 6.746,
-      "change": 0.51,
-      "volume": 1466804,
-      "marketCap": 1359568256,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "HII",
-      "name": "Huntington Ingalls Industries, ",
-      "price": 304.39,
-      "changePct": -0.0296,
-      "change": -0.09,
-      "volume": 405614,
-      "marketCap": 11994811392,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VFC",
-      "name": "V.F. Corporation",
-      "price": 20.8,
-      "changePct": -6.5169,
-      "change": -1.45,
-      "volume": 13532223,
-      "marketCap": 8187692544,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AVPT",
-      "name": "AvePoint, Inc.",
-      "price": 17.67,
-      "changePct": -0.3384,
-      "change": -0.06,
-      "volume": 2994160,
-      "marketCap": 3712055040,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "COCO",
-      "name": "The Vita Coco Company, Inc.",
-      "price": 60.525,
-      "changePct": 2.083,
-      "change": 1.235,
-      "volume": 363938,
-      "marketCap": 3453790208,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PFGC",
-      "name": "Performance Food Group Company",
-      "price": 110.03,
-      "changePct": -1.4863,
-      "change": -1.66,
-      "volume": 1200595,
-      "marketCap": 17361031168,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CON",
-      "name": "Concentra Group Holdings Parent",
-      "price": 43.03,
-      "changePct": -1.2847,
-      "change": -0.56,
-      "volume": 1285772,
-      "marketCap": 5409633792,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ATEN",
-      "name": "A10 Networks, Inc.",
-      "price": 33.35,
-      "changePct": 2.9957,
-      "change": 0.97,
-      "volume": 1449749,
-      "marketCap": 2402918656,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "REGN",
-      "name": "Regeneron Pharmaceuticals, Inc.",
-      "price": 969.6,
-      "changePct": -2.2719,
-      "change": -22.54,
-      "volume": 971954,
-      "marketCap": 100303036416,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "URI",
-      "name": "United Rentals, Inc.",
-      "price": 1079.76,
-      "changePct": 3.589,
-      "change": 37.41,
-      "volume": 772249,
-      "marketCap": 66855055360,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "RTX",
-      "name": "RTX Corporation",
-      "price": 199.02,
-      "changePct": 0.2721,
-      "change": 0.54,
-      "volume": 4551050,
-      "marketCap": 268565659648,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MATW",
-      "name": "Matthews International Corporat",
-      "price": 19.52,
-      "changePct": -2.9339,
-      "change": -0.59,
-      "volume": 693361,
-      "marketCap": 609281152,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "PRME",
-      "name": "Prime Medicine, Inc.",
-      "price": 4.36,
-      "changePct": 5.569,
-      "change": 0.23,
-      "volume": 6357967,
-      "marketCap": 972248768,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "VLY",
-      "name": "Valley National Bancorp",
-      "price": 14.04,
-      "changePct": -1.6118,
-      "change": -0.23,
-      "volume": 8409147,
-      "marketCap": 7718711296,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "ODFL",
-      "name": "Old Dominion Freight Line, Inc.",
-      "price": 182.535,
-      "changePct": 3.7779,
-      "change": 6.645,
-      "volume": 610358,
-      "marketCap": 37609492480,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BLK",
-      "name": "BlackRock, Inc.",
-      "price": 1163.8,
-      "changePct": -0.2708,
-      "change": -3.1599,
-      "volume": 846210,
-      "marketCap": 179717996544,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BOOT",
-      "name": "Boot Barn Holdings, Inc.",
-      "price": 141.94,
-      "changePct": 1.3785,
-      "change": 1.93,
-      "volume": 803937,
-      "marketCap": 4244642304,
-      "packIds": [],
-      "hasNpack": true
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
       "ticker": "ZWS",
@@ -14519,117 +24381,26 @@ window.WATCHLIST = {
       "volume": 192510,
       "marketCap": 7648757760,
       "packIds": [],
-      "hasNpack": true
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     },
     {
-      "ticker": "BNY",
-      "name": "The Bank of New York Mellon Cor",
-      "price": 148.28,
-      "changePct": -0.9221,
-      "change": -1.38,
-      "volume": 4338712,
-      "marketCap": 99777388544,
+      "ticker": "ZYME",
+      "name": "Zymeworks Inc.",
+      "price": 30.0,
+      "changePct": 2.9513,
+      "change": 0.86,
+      "volume": 1253718,
+      "marketCap": 2075149440,
       "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CHRW",
-      "name": "C.H. Robinson Worldwide, Inc.",
-      "price": 143.675,
-      "changePct": -2.2486,
-      "change": -3.305,
-      "volume": 3368434,
-      "marketCap": 16657913856,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "XYZ",
-      "name": "Block, Inc.",
-      "price": 80.26,
-      "changePct": 4.1796,
-      "change": 3.22,
-      "volume": 10698665,
-      "marketCap": 48518934528,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "O",
-      "name": "Realty Income Corporation",
-      "price": 59.62,
-      "changePct": -1.0227,
-      "change": -0.616,
-      "volume": 11539041,
-      "marketCap": 56858333184,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "SIBN",
-      "name": "SI-BONE, Inc.",
-      "price": 24.95,
-      "changePct": -0.3196,
-      "change": -0.08,
-      "volume": 452109,
-      "marketCap": 1125571584,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LINC",
-      "name": "Lincoln Educational Services Co",
-      "price": 22.33,
-      "changePct": 1.5,
-      "change": 0.33,
-      "volume": 615009,
-      "marketCap": 687351872,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "MRP",
-      "name": "Millrose Properties, Inc.",
-      "price": 25.77,
-      "changePct": -1.3777,
-      "change": -0.36,
-      "volume": 2014499,
-      "marketCap": 4279054848,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KMI",
-      "name": "Kinder Morgan, Inc.",
-      "price": 32.715,
-      "changePct": 2.2983,
-      "change": 0.735,
-      "volume": 4836336,
-      "marketCap": 72879710208,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EAT",
-      "name": "Brinker International, Inc.",
-      "price": 209.45,
-      "changePct": -0.3758,
-      "change": -0.79,
-      "volume": 1228273,
-      "marketCap": 8701118464,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DAL",
-      "name": "Delta Air Lines, Inc.",
-      "price": 84.5557,
-      "changePct": -0.3116,
-      "change": -0.2643,
-      "volume": 1152597,
-      "marketCap": 55630241792,
-      "packIds": [],
-      "hasNpack": true
+      "hasNpack": true,
+      "sources": [],
+      "hasTtf": false,
+      "hasTsm": false,
+      "hasTtg": false
     }
   ]
 };

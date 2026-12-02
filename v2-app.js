@@ -237,11 +237,40 @@
   function channelRefresh() {
     return (window.WATCHLIST && window.WATCHLIST.channelRefresh) || {};
   }
+  function tsmWindowLabel() {
+    const cr = channelRefresh();
+    if (cr.tsmWindowLabel) return cr.tsmWindowLabel;
+    const from = cr.tsmWindowFrom || (cr.tsmCaptionCoverage && cr.tsmCaptionCoverage.windowFrom);
+    const through = cr.tsmWindowThrough || (cr.tsmCaptionCoverage && cr.tsmCaptionCoverage.windowThrough);
+    if (!from && !through) return "";
+    const md = function (iso) {
+      if (!iso) return "";
+      const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      const p = String(iso).slice(0, 10).split("-");
+      if (p.length < 3) return String(iso);
+      const m = Number(p[1]); const d = Number(p[2]);
+      if (!m) return String(iso);
+      return months[m - 1] + " " + d;
+    };
+    return (md(from) + " to " + md(through)).trim();
+  }
   function channelTip(id) {
     const meta = sourceAsOfMeta(id);
     if (!meta.name) return "";
     let tip = meta.name + ". Last refreshed " + (meta.sourceAsOf || "date not in the file") + ".";
     if (meta.stale) tip += " This pack is stale (more than 30 days before the board quote date) and was not refreshed with TTF/TTG.";
+    if (id === "tsm") {
+      const win = tsmWindowLabel();
+      if (win) tip += " Covers public lives from " + win + ".";
+      const cov = (channelRefresh().tsmCaptionCoverage) || {};
+      if (cov.total) {
+        const bits = [];
+        if (cov.captions) bits.push(cov.captions + " captioned");
+        if (cov.asr) bits.push(cov.asr + " transcribed locally");
+        tip += " " + cov.total + " public lives" + (bits.length ? " (" + bits.join(", ") + ")" : "") + ".";
+      }
+      if (cov.membersOnlySkipped) tip += " " + cov.membersOnlySkipped + " members-only streams were skipped.";
+    }
     if (id === "ttg") tip += " Some TTG recaps (12 of 31 new videos, mostly Oct 16–Oct 31, 2026) had no captions because YouTube rate-limited transcripts; titles and descriptions were used for those videos.";
     return tip;
   }
@@ -250,6 +279,10 @@
     const when = shortRefresh(meta.asOf) || "date not in the file";
     const name = label || id.toUpperCase();
     if (meta.stale) return name + " (last refreshed " + when + ", stale)";
+    if (id === "tsm") {
+      const win = tsmWindowLabel();
+      return name + " (last refreshed " + when + (win ? "; lives from " + win : "") + ")";
+    }
     if (id === "ttg") return name + " (last refreshed " + when + "; some videos had no captions)";
     return name + " (last refreshed " + when + ")";
   }
@@ -267,8 +300,9 @@
       const days = (new Date(quote) - new Date(m.at)) / 86400000;
       stale = days > 30;
     }
-    if (id === "tsm") stale = true;
-    return { name: m.name, asOf: m.at, sourceAsOf: m.at ? fmtCT(m.at) : "", stale: stale };
+    // A missing refreshPending counts as not pending. Only an explicit pending flag marks TSM stale.
+    if (id === "tsm") stale = cr.tsm === "pending";
+    return { name: m.name, asOf: m.at, sourceAsOf: m.at ? fmtCT(m.at) : "", stale: stale, windowLabel: id === "tsm" ? tsmWindowLabel() : "" };
   }
   function provenance() {
     return window.PROVENANCE_BOARD || {};
@@ -801,7 +835,7 @@
     const xAccts = (X.accounts && X.accounts.length) ? X.accounts : ["SuperLuckeee", "itsmichaelluu"];
     const srcOpts = '<option disabled>--- sources ---</option>' +
       '<option value="src:ttf"' + sel("src:ttf") + ">TTF · Trading Fraternity</option>" +
-      '<option value="src:tsm"' + sel("src:tsm") + ">TSM · Stock Market Live (stale)</option>" +
+      '<option value="src:tsm"' + sel("src:tsm") + ">TSM · Stock Market Live" + (tsmWindowLabel() ? " (" + tsmWindowLabel() + ")" : "") + "</option>" +
       '<option value="src:ttg"' + sel("src:ttg") + ">TTG · Tribeca Trade Group</option>" +
       xAccts.map(function (a) { return '<option value="src:x-' + esc(a) + '"' + sel("src:x-" + a) + ">X @" + esc(a) + "</option>"; }).join("") +
       '<option value="src:holding"' + sel("src:holding") + ">Holding</option>" +
@@ -894,7 +928,7 @@
           "<p><strong>SOURCED</strong> — Mentioned by a counted source, but does not clear a screen. A near-miss or hard-gate name with a source stays here, and the source chip stays visible.</p>" +
           "<p><strong>NEAR MISS</strong> — In a screen’s near-miss list, missed only a soft post-filter, and has no counted source.</p>" +
           "<p><strong>HARD-GATE FAIL</strong> — Failed a hard gate (dilution, negative FCF, D/E&gt;2, F-score ≤ 3, broken chart, or volume &lt; 200k) and has no counted source.</p>" +
-          "<p><strong>Chip colors.</strong> Solid gray = cleared a screen. Outlined gray = near-miss. Red outline = hard gate. Amber = TTF. Cyan = TSM. Green = TTG. Blue = X. Purple = holding or thesis card. Yellow = S5 lab or an uncaptioned TTG recap. A stale TSM chip has a brown ring.</p>" +
+          "<p><strong>Chip colors.</strong> Solid gray = cleared a screen. Outlined gray = near-miss. Red outline = hard gate. Amber = TTF. Cyan = TSM. Green = TTG. Blue = X. Purple = holding or thesis card. Yellow = S5 lab or an uncaptioned TTG recap. A source more than 30 days older than the board quotes, or explicitly pending a refresh, can show a stale mark.</p>" +
           "<p>Combined scores are provisional. The enter line is 72 and the exit line is 68. Missing facts are shown as n/a, never invented. Hover a row or chip for the full why-line and facts; it does not change row height. Click a row to open the ticker page. The 5-day sparkline uses the existing charts/*_5d.json file when it is present.</p>" +
         "</div></details>" +
       '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board">' +
