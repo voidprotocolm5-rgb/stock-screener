@@ -24,7 +24,7 @@
   const STATUS_LBL = { near: "Near the trigger", alert: "Set an alert", wait: "Wait" };
   const RANGE_FILE = { "5D": "5d", "1M": "1mo", "3M": "3mo", "1Y": "1y" };
 
-  const state = { view: "today", ticker: null, boardQ: "", boardSort: "tier-desc", boardPack: "all", boardAll: false, chartRange: "1M", boardTier: "pass-sourced" };
+  const state = { view: "today", ticker: null, boardQ: "", boardSort: "tier-desc", boardPack: "all", boardAll: false, chartRange: "1M", boardTier: "pass-sourced", boardDecide: "all" };
   const loaded = {};
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
@@ -127,9 +127,14 @@
   }
   function nextEarningsOf(t) {
     const H = window.HOLDINGS_COCKPIT && window.HOLDINGS_COCKPIT.holdings && window.HOLDINGS_COCKPIT.holdings[t];
-    if (H && H.earnings && H.earnings.date) return H.earnings;
+    if (H && H.earnings && H.earnings.date) {
+      const e = H.earnings;
+      const d = daysUntil(e.date);
+      if (d != null && d < 0) return (e.vendor_cross_check && e.vendor_cross_check.date) ? Object.assign({}, e.vendor_cross_check, { confirmed: false }) : null;
+      return e;
+    }
     const ev = window.CRDO_PREPRINT && window.CRDO_PREPRINT.event;
-    if (t === "CRDO" && ev && ev.date) return ev;
+    if (t === "CRDO" && ev && ev.date && daysUntil(ev.date) >= 0) return ev;
     return null;
   }
   function factsOf(s) {
@@ -271,7 +276,9 @@
       }
       if (cov.membersOnlySkipped) tip += " " + cov.membersOnlySkipped + " members-only streams were skipped.";
     }
-    if (id === "ttg") tip += " Some TTG recaps (12 of 31 new videos, mostly Oct 16–Oct 31, 2026) had no captions because YouTube rate-limited transcripts; titles and descriptions were used for those videos.";
+    if (id === "ttg") tip += ttgHasGaps()
+      ? " Some TTG recaps had no captions because YouTube rate-limited transcripts; titles and descriptions were used for those videos."
+      : " The 12 Oct 16–31 recaps that first had no captions were transcribed locally on Dec 2, so every TTG name now comes from spoken content.";
     return tip;
   }
   function channelFreshPhrase(id, label) {
@@ -283,7 +290,7 @@
       const win = tsmWindowLabel();
       return name + " (last refreshed " + when + (win ? "; lives from " + win : "") + ")";
     }
-    if (id === "ttg") return name + " (last refreshed " + when + "; some videos had no captions)";
+    if (id === "ttg" && ttgHasGaps()) return name + " (last refreshed " + when + "; some videos had no captions)";
     return name + " (last refreshed " + when + ")";
   }
   function sourceAsOfMeta(id) {
@@ -374,7 +381,7 @@
       let label = src.label || id.toUpperCase();
       let cls = "src src-" + id;
       if (meta.stale) { label += " · stale"; cls += " stale"; }
-      if (id === "ttg") { label += " · no captions"; cls += " gap"; }
+      if (id === "ttg" && ttgHasGaps()) { label += " · no captions"; cls += " gap"; }
       add({
         kind: "source",
         filterId: id,
@@ -383,7 +390,7 @@
         title: channelTip(id) + " " + nMentions + (src.name ? src.name + "." : "")
       });
     });
-    const gapList = P.ttgCaptionGapMembership || ["BP", "LMT", "ORLY", "TTE", "TXG"];
+    const gapList = P.ttgCaptionGapMembership || [];
     if (gapList.indexOf(t) !== -1) {
       add({
         kind: "source",
@@ -424,7 +431,7 @@
         filterId: "thesis",
         label: "Thesis card",
         cls: "src src-thesis",
-        title: "Has a thesis card on this site. VCTR’s card is not shown because VCTR is not on the Dec 1 board."
+        title: "Has a thesis card on this site. VCTR’s card is not shown because VCTR is not on today’s board."
       });
     }
     if (s5LabTickers().indexOf(t) !== -1) {
@@ -460,7 +467,7 @@
         filterId: "hard-" + g.id,
         label: "Hard gate: " + g.label,
         cls: "hard",
-        title: "Hard gate from the Dec 1, 2026 provenance audit: " + (g.detail || g.label) + "."
+        title: "Hard gate from the " + (provenance().asOf || "latest") + " provenance audit: " + (g.detail || g.label) + "."
       });
     });
     sourceChipsOf(s).forEach(function (c) { chips.push(c); });
@@ -719,8 +726,8 @@
       line.textContent = bits.join(" ");
     }
     const ev = document.getElementById("event-chips");
-    if (ev) ev.innerHTML = eventChips();
-    const moreViews = { validation: 1, exits: 1, books: 1, gate: 1, market: 1 };
+    if (ev) ev.innerHTML = state.view === "today" ? "" : eventChips();
+    const moreViews = { validation: 1, exits: 1, books: 1, gate: 1, market: 1, earnings: 1 };
     document.querySelectorAll("nav.tabs a").forEach((a) => {
       const nav = a.getAttribute("data-nav");
       const on = (state.view === "stock") ? false : (moreViews[state.view] ? nav === "more" : nav === state.view);
@@ -728,21 +735,312 @@
     });
   }
   function eventChips() {
-    const chips = [];
-    const C = window.CRDO_PREPRINT;
-    const ev = C && C.event;
-    if (ev && ev.date) {
-      const dte = daysUntil(ev.date);
-      const when = weekdayDate(ev.date) + (ev.timing ? ", " + ev.timing : "");
-      const late = dte == null ? "" : dte === 0 ? " (today)" : dte > 0 ? " (" + dte + " day" + (dte === 1 ? "" : "s") + " away)" : "";
-      chips.push('<div class="event"><span class="dot" aria-hidden="true"></span><span><strong>CRDO</strong> reports ' + esc(when) + late + '.</span><a href="#/stock/CRDO">Open the notes →</a></div>');
-    }
+    const bits = [];
+    const R = window.CRDO_RESULTS;
+    if (R) bits.push("<strong>CRDO</strong> reported " + esc(shortDate(R.reported)) + " — revenue $540.2M, +101.5% y/y; EPS $" + esc(R.consensus.epsRep) + " vs $" + esc(R.consensus.epsEst) + " est. <a href=\"#/stock/CRDO\">Results →</a>");
     const H = window.HOLDINGS_COCKPIT;
     const mu = H && H.holdings && H.holdings.MU && H.holdings.MU.earnings;
-    if (mu && mu.date && (!ev || mu.date !== ev.date)) {
-      chips.push('<div class="event mu"><span class="dot" aria-hidden="true"></span><span><strong>MU</strong> reports ' + esc(weekdayDate(mu.date)) + (mu.timing ? ", " + esc(mu.timing) : "") + (mu.confirmed ? " (confirmed on company IR)" : "") + '.</span><a href="#/stock/MU">Open MU →</a></div>');
+    const d = mu ? daysUntil(mu.date) : null;
+    if (mu && mu.date && d != null && d >= 0) bits.push("<strong>MU</strong> reports " + esc(shortDate(mu.date)) + " after the close (" + d + " days" + (mu.confirmed ? ", IR-confirmed" : "") + ")");
+    if (!bits.length) return "";
+    return '<div class="event slim"><span class="dot" aria-hidden="true"></span><span>' + bits.join(" · ") + ' · <a href="#/earnings">Earnings calendar</a></span></div>';
+  }
+
+  // ---------- Dec 2 upgrades: setups, what changed, holdings strip, decisions, shortlist, earnings, fit, options rigor ----------
+  function ttgHasGaps() {
+    const cr = channelRefresh();
+    return !!(cr.ttg && cr.ttg !== "ok");
+  }
+  function setupOf(t) {
+    const S = window.SETUPS && window.SETUPS.tickers && window.SETUPS.tickers[t];
+    if (!S || S.sma20 == null || S.close == null) return { entry: "n/a", invalid: "n/a", S: null };
+    const entry = S.close >= S.sma20
+      ? (money(S.sma20) + "–" + money(S.close) + " (20-day avg to last close)")
+      : ("a daily close back above " + money(S.sma20) + " (20-day avg)");
+    const invalid = S.sma50 != null && S.close >= S.sma50
+      ? ("daily close below " + money(S.sma50) + " (50-day avg)")
+      : (S.lo20 != null ? ("daily close below " + money(S.lo20) + " (20-day low)") : "n/a");
+    return { entry: entry, invalid: invalid, S: S };
+  }
+  function changesOf(t) {
+    const C = window.SITE_CHANGES || {};
+    const hit = function (arr) { return (arr || []).find(function (x) { return x.t === t; }); };
+    return { up: hit(C.crossUp), down: hit(C.crossDown), added: hit(C.added), move: hit(C.tierMoves), src: hit(C.newSources) };
+  }
+  function upcomingEarnOf(t) {
+    const E = window.EARNINGS_CAL || {};
+    return (E.upcoming || []).find(function (r) { return r.t === t; }) || null;
+  }
+  function whyNowOf(s) {
+    const bits = [];
+    const srcs = countedSourcesOf(s).map(function (x) { return x.label; });
+    const n = s._screens.length;
+    if (n) bits.push("Clears " + n + " screen" + (n === 1 ? "" : "s"));
+    if (srcs.length) bits.push((n ? "and " : "") + "mentioned by " + andList(srcs.slice(0, 2)) + (srcs.length > 2 ? " and " + (srcs.length - 2) + " more" : ""));
+    const ch = changesOf(s.ticker);
+    const extra = [];
+    if (ch.up) extra.push("crossed the 72 enter line today (" + ch.up.from + " → " + ch.up.to + ")");
+    else if (ch.added) extra.push("new on the board today");
+    else if (ch.move && tierRank(ch.move.toKey) < tierRank(ch.move.fromKey)) extra.push("moved up from " + ch.move.from);
+    if (ch.src) extra.push("new " + ch.src.src + " mention");
+    const e = upcomingEarnOf(s.ticker);
+    if (e) extra.push("reports " + weekdayDate(e.date) + (e.estimate ? " (vendor date)" : ""));
+    return bits.join(" ") + (extra.length ? "; " + extra.join("; ") : "") + ".";
+  }
+  function bestSetups() {
+    const dec = holdingDecisions();
+    return boardRows().filter(function (s) { return s._score != null && s.price != null && (s._tier.key === "both" || s._tier.key === "pass"); })
+      .sort(function (a, b) { return tierRank(a._tier.key) - tierRank(b._tier.key) || b._score - a._score || a.ticker.localeCompare(b.ticker); })
+      .slice(0, 5).map(function (s) { return Object.assign(s, { _gate: gateOf(s.ticker), _hold: dec[s.ticker] }); });
+  }
+  // shortlist (this device only)
+  const SL_KEY = "bbp-shortlist-v1";
+  function shortlist() {
+    try { const v = JSON.parse(localStorage.getItem(SL_KEY) || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; }
+  }
+  function toggleShort(t) {
+    const l = shortlist(); const i = l.indexOf(t);
+    if (i === -1) l.push(t); else l.splice(i, 1);
+    try { localStorage.setItem(SL_KEY, JSON.stringify(l)); } catch (e) {}
+    return i === -1;
+  }
+  function starHtml(t) {
+    const on = shortlist().indexOf(t) !== -1;
+    return '<button type="button" class="star' + (on ? " is-on" : "") + '" data-star="' + esc(t) + '" aria-pressed="' + (on ? "true" : "false") + '" title="' + (on ? "Remove from my list (saved on this device)" : "Add to my list (saved on this device)") + '">' + (on ? "★" : "☆") + "</button>";
+  }
+  if (!window.__starBound) {
+    window.__starBound = true;
+    document.addEventListener("click", function (e) {
+      const b = e.target.closest && e.target.closest("button[data-star]");
+      if (!b) return;
+      e.preventDefault(); e.stopPropagation();
+      const t = b.getAttribute("data-star");
+      const on = toggleShort(t);
+      document.querySelectorAll('button[data-star="' + t + '"]').forEach(function (x) {
+        x.classList.toggle("is-on", on); x.setAttribute("aria-pressed", on ? "true" : "false"); x.textContent = on ? "★" : "☆";
+      });
+      if (state.view === "today" && state.boardDecide === "mine") refreshTodayBoard();
+    }, true);
+  }
+  // Act today / Watch / Ignore
+  function decideOf(s) {
+    const dec = holdingDecisions()[s.ticker];
+    if (dec) return dec.key === "add" ? "act" : "watch";
+    const k = s._tier.key;
+    if (k === "hard" || k === "unscreened") return "ignore";
+    const hasSrc = k === "both" || k === "sourced";
+    if (!hasSrc && s._score != null && s._score < 68) return "ignore";
+    if ((k === "both" || k === "pass") && s._score != null && s._score >= 72 && s.price != null) return "act";
+    return "watch";
+  }
+  const DECIDE_RULES = {
+    act: "Act today = Screen + source or Pass, combined score at or above the 72 enter line, and a live quote. A holding goes here only when the cockpit says Add. This is a research shortlist, not a buy order.",
+    watch: "Watch = everything that is not Act today or Ignore: screened names between the 68 exit and 72 enter lines, every Sourced name (a counted source keeps it in view even with a low score), near misses at 68 or above, names with no quote or score yet, and holdings in Wait or Swap.",
+    ignore: "Ignore = hard-gate fails, names with no screen and no source, and Pass or near-miss names with no counted source scored below the 68 exit line.",
+    mine: "My list = names you starred. It is saved in this browser on this device only (no account). Clearing site data removes it.",
+    all: "All = the usual board view, filtered by the trust-tier pills below."
+  };
+  function holdingsStrip() {
+    const H = (window.HOLDINGS_COCKPIT && window.HOLDINGS_COCKPIT.holdings) || {};
+    const dec = holdingDecisions();
+    const R = window.CRDO_RESULTS;
+    const cells = HOLD_ORDER.map(function (t) {
+      const h = H[t] || {};
+      const s = stockOf(t) || {};
+      const e = h.earnings || {};
+      let earn;
+      const d = daysUntil(e.date);
+      if (e.date && d != null && d < 0) {
+        const nxt = (R && R.ticker === t && R.nextEarnings && R.nextEarnings.date) || (e.vendor_cross_check && e.vendor_cross_check.date);
+        earn = "Reported " + weekdayDate(e.date) + (nxt ? " · next ~" + shortDate(nxt) + " (vendor est.)" : "");
+      } else if (e.date) {
+        earn = "Reports " + shortDate(e.date) + " · " + (d === 0 ? "today" : d + " day" + (d === 1 ? "" : "s")) + (e.confirmed ? " (IR-confirmed)" : " (vendor est.)");
+      } else earn = "Next earnings n/a";
+      const sw = h.swap_line || {};
+      const swTxt = sw.close_vs_line_pct != null ? ((sw.close_vs_line_pct >= 0 ? "+" : "") + sw.close_vs_line_pct + "% vs swap line " + money(sw.level)) : "Swap line n/a";
+      const dk = dec[t] ? dec[t].key : null;
+      return '<div class="hs-cell"><div class="hs-top"><a class="tkr" href="#/stock/' + t + '">' + t + "</a>" +
+        (dec[t] ? '<span class="chip ' + (dk === "add" ? "add" : dk === "wait" ? "wait" : "") + '">' + esc(dec[t].title) + "</span>" : "") + "</div>" +
+        '<div class="hs-px">' + (s.price != null ? money(s.price) + (s.changePct != null ? ' <span class="chg ' + numCls(s.changePct) + '">' + pct(s.changePct) + "</span>" : "") : '<span class="miss">Quote missing</span>') + "</div>" +
+        '<div class="hs-earn' + (d != null && d >= 0 && d <= 14 ? " soon" : "") + '">' + esc(earn) + "</div>" +
+        '<div class="hs-sw">' + esc(swTxt) + "</div></div>";
+    }).join("");
+    const whys = HOLD_ORDER.filter(function (t) { return dec[t]; }).map(function (t) { return "<li><strong>" + t + " · " + esc(dec[t].title) + ".</strong> " + esc(dec[t].why) + "</li>"; }).join("");
+    const semis = (window.HOLDINGS_COCKPIT && window.HOLDINGS_COCKPIT.semis_concentration && window.HOLDINGS_COCKPIT.semis_concentration.marked_to_last_close) || {};
+    return '<section class="hold-strip" aria-label="Holdings health"><div class="hs-hd"><h2>Holdings health</h2><span class="hs-links"><a href="#/earnings">Earnings calendar</a> · <a href="#/holdings">Full cockpit</a></span></div>' +
+      '<div class="hs-grid">' + cells + "</div>" +
+      '<details class="hs-why"><summary>Why these calls' + (semis.semis_pct_of_known != null ? " · semis are " + esc(semis.semis_pct_of_known) + "% of known dollars" : "") + "</summary><ul>" + whys + "</ul>" +
+      '<p class="why">Earnings dates: MU from Micron IR (Nov 19 release); CRDO reported Dec 1 per Credo IR; SEZL, PLTR and CRDO’s next date are Yahoo Finance vendor estimates. Swap line = higher of the 50- and 200-day averages on the Dec 1 close.</p></details></section>';
+  }
+  function shortDate(iso) {
+    const m = String(iso || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (!m) return "n/a";
+    const mo = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1];
+    return mo + " " + (+m[3]) + (m[1] !== "2026" ? ", " + m[1] : "");
+  }
+  function setupsHero() {
+    const rows = bestSetups();
+    const cards = rows.map(function (s, i) {
+      const su = setupOf(s.ticker);
+      const holdChip = s._hold ? '<span class="chip ' + (s._hold.key === "add" ? "add" : s._hold.key === "wait" ? "wait" : "") + '">Holding · ' + esc(s._hold.title) + "</span>" : "";
+      return '<article class="card setup-card"><div class="card-hd"><span class="tkr"><span class="rank">' + (i + 1) + '</span><a href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a></span>" + starHtml(s.ticker) + "</div>" +
+        '<div class="setup-meta">' + tierBadgeHtml(s._tier) + '<span class="score"><b>' + esc(s._score) + "</b></span>" + holdChip + "</div>" +
+        '<div class="name">' + esc(s.name || "") + "</div><div>" +
+        '<span class="px">' + money(s.price) + "</span>" + (s.changePct != null ? '<span class="chg ' + numCls(s.changePct) + '">' + pct(s.changePct) + "</span>" : "") + "</div>" +
+        '<p class="why"><b>Why now:</b> ' + esc(whyNowOf(s)) + "</p>" +
+        '<dl class="setup-dl"><dt>Entry zone</dt><dd>' + esc(su.entry) + "</dd><dt>Invalidation</dt><dd>" + esc(su.invalid) + "</dd></dl></article>";
+    }).join("");
+    const SU = window.SETUPS || {};
+    return '<section aria-label="Today\'s 5 best setups"><h2 class="sec-h">Today’s 5 best setups</h2>' +
+      '<p class="lede">Ranked by trust tier first (Screen + source, then Pass), then combined score. Names without a live quote are skipped. Entry and invalidation are a rule of thumb from daily bars through the ' + esc(shortDate(SU.lastCompleteClose)) + " close: entry near the 20-day average, invalidated by a daily close under the 50-day. Research only, not trade instructions.</p>" +
+      '<div class="cards setup-cards">' + (cards || '<p class="miss">No name has both a tier and a live quote.</p>') + "</div></section>";
+  }
+  function whatChangedCard() {
+    const C = window.SITE_CHANGES;
+    if (!C) return '<section class="card changed"><h2 class="sec-h">What changed since the last refresh</h2><p class="miss">The change file is not loaded, so nothing is listed.</p></section>';
+    const tl = function (arr, fn, cap) {
+      if (!arr || !arr.length) return '<span class="miss">None.</span>';
+      const shown = arr.slice(0, cap || 12).map(fn).join(", ");
+      return shown + (arr.length > (cap || 12) ? " … and " + (arr.length - (cap || 12)) + " more" : "");
+    };
+    const lk = function (t) { return '<a href="#/stock/' + encodeURIComponent(t) + '">' + esc(t) + "</a>"; };
+    const groupReasons = function (arr) {
+      const g = {};
+      (arr || []).forEach(function (x) { (g[x.reason] = g[x.reason] || []).push(x.t); });
+      return Object.keys(g).map(function (r) { return "<li><b>" + g[r].length + "</b> — " + esc(r) + ": " + g[r].slice(0, 14).map(lk).join(", ") + (g[r].length > 14 ? " … +" + (g[r].length - 14) : "") + "</li>"; }).join("");
+    };
+    const ups = (C.tierMoves || []).filter(function (m) { return tierRank(m.toKey) < tierRank(m.fromKey); });
+    const downs = (C.tierMoves || []).filter(function (m) { return tierRank(m.toKey) > tierRank(m.fromKey); });
+    const sum = [
+      (C.added || []).length + " new", (C.dropped || []).length + " dropped", ups.length + " moved up a tier", downs.length + " moved down",
+      (C.crossUp || []).length + " crossed above 72", (C.crossDown || []).length + " fell below 68", (C.newSources || []).length + " new source mentions"
+    ].join(" · ");
+    return '<section class="card changed" aria-label="What changed"><h2 class="sec-h">What changed since the last refresh</h2>' +
+      '<p class="why">' + esc(C.label || "") + "</p><p class=\"chg-sum\">" + esc(sum) + "</p>" +
+      '<details><summary>New names (' + (C.added || []).length + ")</summary><ul>" + groupReasons(C.added) + "</ul></details>" +
+      '<details><summary>Dropped names (' + (C.dropped || []).length + ")</summary><ul>" + groupReasons(C.dropped) + "</ul></details>" +
+      '<details><summary>Tier moves (' + (C.tierMoves || []).length + ")</summary><p><b>Up:</b> " + tl(ups, function (m) { return lk(m.t) + " (" + esc(m.from) + " → " + esc(m.to) + ")"; }, 20) + "</p><p><b>Down:</b> " + tl(downs, function (m) { return lk(m.t) + " (" + esc(m.from) + " → " + esc(m.to) + ")"; }, 20) + "</p></details>" +
+      '<details><summary>Score line crosses (' + ((C.crossUp || []).length + (C.crossDown || []).length) + ")</summary><p><b>Crossed above the 72 enter line:</b> " + tl(C.crossUp, function (m) { return lk(m.t) + " " + m.from + "→" + m.to; }, 30) + "</p><p><b>Fell below the 68 exit line:</b> " + tl(C.crossDown, function (m) { return lk(m.t) + " " + m.from + "→" + m.to; }, 30) + "</p></details>" +
+      '<details><summary>New source mentions (' + (C.newSources || []).length + ")</summary><p>" + tl(C.newSources, function (m) { return lk(m.t) + " (" + esc(m.src) + ")"; }, 40) + "</p></details>" +
+      '<p class="why">' + esc(C.source || "") + "</p></section>";
+  }
+  function renderEarnings() {
+    const E = window.EARNINGS_CAL;
+    if (!E) return '<a class="back" href="#/today">← Today</a><h1>Earnings, next 14 days</h1><p class="lede">The earnings file is not loaded. No dates are invented.</p>';
+    const rowsByT = {}; boardRows().forEach(function (s) { rowsByT[s.ticker] = s; });
+    const recentKey = {}; (E.recent || []).forEach(function (r) { recentKey[r.t + r.date] = 1; });
+    const R = window.CRDO_RESULTS;
+    const hold = (E.holdings || []).map(function (h) {
+      const d = daysUntil(h.date);
+      const last = h.lastReported ? "Reported " + shortDate(h.lastReported) + " (" + (h.lastSrc || "company IR") + "). " : "";
+      return '<li class="ecal-row hold"><span class="e-t"><a href="#/stock/' + h.t + '">' + h.t + "</a></span><span class=\"e-d\">" + (h.date ? shortDate(h.date) + (d != null ? " · " + d + " days" : "") : "n/a") + "</span>" +
+        '<span class="e-s">' + esc(last + (h.confirmed ? "Confirmed: " : "Vendor estimate: ") + (h.src || "source n/a")) + (h.timing ? " · " + esc(h.timing) : "") + (h.url ? ' · <a href="' + esc(h.url) + '" target="_blank" rel="noopener">source</a>' : "") + "</span></li>";
+    }).join("");
+    const up = (E.upcoming || []).filter(function (r) { return !recentKey[r.t + r.date]; }).map(function (r) {
+      const s = rowsByT[r.t];
+      return '<li class="ecal-row"><span class="e-t">' + (s ? tierBadgeHtml(s._tier) + " " : "") + '<a href="#/stock/' + encodeURIComponent(r.t) + '">' + esc(r.t) + "</a></span>" +
+        '<span class="e-d">' + esc(weekdayDate(r.date)) + " · " + (r.days === 0 ? "today" : r.days + " day" + (r.days === 1 ? "" : "s")) + "</span>" +
+        '<span class="e-s">' + (s && s._score != null ? "Score " + s._score + " · " : "") + (r.estimate ? "vendor estimate" : "Yahoo Finance calendar") + (r.holding ? " · holding" : "") + "</span></li>";
+    }).join("");
+    const rec = (E.recent || []).map(function (r) {
+      const s = rowsByT[r.t];
+      return '<li class="ecal-row' + (r.pead ? " pead" : "") + '"><span class="e-t">' + (s ? tierBadgeHtml(s._tier) + " " : "") + '<a href="#/stock/' + encodeURIComponent(r.t) + '">' + esc(r.t) + "</a>" + (r.pead ? ' <span class="chip add">PEAD flag</span>' : "") + "</span>" +
+        '<span class="e-d">' + esc(shortDate(r.date)) + (r.timing ? " · " + esc(r.timing) : "") + "</span>" +
+        '<span class="e-s">EPS ' + (r.rep != null ? r.rep : "n/a") + " vs " + (r.est != null ? r.est : "n/a") + " est" + (r.surprise != null ? " (" + (r.surprise >= 0 ? "+" : "") + Number(r.surprise).toFixed(1) + "% surprise)" : " (surprise n/a)") +
+        " · next-day move " + (r.move1d != null ? pct(r.move1d) : "n/a") + "</span></li>";
+    }).join("");
+    return '<a class="back" href="#/today">← Today</a><p class="kicker">Research only · not investment advice</p><h1>Earnings, next 14 days</h1>' +
+      '<p class="lede">' + esc(shortDate(E.from)) + " to " + esc(shortDate(E.to)) + ". Holdings first, then every board name with a date in the window. Dates come from company IR where confirmed and otherwise from the Yahoo Finance earnings calendar (" + esc(E.coverage) + " of " + esc(E.boardCount) + " board names have a date). A missing date shows as n/a, never a guess.</p>" +
+      "<h2 class=\"sec-h\">Holdings</h2><ul class=\"ecal\">" + hold + "</ul>" +
+      (R ? '<section class="verdict-box"><p><strong>CRDO reported Dec 1 after the close.</strong> ' + esc(R.results[0]) + ". Non-GAAP EPS $" + esc(R.consensus.epsRep) + " vs $" + esc(R.consensus.epsEst) + " consensus. Guide: " + esc(R.guide[0]) + '. <a href="' + esc(R.url) + '" target="_blank" rel="noopener">Credo IR release</a> · <a href="#/stock/CRDO">CRDO page</a></p></section>' : "") +
+      "<h2 class=\"sec-h\">Board names reporting soon (" + (E.upcoming || []).filter(function (r) { return !recentKey[r.t + r.date]; }).length + ")</h2><ul class=\"ecal\">" + (up || '<li class="miss">No board name has a date in the window.</li>') + "</ul>" +
+      "<h2 class=\"sec-h\">Reported in the last 14 days (" + (E.recent || []).length + ")</h2><p class=\"why\">" + esc(E.peadRule) + " Source: Yahoo Finance earnings dates (EPS estimate vs reported) and daily closes for the next-day move.</p><ul class=\"ecal\">" + (rec || '<li class="miss">None in the file.</li>') + "</ul>";
+  }
+  function gateDist(t, rec) {
+    const F = window.FIT_DATA && window.FIT_DATA.tickers && window.FIT_DATA.tickers[t];
+    const v = (F && F.books && F.books.values) || {};
+    const S = window.SETUPS && window.SETUPS.tickers && window.SETUPS.tickers[t];
+    const fs = v.fscore != null ? v.fscore : (rec && rec.fscore);
+    const de = v.de != null ? v.de : (rec && rec.metrics && rec.metrics.de);
+    const dil = v.shareChangePct != null ? v.shareChangePct : (rec && rec.shareChangePct);
+    const fcf = v.fcfYield;
+    const row = function (name, val, line, ok, room) {
+      return "<tr><td>" + esc(name) + "</td><td>" + (val == null ? "n/a" : esc(val)) + "</td><td>" + esc(line) + "</td><td class=\"" + (ok == null ? "" : ok ? "ok" : "bad") + "\">" + (ok == null ? "n/a" : (ok ? "Pass" : "Fail") + (room ? " · " + esc(room) : "")) + "</td></tr>";
+    };
+    const r2 = function (x) { return Math.round(x * 100) / 100; };
+    return '<table class="gate-tbl"><thead><tr><th>Hard gate</th><th>Value</th><th>Line</th><th>Status · distance</th></tr></thead><tbody>' +
+      row("Piotroski F-score", fs, "above 3", fs == null ? null : fs > 3, fs == null ? "" : (fs > 3 ? (fs - 3) + " pt room" : "needs " + (4 - fs) + " pt")) +
+      row("Debt / equity", de == null ? null : Number(de).toFixed(2), "2.0 or less", de == null ? null : de <= 2, de == null ? "" : (de <= 2 ? r2(2 - de) + " room" : r2(de - 2) + " over")) +
+      row("Free cash flow yield", fcf == null ? null : r2(fcf) + "%", "positive", fcf == null ? null : fcf > 0, fcf == null ? "" : (fcf > 0 ? r2(fcf) + " pts above 0" : r2(-fcf) + " pts below 0")) +
+      row("Share count change (1 yr)", dil == null ? null : r2(dil) + "%", "under 10%", dil == null ? null : dil < 10, dil == null ? "" : (dil < 10 ? r2(10 - dil) + " pts room" : r2(dil - 10) + " pts over")) +
+      row("20-day avg volume", S && S.vol20 != null ? (S.vol20 >= 1e6 ? (S.vol20 / 1e6).toFixed(1) + "M" : Math.round(S.vol20 / 1000) + "k") : null, "200k or more", S && S.vol20 != null ? S.vol20 >= 200000 : null, S && S.vol20 != null ? (S.vol20 >= 400000 ? (S.vol20 / 200000).toFixed(0) + "× the line" : S.vol20 >= 200000 ? Math.round((S.vol20 / 200000 - 1) * 100) + "% above" : Math.round((1 - S.vol20 / 200000) * 100) + "% short") : "") +
+      (function () {
+        if (!(S && S.sma200)) return row("Close vs 200-day avg", null, "70% or more", null, "");
+        const pc = Math.round(S.close / S.sma200 * 100);
+        return row("Close vs 200-day avg", pc + "% (" + money(S.close) + " vs " + money(S.sma200) + ")", "70% or more", pc >= 70, pc >= 70 ? (pc - 70) + " pts above the line" : (70 - pc) + " pts below the line (needs " + money(S.sma200 * 0.7) + ")");
+      })() +
+      "</tbody></table>";
+  }
+  function fitBlockHtml(t, rec, L, score) {
+    const F = window.FIT_DATA || {};
+    const f = F.tickers && F.tickers[t];
+    const B = f && f.books;
+    const rules = {}; (F.rules || []).forEach(function (r) { rules[r.id] = r; });
+    const cat = L && (L.category || (typeof L === "string" ? L : null));
+    const peg = L && L.peg != null ? L.peg : (f && f.peg);
+    const cyc = L && L.cyclical_low_peg_warning;
+    let lyn = cat ? "<p><b>Lynch category:</b> " + esc(cat) + (L.basis ? " — " + esc(L.basis) : "") + ".</p>" : "<p><b>Lynch category:</b> n/a (not in the Lynch file for this name).</p>";
+    lyn += "<p><b>PEG:</b> " + (peg != null ? Number(peg).toFixed(2) + (L && L.growth_rate_source ? " (growth: " + esc(L.growth_rate_source) + ")" : f && f.pegSrc ? " (" + esc(f.pegSrc) + ")" : "") + (peg < 1 ? " — under 1, Lynch’s cheap-for-growth line." : " — at or above 1.") : "n/a") + "</p>";
+    if (cyc) lyn += '<p class="warn-line">⚠ ' + esc(cyc) + "</p>";
+    ((L && L.flags) || []).slice(0, 2).forEach(function (x) { lyn += '<p class="warn-line">⚠ ' + esc(x) + "</p>"; });
+    let books = "<p><b>Books checklist:</b> n/a (not in the loaded books file).</p>";
+    if (B && B.of) {
+      const fails = Object.keys(B.rules || {}).filter(function (k) { return B.rules[k] === "fail"; });
+      books = "<p><b>Books checklist:</b> passes " + B.passes + " of " + B.of + (B.na ? " (" + B.na + " n/a)" : "") + ".</p>" +
+        (fails.length ? '<details class="fit-fails"><summary>' + fails.length + " rule" + (fails.length === 1 ? "" : "s") + " missed</summary><ul>" + fails.map(function (k) {
+          const r = rules[k] || {}; const val = r.metric && B.values ? B.values[r.metric] : null;
+          return "<li>Misses <b>" + esc(r.rule || k) + "</b>" + (val != null ? " — value " + esc(Math.round(val * 100) / 100) : "") + (r.book ? " (" + esc(r.book) + ")" : "") + "</li>";
+        }).join("") + "</ul></details>" : "<p>No checklist rule fails.</p>");
     }
-    return chips.join("");
+    const sc = score != null ? "<p><b>Score lines:</b> " + score + " vs enter 72 (" + (score >= 72 ? "+" + (score - 72) + " above" : (72 - score) + " to go") + ") and exit 68 (" + (score >= 68 ? (score - 68) + " pts of room" : (68 - score) + " below") + ").</p>" : "<p><b>Score lines:</b> n/a (no combined score).</p>";
+    return '<article class="card panel fit-block"><h2>Lynch and books fit</h2><div class="fit-cols"><div>' + lyn + sc + "</div><div>" + books + "</div></div>" +
+      "<h3>Distance to each hard gate</h3>" + gateDist(t, rec) +
+      '<p class="why">Sources: Lynch tags file (' + esc((window.LYNCH_TAGS && window.LYNCH_TAGS.as_of) || "date n/a") + "), books checklist from the Dec 2 upgrades build, daily bars through the Dec 1 close. A failed hard gate drops a name from the screens unless a counted source keeps it as Sourced.</p></article>";
+  }
+  function optRigor(c) {
+    const legs = c.legs || [];
+    const L0 = legs.find(function (l) { return l.action === "buy"; }) || legs[0] || {};
+    const sh = legs.find(function (l) { return l.action === "sell"; });
+    const px = c.price != null ? c.price : (c.tech && c.tech.close);
+    const debit = c.cost != null ? c.cost / 100 : (L0.mid != null ? L0.mid - ((sh && sh.mid) || 0) : null);
+    const put = c.side === "put";
+    const be = L0.strike != null && debit != null ? (put ? L0.strike - debit : L0.strike + debit) : null;
+    const iv = L0.iv != null ? L0.iv : (c.iv && c.iv.iv30);
+    const em = px != null && iv != null && L0.dte != null ? px * (iv / 100) * Math.sqrt(L0.dte / 365) : null;
+    const need = be != null && px ? (be / px - 1) * 100 : null;
+    const spr = L0.sprPct != null ? L0.sprPct : (L0.bid != null && L0.ask != null && L0.mid ? (L0.ask - L0.bid) / L0.mid * 100 : null);
+    const tick = function (ok) { return ok == null ? "" : ok ? '<span class="ok">✓</span> ' : '<span class="bad">⚠</span> '; };
+    const oiTxt = L0.oi != null ? (tick(L0.oi >= 100) + Number(L0.oi).toLocaleString() + (sh && sh.oi != null ? " (short leg " + Number(sh.oi).toLocaleString() + ")" : "") + (L0.oi < 100 ? " — thin; fills may be poor" : "")) : "n/a";
+    const sprTxt = spr != null ? (tick(spr <= 10) + Number(spr).toFixed(1) + "% of mid" + (L0.bid != null ? " ($" + L0.bid + " / $" + L0.ask + ")" : "") + (spr > 10 ? " — wide; use a patient limit" : "")) : "n/a";
+    const ivh = c.iv && c.iv.iv30 != null && c.iv.hv30 != null
+      ? (tick(c.iv.ratio != null ? c.iv.ratio <= 1.2 : null) + "30-day IV " + c.iv.iv30 + "% vs 30-day realized " + c.iv.hv30 + "% (ratio " + (c.iv.ratio != null ? c.iv.ratio : "n/a") + ", " + esc(c.iv.label || "n/a") + ")" + (L0.iv != null ? "; this contract " + L0.iv + "%" : ""))
+      : (L0.iv != null ? "Contract IV " + L0.iv + "%; realized vol n/a" : "n/a");
+    const beTxt = be != null && em != null && px != null
+      ? (tick(Math.abs(need) <= em / px * 100) + "Breakeven " + money(be) + " at expiry (" + (need >= 0 ? "+" : "") + need.toFixed(1) + "% from " + money(px) + ") vs an expected move of ±" + money(em) + " (±" + (em / px * 100).toFixed(1) + "%) by expiry from IV" + (Math.abs(need) <= em / px * 100 ? " — inside one expected move." : " — needs more than one expected move."))
+      : "n/a";
+    return '<dl class="rigor"><dt>Open interest</dt><dd>' + oiTxt + "</dd><dt>Bid/ask spread</dt><dd>" + sprTxt + "</dd><dt>IV vs HV</dt><dd>" + ivh + "</dd><dt>Breakeven vs move</dt><dd>" + beTxt + "</dd></dl>" +
+      '<p class="why">From the ' + esc(c.quoteSource || "options snapshot") + (c.quoteTime ? " at " + esc(fmtCT(c.quoteTime)) : "") + ". Expected move = price × IV × √(days/365). Checks: OI 100+, spread 10% or less, IV/HV 1.2 or less. Nothing is filled in when the chain lacks a field.</p>";
+  }
+  function crdoResultsHtml() {
+    const R = window.CRDO_RESULTS;
+    if (!R) return "";
+    const c = R.consensus || {};
+    return '<section class="verdict-box crdo-res"><p><strong>Reported ' + esc(weekdayDate(R.reported)) + ", " + esc(R.timing) + " — " + esc(R.quarter) + ".</strong></p><ul>" +
+      R.results.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") +
+      (c.epsEst != null ? "<li>Versus consensus: non-GAAP EPS $" + esc(c.epsRep) + " vs $" + esc(c.epsEst) + " estimate (" + (c.surprisePct >= 0 ? "+" : "") + esc(c.surprisePct) + "%; " + esc(c.src) + ")</li>" : "") +
+      "</ul><p><strong>Guide for next quarter:</strong> " + R.guide.map(esc).join("; ") + ".</p>" +
+      "<p>" + esc(R.reaction) + ' <a href="' + esc(R.reactionUrl) + '" target="_blank" rel="noopener">IBD</a></p>' +
+      '<p class="why">Source: <a href="' + esc(R.url) + '" target="_blank" rel="noopener">' + esc(R.source) + "</a>. Next report " + (R.nextEarnings && R.nextEarnings.date ? "~" + esc(shortDate(R.nextEarnings.date)) + " (" + esc(R.nextEarnings.src) + ")" : "n/a") + ". The combined score and swap line still use the Dec 1 close and do not yet reflect the reaction.</p></section>";
   }
 
   function boardRows() {
@@ -755,45 +1053,8 @@
     });
   }
   function renderToday() {
-    const leaders = top5();
-    const dec = holdingDecisions();
-    const H = window.HOLDINGS_COCKPIT || {};
-    const semis = (H.semis_concentration && H.semis_concentration.marked_to_last_close) || {};
-    const groups = { add: [], trim: [], wait: [], swap: [] };
-    HOLD_ORDER.forEach((t) => { if (dec[t]) groups[dec[t].key].push(t); });
-    const cards = leaders.map((s) => {
-      const gateChip = s._gate
-        ? '<span class="chip ' + (s._gate.status === "pass" ? "pass" : "fail") + '">Gate ' + esc(s._gate.status) + "</span>"
-        : '<span class="chip">Gate not in today’s sample</span>';
-      const holdChip = s._hold ? '<span class="chip ' + (s._hold.key === "add" ? "add" : s._hold.key === "wait" ? "wait" : "") + '">Holding · ' + esc(s._hold.title) + "</span>" : "";
-      const chg = s.changePct;
-      const why = s._hold && s._hold.key === "wait" ? s._hold.why : (s._screens.length ? ("Clears " + s._screens.length + " screen" + (s._screens.length === 1 ? "" : "s") + ".") : "On the board with a combined score. Not necessarily in a v2.1 pack.");
-      return '<article class="card"><div class="card-hd"><span class="tkr"><a href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a></span><span class=\"score\"><b>" + esc(s._score) + "</b></span></div>" +
-        '<div class="name">' + esc(s.name || "") + "</div><div>" +
-        (s.price != null ? '<span class="px">' + money(s.price) + "</span>" : '<span class="px miss">Quote missing</span>') +
-        (s.price != null && chg != null ? '<span class="chg ' + numCls(chg) + '">' + pct(chg) + "</span>" : "") +
-        "</div><div class=\"chips\">" + holdChip + gateChip + "</div><p class=\"why\">" + esc(why) + "</p></article>";
-    }).join("");
-    const stripCard = (title, items, empty, tone) => {
-      const body = items.length
-        ? items.map((t) => "<div class=\"tkr\"><a href=\"#/stock/" + encodeURIComponent(t) + "\">" + esc(t) + "</a></div><p>" + esc(dec[t].why) + "</p>").join("")
-        : "<div class=\"tkr\" style=\"color:var(--muted)\">None</div><p>" + esc(empty) + "</p>";
-      return '<div class="hold ' + tone + '"><h3>' + esc(title) + "</h3>" + body + "</div>";
-    };
     return '<p class="kicker" style="margin-top:18px">Research and education only · not investment advice</p>' +
-      "<h1>Today</h1>" +
-      '<p class="lede">Five names with the highest combined scores on today’s stock board. The quality gate is a chip, not the rank key. Holdings already in Wait stay labeled Wait.</p>' +
-      '<section class="cards" aria-label="Today\'s leaders">' + cards + "</section>" +
-      '<h2 style="font-size:20px;letter-spacing:-0.02em;margin:0 0 6px">Holdings today</h2>' +
-      '<p class="lede">Add, trim, wait, or swap from the cockpit. ' +
-      (semis.semis_pct_of_known != null ? "Semis are " + esc(semis.semis_pct_of_known) + "% of known-dollar holdings — a concentration note, not a ticket. " : "") +
-      '<a href="#/holdings">Full cockpit</a></p>' +
-      '<div class="hold-grid">' +
-        stripCard("Add", groups.add, "No name clears the add tests today.", groups.add.length ? "add" : "") +
-        stripCard("Trim", groups.trim, "No name is in a price-rule trim zone today.", "") +
-        stripCard("Wait", groups.wait, "No name is in wait.", groups.wait.length ? "wait" : "") +
-        stripCard("Swap", groups.swap, "Nothing clears the 2x replacement bar today.", "") +
-      "</div>" + renderBoard();
+      "<h1>Today</h1>" + holdingsStrip() + setupsHero() + whatChangedCard() + renderBoard();
   }
   function renderBoard() {
     let rows = boardRows();
@@ -807,7 +1068,18 @@
     const bothCount = rows.filter((s) => s._tier.key === "both").length;
     const passCount = rows.filter((s) => s._tier.key === "pass").length;
     const sourcedCount = rows.filter((s) => s._tier.key === "sourced").length;
-    rows = rows.filter((s) => rowMatchesTier(s, state.boardTier));
+    const mine = shortlist();
+    rows.forEach(function (s) { s._decide = decideOf(s); });
+    const dCount = { act: 0, watch: 0, ignore: 0, mine: 0, all: rows.length };
+    rows.forEach(function (s) { dCount[s._decide]++; if (mine.indexOf(s.ticker) !== -1) dCount.mine++; });
+    const dk = state.boardDecide || "all";
+    if (dk === "all") rows = rows.filter((s) => rowMatchesTier(s, state.boardTier));
+    else if (dk === "mine") rows = rows.filter((s) => mine.indexOf(s.ticker) !== -1);
+    else rows = rows.filter((s) => s._decide === dk);
+    const decideTabs = '<div class="decide-tabs" id="decide-tabs" role="tablist" aria-label="Decision">' +
+      [["act", "Act today"], ["watch", "Watch"], ["ignore", "Ignore"], ["mine", "★ My list"], ["all", "All tiers"]].map(function (p) {
+        return '<button type="button" role="tab" class="decide-tab d-' + p[0] + (dk === p[0] ? " is-on" : "") + '" aria-selected="' + (dk === p[0]) + '" data-decide="' + p[0] + '">' + p[1] + ' <span class="n">' + dCount[p[0]] + "</span></button>";
+      }).join("") + "</div>" + '<p class="decide-rule">' + esc(DECIDE_RULES[dk]) + "</p>";
     const parts = (state.boardSort || "tier-desc").split("-");
     const key = parts[0];
     const mul = parts[1] === "asc" ? 1 : -1;
@@ -862,7 +1134,7 @@
         (s._score != null ? s._score : "\u2014") +
         (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</td>";
       return "<tr class=\"tier-row " + esc(s._tier.cls) + "\" tabindex=\"0\" data-ticker=\"" + esc(s.ticker) + "\" data-why=\"" + esc(s._whyHere) + "\" data-facts=\"" + esc(fTip) + "\">" +
-        "<td class=\"col-tkr\"><div class=\"tkr-cell\">" + tierBadgeHtml(s._tier) +
+        "<td class=\"col-tkr\"><div class=\"tkr-cell\">" + starHtml(s.ticker) + tierBadgeHtml(s._tier) +
         ' <a href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a></div>" +
         '<div class="name-cell">' + esc(s.name || "") + "</div>" +
         '<div class="why-here">' + esc(s._whyHere) + "</div>" +
@@ -881,7 +1153,7 @@
       const fLine = factsLine(facts);
       const fTip = factsTipText(facts);
       return '<article class="board-card ' + esc(s._tier.cls) + '" tabindex="0" data-ticker="' + esc(s.ticker) + '" data-why="' + esc(s._whyHere) + '" data-facts="' + esc(fTip) + '"><div class="board-card-hd">' +
-        '<div><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" +
+        '<div><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" + starHtml(s.ticker) +
         '<div class="name-cell">' + esc(s.name || "") + "</div>" +
         '<div class="why-here">' + esc(s._whyHere) + "</div>" +
         '<div class="facts-line">' + esc(fLine) + "</div></div>" +
@@ -904,7 +1176,7 @@
           opt("tier-desc", "Tier, then score") + opt("score-desc", "Score down") + opt("score-asc", "Score up") + opt("changePct-desc", "% Change down") + opt("changePct-asc", "% Change up") + opt("ticker-asc", "Ticker A-Z") + opt("price-desc", "Price down") +
         "</select>" +
         '<label class="sr-only" for="board-pack">Screen</label><select id="board-pack"><option value="all">All screens</option>' + packOpts + "</select></div>" +
-      '<div class="tier-bar" id="tier-bar">' +
+      decideTabs + (dk !== "all" ? '<div class="tier-bar" id="tier-bar" hidden>' : '<div class="tier-bar" id="tier-bar">') +
         '<div class="tier-pills" role="tablist" aria-label="Trust tier">' +
           (function () {
             const pill = function (val, label) {
@@ -1020,7 +1292,7 @@
       if (c.cost != null && c.cost > 400) why.push("Premium is over the $400 cap");
       if (leg.delta != null && (leg.delta < 0.5 || leg.delta > 0.7)) why.push("Delta is outside 0.50-0.70");
       if (c.structure === "outright" && c.iv && c.iv.label === "rich") why.push("Implied volatility looks rich, so the books say do not buy naked premium");
-      if (why.length) rejected.push({ t: c.t, name: c.name, why: why.join("; ") });
+      if (why.length) rejected.push({ t: c.t, name: c.name, why: why.join("; "), c: c });
       else {
         if (c.cost != null && c.cost < 250) c = Object.assign({}, c, { flags: (c.flags || []).concat(["Premium is under the $250 floor. One contract is shown as-is; this is a reminder, not a resized ticket."]) });
         kept.push(c);
@@ -1058,7 +1330,7 @@
         "<dl><dt>Entry</dt><dd>" + esc(plan.entry || "—") + "</dd><dt>Stop</dt><dd>" + esc(plan.stop || "—") + "</dd>" +
         "<dt>Take profit</dt><dd>" + esc(tp) + "</dd>" +
         "<dt>Contract</dt><dd>" + (leg.dte != null ? leg.dte + " days to expiry" : "") + (leg.delta != null ? " · delta " + Number(leg.delta).toFixed(2) : "") + (c.structure ? " · " + c.structure : "") + "</dd></dl>" +
-        "<p class=\"why\">" + esc(iv) + "</p>" + flags + "</article>";
+        "<p class=\"why\">" + esc(iv) + "</p>" + '<h4 class="rigor-h">Contract quality</h4>' + optRigor(c) + flags + "</article>";
     }).join("");
     const dropped = [];
     if (g.overflow.length) dropped.push("<li><b>Cleared the filters but not in the top " + g.count + ":</b> " + esc(g.overflow.map((x) => x.t).join(", ")) + "</li>");
@@ -1072,6 +1344,13 @@
       '<div class="rules"><div class="card rule"><h3>Budget</h3><p>$250-400 per idea. If one contract costs more, the card uses a spread that fits.</p></div><div class="card rule"><h3>Contract</h3><p>Delta 0.50-0.70, 45-90 days to expiry, avoiding earnings where possible.</p></div><div class="card rule"><h3>Exits</h3><p>Stop at about -35% of premium or the stop level. At +1R, sell 1/3 to 1/2 and move the stop to breakeven.</p></div></div>' +
       '<div class="opt-grid">' + (cards || "<p>No name cleared the swing-call filters today. The short list is shown as-is — names are not padded.</p>") + "</div>" +
       (dropped.length ? '<details class="more"><summary>Names that did not make the short list</summary><ul>' + dropped.join("") + "</ul></details>" : "") +
+      (g.rejected.length ? '<h2 class="sec-h">Contract quality for every name in the snapshot (' + g.rejected.length + ' missed a filter)</h2><p class="lede">Shown so the chain data can be checked, not as picks. Each card says which filter it missed.</p><div class="opt-grid">' +
+        g.rejected.map(function (x) {
+          const c = x.c || {};
+          return '<article class="card opt-card missed"><div class="card-hd"><span class="tkr"><a href="#/stock/' + encodeURIComponent(x.t) + '">' + esc(x.t) + '</a></span><span class="chip fail">Missed a filter</span></div>' +
+            '<div class="name">' + esc(c.contract || "") + (c.cost != null ? " · " + money(c.cost, 0) : "") + "</div>" +
+            '<p class="why"><b>Missed:</b> ' + esc(x.why) + "</p>" + optRigor(c) + "</article>";
+        }).join("") + "</div>" : "") +
       '<p class="foot-note">' + esc(d.disclaimer || "Research only.") + "</p>";
   }
 
@@ -1282,6 +1561,7 @@
     return '<p class="kicker" style="margin-top:18px">Research only</p><h1>More</h1>' +
       '<p class="lede">The short list. Older lab tools are still reachable, just not on the home screen.</p>' +
       '<div class="more-list">' +
+        '<a href="#/earnings"><h3>Earnings calendar</h3><p>Holdings and board names reporting in the next 14 days, plus recent reports with a PEAD flag. Dates are sourced or n/a.</p></a>' +
         '<a href="#/validation"><h3>Validation</h3><p>Point-in-time results. No statistically supported beat is claimed until the file says so.</p></a>' +
         '<a href="#/exits"><h3>Exits and decay</h3><p>What the file shows after names leave a pack or cross 72 / 68.</p></a>' +
         '<a href="#/screens"><h3>N1–N8 screens</h3><p>The new lineup, running in parallel with frozen v2.1 packs. S1–S6 are retired, merged, or isolated here — their files are kept.</p></a>' +
@@ -1439,9 +1719,11 @@
       dilHtml += "<p>Position size is insufficient data, so this page does not size a share count.</p>";
     }
 
-    const optEligible = window.OPTION_PICKS && (window.OPTION_PICKS.calls || []).some(function (c) { return c.t === t; });
+    const optPick = window.OPTION_PICKS && (window.OPTION_PICKS.calls || []).find(function (c) { return c.t === t; });
+    const optGated = optPick && (gateOptions(window.OPTION_PICKS).calls || []).some(function (c) { return c.t === t; });
+    const optEligible = !!optPick;
     const optHtml = optEligible
-      ? "<p>This name appears in today’s options snapshot. Open the <a href=\"#/options\">Options</a> list for the gated 45-90 day swing-call filters. That list is research, not a trade instruction.</p>"
+      ? "<p><b>" + esc(optPick.contract || "Contract n/a") + "</b> — " + (optGated ? "on today’s gated short list." : "in the snapshot but not on the gated short list (see the Options page for why).") + "</p>" + optRigor(optPick) + "<p><a href=\"#/options\">Options list</a> · research, not a trade instruction.</p>"
       : "<p>Not on today’s gated 45-90 day swing-call list. Options stay off this name unless those filters clear and IV inputs exist.</p>";
 
     const peerHtml = peers
@@ -1460,12 +1742,12 @@
     const valShort = valPeer && valPeer.pe && valPeer.pe.value != null ? ("P/E " + Number(valPeer.pe.value).toFixed(0) + " vs " + Number(valPeer.pe.peer_median).toFixed(0)) : valText;
 
     return '<a class="back" href="#/today">← Today</a>' +
-      '<div class="ticker-hd"><h1>' + esc(t) + "</h1><span style=\"color:var(--muted);margin-bottom:6px\">" + esc(name) + "</span>" +
+      '<div class="ticker-hd"><h1>' + esc(t) + "</h1><span style=\"color:var(--muted);margin-bottom:6px\">" + esc(name) + "</span>" + starHtml(t) +
       '<span class="verdict ' + (verdictKey === "add" ? "add" : "wait") + '">' + esc(verdictTitle) + "</span></div>" +
       '<div class="px-row"><div><div class="big">' + (livePx != null ? money(livePx) : "Quote missing") + (chg != null && livePx != null ? ' <span class="chg ' + numCls(chg) + '">' + pct(chg) + "</span>" : "") + '</div><div class="meta">Live / board quote · ' + esc(liveAs || "intraday") + " · delayed</div></div>" +
       (closePx != null ? "<div><div class=\"big\">" + money(closePx) + "</div><div class=\"meta\">Last complete close, " + esc(closeAs || "") + " · used for add/trim/wait rules</div></div>" : "") +
       "<div><div class=\"big\">" + (score != null ? esc(score) : "—") + "</div><div class=\"meta\">Combined score · enter " + esc(enter) + " / exit " + esc(exit) + "</div></div></div>" +
-      '<section class="verdict-box"><p><strong>Verdict.</strong> ' + esc(verdictLead) + "</p></section>" +
+      '<section class="verdict-box"><p><strong>Verdict.</strong> ' + esc(verdictLead) + "</p></section>" + (t === "CRDO" ? crdoResultsHtml() : "") +
       (function () {
         const chipSrc = s || { ticker: t };
         const all = boardChipsOf(chipSrc);
@@ -1485,7 +1767,8 @@
       '<div class="chart-box" id="chart-box"><div class="ranges" id="chart-ranges">' +
         ["5D", "1M", "3M", "1Y"].map(function (r) { return '<button type="button" data-range="' + r + '"' + (state.chartRange === r ? ' class="is-on"' : "") + ">" + r + "</button>"; }).join("") +
       '</div><div id="chart-stage" class="chart-msg">Loading chart…</div><div class="chart-meta" id="chart-meta"></div></div>' +
-      '<div class="cols-3"><article class="card panel"><h2>Lynch category</h2>' + lynchHtml + "</article>" +
+      fitBlockHtml(t, rec, L, score) +
+      '<div class="cols-3"><article class="card panel"><h2>Industry</h2>' + lynchHtml + "</article>" +
       '<article class="card panel"><h2>Dilution</h2>' + dilHtml + "</article>" +
       '<article class="card panel"><h2>Options</h2>' + optHtml + "</article></div>" +
       '<article class="card panel" style="margin-bottom:16px"><h2>Peers and EPS revisions</h2>' + peerHtml + "</article>" +
@@ -1551,13 +1834,14 @@
       if (view === "exits") await loadScript("exit-decay.js");
       if (view === "market") await loadScript("market.js");
       if (view === "stock") {
-        await Promise.all(["thesis-cards.js", "lynch-tags.js", "dilution-chips.js", "peers-data.js", "options-picks.js"].map(function (f) { return loadScript(f).catch(function () {}); }));
+        await Promise.all(["thesis-cards.js", "lynch-tags.js", "dilution-chips.js", "peers-data.js", "options-picks.js", "fit-data.js"].map(function (f) { return loadScript(f).catch(function () {}); }));
       }
     } catch (e) {}
     renderChrome();
     if (!app) return;
     if (view === "today") app.innerHTML = renderToday();
     else if (view === "holdings") app.innerHTML = renderHoldings();
+    else if (view === "earnings") app.innerHTML = renderEarnings();
     else if (view === "options") app.innerHTML = renderOptions();
     else if (view === "performance") app.innerHTML = renderTrackRecord();
     else if (view === "validation") app.innerHTML = renderValidation();
@@ -1803,6 +2087,16 @@
     if (low) low.addEventListener("change", function () {
       state.boardTier = low.checked ? "all" : "pass-sourced";
       refreshTodayBoard();
+    });
+    const dtabs = document.getElementById("decide-tabs");
+    if (dtabs) dtabs.addEventListener("click", function (e) {
+      const b = e.target.closest("button[data-decide]");
+      if (!b) return;
+      state.boardDecide = b.getAttribute("data-decide");
+      state.boardAll = false;
+      refreshTodayBoard();
+      const el = document.getElementById("decide-tabs");
+      if (el) el.scrollIntoView({ block: "nearest" });
     });
     const bar = document.getElementById("tier-bar");
     if (bar) bar.addEventListener("click", function (e) {
