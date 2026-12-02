@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-01T13:06:37-0600",
- "tickers": 512,
- "files": 3072,
- "good": 3058,
- "coveragePct": 99.5,
- "tickersFull": 509,
- "tickersWithAnyChart": 510,
+ "updatedAt": "2026-12-02T10:13:28-0600",
+ "tickers": 541,
+ "files": 3246,
+ "good": 3228,
+ "coveragePct": 99.4,
+ "tickersFull": 536,
+ "tickersWithAnyChart": 539,
  "misses": [
   {
    "ticker": "BRK.B",
@@ -28,6 +28,14 @@
    "reason": "no data from Yahoo chart API (both hosts) or Nasdaq API \u2014 symbol has no price history"
   },
   {
+   "ticker": "ROKU",
+   "missingRanges": [
+    "1d",
+    "5d"
+   ],
+   "reason": "no data from Yahoo chart API (both hosts) or Nasdaq API \u2014 symbol has no price history"
+  },
+  {
    "ticker": "VIX",
    "missingRanges": [
     "1d",
@@ -36,6 +44,14 @@
     "3mo",
     "1y",
     "ytd"
+   ],
+   "reason": "no data from Yahoo chart API (both hosts) or Nasdaq API \u2014 symbol has no price history"
+  },
+  {
+   "ticker": "WBD",
+   "missingRanges": [
+    "1d",
+    "5d"
    ],
    "reason": "no data from Yahoo chart API (both hosts) or Nasdaq API \u2014 symbol has no price history"
   }

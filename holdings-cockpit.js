@@ -1,10 +1,10 @@
 /* holdings cockpit — research only; generated from research-v3/holdings/holdings.json */
 window.HOLDINGS_COCKPIT = {
- "as_of": "2026-12-01 12:45 CT",
+ "as_of": "2026-12-02 10:28 CT",
  "script": "research-v3/holdings/holdings_cockpit.py",
- "scores_file": "2026-12-01",
- "prices_last_complete_close": "2026-11-30",
- "tradingview_snapshot": "tv_fund_v3_2026-12-01.json",
+ "scores_file": "2026-12-02",
+ "prices_last_complete_close": "2026-12-01",
+ "tradingview_snapshot": "tv_fund_v3_2026-12-02.json",
  "holdings_input": {
   "holdings": [
    "SEZL",
@@ -39,33 +39,33 @@ window.HOLDINGS_COCKPIT = {
    ],
    "size_usd_nov11": "insufficient data",
    "price": {
-    "last_complete_close_date": "2026-11-30",
-    "close": 145.69,
-    "sma50": 131.7,
-    "sma200": 116.73,
-    "rsi14_wilder": 52.2,
-    "avg_volume_20d_shares": 661510.0,
+    "last_complete_close_date": "2026-12-01",
+    "close": 149.92,
+    "sma50": 132.4,
+    "sma200": 117.17,
+    "rsi14_wilder": 55.4,
+    "avg_volume_20d_shares": 660450.0,
     "live": {
-     "last_price": 150.5,
-     "as_of": "2026-12-01 12:45 CT",
+     "last_price": 154.54,
+     "as_of": "2026-12-02 10:28 CT",
      "source": "yfinance fast_info lastPrice (intraday while the session is open)"
     },
     "source": "research-v3/_px (yfinance 2y daily, fetched today; incomplete today bar dropped), own SMA/RSI"
    },
    "swap_line": {
     "definition": "max(SMA50, SMA200) on last complete close - the close must clear BOTH averages",
-    "level": 131.7,
+    "level": 132.4,
     "binding_average": "SMA50",
-    "close_vs_line_pct": 10.6,
+    "close_vs_line_pct": 13.2,
     "pct_rise_needed_from_close": 0.0,
-    "live_vs_line_pct": 14.3,
+    "live_vs_line_pct": 16.7,
     "status": "above line"
    },
    "hard_gates": {
     "F-Score<=3": {
      "value": 8,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "negative FCF": {
      "value": 65.5,
@@ -75,17 +75,17 @@ window.HOLDINGS_COCKPIT = {
     "D/E>2": {
      "value": 0.37,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "avg volume<200k": {
-     "value": 661510.0,
+     "value": 660450.0,
      "fails": false,
      "src": "own 20d avg"
     },
     "dilution>=10%/yr": {
      "value": -0.41,
      "fails": false,
-     "src": "scores 2026-12-01 shareChangePct"
+     "src": "scores 2026-12-02 shareChangePct"
     },
     "broken chart": {
      "value": false,
@@ -95,24 +95,24 @@ window.HOLDINGS_COCKPIT = {
     "valuation (value>=30 or growth>=85)": {
      "value": {
       "value": 61,
-      "growth": 74
+      "growth": 76
      },
      "fails": false,
-     "src": "scores 2026-12-01 families"
+     "src": "scores 2026-12-02 families"
     }
    },
    "pack_rules": {
     "price>SMA50": {
      "pass": true,
-     "value": "145.69 vs 131.7"
+     "value": "149.92 vs 132.4"
     },
     "price>SMA200": {
      "pass": true,
-     "value": "145.69 vs 116.73"
+     "value": "149.92 vs 117.17"
     },
     "RSI14<60": {
      "pass": true,
-     "value": 52.2
+     "value": 55.4
     },
     "D/E<1": {
      "pass": true,
@@ -120,7 +120,7 @@ window.HOLDINGS_COCKPIT = {
     },
     "PEG<2 (>0)": {
      "pass": true,
-     "value": 0.455,
+     "value": 0.462,
      "src": "TradingView PEG TTM today",
      "scores_file_peg": 0.455
     },
@@ -133,19 +133,14 @@ window.HOLDINGS_COCKPIT = {
    "pack_rules_failed": [],
    "rules_verdict": "passes all",
    "composite": {
-    "scores_file": "2026-12-01",
-    "score": 78,
+    "scores_file": "2026-12-02",
+    "score": 79,
     "enter": 72,
     "exit": 68,
     "status": "at/above enter 72",
     "scores_file_gates": [],
     "trend": {
      "last_10_files": [
-      {
-       "file": "2026-11-11",
-       "score": 77,
-       "topTier": true
-      },
       {
        "file": "2026-11-12",
        "score": 77,
@@ -190,20 +185,25 @@ window.HOLDINGS_COCKPIT = {
        "file": "2026-12-01",
        "score": 78,
        "topTier": true
+      },
+      {
+       "file": "2026-12-02",
+       "score": 79,
+       "topTier": true
       }
      ],
      "first": 77,
-     "last": 78,
+     "last": 79,
      "min": 77,
-     "max": 78,
-     "change_first_to_last": 1,
-     "ols_slope_pts_per_file": 0.09,
+     "max": 79,
+     "change_first_to_last": 2,
+     "ols_slope_pts_per_file": 0.14,
      "direction": "flat",
      "files_at_or_above_72": 10,
      "files_below_68": 0
     },
-    "scores_file_data_as_of": "Dec 1, 2026 11:32 AM CT (intraday)",
-    "scores_file_last_complete_close": "2026-11-30"
+    "scores_file_data_as_of": "Dec 2, 2026 8:59 AM CT (intraday)",
+    "scores_file_last_complete_close": "2026-12-01"
    },
    "earnings": {
     "confirmed": false,
@@ -220,7 +220,7 @@ window.HOLDINGS_COCKPIT = {
     "date_source": "yfinance calendar"
    },
    "edgar_financing_90d": {
-    "window_from": "2026-09-02",
+    "window_from": "2026-09-03",
     "status": "ok",
     "n_flagged": 1,
     "summary": [
@@ -280,13 +280,13 @@ window.HOLDINGS_COCKPIT = {
      "growth_rate_used_pct": 46.8,
      "growth_rate_source": "next-FY consensus EPS growth",
      "rev_yoy_ttm_pct": 38.9,
-     "pb": 18.27,
-     "net_cash_pct_mktcap": -0.6,
-     "pct_below_52w_high": 23.3,
-     "peg": 0.455,
+     "pb": 18.7,
+     "net_cash_pct_mktcap": -0.5,
+     "pct_below_52w_high": 21.5,
+     "peg": 0.462,
      "peg_source": "TradingView PEG TTM",
      "div_yield_pct": 0.0,
-     "mktcap_usd_bn": 5.07
+     "mktcap_usd_bn": 5.19
     }
    },
    "classification": {
@@ -303,33 +303,33 @@ window.HOLDINGS_COCKPIT = {
    ],
    "size_usd_nov11": 18000.0,
    "price": {
-    "last_complete_close_date": "2026-11-30",
-    "close": 697.24,
-    "sma50": 882.49,
-    "sma200": 779.08,
-    "rsi14_wilder": 45.0,
-    "avg_volume_20d_shares": 36744487.0,
+    "last_complete_close_date": "2026-12-01",
+    "close": 731.58,
+    "sma50": 876.11,
+    "sma200": 780.64,
+    "rsi14_wilder": 48.1,
+    "avg_volume_20d_shares": 38155955.0,
     "live": {
-     "last_price": 723.64,
-     "as_of": "2026-12-01 12:45 CT",
+     "last_price": 728.21,
+     "as_of": "2026-12-02 10:28 CT",
      "source": "yfinance fast_info lastPrice (intraday while the session is open)"
     },
     "source": "research-v3/_px (yfinance 2y daily, fetched today; incomplete today bar dropped), own SMA/RSI"
    },
    "swap_line": {
     "definition": "max(SMA50, SMA200) on last complete close - the close must clear BOTH averages",
-    "level": 882.49,
+    "level": 876.11,
     "binding_average": "SMA50",
-    "close_vs_line_pct": -21.0,
-    "pct_rise_needed_from_close": 26.6,
-    "live_vs_line_pct": -18.0,
+    "close_vs_line_pct": -16.5,
+    "pct_rise_needed_from_close": 19.8,
+    "live_vs_line_pct": -16.9,
     "status": "below line"
    },
    "hard_gates": {
     "F-Score<=3": {
      "value": 8,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "negative FCF": {
      "value": 44.3,
@@ -339,17 +339,17 @@ window.HOLDINGS_COCKPIT = {
     "D/E>2": {
      "value": 0.037,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "avg volume<200k": {
-     "value": 36744487.0,
+     "value": 38155955.0,
      "fails": false,
      "src": "own 20d avg"
     },
     "dilution>=10%/yr": {
      "value": 1.6,
      "fails": false,
-     "src": "scores 2026-12-01 shareChangePct"
+     "src": "scores 2026-12-02 shareChangePct"
     },
     "broken chart": {
      "value": false,
@@ -362,21 +362,21 @@ window.HOLDINGS_COCKPIT = {
       "growth": 98
      },
      "fails": false,
-     "src": "scores 2026-12-01 families"
+     "src": "scores 2026-12-02 families"
     }
    },
    "pack_rules": {
     "price>SMA50": {
      "pass": false,
-     "value": "697.24 vs 882.49"
+     "value": "731.58 vs 876.11"
     },
     "price>SMA200": {
      "pass": false,
-     "value": "697.24 vs 779.08"
+     "value": "731.58 vs 780.64"
     },
     "RSI14<60": {
      "pass": true,
-     "value": 45.0
+     "value": 48.1
     },
     "D/E<1": {
      "pass": true,
@@ -401,19 +401,14 @@ window.HOLDINGS_COCKPIT = {
    ],
    "rules_verdict": "fails: price>SMA50, price>SMA200, entry: close>SMA50",
    "composite": {
-    "scores_file": "2026-12-01",
-    "score": 81,
+    "scores_file": "2026-12-02",
+    "score": 82,
     "enter": 72,
     "exit": 68,
     "status": "at/above enter 72",
     "scores_file_gates": [],
     "trend": {
      "last_10_files": [
-      {
-       "file": "2026-11-11",
-       "score": 86,
-       "topTier": true
-      },
       {
        "file": "2026-11-12",
        "score": 86,
@@ -458,20 +453,25 @@ window.HOLDINGS_COCKPIT = {
        "file": "2026-12-01",
        "score": 81,
        "topTier": true
+      },
+      {
+       "file": "2026-12-02",
+       "score": 82,
+       "topTier": true
       }
      ],
      "first": 86,
-     "last": 81,
+     "last": 82,
      "min": 80,
      "max": 86,
-     "change_first_to_last": -5,
-     "ols_slope_pts_per_file": -0.65,
-     "direction": "falling",
+     "change_first_to_last": -4,
+     "ols_slope_pts_per_file": -0.42,
+     "direction": "flat",
      "files_at_or_above_72": 10,
      "files_below_68": 0
     },
-    "scores_file_data_as_of": "Dec 1, 2026 11:32 AM CT (intraday)",
-    "scores_file_last_complete_close": "2026-11-30"
+    "scores_file_data_as_of": "Dec 2, 2026 8:59 AM CT (intraday)",
+    "scores_file_last_complete_close": "2026-12-01"
    },
    "earnings": {
     "date": "2026-12-17",
@@ -496,7 +496,7 @@ window.HOLDINGS_COCKPIT = {
     }
    },
    "edgar_financing_90d": {
-    "window_from": "2026-09-02",
+    "window_from": "2026-09-03",
     "status": "ok",
     "n_flagged": 0,
     "summary": "none in last 90d",
@@ -539,13 +539,13 @@ window.HOLDINGS_COCKPIT = {
      "growth_rate_used_pct": 135.4,
      "growth_rate_source": "next-FY consensus EPS growth",
      "rev_yoy_ttm_pct": 256.3,
-     "pb": 5.89,
+     "pb": 5.99,
      "net_cash_pct_mktcap": 4.1,
-     "pct_below_52w_high": 42.6,
+     "pct_below_52w_high": 41.6,
      "peg": 0.011,
      "peg_source": "TradingView PEG TTM",
      "div_yield_pct": 0.08,
-     "mktcap_usd_bn": 922.61
+     "mktcap_usd_bn": 938.38
     }
    },
    "classification": {
@@ -562,53 +562,53 @@ window.HOLDINGS_COCKPIT = {
    ],
    "size_usd_nov11": 14000.0,
    "price": {
-    "last_complete_close_date": "2026-11-30",
-    "close": 121.84,
-    "sma50": 162.74,
-    "sma200": 180.8,
-    "rsi14_wilder": 44.9,
-    "avg_volume_20d_shares": 7995586.0,
+    "last_complete_close_date": "2026-12-01",
+    "close": 117.02,
+    "sma50": 161.3,
+    "sma200": 180.77,
+    "rsi14_wilder": 43.1,
+    "avg_volume_20d_shares": 8727315.0,
     "live": {
-     "last_price": 121.88,
-     "as_of": "2026-12-01 12:45 CT",
+     "last_price": 108.22,
+     "as_of": "2026-12-02 10:28 CT",
      "source": "yfinance fast_info lastPrice (intraday while the session is open)"
     },
     "source": "research-v3/_px (yfinance 2y daily, fetched today; incomplete today bar dropped), own SMA/RSI"
    },
    "swap_line": {
     "definition": "max(SMA50, SMA200) on last complete close - the close must clear BOTH averages",
-    "level": 180.8,
+    "level": 180.77,
     "binding_average": "SMA200",
-    "close_vs_line_pct": -32.6,
-    "pct_rise_needed_from_close": 48.4,
-    "live_vs_line_pct": -32.6,
+    "close_vs_line_pct": -35.3,
+    "pct_rise_needed_from_close": 54.5,
+    "live_vs_line_pct": -40.1,
     "status": "below line"
    },
    "hard_gates": {
     "F-Score<=3": {
      "value": 7,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "negative FCF": {
-     "value": 27.6,
-     "fails": false,
+     "value": "insufficient data",
+     "fails": "insufficient data",
      "src": "TradingView FCF margin TTM, today"
     },
     "D/E>2": {
-     "value": 0.01,
+     "value": 0.007,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "avg volume<200k": {
-     "value": 7995586.0,
+     "value": 8727315.0,
      "fails": false,
      "src": "own 20d avg"
     },
     "dilution>=10%/yr": {
      "value": 3.9,
      "fails": false,
-     "src": "scores 2026-12-01 shareChangePct"
+     "src": "scores 2026-12-02 shareChangePct"
     },
     "broken chart": {
      "value": true,
@@ -617,33 +617,33 @@ window.HOLDINGS_COCKPIT = {
     },
     "valuation (value>=30 or growth>=85)": {
      "value": {
-      "value": 37,
-      "growth": 88
+      "value": 51,
+      "growth": 86
      },
      "fails": false,
-     "src": "scores 2026-12-01 families"
+     "src": "scores 2026-12-02 families"
     }
    },
    "pack_rules": {
     "price>SMA50": {
      "pass": false,
-     "value": "121.84 vs 162.74"
+     "value": "117.02 vs 161.3"
     },
     "price>SMA200": {
      "pass": false,
-     "value": "121.84 vs 180.8"
+     "value": "117.02 vs 180.77"
     },
     "RSI14<60": {
      "pass": true,
-     "value": 44.9
+     "value": 43.1
     },
     "D/E<1": {
      "pass": true,
-     "value": 0.01
+     "value": 0.007
     },
     "PEG<2 (>0)": {
      "pass": true,
-     "value": 0.138,
+     "value": 0.21,
      "src": "TradingView PEG TTM today",
      "scores_file_peg": 0.138
     },
@@ -654,7 +654,9 @@ window.HOLDINGS_COCKPIT = {
    "gates_failed": [
     "broken chart"
    ],
-   "gates_insufficient": [],
+   "gates_insufficient": [
+    "negative FCF"
+   ],
    "pack_rules_failed": [
     "price>SMA50",
     "price>SMA200",
@@ -662,8 +664,8 @@ window.HOLDINGS_COCKPIT = {
    ],
    "rules_verdict": "fails: broken chart, price>SMA50, price>SMA200, entry: close>SMA50",
    "composite": {
-    "scores_file": "2026-12-01",
-    "score": 56,
+    "scores_file": "2026-12-02",
+    "score": 58,
     "enter": 72,
     "exit": 68,
     "status": "below exit 68",
@@ -672,11 +674,6 @@ window.HOLDINGS_COCKPIT = {
     ],
     "trend": {
      "last_10_files": [
-      {
-       "file": "2026-11-11",
-       "score": 57,
-       "topTier": false
-      },
       {
        "file": "2026-11-12",
        "score": 57,
@@ -721,20 +718,25 @@ window.HOLDINGS_COCKPIT = {
        "file": "2026-12-01",
        "score": 56,
        "topTier": false
+      },
+      {
+       "file": "2026-12-02",
+       "score": 58,
+       "topTier": false
       }
      ],
      "first": 57,
-     "last": 56,
+     "last": 58,
      "min": 56,
      "max": 58,
-     "change_first_to_last": -1,
-     "ols_slope_pts_per_file": -0.13,
+     "change_first_to_last": 1,
+     "ols_slope_pts_per_file": -0.06,
      "direction": "flat",
      "files_at_or_above_72": 0,
      "files_below_68": 10
     },
-    "scores_file_data_as_of": "Dec 1, 2026 11:32 AM CT (intraday)",
-    "scores_file_last_complete_close": "2026-11-30"
+    "scores_file_data_as_of": "Dec 2, 2026 8:59 AM CT (intraday)",
+    "scores_file_last_complete_close": "2026-12-01"
    },
    "earnings": {
     "date": "2026-12-01",
@@ -747,29 +749,27 @@ window.HOLDINGS_COCKPIT = {
      "confirmed": false,
      "note": "not confirmed on company IR; vendor estimate",
      "yfinance_calendar_next": [
-      "2026-12-01"
+      "2027-03-03"
      ],
      "yfinance_calendar_raw": [
-      "2026-12-01"
+      "2027-03-03"
      ],
-     "tradingview_next_release": "2026-12-01 15:05 CT",
-     "tradingview_last_release": "2026-09-01",
-     "date": "2026-12-01",
+     "tradingview_next_release": "2027-03-09 06:00 CT",
+     "tradingview_last_release": "2026-12-01",
+     "date": "2027-03-03",
      "date_source": "yfinance calendar"
     }
    },
    "edgar_financing_90d": {
-    "window_from": "2026-09-02",
+    "window_from": "2026-09-03",
     "status": "ok",
     "n_flagged": 0,
     "summary": "none in last 90d",
     "filings": [],
     "all_form_counts_90d": {
+     "8-K": 2,
      "4": 27,
-     "8-K": 1,
-     "144": 8,
-     "S-8": 1,
-     "10-Q": 1
+     "144": 8
     },
     "note": "S-8 (employee plan registration) and Form 4/144 insider filings are not financing flags"
    },
@@ -787,27 +787,27 @@ window.HOLDINGS_COCKPIT = {
    },
    "lynch": {
     "category": "fast grower",
-    "basis": "next-FY consensus EPS growth 151.1% >= 20%",
+    "basis": "next-FY consensus EPS growth 152.1% >= 20%",
     "flags": [
-     "Lynch hot-growth caution: growth 151% > 50% ('Those 50% are usually found in hot industry')",
+     "Lynch hot-growth caution: growth 152% > 50% ('Those 50% are usually found in hot industry')",
      "semiconductors: not on Lynch's named cyclical list, but historically cyclical - read peak margins with care"
     ],
     "cyclical_low_peg_warning": null,
     "inputs": {
      "industry": "Semiconductors",
      "sector": "Electronic Technology",
-     "eps_ttm": 2.8022,
-     "eps_next_fy": 6.299315,
-     "growth_rate_used_pct": 151.1,
+     "eps_ttm": 3.1618,
+     "eps_next_fy": 6.325653,
+     "growth_rate_used_pct": 152.1,
      "growth_rate_source": "next-FY consensus EPS growth",
-     "rev_yoy_ttm_pct": 165.1,
-     "pb": 8.39,
-     "net_cash_pct_mktcap": 3.2,
-     "pct_below_52w_high": 60.5,
-     "peg": 0.138,
+     "rev_yoy_ttm_pct": 134.0,
+     "pb": "insufficient data",
+     "net_cash_pct_mktcap": 4.1,
+     "pct_below_52w_high": 64.5,
+     "peg": 0.21,
      "peg_source": "TradingView PEG TTM",
      "div_yield_pct": 0.0,
-     "mktcap_usd_bn": 22.92
+     "mktcap_usd_bn": 20.58
     }
    },
    "classification": {
@@ -823,33 +823,33 @@ window.HOLDINGS_COCKPIT = {
    ],
    "size_usd_nov11": 23000.0,
    "price": {
-    "last_complete_close_date": "2026-11-30",
-    "close": 171.07,
-    "sma50": 182.33,
-    "sma200": 154.69,
-    "rsi14_wilder": 50.7,
-    "avg_volume_20d_shares": 24624314.0,
+    "last_complete_close_date": "2026-12-01",
+    "close": 180.55,
+    "sma50": 182.22,
+    "sma200": 154.92,
+    "rsi14_wilder": 56.7,
+    "avg_volume_20d_shares": 25222745.0,
     "live": {
-     "last_price": 179.72,
-     "as_of": "2026-12-01 12:45 CT",
+     "last_price": 181.6,
+     "as_of": "2026-12-02 10:28 CT",
      "source": "yfinance fast_info lastPrice (intraday while the session is open)"
     },
     "source": "research-v3/_px (yfinance 2y daily, fetched today; incomplete today bar dropped), own SMA/RSI"
    },
    "swap_line": {
     "definition": "max(SMA50, SMA200) on last complete close - the close must clear BOTH averages",
-    "level": 182.33,
+    "level": 182.22,
     "binding_average": "SMA50",
-    "close_vs_line_pct": -6.2,
-    "pct_rise_needed_from_close": 6.6,
-    "live_vs_line_pct": -1.4,
+    "close_vs_line_pct": -0.9,
+    "pct_rise_needed_from_close": 0.9,
+    "live_vs_line_pct": -0.3,
     "status": "below line"
    },
    "hard_gates": {
     "F-Score<=3": {
      "value": 8,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "negative FCF": {
      "value": 55.6,
@@ -859,17 +859,17 @@ window.HOLDINGS_COCKPIT = {
     "D/E>2": {
      "value": 0.02,
      "fails": false,
-     "src": "scores 2026-12-01"
+     "src": "scores 2026-12-02"
     },
     "avg volume<200k": {
-     "value": 24624314.0,
+     "value": 25222745.0,
      "fails": false,
      "src": "own 20d avg"
     },
     "dilution>=10%/yr": {
      "value": 4.67,
      "fails": false,
-     "src": "scores 2026-12-01 shareChangePct"
+     "src": "scores 2026-12-02 shareChangePct"
     },
     "broken chart": {
      "value": false,
@@ -879,24 +879,24 @@ window.HOLDINGS_COCKPIT = {
     "valuation (value>=30 or growth>=85)": {
      "value": {
       "value": 24,
-      "growth": 88
+      "growth": 89
      },
      "fails": false,
-     "src": "scores 2026-12-01 families"
+     "src": "scores 2026-12-02 families"
     }
    },
    "pack_rules": {
     "price>SMA50": {
      "pass": false,
-     "value": "171.07 vs 182.33"
+     "value": "180.55 vs 182.22"
     },
     "price>SMA200": {
      "pass": true,
-     "value": "171.07 vs 154.69"
+     "value": "180.55 vs 154.92"
     },
     "RSI14<60": {
      "pass": true,
-     "value": 50.7
+     "value": 56.7
     },
     "D/E<1": {
      "pass": true,
@@ -904,7 +904,7 @@ window.HOLDINGS_COCKPIT = {
     },
     "PEG<2 (>0)": {
      "pass": true,
-     "value": 0.505,
+     "value": 0.542,
      "src": "TradingView PEG TTM today",
      "scores_file_peg": 0.505
     },
@@ -920,7 +920,7 @@ window.HOLDINGS_COCKPIT = {
    ],
    "rules_verdict": "fails: price>SMA50, entry: close>SMA50",
    "composite": {
-    "scores_file": "2026-12-01",
+    "scores_file": "2026-12-02",
     "score": 70,
     "enter": 72,
     "exit": 68,
@@ -928,11 +928,6 @@ window.HOLDINGS_COCKPIT = {
     "scores_file_gates": [],
     "trend": {
      "last_10_files": [
-      {
-       "file": "2026-11-11",
-       "score": 70,
-       "topTier": false
-      },
       {
        "file": "2026-11-12",
        "score": 69,
@@ -977,20 +972,25 @@ window.HOLDINGS_COCKPIT = {
        "file": "2026-12-01",
        "score": 70,
        "topTier": false
+      },
+      {
+       "file": "2026-12-02",
+       "score": 70,
+       "topTier": false
       }
      ],
-     "first": 70,
+     "first": 69,
      "last": 70,
      "min": 67,
      "max": 70,
-     "change_first_to_last": 0,
-     "ols_slope_pts_per_file": 0.05,
+     "change_first_to_last": 1,
+     "ols_slope_pts_per_file": 0.19,
      "direction": "flat",
      "files_at_or_above_72": 0,
      "files_below_68": 1
     },
-    "scores_file_data_as_of": "Dec 1, 2026 11:32 AM CT (intraday)",
-    "scores_file_last_complete_close": "2026-11-30"
+    "scores_file_data_as_of": "Dec 2, 2026 8:59 AM CT (intraday)",
+    "scores_file_last_complete_close": "2026-12-01"
    },
    "earnings": {
     "confirmed": false,
@@ -1007,14 +1007,14 @@ window.HOLDINGS_COCKPIT = {
     "date_source": "yfinance calendar"
    },
    "edgar_financing_90d": {
-    "window_from": "2026-09-02",
+    "window_from": "2026-09-03",
     "status": "ok",
     "n_flagged": 0,
     "summary": "none in last 90d",
     "filings": [],
     "all_form_counts_90d": {
+     "144": 16,
      "4": 24,
-     "144": 14,
      "SCHEDULE 13G/A": 1,
      "10-Q": 1,
      "8-K": 1
@@ -1048,13 +1048,13 @@ window.HOLDINGS_COCKPIT = {
      "growth_rate_used_pct": 166.5,
      "growth_rate_source": "next-FY consensus EPS growth",
      "rev_yoy_ttm_pct": 87.1,
-     "pb": 38.6,
+     "pb": 39.1,
      "net_cash_pct_mktcap": 2.4,
-     "pct_below_52w_high": 15.5,
-     "peg": 0.505,
+     "pct_below_52w_high": 14.4,
+     "peg": 0.542,
      "peg_source": "TradingView PEG TTM",
      "div_yield_pct": 0.0,
-     "mktcap_usd_bn": 433.46
+     "mktcap_usd_bn": 439.11
     }
    },
    "classification": {
@@ -1095,7 +1095,7 @@ window.HOLDINGS_COCKPIT = {
       "eps_growth_x": 4.43,
       "quality_x": 1.48,
       "fscore_ge_holding": false,
-      "composite": 78,
+      "composite": 77,
       "gates": [
        "broken chart (< 70% of SMA200, or at the 52w-low zone below SMA200)"
       ],
@@ -1153,11 +1153,11 @@ window.HOLDINGS_COCKPIT = {
      },
      {
       "ticker": "ASND",
-      "growth_x": 1.99,
+      "growth_x": 1.98,
       "eps_growth_x": "insufficient data",
       "quality_x": 1.02,
       "fscore_ge_holding": false,
-      "composite": 72,
+      "composite": 73,
       "gates": "none",
       "clears": false,
       "clears_but_gated": false,
@@ -1167,8 +1167,8 @@ window.HOLDINGS_COCKPIT = {
       "min_ratio": 1.02
      }
     ],
-    "candidates_evaluable": 349,
-    "board_size": 512
+    "candidates_evaluable": 376,
+    "board_size": 541
    },
    "MU": {
     "holding_metrics": {
@@ -1197,7 +1197,7 @@ window.HOLDINGS_COCKPIT = {
       "eps_growth_x": 1.53,
       "quality_x": 1.5,
       "fscore_ge_holding": false,
-      "composite": 78,
+      "composite": 77,
       "gates": [
        "broken chart (< 70% of SMA200, or at the 52w-low zone below SMA200)"
       ],
@@ -1210,7 +1210,7 @@ window.HOLDINGS_COCKPIT = {
      },
      {
       "ticker": "SKHY",
-      "growth_x": 2.75,
+      "growth_x": 2.74,
       "eps_growth_x": 3.9,
       "quality_x": 1.01,
       "fscore_ge_holding": "insufficient data",
@@ -1220,7 +1220,7 @@ window.HOLDINGS_COCKPIT = {
       "clears_but_gated": false,
       "clears_growth_and_Q_but_fscore_insufficient": false,
       "name": "SK hynix Inc. Sponsored ADR",
-      "lynch_cyclical_warning": "Lynch cyclical warning: very low PEG 0.018 (<0.5) in a cyclical likely reflects peak-cycle earnings; judge on mid-cycle earnings",
+      "lynch_cyclical_warning": "Lynch cyclical warning: very low PEG 0.019 (<0.5) in a cyclical likely reflects peak-cycle earnings; judge on mid-cycle earnings",
       "min_ratio": 1.01
      },
      {
@@ -1244,7 +1244,7 @@ window.HOLDINGS_COCKPIT = {
       "eps_growth_x": "insufficient data",
       "quality_x": 1.03,
       "fscore_ge_holding": false,
-      "composite": 72,
+      "composite": 73,
       "gates": "none",
       "clears": false,
       "clears_but_gated": false,
@@ -1271,127 +1271,26 @@ window.HOLDINGS_COCKPIT = {
       "min_ratio": 0.78
      }
     ],
-    "candidates_evaluable": 349,
-    "board_size": 512
+    "candidates_evaluable": 376,
+    "board_size": 541
    },
    "CRDO": {
     "holding_metrics": {
-     "fwd_rev_g": 87.5,
-     "fwd_eps_g": 151.1,
-     "Q": 28.9,
+     "fwd_rev_g": 88.9,
+     "fwd_eps_g": 152.1,
+     "Q": "insufficient data",
      "fscore": 7,
-     "roic_or_roe": 30.4,
-     "fcf_margin": 27.6,
+     "roic_or_roe": 28.5,
+     "fcf_margin": "insufficient data",
      "q_basis": "ROIC"
     },
     "bar": {
-     "fwd_growth_x2": 174.9,
-     "fwd_eps_growth_x2": 302.1,
-     "Q_x2": 57.9,
+     "fwd_growth_x2": 177.8,
+     "fwd_eps_growth_x2": 304.2,
+     "Q_x2": "insufficient data",
      "fscore_floor": 7
     },
-    "verdict": "none clears",
-    "clears": [],
-    "clears_growth_and_Q_but_fscore_insufficient": [
-     {
-      "ticker": "SKHY",
-      "growth_x": 3.39,
-      "eps_growth_x": 3.49,
-      "quality_x": 2.07,
-      "fscore_ge_holding": "insufficient data",
-      "composite": 78,
-      "gates": "none",
-      "clears": false,
-      "clears_but_gated": false,
-      "clears_growth_and_Q_but_fscore_insufficient": true,
-      "name": "SK hynix Inc. Sponsored ADR",
-      "lynch_cyclical_warning": "Lynch cyclical warning: very low PEG 0.018 (<0.5) in a cyclical likely reflects peak-cycle earnings; judge on mid-cycle earnings"
-     }
-    ],
-    "clears_but_gated": [],
-    "nearest_misses_min_of_growth_x_and_quality_x": [
-     {
-      "ticker": "SKHY",
-      "growth_x": 3.39,
-      "eps_growth_x": 3.49,
-      "quality_x": 2.07,
-      "fscore_ge_holding": "insufficient data",
-      "composite": 78,
-      "gates": "none",
-      "clears": false,
-      "clears_but_gated": false,
-      "clears_growth_and_Q_but_fscore_insufficient": true,
-      "name": "SK hynix Inc. Sponsored ADR",
-      "lynch_cyclical_warning": "Lynch cyclical warning: very low PEG 0.018 (<0.5) in a cyclical likely reflects peak-cycle earnings; judge on mid-cycle earnings",
-      "min_ratio": 2.07
-     },
-     {
-      "ticker": "SNDK",
-      "growth_x": 1.66,
-      "eps_growth_x": 1.37,
-      "quality_x": 3.08,
-      "fscore_ge_holding": true,
-      "composite": 78,
-      "gates": [
-       "broken chart (< 70% of SMA200, or at the 52w-low zone below SMA200)"
-      ],
-      "clears": false,
-      "clears_but_gated": false,
-      "clears_growth_and_Q_but_fscore_insufficient": false,
-      "name": "Sandisk Corporation",
-      "lynch_cyclical_warning": "cyclical; PEG insufficient data",
-      "min_ratio": 1.66
-     },
-     {
-      "ticker": "NRIX",
-      "growth_x": 8.71,
-      "eps_growth_x": "insufficient data",
-      "quality_x": 1.6,
-      "fscore_ge_holding": false,
-      "composite": 75,
-      "gates": [
-       "dilution +29%/yr (Nomad)"
-      ],
-      "clears": false,
-      "clears_but_gated": false,
-      "clears_growth_and_Q_but_fscore_insufficient": false,
-      "name": "Nurix Therapeutics, Inc.",
-      "lynch_cyclical_warning": "none",
-      "min_ratio": 1.6
-     },
-     {
-      "ticker": "ETON",
-      "growth_x": 1.43,
-      "eps_growth_x": "insufficient data",
-      "quality_x": 1.46,
-      "fscore_ge_holding": false,
-      "composite": 78,
-      "gates": "none",
-      "clears": false,
-      "clears_but_gated": false,
-      "clears_growth_and_Q_but_fscore_insufficient": false,
-      "name": "Eton Pharmaceuticals, Inc.",
-      "lynch_cyclical_warning": "none",
-      "min_ratio": 1.43
-     },
-     {
-      "ticker": "AYA",
-      "growth_x": 1.21,
-      "eps_growth_x": 1.57,
-      "quality_x": 1.16,
-      "fscore_ge_holding": "insufficient data",
-      "composite": 75,
-      "gates": "none",
-      "clears": false,
-      "clears_but_gated": false,
-      "clears_growth_and_Q_but_fscore_insufficient": false,
-      "name": "Aya Gold & Silver Inc.",
-      "lynch_cyclical_warning": "Lynch cyclical warning: very low PEG 0.001 (<0.5) in a cyclical likely reflects peak-cycle earnings; judge on mid-cycle earnings",
-      "min_ratio": 1.16
-     }
-    ],
-    "candidates_evaluable": 349,
-    "board_size": 512
+    "verdict": "insufficient data (holding growth or quality undefined)"
    },
    "PLTR": {
     "holding_metrics": {
@@ -1420,7 +1319,7 @@ window.HOLDINGS_COCKPIT = {
       "eps_growth_x": 1.25,
       "quality_x": 1.89,
       "fscore_ge_holding": false,
-      "composite": 78,
+      "composite": 77,
       "gates": [
        "broken chart (< 70% of SMA200, or at the 52w-low zone below SMA200)"
       ],
@@ -1443,7 +1342,7 @@ window.HOLDINGS_COCKPIT = {
       "clears_but_gated": false,
       "clears_growth_and_Q_but_fscore_insufficient": false,
       "name": "SK hynix Inc. Sponsored ADR",
-      "lynch_cyclical_warning": "Lynch cyclical warning: very low PEG 0.018 (<0.5) in a cyclical likely reflects peak-cycle earnings; judge on mid-cycle earnings",
+      "lynch_cyclical_warning": "Lynch cyclical warning: very low PEG 0.019 (<0.5) in a cyclical likely reflects peak-cycle earnings; judge on mid-cycle earnings",
       "min_ratio": 1.27
      },
      {
@@ -1480,22 +1379,22 @@ window.HOLDINGS_COCKPIT = {
      },
      {
       "ticker": "ASND",
-      "growth_x": 0.93,
+      "growth_x": 0.92,
       "eps_growth_x": "insufficient data",
       "quality_x": 1.3,
       "fscore_ge_holding": false,
-      "composite": 72,
+      "composite": 73,
       "gates": "none",
       "clears": false,
       "clears_but_gated": false,
       "clears_growth_and_Q_but_fscore_insufficient": false,
       "name": "Ascendis Pharma A/S",
       "lynch_cyclical_warning": "none",
-      "min_ratio": 0.93
+      "min_ratio": 0.92
      }
     ],
-    "candidates_evaluable": 349,
-    "board_size": 512
+    "candidates_evaluable": 376,
+    "board_size": 541
    }
   }
  },
@@ -1505,22 +1404,22 @@ window.HOLDINGS_COCKPIT = {
    "MU": {
     "usd_nov11": 18000.0,
     "close_nov11": 811.3,
-    "close_latest": 697.24,
-    "usd_marked": 15470.0,
+    "close_latest": 731.58,
+    "usd_marked": 16231.0,
     "is_semis": true
    },
    "CRDO": {
     "usd_nov11": 14000.0,
     "close_nov11": 141.41,
-    "close_latest": 121.84,
-    "usd_marked": 12063.0,
+    "close_latest": 117.02,
+    "usd_marked": 11585.0,
     "is_semis": true
    },
    "PLTR": {
     "usd_nov11": 23000.0,
     "close_nov11": 172.4,
-    "close_latest": 171.07,
-    "usd_marked": 22823.0,
+    "close_latest": 180.55,
+    "usd_marked": 24087.0,
     "is_semis": false
    }
   },
@@ -1530,9 +1429,9 @@ window.HOLDINGS_COCKPIT = {
    "semis_pct_of_known": 58.2
   },
   "marked_to_last_close": {
-   "total_known_usd": 50356.0,
-   "semis_usd": 27533.0,
-   "semis_pct_of_known": 54.7
+   "total_known_usd": 51903.0,
+   "semis_usd": 27816.0,
+   "semis_pct_of_known": 53.6
   },
   "sezl_size": "insufficient data",
   "semis_names": [
@@ -1543,26 +1442,26 @@ window.HOLDINGS_COCKPIT = {
   "corr_60d_daily_returns": {
    "SEZL": {
     "SEZL": 1.0,
-    "MU": -0.14,
-    "CRDO": -0.06,
-    "PLTR": 0.12
+    "MU": -0.12,
+    "CRDO": -0.05,
+    "PLTR": 0.11
    },
    "MU": {
-    "SEZL": -0.14,
+    "SEZL": -0.12,
     "MU": 1.0,
-    "CRDO": 0.86,
-    "PLTR": 0.65
+    "CRDO": 0.85,
+    "PLTR": 0.69
    },
    "CRDO": {
-    "SEZL": -0.06,
-    "MU": 0.86,
+    "SEZL": -0.05,
+    "MU": 0.85,
     "CRDO": 1.0,
-    "PLTR": 0.67
+    "PLTR": 0.65
    },
    "PLTR": {
-    "SEZL": 0.12,
-    "MU": 0.65,
-    "CRDO": 0.67,
+    "SEZL": 0.11,
+    "MU": 0.69,
+    "CRDO": 0.65,
     "PLTR": 1.0
    }
   },
