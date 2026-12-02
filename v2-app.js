@@ -24,7 +24,7 @@
   const STATUS_LBL = { near: "Near the trigger", alert: "Set an alert", wait: "Wait" };
   const RANGE_FILE = { "5D": "5d", "1M": "1mo", "3M": "3mo", "1Y": "1y" };
 
-  const state = { view: "today", ticker: null, boardQ: "", boardSort: "score-desc", boardPack: "all", boardAll: false, chartRange: "1M" };
+  const state = { view: "today", ticker: null, boardQ: "", boardSort: "tier-desc", boardPack: "all", boardAll: false, chartRange: "1M", boardTier: "pass-sourced" };
   const loaded = {};
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
@@ -133,7 +133,242 @@
     nPacks().forEach((p) => { if ((p.tickers || []).indexOf(s.ticker) !== -1) ids.add(p.id); });
     return Array.from(ids);
   }
+  function packChipName(id) {
+    const n = nPackOf(id);
+    if (n) {
+      const nm = String(n.name || "").split(" / ")[0];
+      return (n.code ? n.code + " " : "") + nm;
+    }
+    return packName(id);
+  }
+  function channelRefresh() {
+    return (window.WATCHLIST && window.WATCHLIST.channelRefresh) || {};
+  }
+  function channelTip(id) {
+    const cr = channelRefresh();
+    const meta = {
+      ttf: { name: "Trading Fraternity (TTF)", at: cr.ttfUpdatedAt },
+      tsm: { name: "Stock Market Live (TSM)", at: cr.tsmUpdatedAt },
+      ttg: { name: "Tribeca Trade Group (Christian Fromhertz) (TTG)", at: cr.ttgUpdatedAt }
+    };
+    const m = meta[id];
+    if (!m) return "";
+    const stale = id === "tsm" && (cr.tsm === "pending" || String(cr.tsmUpdatedAt || "").indexOf("2026-09-30") !== -1);
+    let tip = m.name + ". Last refresh " + (m.at ? fmtCT(m.at) : "not in the file") + ".";
+    if (stale) tip += " This channel pack is stale since Sep 30, 2026 — it was not refreshed with TTF/TTG.";
+    return tip;
+  }
+  function xSourceRows() {
+    const X = window.X_SOURCES;
+    if (!X) return [];
+    return [].concat(X.cleared || [], X.skipped || []);
+  }
+  function xMentionsOf(t) {
+    const by = {};
+    xSourceRows().forEach(function (row) {
+      if (row.ticker !== t) return;
+      (row.posts || []).forEach(function (p) {
+        const acct = p.account;
+        if (!acct) return;
+        if (!by[acct]) by[acct] = [];
+        by[acct].push(p);
+      });
+    });
+    return by;
+  }
+  function nearMissesOf(t) {
+    const out = [];
+    nPacks().forEach(function (p) {
+      if ((p.tickers || []).indexOf(t) !== -1) return;
+      const hit = (p.nearMiss || []).find(function (n) { return (n.ticker || n) === t; });
+      const inFinviz = (p.finvizTickers || []).indexOf(t) !== -1;
+      if (!hit && !inFinviz) return;
+      const why = (hit && hit.why) ? hit.why : ("In the Finviz pre-filter for " + (p.code || p.name) + ", but did not clear the post-filters. A specific miss reason is not listed.");
+      out.push({ id: p.id, code: p.code || "", name: p.name || p.id, why: why });
+    });
+    return out;
+  }
+  function sourceChipsOf(s) {
+    const t = typeof s === "string" ? s : s.ticker;
+    const row = typeof s === "string" ? (stockOf(t) || { ticker: t }) : s;
+    const out = [];
+    const seen = {};
+    const add = function (chip) {
+      if (seen[chip.filterId]) return;
+      seen[chip.filterId] = true;
+      out.push(chip);
+    };
+    (row.sources || []).forEach(function (src) {
+      const id = src.id;
+      if (id !== "ttf" && id !== "tsm" && id !== "ttg") return;
+      const nMentions = src.mentionCount != null ? (src.mentionCount + " mention" + (src.mentionCount === 1 ? "" : "s") + " in the file. ") : "";
+      add({
+        kind: "source",
+        filterId: id,
+        label: src.label || id.toUpperCase(),
+        cls: "src src-" + id,
+        title: channelTip(id) + " " + nMentions + (src.name ? src.name + "." : "")
+      });
+    });
+    const mentions = xMentionsOf(t);
+    Object.keys(mentions).sort().forEach(function (acct) {
+      const posts = mentions[acct];
+      const X = window.X_SOURCES || {};
+      const last = posts[0] || {};
+      const snip = last.quote ? " “" + String(last.quote).slice(0, 140) + (String(last.quote).length > 140 ? "…" : "") + "”" : "";
+      const when = last.date ? " Post dated " + fmtCT(last.date) + "." : "";
+      add({
+        kind: "source",
+        filterId: "x-" + acct,
+        label: "X @" + acct,
+        cls: "src src-x",
+        title: "X post from @" + acct + " — a lead, not an endorsement." + when + snip + (X.generatedAt ? " Last X-source refresh " + fmtCT(X.generatedAt) + "." : "")
+      });
+    });
+    if (HOLD_ORDER.indexOf(t) !== -1) {
+      add({
+        kind: "source",
+        filterId: "holding",
+        label: "Holding",
+        cls: "src src-hold",
+        title: "Already in the holdings cockpit (SEZL, MU, CRDO, or PLTR). A position you hold, not a new-add screen."
+      });
+    }
+    if (s5LabTickers().indexOf(t) !== -1) {
+      add({
+        kind: "source",
+        filterId: "s5-lab",
+        label: "S5 lab (higher-risk)",
+        cls: "src src-s5",
+        title: "On the isolated S5 oversold-quality lab list. This is not mixed into N-pack membership or the Top 5."
+      });
+    }
+    return out;
+  }
+  function boardChipsOf(s) {
+    const chips = [];
+    screensOf(s).forEach(function (id) {
+      chips.push({ kind: "pass", filterId: id, label: packChipName(id), cls: "", title: "Clears " + packName(id) + "." });
+    });
+    nearMissesOf(s.ticker).forEach(function (n) {
+      const short = (n.code ? n.code + " " : "") + String(n.name || "").split(" / ")[0];
+      chips.push({
+        kind: "near",
+        filterId: n.id,
+        label: "Near miss · " + short.trim(),
+        cls: "near",
+        title: short.trim() + " near miss: " + n.why
+      });
+    });
+    sourceChipsOf(s).forEach(function (c) { chips.push(c); });
+    if (!chips.length) {
+      chips.push({
+        kind: "unknown",
+        filterId: "unknown",
+        label: "Source unknown",
+        cls: "unknown",
+        title: "This name is on the board, but the loaded files do not say which screen or source placed it here. Membership was not invented."
+      });
+    }
+    return chips;
+  }
+  function chipWrapHtml(chip) {
+    const tip = chip.title || "";
+    return '<span class="chip-wrap"><button type="button" class="chip ' + esc(chip.cls || "") + '" title="' + esc(tip) + '" aria-label="' + esc(chip.label + (tip ? ". " + tip : "")) + '">' + esc(chip.label) + "</button>" +
+      (tip ? '<span class="chip-pop" role="tooltip">' + esc(tip) + "</span>" : "") + "</span>";
+  }
+  function chipsCellHtml(chips, limit) {
+    const max = limit == null ? chips.length : limit;
+    const shown = chips.slice(0, max);
+    const rest = chips.slice(max);
+    const more = rest.length
+      ? ' <span class="chip-wrap"><span class="chip more" title="' + esc(rest.map(function (c) { return c.label + (c.title ? " — " + c.title : ""); }).join(" · ")) + '">+' + rest.length + "</span></span>"
+      : "";
+    return shown.map(chipWrapHtml).join(" ") + more;
+  }
+  function rowMatchesPack(s, pack) {
+    if (!pack || pack === "all") return true;
+    if (pack === "s5-lab") return s5LabTickers().indexOf(s.ticker) !== -1;
+    if (pack === "near-all") return nearMissesOf(s.ticker).length > 0;
+    if (pack.indexOf("near:") === 0) {
+      const id = pack.slice(5);
+      return nearMissesOf(s.ticker).some(function (n) { return n.id === id; });
+    }
+    if (pack.indexOf("src:") === 0) {
+      const id = pack.slice(4);
+      return sourceChipsOf(s).some(function (c) { return c.filterId === id; });
+    }
+    return screensOf(s).indexOf(pack) !== -1;
+  }
+  function shortRefresh(iso) {
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (isNaN(d)) return "";
+    return d.toLocaleString("en-US", { timeZone: "America/Chicago", month: "short", day: "numeric" });
+  }
+  function hasChannelOrX(s) {
+    const srcs = (s.sources || []).some(function (x) { return x.id === "ttf" || x.id === "tsm" || x.id === "ttg"; });
+    if (srcs) return true;
+    const x = xMentionsOf(s.ticker);
+    return Object.keys(x).length > 0;
+  }
+  function tierOf(s) {
+    const nPass = screensOf(s).length;
+    if (nPass) return { key: "pass", label: "PASS", hint: "Passes " + nPass + " screen" + (nPass === 1 ? "" : "s"), cls: "tier-pass", nPass: nPass };
+    if (hasChannelOrX(s)) return { key: "sourced", label: "SOURCED", hint: "No screen pass; mentioned by a TTG, TTF, TSM, or X source", cls: "tier-sourced", nPass: 0 };
+    const nears = nearMissesOf(s.ticker);
+    if (nears.length) return { key: "near", label: "NEAR MISS", hint: nears[0].why || "In a screen’s near-miss list", cls: "tier-near", nPass: 0 };
+    return { key: "unscreened", label: "UNSCREENED", hint: "No screen, no source", cls: "tier-unscreened", nPass: 0 };
+  }
+  function tierRank(key) {
+    return { pass: 0, sourced: 1, near: 2, unscreened: 3 }[key] != null ? { pass: 0, sourced: 1, near: 2, unscreened: 3 }[key] : 9;
+  }
+  function whyHereLine(s) {
+    const parts = [];
+    const passes = screensOf(s);
+    if (passes.length) parts.push("Passes " + passes.map(packChipName).join(", "));
+    const nears = nearMissesOf(s.ticker);
+    if (nears.length && !passes.length) {
+      parts.push("Near miss on " + nears.map(function (n) {
+        const short = ((n.code ? n.code + " " : "") + String(n.name || "").split(" / ")[0]).trim();
+        return short + (n.why ? " (" + n.why + ")" : "");
+      }).join("; "));
+    }
+    const cr = channelRefresh();
+    const labels = { ttf: "TTF", tsm: "TSM", ttg: "TTG" };
+    (s.sources || []).forEach(function (src) {
+      if (src.id !== "ttf" && src.id !== "tsm" && src.id !== "ttg") return;
+      const name = src.label || labels[src.id] || src.id.toUpperCase();
+      const at = cr[src.id + "UpdatedAt"];
+      const short = shortRefresh(at);
+      let bit = "mentioned by " + name;
+      if (src.id === "tsm") bit += short ? " (refreshed " + short + ", stale since Sep 30, 2026)" : " (stale since Sep 30, 2026)";
+      else if (short) bit += " (refreshed " + short + ")";
+      parts.push(bit);
+    });
+    const mentions = xMentionsOf(s.ticker);
+    Object.keys(mentions).sort().forEach(function (acct) {
+      parts.push("mentioned by X @" + acct);
+    });
+    if (!parts.length) return "No screen, no source.";
+    let line = parts[0].charAt(0).toUpperCase() + parts[0].slice(1);
+    if (parts.length > 1) line += "; " + parts.slice(1).join("; ");
+    if (line.charAt(line.length - 1) !== ".") line += ".";
+    return line;
+  }
+  function rowMatchesTier(s, mode) {
+    const key = (s._tier && s._tier.key) || tierOf(s).key;
+    if (!mode || mode === "all") return true;
+    if (mode === "pass-sourced") return key === "pass" || key === "sourced";
+    return key === mode;
+  }
+  function tierBadgeHtml(tier) {
+    const count = tier.key === "pass" && tier.nPass ? '<span class="tier-n">' + tier.nPass + "</span>" : "";
+    return '<span class="tier ' + esc(tier.cls) + '" title="' + esc(tier.hint || tier.label) + '">' + esc(tier.label) + count + "</span>";
+  }
   function badgesOf(t) {
+
+
     const out = [];
     nPacks().forEach((p) => {
       const b = (p.badges && p.badges[t]) || [];
@@ -243,7 +478,7 @@
   }
 
   function boardRows() {
-    return stocks().filter((s) => !isEtfOrIndex(s)).map((s) => Object.assign({}, s, { _score: scoreOf(s.ticker), _screens: screensOf(s) }));
+    return stocks().filter((s) => !isEtfOrIndex(s)).map((s) => Object.assign({}, s, { _score: scoreOf(s.ticker), _screens: screensOf(s), _tier: tierOf(s), _whyHere: whyHereLine(s) }));
   }
   function top5() {
     const dec = holdingDecisions();
@@ -296,15 +531,27 @@
     let rows = boardRows();
     const q = state.boardQ.trim().toLowerCase();
     if (q) rows = rows.filter((s) => (s.ticker || "").toLowerCase().indexOf(q) !== -1 || (s.name || "").toLowerCase().indexOf(q) !== -1);
-    if (state.boardPack === "s5-lab") rows = rows.filter((s) => s5LabTickers().indexOf(s.ticker) !== -1);
-    else if (state.boardPack !== "all") rows = rows.filter((s) => s._screens.indexOf(state.boardPack) !== -1);
-    const parts = (state.boardSort || "score-desc").split("-");
+    if (state.boardPack !== "all") rows = rows.filter((s) => rowMatchesPack(s, state.boardPack));
+    const lowCount = rows.filter((s) => { const k = s._tier.key; return k === "near" || k === "unscreened"; }).length;
+    const nearCount = rows.filter((s) => s._tier.key === "near").length;
+    const unscreenedCount = rows.filter((s) => s._tier.key === "unscreened").length;
+    const passCount = rows.filter((s) => s._tier.key === "pass").length;
+    const sourcedCount = rows.filter((s) => s._tier.key === "sourced").length;
+    rows = rows.filter((s) => rowMatchesTier(s, state.boardTier));
+    const parts = (state.boardSort || "tier-desc").split("-");
     const key = parts[0];
     const mul = parts[1] === "asc" ? 1 : -1;
     rows.sort((a, b) => {
       if (key === "ticker") return mul * a.ticker.localeCompare(b.ticker);
       if (key === "price") return mul * ((a.price || -1) - (b.price || -1));
       if (key === "changePct") return mul * ((a.changePct || 0) - (b.changePct || 0));
+      if (key === "tier") {
+        const tr = tierRank(a._tier.key) - tierRank(b._tier.key);
+        if (tr) return tr;
+        const as = a._score == null ? -1 : a._score, bs = b._score == null ? -1 : b._score;
+        if (as !== bs) return bs - as;
+        return a.ticker.localeCompare(b.ticker);
+      }
       const as = a._score == null ? -1 : a._score, bs = b._score == null ? -1 : b._score;
       if (as !== bs) return mul * (as - bs);
       return a.ticker.localeCompare(b.ticker);
@@ -313,17 +560,55 @@
     const shown = state.boardAll ? rows : rows.slice(0, 40);
     const packs = (window.WATCHLIST && window.WATCHLIST.packs) || [];
     const add = addPacks();
-    const nopts = nPacks().map((p) => '<option value="' + esc(p.id) + '"' + (state.boardPack === p.id ? " selected" : "") + ">" + esc((p.code ? p.code + " " : "") + p.name) + "</option>").join("");
-    const packOpts = nopts + '<option disabled>--- frozen v2.1 ---</option>' + packs.concat(add).map((p) => '<option value="' + esc(p.id) + '"' + (state.boardPack === p.id ? " selected" : "") + ">" + esc(p.name) + "</option>").join("") +
-      '<option disabled>--- isolated lab ---</option><option value="s5-lab"' + (state.boardPack === "s5-lab" ? " selected" : "") + ">S5 lab (higher-risk)</option>";
+    const sel = function (val) { return state.boardPack === val ? " selected" : ""; };
+    const X = window.X_SOURCES || {};
+    const xAccts = (X.accounts && X.accounts.length) ? X.accounts : ["SuperLuckeee", "itsmichaelluu"];
+    const srcOpts = '<option disabled>--- sources ---</option>' +
+      '<option value="src:ttf"' + sel("src:ttf") + ">TTF · Trading Fraternity</option>" +
+      '<option value="src:tsm"' + sel("src:tsm") + ">TSM · Stock Market Live (stale)</option>" +
+      '<option value="src:ttg"' + sel("src:ttg") + ">TTG · Tribeca Trade Group</option>" +
+      xAccts.map(function (a) { return '<option value="src:x-' + esc(a) + '"' + sel("src:x-" + a) + ">X @" + esc(a) + "</option>"; }).join("") +
+      '<option value="src:holding"' + sel("src:holding") + ">Holding</option>";
+    const nearOpts = '<option disabled>--- near misses ---</option>' +
+      '<option value="near-all"' + sel("near-all") + ">Near misses (all)</option>" +
+      nPacks().map(function (p) {
+        const label = (p.code ? p.code + " " : "") + String(p.name || "").split(" / ")[0] + " · near misses";
+        return '<option value="near:' + esc(p.id) + '"' + sel("near:" + p.id) + ">" + esc(label) + "</option>";
+      }).join("");
+    const nopts = nPacks().map((p) => '<option value="' + esc(p.id) + '"' + sel(p.id) + ">" + esc((p.code ? p.code + " " : "") + p.name) + "</option>").join("");
+    const packOpts = srcOpts + nearOpts + '<option disabled>--- N packs (passing) ---</option>' + nopts +
+      '<option disabled>--- frozen v2.1 ---</option>' + packs.concat(add).map((p) => '<option value="' + esc(p.id) + '"' + sel(p.id) + ">" + esc(p.name) + "</option>").join("") +
+      '<option disabled>--- isolated lab ---</option><option value="s5-lab"' + sel("s5-lab") + ">S5 lab (higher-risk)</option>";
     const body = shown.map((s) => {
-      const chips = s._screens.slice(0, 3).map((id) => '<span class="chip">' + esc(packName(id)) + "</span>").join(" ");
-      const more = s._screens.length > 3 ? ' <span class="chip">+' + (s._screens.length - 3) + "</span>" : "";
-      return "<tr><td><a href=\"#/stock/" + encodeURIComponent(s.ticker) + "\">" + esc(s.ticker) + "</a></td><td>" + esc(s.name || "") + "</td>" +
+      const allChips = boardChipsOf(s);
+      const dim = s._tier.key === "near" || s._tier.key === "unscreened";
+      const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "unscreened" ? "no screen" : "");
+      const scoreTd = '<td class="num' + (dim ? " score-dim" : "") + '">' +
+        (s._score != null ? s._score : "\u2014") +
+        (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</td>";
+      return "<tr class=\"tier-row " + esc(s._tier.cls) + "\" data-why=\"" + esc(s._whyHere) + "\">" +
+        "<td class=\"col-tkr\"><div class=\"tkr-cell\">" + tierBadgeHtml(s._tier) +
+        ' <a href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a></div>" +
+        '<div class="why-here">' + esc(s._whyHere) + "</div></td>" +
+        "<td>" + esc(s.name || "") + "</td>" +
         '<td class="num">' + (s.price != null ? money(s.price) : '<span class="miss">Quote missing</span>') + "</td>" +
-        '<td class="num ' + numCls(s.changePct) + '">' + (s.price != null && s.changePct != null ? pct(s.changePct) : "—") + "</td>" +
-        '<td class="num">' + (s._score != null ? s._score : "—") + "</td>" +
-        "<td>" + (chips || '<span class="miss">—</span>') + more + "</td></tr>";
+        '<td class="num ' + numCls(s.changePct) + '">' + (s.price != null && s.changePct != null ? pct(s.changePct) : "\u2014") + "</td>" +
+        scoreTd +
+        '<td class="screens">' + chipsCellHtml(allChips, 3) + "</td></tr>";
+    }).join("");
+    const cards = shown.map((s) => {
+      const allChips = boardChipsOf(s);
+      const dim = s._tier.key === "near" || s._tier.key === "unscreened";
+      const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "unscreened" ? "no screen" : "");
+      return '<article class="board-card ' + esc(s._tier.cls) + '"><div class="board-card-hd">' +
+        '<div><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" +
+        '<div class="why-here">' + esc(s._whyHere) + "</div></div>" +
+        '<div class="px">' + (s.price != null ? money(s.price) : "Quote missing") +
+        (s.price != null && s.changePct != null ? ' <span class="chg ' + numCls(s.changePct) + '">' + pct(s.changePct) + "</span>" : "") +
+        "</div></div><div class=\"board-card-meta\">" + tierBadgeHtml(s._tier) +
+        '<span class="score' + (dim ? " score-dim" : "") + '">' + (s._score != null ? s._score : "\u2014") +
+        (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</span></div>" +
+        '<div class="screens">' + chipsCellHtml(allChips, 3) + "</div></article>";
     }).join("");
     const opt = function (val, label) {
       return '<option value="' + val + '"' + (state.boardSort === val ? " selected" : "") + ">" + label + "</option>";
@@ -333,12 +618,28 @@
       '<div class="controls">' +
         '<label class="sr-only" for="board-q">Search</label><input id="board-q" type="search" placeholder="Search ticker or name" value="' + esc(state.boardQ) + '">' +
         '<label class="sr-only" for="board-sort">Sort</label><select id="board-sort">' +
-          opt("score-desc", "Score down") + opt("score-asc", "Score up") + opt("changePct-desc", "% Change down") + opt("changePct-asc", "% Change up") + opt("ticker-asc", "Ticker A-Z") + opt("price-desc", "Price down") +
+          opt("tier-desc", "Tier, then score") + opt("score-desc", "Score down") + opt("score-asc", "Score up") + opt("changePct-desc", "% Change down") + opt("changePct-asc", "% Change up") + opt("ticker-asc", "Ticker A-Z") + opt("price-desc", "Price down") +
         "</select>" +
         '<label class="sr-only" for="board-pack">Screen</label><select id="board-pack"><option value="all">All screens</option>' + packOpts + "</select></div>" +
+      '<div class="tier-bar" id="tier-bar">' +
+        '<div class="tier-pills" role="tablist" aria-label="Trust tier">' +
+          (function () {
+            const pill = function (val, label) {
+              return '<button type="button" class="tier-pill' + (state.boardTier === val ? " is-on" : "") + '" data-tier="' + val + '">' + label + "</button>";
+            };
+            const defaultOn = state.boardTier === "pass-sourced";
+            return '<button type="button" class="tier-pill' + (state.boardTier === "all" ? " is-on" : "") + '" data-tier="all">All</button>' +
+              '<button type="button" class="tier-pill' + (state.boardTier === "pass" || defaultOn ? " is-on" : "") + '" data-tier="pass">Pass' + (passCount ? " (" + passCount + ")" : "") + "</button>" +
+              '<button type="button" class="tier-pill' + (state.boardTier === "sourced" || defaultOn ? " is-on" : "") + '" data-tier="sourced">Sourced' + (sourcedCount ? " (" + sourcedCount + ")" : "") + "</button>" +
+              pill("near", "Near miss" + (nearCount ? " (" + nearCount + ")" : ""));
+          })() +
+        "</div>" +
+        '<label class="tier-toggle"><input type="checkbox" id="board-low-toggle"' + (state.boardTier === "all" ? " checked" : "") + "> Show " + lowCount + " near misses / unscreened</label>" +
+      "</div>" +
       '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th>Screens</th></tr></thead><tbody>' +
       (body || '<tr><td colspan="6">No tickers match.</td></tr>') + "</tbody></table></div>" +
-      '<p class="tbl-note">Showing ' + shown.length + " of " + total + " stocks." + (total > 40 && !state.boardAll ? ' <button type="button" class="show-all" id="board-more">Show all ' + total + "</button>" : "") + " Scores are provisional equal-weight combined scores.</p>";
+      '<div class="board-cards" aria-label="Today\'s stock board">' + (cards || '<p class="miss">No tickers match.</p>') + "</div>" +
+      '<p class="tbl-note">Showing ' + shown.length + " of " + total + " stocks." + (total > 40 && !state.boardAll ? ' <button type="button" class="show-all" id="board-more">Show all ' + total + "</button>" : "") + " Default view is PASS and SOURCED, sorted by trust tier then score. Scores are provisional equal-weight combined scores.</p>";
   }
 
   function renderHoldings() {
@@ -749,8 +1050,12 @@
     else {
       if (score != null) why.push("Combined score is " + score + " (enter " + enter + ", exit " + exit + ").");
       const scn = s ? screensOf(s) : [];
+      const nears = nearMissesOf(t);
+      const srcChips = sourceChipsOf(s || { ticker: t });
       if (scn.length) why.push("Clears " + scn.length + " screen" + (scn.length === 1 ? "" : "s") + ": " + scn.map(packName).join(", ") + ".");
-      else why.push("This name is on the board but is not in a v2.1 or N pack today.");
+      if (nears.length) why.push("Near miss" + (nears.length === 1 ? "" : "es") + ": " + nears.map(function (n) { return (n.code || n.name) + " — " + n.why; }).join("; ") + ".");
+      if (srcChips.length) why.push("Also listed from: " + srcChips.map(function (c) { return c.label; }).join(", ") + ".");
+      if (!scn.length && !nears.length && !srcChips.length) why.push("This name is on the board, but the loaded files do not say which screen or source placed it here. Membership was not invented.");
     }
     const nHits = nPacks().filter(function (p) { return (p.tickers || []).indexOf(t) !== -1; });
     if (nHits.length) why.push("In the new series: " + nHits.map(function (p) { return p.code + " " + p.name; }).join(", ") + ".");
@@ -857,7 +1162,15 @@
       (closePx != null ? "<div><div class=\"big\">" + money(closePx) + "</div><div class=\"meta\">Last complete close, " + esc(closeAs || "") + " · used for add/trim/wait rules</div></div>" : "") +
       "<div><div class=\"big\">" + (score != null ? esc(score) : "—") + "</div><div class=\"meta\">Combined score · enter " + esc(enter) + " / exit " + esc(exit) + "</div></div></div>" +
       '<section class="verdict-box"><p><strong>Verdict.</strong> ' + esc(verdictLead) + "</p></section>" +
-      (t === "CRDO" ? crdoNotes() : "") +
+      (function () {
+        const chipSrc = s || { ticker: t };
+        const all = boardChipsOf(chipSrc);
+        const nears = nearMissesOf(t);
+        const nearList = nears.length
+          ? "<ul>" + nears.map(function (n) { return "<li><strong>" + esc((n.code ? n.code + " " : "") + n.name) + ".</strong> " + esc(n.why) + "</li>"; }).join("") + "</ul>"
+          : "";
+        return '<section class="verdict-box screens-detail"><p><strong>Screens and sources.</strong></p><div class="chips">' + chipsCellHtml(all) + "</div>" + nearList + "</section>";
+      })() +
       '<div class="cols-3"><article class="card panel"><h2>Why</h2><ul>' + why.slice(0, 3).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></article>" +
       '<article class="card panel"><h2>Risks</h2><ul>' + risks.slice(0, 4).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></article>" +
       '<article class="card panel"><h2>What would change the call</h2><ul>' + (change.slice(0, 5).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") || "<li>No change triggers were in the file.</li>") + "</ul></article></div>" +
@@ -955,7 +1268,20 @@
     bindView();
     window.scrollTo(0, 0);
   }
+  function bindChipTips() {
+    const root = document.getElementById("app");
+    if (!root) return;
+    root.addEventListener("click", function (e) {
+      const wrap = e.target.closest(".chip-wrap");
+      const opens = root.querySelectorAll(".chip-wrap.is-open");
+      for (let i = 0; i < opens.length; i++) { if (opens[i] !== wrap) opens[i].classList.remove("is-open"); }
+      if (!wrap || !wrap.querySelector(".chip-pop")) return;
+      if (e.target.closest("a")) return;
+      wrap.classList.toggle("is-open");
+    });
+  }
   function bindView() {
+    bindChipTips();
     const q = document.getElementById("board-q");
     if (q) q.addEventListener("input", function () {
       state.boardQ = q.value;
@@ -969,6 +1295,26 @@
     if (pack) pack.addEventListener("change", function () { state.boardPack = pack.value; refreshTodayBoard(); });
     const more = document.getElementById("board-more");
     if (more) more.addEventListener("click", function () { state.boardAll = true; refreshTodayBoard(); });
+    const low = document.getElementById("board-low-toggle");
+    if (low) low.addEventListener("change", function () {
+      state.boardTier = low.checked ? "all" : "pass-sourced";
+      refreshTodayBoard();
+    });
+    const bar = document.getElementById("tier-bar");
+    if (bar) bar.addEventListener("click", function (e) {
+      const b = e.target.closest("button[data-tier]");
+      if (!b) return;
+      state.boardTier = b.getAttribute("data-tier");
+      refreshTodayBoard();
+    });
+    const tbl = document.querySelector("table.board");
+    if (tbl) tbl.addEventListener("click", function (e) {
+      if (e.target.closest("a, .chip-wrap, button, select, input")) return;
+      const tr = e.target.closest("tr.tier-row");
+      if (!tr) return;
+      tbl.querySelectorAll("tr.tier-row.is-open").forEach(function (r) { if (r !== tr) r.classList.remove("is-open"); });
+      tr.classList.toggle("is-open");
+    });
     const ranges = document.getElementById("chart-ranges");
     if (ranges) ranges.addEventListener("click", function (e) {
       const b = e.target.closest("button[data-range]");
