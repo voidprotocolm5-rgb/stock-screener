@@ -149,7 +149,7 @@ h1 { font-size: 32px; letter-spacing: -0.03em; margin: 0 0 8px; line-height: 1.1
   border-radius: var(--radius); overflow: auto; box-shadow: var(--shadow);
   margin-bottom: 12px;
   max-height: calc(100vh - 170px);
-  overflow-x: hidden;
+  overflow-x: auto;
 }
 table.board { width: 100%; max-width: 100%; border-collapse: collapse; font-size: 14px; min-width: 0; table-layout: fixed; }
 table.board th {
@@ -157,7 +157,8 @@ table.board th {
   color: var(--muted); font-weight: 650; padding: 10px 12px; border-bottom: 1px solid var(--line);
   background: #faf7f0; position: sticky; top: 0; z-index: 4;
 }
-table.board td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; overflow: hidden; }
+table.board td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.board td.col-tkr, table.board td.num { overflow: hidden; }
 table.board tr:last-child td { border-bottom: 0; }
 table.board tbody tr.tier-row { cursor: pointer; background: transparent; }
 table.board tbody tr.tier-row:hover,
@@ -358,21 +359,24 @@ details.more summary { cursor: pointer; font-weight: 650; color: var(--ink); }
 .book-card h2, .card.panel h2 { font-size: 16px; }
 
 /* Screen / source chips on the board and ticker page */
-table.board th.num, table.board td.num { width: 1%; white-space: nowrap; }
-table.board th.screens-th { white-space: nowrap; width: 26%; }
+table.board col.col-tkr { width: 40%; }
+table.board col.col-price { width: 9%; }
+table.board col.col-day { width: 8%; }
+table.board col.col-score { width: 7%; }
+table.board col.col-spark { width: 10%; }
+table.board col.col-screens { width: 26%; }
+table.board th { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+table.board th.num, table.board td.num { white-space: nowrap; }
+table.board th.screens-th { white-space: nowrap; }
+table.board td.col-tkr { min-width: 0; }
 table.board td.screens {
   line-height: 1;
-  width: 26%;
   min-width: 0;
-  max-width: none;
   display: flex; flex-wrap: wrap; gap: 4px;
   align-items: center; align-content: flex-start;
   overflow: hidden;
-  min-height: 44px;
-  max-height: 48px;
+  max-height: 72px;
 }
-table.board td.col-tkr { min-width: 0; width: auto; }
-table.board col.tkr { width: auto; }
 .screens-cell, .screens-detail .chips {
   display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
 }
@@ -384,14 +388,16 @@ button.chip, .chip.more {
   border: 0; margin: 0; line-height: 20px; height: 20px;
   background: #efece4; color: #3d414a;
   cursor: help;
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  max-width: 11.5em; flex: 0 0 auto; box-sizing: border-box;
+  white-space: nowrap;
+  overflow: visible;
+  max-width: none;
+  flex: 0 0 auto; box-sizing: border-box;
 }
 button.chip:focus-visible, .tier-pill:focus-visible, .show-all:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
-.chip.more { color: var(--muted); cursor: default; max-width: 4em; }
+.chip.more { color: var(--muted); cursor: default; }
 .chip.hard {
   background: rgba(196, 60, 60, 0.12);
   color: #c43c3c;
@@ -556,10 +562,10 @@ button.chip:focus-visible, .tier-pill:focus-visible, .show-all:focus-visible {
 .chip-legend-body p { margin: 0 0 8px; }
 .chip-legend-body p:last-child { margin-bottom: 0; }
 
-.spark-td, .spark-th { width: 56px; text-align: left; white-space: nowrap; }
+.spark-td, .spark-th { text-align: left; white-space: nowrap; overflow: hidden; }
 .spark-slot {
   display: inline-flex; align-items: center; justify-content: center;
-  width: 56px; min-width: 56px; min-height: 22px;
+  width: 80px; min-width: 80px; min-height: 24px;
   color: var(--muted); font-size: 11px;
 }
 .spark-slot svg.spark { display: block; }

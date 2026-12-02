@@ -354,7 +354,7 @@
       add({
         kind: "source",
         filterId: "ttg-caption-gap",
-        label: "from uncaptioned recap (title/description only)",
+        label: "uncaptioned recap",
         cls: "src src-gap",
         title: "This name’s only TTG evidence is from a rate-limited recap (title and description only; no transcript). Not a stale flag."
       });
@@ -415,7 +415,7 @@
       chips.push({
         kind: "near",
         filterId: n.id,
-        label: "Near-miss: " + code + " — " + why,
+        label: "Near-miss: " + code,
         cls: "near",
         title: "Near-miss: " + code + " — " + why
       });
@@ -446,13 +446,14 @@
     return '<span class="chip-wrap"><button type="button" class="chip ' + esc(chip.cls || "") + '"' + (tip ? ' data-tip="' + esc(tip) + '"' : "") + ' aria-label="' + esc(chip.label + (tip ? ". " + tip : "")) + '">' + esc(chip.label) + "</button></span>";
   }
   function chipsCellHtml(chips, limit) {
-    // Source chips always stay visible; +N only hides leftover screen / near-miss / hard-gate chips.
+    // Source chips are preferred. On the board, cap visible chips so they fit
+    // three lines and the +N overflow chip stays visible instead of being clipped.
     const sources = chips.filter(function (c) { return c.kind === "source"; });
     const others = chips.filter(function (c) { return c.kind !== "source"; });
-    const maxOthers = limit == null ? others.length : limit;
-    const shownOthers = others.slice(0, maxOthers);
-    const rest = others.slice(maxOthers);
-    const shown = shownOthers.concat(sources);
+    const preferred = others.slice(0, 2).concat(sources).concat(others.slice(2));
+    const maxVisible = limit == null ? preferred.length : 6;
+    const shown = preferred.slice(0, maxVisible);
+    const rest = preferred.slice(maxVisible);
     const more = rest.length
       ? ' <span class="chip-wrap"><span class="chip more" data-tip="' + esc(rest.map(function (c) { return c.label + (c.title ? " — " + c.title : ""); }).join(" · ")) + '">+' + rest.length + "</span></span>"
       : "";
@@ -896,7 +897,16 @@
           "<p><strong>Chip colors.</strong> Solid gray = cleared a screen. Outlined gray = near-miss. Red outline = hard gate. Amber = TTF. Cyan = TSM. Green = TTG. Blue = X. Purple = holding or thesis card. Yellow = S5 lab or an uncaptioned TTG recap. A stale TSM chip has a brown ring.</p>" +
           "<p>Combined scores are provisional. The enter line is 72 and the exit line is 68. Missing facts are shown as n/a, never invented. Hover a row or chip for the full why-line and facts; it does not change row height. Click a row to open the ticker page. The 5-day sparkline uses the existing charts/*_5d.json file when it is present.</p>" +
         "</div></details>" +
-      '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th class="spark-th">5d</th><th class="screens-th">Screens</th></tr></thead><tbody>' +
+      '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board">' +
+        '<colgroup>' +
+          '<col class="col-tkr">' +
+          '<col class="col-price">' +
+          '<col class="col-day">' +
+          '<col class="col-score">' +
+          '<col class="col-spark">' +
+          '<col class="col-screens">' +
+        "</colgroup>" +
+        '<thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th class="spark-th">5d</th><th class="screens-th">Screens</th></tr></thead><tbody>' +
       (body || '<tr><td colspan="6">No tickers match.</td></tr>') + "</tbody></table></div>" +
       '<div class="board-cards" aria-label="Today\'s stock board">' + (cards || '<p class="miss">No tickers match.</p>') + "</div>" +
       '<p class="tbl-note">Showing ' + shown.length + " of " + total + " stocks." + (total > 40 && !state.boardAll ? ' <button type="button" class="show-all" id="board-more">Show all ' + total + "</button>" : "") + " Default view is SCREEN + SOURCE, PASS, and SOURCED, sorted by trust tier then score. Scores are provisional equal-weight combined scores.</p>";
@@ -1637,7 +1647,7 @@
     });
   }
   function sparkSvg(closes) {
-    const w = 56, h = 22, p = 1;
+    const w = 80, h = 24, p = 1;
     const min = Math.min.apply(null, closes);
     const max = Math.max.apply(null, closes);
     const span = max - min || 1;
@@ -1662,9 +1672,19 @@
         loadSpark(en.target);
       });
     }, { rootMargin: "80px" });
-    slots.forEach(function (el) { el.setAttribute("data-spark-load", "1"); io.observe(el); });
+    slots.forEach(function (el, i) {
+      el.setAttribute("data-spark-load", "1");
+      io.observe(el);
+      const r = el.getBoundingClientRect();
+      const onScreen = r.bottom > -80 && r.top < (window.innerHeight || 0) + 80;
+      // First page of rows always starts loading even if the table is still
+      // below the fold when bindView runs (route then scrollTo(0,0)).
+      if (onScreen || i < 40) loadSpark(el);
+    });
   }
   function loadSpark(el) {
+    if (el.getAttribute("data-spark-done")) return;
+    el.setAttribute("data-spark-done", "1");
     const t = el.getAttribute("data-spark");
     if (!t) { el.textContent = "n/a"; return; }
     fetch("charts/" + encodeURIComponent(t) + "_5d.json").then(function (r) {
@@ -1677,9 +1697,61 @@
       el.innerHTML = sparkSvg(closes);
     }).catch(function () { el.textContent = "n/a"; });
   }
+
+  function fitBoardChips(root) {
+    const cells = (root || document).querySelectorAll("table.board td.screens");
+    cells.forEach(function (cell) {
+      const wraps = Array.from(cell.querySelectorAll(":scope > .chip-wrap"));
+      if (!wraps.length) return;
+      wraps.forEach(function (w) { w.style.display = ""; });
+      const maxH = 72;
+      let moreWrap = wraps.find(function (w) { return w.querySelector(".chip.more"); });
+      let moreChip = moreWrap ? moreWrap.querySelector(".chip.more") : null;
+      function stackOverflow() {
+        const vis = wraps.filter(function (w) { return w.style.display !== "none" && w.getClientRects().length; });
+        if (moreWrap && moreWrap.style.display !== "none" && vis.indexOf(moreWrap) < 0) vis.push(moreWrap);
+        if (!vis.length) return false;
+        const top = vis[0].getBoundingClientRect().top;
+        const bot = vis[vis.length - 1].getBoundingClientRect().bottom;
+        return bot - top > maxH + 1;
+      }
+      if (!stackOverflow()) return;
+      const hidTips = [];
+      if (moreChip && moreChip.getAttribute("data-tip")) hidTips.push(moreChip.getAttribute("data-tip"));
+      let extra = moreChip ? (parseInt(moreChip.textContent.replace(/\D/g, ""), 10) || 0) : 0;
+      const hideable = wraps.filter(function (w) { return w !== moreWrap; });
+      function hideOne(w) {
+        const chip = w.querySelector(".chip");
+        const label = ((chip && (chip.getAttribute("aria-label") || chip.textContent)) || "").trim();
+        if (label) hidTips.unshift(label);
+        w.style.display = "none";
+        extra++;
+        if (!moreWrap) {
+          moreWrap = document.createElement("span");
+          moreWrap.className = "chip-wrap";
+          moreChip = document.createElement("span");
+          moreChip.className = "chip more";
+          moreWrap.appendChild(moreChip);
+          cell.appendChild(moreWrap);
+        }
+        moreChip.textContent = "+" + extra;
+        if (hidTips.length) moreChip.setAttribute("data-tip", hidTips.join(" · "));
+      }
+      for (let i = hideable.length - 1; i >= 1; i--) {
+        if (!stackOverflow()) break;
+        hideOne(hideable[i]);
+      }
+      for (let i = hideable.length - 1; i >= 1; i--) {
+        if (!stackOverflow()) break;
+        if (hideable[i].style.display === "none") continue;
+        hideOne(hideable[i]);
+      }
+    });
+  }
   function bindView() {
     bindBoardUi();
     bindSparklines(document.getElementById("app"));
+    fitBoardChips(document.getElementById("app"));
     const q = document.getElementById("board-q");
     if (q) q.addEventListener("input", function () {
       state.boardQ = q.value;
@@ -1728,6 +1800,12 @@
     bindView();
   }
 
+  if (!window.__chipFitBound) {
+    window.__chipFitBound = true;
+    window.addEventListener("resize", function () {
+      fitBoardChips(document.getElementById("app"));
+    });
+  }
   window.addEventListener("hashchange", route);
   if (!location.hash) location.hash = "#/today";
   else route();
