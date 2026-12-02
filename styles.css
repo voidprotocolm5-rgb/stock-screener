@@ -365,6 +365,12 @@ button.chip {
   cursor: help;
 }
 .chip.more { background: #efece4; color: var(--muted); cursor: default; }
+.chip.hard {
+  background: rgba(196, 60, 60, 0.12);
+  color: #c43c3c;
+  box-shadow: inset 0 0 0 1px #c43c3c;
+  font-weight: 600;
+}
 .chip.near, .chip.unknown {
   background: transparent;
   color: var(--muted);
@@ -385,6 +391,17 @@ button.chip {
 .chip.src-x {
   background: var(--accent-soft); color: var(--accent);
   box-shadow: inset 0 0 0 1px #bfd0f8;
+}
+.chip.src-thesis {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+.chip.src-gap {
+  background: #fef3c7;
+  color: #92400e;
+}
+.chip.stale {
+  box-shadow: inset 0 0 0 1px #b45309;
 }
 .chip.src-hold {
   background: var(--hold-bg); color: var(--hold);
@@ -437,6 +454,7 @@ button.chip {
 .tier-pass { background: var(--good-bg); color: var(--good); }
 .tier-sourced { background: var(--accent-soft); color: var(--accent); }
 .tier-near { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--line-strong); }
+.tier-hard { background: rgba(196, 60, 60, 0.14); color: #c43c3c; }
 .tier-unscreened { background: #efece4; color: var(--muted); }
 .tkr-cell { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 .why-here {

@@ -145,18 +145,51 @@
     return (window.WATCHLIST && window.WATCHLIST.channelRefresh) || {};
   }
   function channelTip(id) {
+    const meta = sourceAsOfMeta(id);
+    if (!meta.name) return "";
+    let tip = meta.name + ". sourceAsOf: " + (meta.sourceAsOf || "not in the file") + ".";
+    if (meta.stale) tip += " stale: true (more than 30 days before the board quote date). This channel pack is stale since Sep 30, 2026 — it was not refreshed with TTF/TTG.";
+    else tip += " stale: false.";
+    if (id === "ttg") tip += " Caption gap: 12 of 31 new TTG recaps (mostly Oct 16–Oct 31, 2026) could not be captioned (YouTube rate-limited timedtext); titles and descriptions were used for those videos.";
+    return tip;
+  }
+  function sourceAsOfMeta(id) {
     const cr = channelRefresh();
-    const meta = {
+    const names = {
       ttf: { name: "Trading Fraternity (TTF)", at: cr.ttfUpdatedAt },
       tsm: { name: "Stock Market Live (TSM)", at: cr.tsmUpdatedAt },
       ttg: { name: "Tribeca Trade Group (Christian Fromhertz) (TTG)", at: cr.ttgUpdatedAt }
     };
-    const m = meta[id];
-    if (!m) return "";
-    const stale = id === "tsm" && (cr.tsm === "pending" || String(cr.tsmUpdatedAt || "").indexOf("2026-09-30") !== -1);
-    let tip = m.name + ". Last refresh " + (m.at ? fmtCT(m.at) : "not in the file") + ".";
-    if (stale) tip += " This channel pack is stale since Sep 30, 2026 — it was not refreshed with TTF/TTG.";
-    return tip;
+    const m = names[id] || { name: "", at: null };
+    const quote = ((window.WATCHLIST || {}).updatedAt) || "2026-12-01T11:31:39-06:00";
+    let stale = false;
+    if (m.at) {
+      const days = (new Date(quote) - new Date(m.at)) / 86400000;
+      stale = days > 30;
+    }
+    if (id === "tsm") stale = true;
+    return { name: m.name, asOf: m.at, sourceAsOf: m.at ? fmtCT(m.at) : "", stale: stale };
+  }
+  function provenance() {
+    return window.PROVENANCE_BOARD || {};
+  }
+  function hardGatesOf(t) {
+    const P = provenance();
+    return (P.hardGateFail && P.hardGateFail[t]) || (P.hardGateOnSourced && P.hardGateOnSourced[t]) || [];
+  }
+  function isHardGateFail(t) {
+    const P = provenance();
+    return !!(P.hardGateFail && P.hardGateFail[t]);
+  }
+  function thesisTickers() {
+    const P = provenance();
+    const skip = P.skipThesis || ["VCTR"];
+    const listed = P.thesisOnBoard;
+    if (listed && listed.length) {
+      return listed.filter(function (t) { return skip.indexOf(t) === -1; });
+    }
+    const cards = (window.THESIS_CARDS && window.THESIS_CARDS.cards) || [];
+    return cards.map(function (c) { return c.ticker; }).filter(function (t) { return t && skip.indexOf(t) === -1; });
   }
   function xSourceRows() {
     const X = window.X_SOURCES;
@@ -183,8 +216,8 @@
       const hit = (p.nearMiss || []).find(function (n) { return (n.ticker || n) === t; });
       const inFinviz = (p.finvizTickers || []).indexOf(t) !== -1;
       if (!hit && !inFinviz) return;
-      const why = (hit && hit.why) ? hit.why : ("In the Finviz pre-filter for " + (p.code || p.name) + ", but did not clear the post-filters. A specific miss reason is not listed.");
-      out.push({ id: p.id, code: p.code || "", name: p.name || p.id, why: why });
+      const why = (hit && hit.why) ? hit.why : ("failed post-filters. A specific miss reason is not listed.");
+      out.push({ id: p.id, code: p.code || "", name: p.name || p.id, why: why, hasWhy: !!(hit && hit.why) });
     });
     return out;
   }
@@ -198,18 +231,34 @@
       seen[chip.filterId] = true;
       out.push(chip);
     };
+    const P = provenance();
     (row.sources || []).forEach(function (src) {
       const id = src.id;
       if (id !== "ttf" && id !== "tsm" && id !== "ttg") return;
+      const meta = sourceAsOfMeta(id);
       const nMentions = src.mentionCount != null ? (src.mentionCount + " mention" + (src.mentionCount === 1 ? "" : "s") + " in the file. ") : "";
+      let label = src.label || id.toUpperCase();
+      let cls = "src src-" + id;
+      if (meta.stale) { label += " · stale"; cls += " stale"; }
+      if (id === "ttg") { label += " · caption gap"; cls += " gap"; }
       add({
         kind: "source",
         filterId: id,
-        label: src.label || id.toUpperCase(),
-        cls: "src src-" + id,
+        label: label,
+        cls: cls,
         title: channelTip(id) + " " + nMentions + (src.name ? src.name + "." : "")
       });
     });
+    const gapList = P.ttgCaptionGapMembership || ["BP", "LMT", "ORLY", "TTE", "TXG"];
+    if (gapList.indexOf(t) !== -1) {
+      add({
+        kind: "source",
+        filterId: "ttg-caption-gap",
+        label: "from uncaptioned recap (title/description only)",
+        cls: "src src-gap",
+        title: "This name’s only TTG evidence is from a rate-limited recap (title and description only; no transcript). Not a stale flag."
+      });
+    }
     const mentions = xMentionsOf(t);
     Object.keys(mentions).sort().forEach(function (acct) {
       const posts = mentions[acct];
@@ -217,12 +266,13 @@
       const last = posts[0] || {};
       const snip = last.quote ? " “" + String(last.quote).slice(0, 140) + (String(last.quote).length > 140 ? "…" : "") + "”" : "";
       const when = last.date ? " Post dated " + fmtCT(last.date) + "." : "";
+      const asOf = X.generatedAt ? " sourceAsOf: " + fmtCT(X.generatedAt) + ". stale: false." : "";
       add({
         kind: "source",
         filterId: "x-" + acct,
         label: "X @" + acct,
         cls: "src src-x",
-        title: "X post from @" + acct + " — a lead, not an endorsement." + when + snip + (X.generatedAt ? " Last X-source refresh " + fmtCT(X.generatedAt) + "." : "")
+        title: "X post from @" + acct + " — a lead, not an endorsement." + when + snip + asOf
       });
     });
     if (HOLD_ORDER.indexOf(t) !== -1) {
@@ -232,6 +282,15 @@
         label: "Holding",
         cls: "src src-hold",
         title: "Already in the holdings cockpit (SEZL, MU, CRDO, or PLTR). A position you hold, not a new-add screen."
+      });
+    }
+    if (thesisTickers().indexOf(t) !== -1) {
+      add({
+        kind: "source",
+        filterId: "thesis",
+        label: "Thesis card",
+        cls: "src src-thesis",
+        title: "Has a thesis card on this site. VCTR’s card is not shown because VCTR is not on the Dec 1 board."
       });
     }
     if (s5LabTickers().indexOf(t) !== -1) {
@@ -251,13 +310,23 @@
       chips.push({ kind: "pass", filterId: id, label: packChipName(id), cls: "", title: "Clears " + packName(id) + "." });
     });
     nearMissesOf(s.ticker).forEach(function (n) {
-      const short = (n.code ? n.code + " " : "") + String(n.name || "").split(" / ")[0];
+      const code = n.code || n.name;
+      const why = n.why || "failed post-filters. A specific miss reason is not listed.";
       chips.push({
         kind: "near",
         filterId: n.id,
-        label: "Near miss · " + short.trim(),
+        label: "Near-miss: " + code + " — " + why,
         cls: "near",
-        title: short.trim() + " near miss: " + n.why
+        title: "Near-miss: " + code + " — " + why
+      });
+    });
+    hardGatesOf(s.ticker).forEach(function (g) {
+      chips.push({
+        kind: "hard",
+        filterId: "hard-" + g.id,
+        label: "Hard gate: " + g.label,
+        cls: "hard",
+        title: "Hard gate from the Dec 1, 2026 provenance audit: " + (g.detail || g.label) + "."
       });
     });
     sourceChipsOf(s).forEach(function (c) { chips.push(c); });
@@ -265,7 +334,7 @@
       chips.push({
         kind: "unknown",
         filterId: "unknown",
-        label: "Source unknown",
+        label: "No screen, no source",
         cls: "unknown",
         title: "This name is on the board, but the loaded files do not say which screen or source placed it here. Membership was not invented."
       });
@@ -290,6 +359,7 @@
     if (!pack || pack === "all") return true;
     if (pack === "s5-lab") return s5LabTickers().indexOf(s.ticker) !== -1;
     if (pack === "near-all") return nearMissesOf(s.ticker).length > 0;
+    if (pack === "hard-gate") return isHardGateFail(s.ticker) || hardGatesOf(s.ticker).length > 0;
     if (pack.indexOf("near:") === 0) {
       const id = pack.slice(5);
       return nearMissesOf(s.ticker).some(function (n) { return n.id === id; });
@@ -316,12 +386,17 @@
     const nPass = screensOf(s).length;
     if (nPass) return { key: "pass", label: "PASS", hint: "Passes " + nPass + " screen" + (nPass === 1 ? "" : "s"), cls: "tier-pass", nPass: nPass };
     if (hasChannelOrX(s)) return { key: "sourced", label: "SOURCED", hint: "No screen pass; mentioned by a TTG, TTF, TSM, or X source", cls: "tier-sourced", nPass: 0 };
+    if (isHardGateFail(s.ticker)) {
+      const g = hardGatesOf(s.ticker).map(function (x) { return x.label; }).join("; ");
+      return { key: "hard", label: "HARD-GATE FAIL", hint: g || "Fails a hard gate (dilution, negative FCF, D/E>2, F-score ≤ 3, broken chart, or volume < 200k)", cls: "tier-hard", nPass: 0 };
+    }
     const nears = nearMissesOf(s.ticker);
     if (nears.length) return { key: "near", label: "NEAR MISS", hint: nears[0].why || "In a screen’s near-miss list", cls: "tier-near", nPass: 0 };
     return { key: "unscreened", label: "UNSCREENED", hint: "No screen, no source", cls: "tier-unscreened", nPass: 0 };
   }
   function tierRank(key) {
-    return { pass: 0, sourced: 1, near: 2, unscreened: 3 }[key] != null ? { pass: 0, sourced: 1, near: 2, unscreened: 3 }[key] : 9;
+    const r = { pass: 0, sourced: 1, near: 2, hard: 3, unscreened: 4 };
+    return r[key] != null ? r[key] : 9;
   }
   function whyHereLine(s) {
     const parts = [];
@@ -329,27 +404,30 @@
     if (passes.length) parts.push("Passes " + passes.map(packChipName).join(", "));
     const nears = nearMissesOf(s.ticker);
     if (nears.length && !passes.length) {
-      parts.push("Near miss on " + nears.map(function (n) {
-        const short = ((n.code ? n.code + " " : "") + String(n.name || "").split(" / ")[0]).trim();
-        return short + (n.why ? " (" + n.why + ")" : "");
+      parts.push("Near-miss: " + nears.map(function (n) {
+        return (n.code || n.name) + " — " + (n.why || "failed post-filters");
       }).join("; "));
     }
-    const cr = channelRefresh();
-    const labels = { ttf: "TTF", tsm: "TSM", ttg: "TTG" };
+    hardGatesOf(s.ticker).forEach(function (g) { parts.push("hard gate: " + g.label); });
     (s.sources || []).forEach(function (src) {
       if (src.id !== "ttf" && src.id !== "tsm" && src.id !== "ttg") return;
-      const name = src.label || labels[src.id] || src.id.toUpperCase();
-      const at = cr[src.id + "UpdatedAt"];
-      const short = shortRefresh(at);
-      let bit = "mentioned by " + name;
-      if (src.id === "tsm") bit += short ? " (refreshed " + short + ", stale since Sep 30, 2026)" : " (stale since Sep 30, 2026)";
-      else if (short) bit += " (refreshed " + short + ")";
+      const meta = sourceAsOfMeta(src.id);
+      const name = src.label || src.id.toUpperCase();
+      let bit = "mentioned by " + name + " (sourceAsOf " + (shortRefresh(meta.asOf) || "unknown");
+      if (meta.stale) bit += ", stale: true";
+      bit += ")";
+      if (src.id === "ttg") bit += "; TTG caption gap";
       parts.push(bit);
     });
+    const P = provenance();
+    if ((P.ttgCaptionGapMembership || []).indexOf(s.ticker) !== -1) {
+      parts.push("from uncaptioned recap (title/description only)");
+    }
     const mentions = xMentionsOf(s.ticker);
     Object.keys(mentions).sort().forEach(function (acct) {
       parts.push("mentioned by X @" + acct);
     });
+    if (thesisTickers().indexOf(s.ticker) !== -1) parts.push("has a thesis card");
     if (!parts.length) return "No screen, no source.";
     let line = parts[0].charAt(0).toUpperCase() + parts[0].slice(1);
     if (parts.length > 1) line += "; " + parts.slice(1).join("; ");
@@ -532,8 +610,9 @@
     const q = state.boardQ.trim().toLowerCase();
     if (q) rows = rows.filter((s) => (s.ticker || "").toLowerCase().indexOf(q) !== -1 || (s.name || "").toLowerCase().indexOf(q) !== -1);
     if (state.boardPack !== "all") rows = rows.filter((s) => rowMatchesPack(s, state.boardPack));
-    const lowCount = rows.filter((s) => { const k = s._tier.key; return k === "near" || k === "unscreened"; }).length;
+    const lowCount = rows.filter((s) => { const k = s._tier.key; return k === "near" || k === "hard" || k === "unscreened"; }).length;
     const nearCount = rows.filter((s) => s._tier.key === "near").length;
+    const hardCount = rows.filter((s) => s._tier.key === "hard").length;
     const unscreenedCount = rows.filter((s) => s._tier.key === "unscreened").length;
     const passCount = rows.filter((s) => s._tier.key === "pass").length;
     const sourcedCount = rows.filter((s) => s._tier.key === "sourced").length;
@@ -568,9 +647,11 @@
       '<option value="src:tsm"' + sel("src:tsm") + ">TSM · Stock Market Live (stale)</option>" +
       '<option value="src:ttg"' + sel("src:ttg") + ">TTG · Tribeca Trade Group</option>" +
       xAccts.map(function (a) { return '<option value="src:x-' + esc(a) + '"' + sel("src:x-" + a) + ">X @" + esc(a) + "</option>"; }).join("") +
-      '<option value="src:holding"' + sel("src:holding") + ">Holding</option>";
+      '<option value="src:holding"' + sel("src:holding") + ">Holding</option>" +
+      '<option value="src:thesis"' + sel("src:thesis") + ">Thesis card</option>";
     const nearOpts = '<option disabled>--- near misses ---</option>' +
       '<option value="near-all"' + sel("near-all") + ">Near misses (all)</option>" +
+      '<option value="hard-gate"' + sel("hard-gate") + ">Hard-gate fails</option>" +
       nPacks().map(function (p) {
         const label = (p.code ? p.code + " " : "") + String(p.name || "").split(" / ")[0] + " · near misses";
         return '<option value="near:' + esc(p.id) + '"' + sel("near:" + p.id) + ">" + esc(label) + "</option>";
@@ -581,8 +662,8 @@
       '<option disabled>--- isolated lab ---</option><option value="s5-lab"' + sel("s5-lab") + ">S5 lab (higher-risk)</option>";
     const body = shown.map((s) => {
       const allChips = boardChipsOf(s);
-      const dim = s._tier.key === "near" || s._tier.key === "unscreened";
-      const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "unscreened" ? "no screen" : "");
+      const dim = s._tier.key === "near" || s._tier.key === "hard" || s._tier.key === "unscreened";
+      const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "hard" ? "hard gate" : (s._tier.key === "unscreened" ? "no screen" : ""));
       const scoreTd = '<td class="num' + (dim ? " score-dim" : "") + '">' +
         (s._score != null ? s._score : "\u2014") +
         (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</td>";
@@ -598,8 +679,8 @@
     }).join("");
     const cards = shown.map((s) => {
       const allChips = boardChipsOf(s);
-      const dim = s._tier.key === "near" || s._tier.key === "unscreened";
-      const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "unscreened" ? "no screen" : "");
+      const dim = s._tier.key === "near" || s._tier.key === "hard" || s._tier.key === "unscreened";
+      const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "hard" ? "hard gate" : (s._tier.key === "unscreened" ? "no screen" : ""));
       return '<article class="board-card ' + esc(s._tier.cls) + '"><div class="board-card-hd">' +
         '<div><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" +
         '<div class="why-here">' + esc(s._whyHere) + "</div></div>" +
@@ -631,10 +712,11 @@
             return '<button type="button" class="tier-pill' + (state.boardTier === "all" ? " is-on" : "") + '" data-tier="all">All</button>' +
               '<button type="button" class="tier-pill' + (state.boardTier === "pass" || defaultOn ? " is-on" : "") + '" data-tier="pass">Pass' + (passCount ? " (" + passCount + ")" : "") + "</button>" +
               '<button type="button" class="tier-pill' + (state.boardTier === "sourced" || defaultOn ? " is-on" : "") + '" data-tier="sourced">Sourced' + (sourcedCount ? " (" + sourcedCount + ")" : "") + "</button>" +
-              pill("near", "Near miss" + (nearCount ? " (" + nearCount + ")" : ""));
+              pill("near", "Near miss" + (nearCount ? " (" + nearCount + ")" : "")) +
+              pill("hard", "Hard-gate fail" + (hardCount ? " (" + hardCount + ")" : ""));
           })() +
         "</div>" +
-        '<label class="tier-toggle"><input type="checkbox" id="board-low-toggle"' + (state.boardTier === "all" ? " checked" : "") + "> Show " + lowCount + " near misses / unscreened</label>" +
+        '<label class="tier-toggle"><input type="checkbox" id="board-low-toggle"' + (state.boardTier === "all" ? " checked" : "") + "> Show " + lowCount + " near misses / hard-gate fails</label>" +
       "</div>" +
       '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th>Screens</th></tr></thead><tbody>' +
       (body || '<tr><td colspan="6">No tickers match.</td></tr>') + "</tbody></table></div>" +
