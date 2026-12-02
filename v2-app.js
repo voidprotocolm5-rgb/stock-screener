@@ -727,7 +727,7 @@
     }
     const ev = document.getElementById("event-chips");
     if (ev) ev.innerHTML = state.view === "today" ? "" : eventChips();
-    const moreViews = { validation: 1, exits: 1, books: 1, gate: 1, market: 1, earnings: 1 };
+    const moreViews = { validation: 1, exits: 1, books: 1, gate: 1, market: 1, earnings: 1, trends: 1 };
     document.querySelectorAll("nav.tabs a").forEach((a) => {
       const nav = a.getAttribute("data-nav");
       const on = (state.view === "stock") ? false : (moreViews[state.view] ? nav === "more" : nav === state.view);
@@ -771,6 +771,110 @@
     const E = window.EARNINGS_CAL || {};
     return (E.upcoming || []).find(function (r) { return r.t === t; }) || null;
   }
+  // Read-only export of the board as the page classifies it (used by build_trends.py via a headless page; not shown to users).
+  window.__bbpRows = function () {
+    return boardRows().map(function (s) {
+      return { t: s.ticker, name: s.name || "", tier: s._tier.key, score: s._score, decide: decideOf(s), price: s.price, changePct: s.changePct,
+        screens: (s._screens || []).map(function (id) { return { id: id, name: packChipName(id) }; }), sources: countedSourcesOf(s).map(function (x) { return x.id; }) };
+    });
+  };
+  // ---------- Market read (trends) ----------
+  function trendsDoc() { return window.TRENDS || null; }
+  function tierPill(key) {
+    const L = { both: "BOTH", pass: "PASS", sourced: "SOURCED", near: "NEAR" };
+    return '<span class="tier tier-' + esc(key) + '">' + esc(L[key] || key) + "</span>";
+  }
+  function exChips(list, withScore) {
+    return (list || []).map(function (e) {
+      return '<a class="ex" href="#/stock/' + encodeURIComponent(e.t) + '" title="' + esc(e.name || "") + '">' + tierPill(e.tier) + " " + esc(e.t) + (withScore && e.score != null ? ' <span class="ex-s">' + esc(e.score) + "</span>" : "") + "</a>";
+    }).join("");
+  }
+  function pctTxt(x) { return x == null ? "n/a" : (x >= 10 ? Math.round(x) : x.toFixed(1)) + "%"; }
+  function flagTxt(c) {
+    const f = c.flags || {}; const out = [];
+    const nm = { board: "the default board", screened: "names that clear a screen", act: "the Act today tab" };
+    Object.keys(f).forEach(function (k) { out.push((f[k] === "over" ? "Over-represented on " : "Leaning high on ") + nm[k]); });
+    return out.length ? out : ["Large group, close to its normal share"];
+  }
+  function trendsTodayCard() {
+    const T = trendsDoc();
+    if (!T) return "";
+    const head = (T.headline || []);
+    const first = head.slice(0, 2).map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("");
+    const rest = head.slice(2).map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("");
+    const chips = (T.clusters || []).map(function (c) {
+      return '<a class="mr-chip" href="#/trends"><b>' + esc(c.theme) + "</b> <span>" + c.n + " names · " + (c.ratio != null ? c.ratio + "× normal" : "") + (c.flags && c.flags.act ? " · " + c.actN + " of " + c.actN2 + " Act today" : "") + "</span></a>";
+    }).join("");
+    return '<section class="card mr-card" aria-label="Market read"><div class="mr-hd"><h2 class="sec-h">Market read: what the board is telling us</h2><a href="#/trends">Full read →</a></div>' +
+      '<p class="why">' + esc(T.generatedLabel) + " · compares the board with all US-listed stocks above $300M" + (T.since ? "" : " · first edition") + "</p>" +
+      "<ul class=\"mr-list\">" + first + "</ul>" +
+      (rest ? '<details class="mr-more"><summary>' + head.slice(2).length + " more points and the top clusters</summary><ul class=\"mr-list\">" + rest + '</ul><div class="mr-chips">' + chips + "</div></details>" : '<div class="mr-chips">' + chips + "</div>") +
+      "</section>";
+  }
+  function renderTrends() {
+    const T = trendsDoc();
+    if (!T) return '<a class="back" href="#/today">← Today</a><h1>Market read</h1><p class="lede">The trends file is not loaded. Nothing is shown rather than guessed.</p>';
+    const link = function (u, t) { return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(t) + "</a>"; };
+    const cards = (T.clusters || []).map(function (c) {
+      const tiers = c.tiers || {};
+      const stat = '<div class="mr-stat"><div class="mr-big">' + c.n + ' <small>of ' + c.boardN + " names</small></div><div>" + pctTxt(c.share) + " of the board vs " + pctTxt(c.base) + " normal (" + (c.ratio != null ? c.ratio + "×" : "n/a") + ")</div></div>" +
+        (c.flags && c.flags.act ? '<div class="mr-stat"><div class="mr-big">' + c.actN + ' <small>of ' + c.actN2 + " Act today</small></div><div>" + pctTxt(c.actThemeShare) + " vs " + pctTxt(c.actBase) + " normal (" + (c.actRatio != null ? c.actRatio + "×" : "n/a") + ")</div></div>" : "") +
+        '<div class="mr-stat"><div class="mr-big">' + (c.screenedN || 0) + ' <small>clear a screen</small></div><div>' + pctTxt(c.screenedShare) + " of screen-passers" + (c.screenedRatio != null ? " (" + c.screenedRatio + "×)" : "") + "</div></div>";
+      const mix = ["both", "pass", "sourced"].filter(function (k) { return tiers[k]; }).map(function (k) { return tiers[k] + " " + ({ both: "Screen + source", pass: "Pass", sourced: "Sourced" })[k]; }).join(" · ");
+      const drivers = [];
+      if (c.screens && c.screens.length) drivers.push("<li><b>Screens:</b> " + c.screens.slice(0, 3).map(function (s) { return esc(s.name) + " (" + s.n + " of " + s.of + ")"; }).join(", ") + ".</li>");
+      if (c.sources && c.sources.length) drivers.push("<li><b>Sources naming them:</b> " + c.sources.slice(0, 4).map(function (s) { return esc(s.name) + " (" + s.n + ")"; }).join(", ") + ".</li>");
+      if (c.raw) drivers.push("<li><b>Before the tier rules:</b> " + c.raw.n + " of " + c.raw.of + " names in today’s raw Finviz screen output (" + pctTxt(c.raw.share) + "). Most from " + c.raw.packs.slice(0, 2).map(function (p) { return esc(p.name) + " (" + p.n + " of " + p.of + ")"; }).join(" and ") + ".</li>");
+      if (c.industries && c.industries.length) drivers.push("<li><b>Sub-industries:</b> " + c.industries.slice(0, 3).map(function (i) { return esc(i.name.replace(/^Biotechnology: /, "")) + " (" + i.n + ")"; }).join(", ") + ".</li>");
+      const news = (c.news || []).map(function (n) {
+        const old = n.ageDays != null && n.ageDays > 14;
+        return "<li>" + link(n.url, n.title) + ' <span class="why">— ' + esc(n.source) + ", " + esc(shortDate(n.date)) + (old ? " (older than 14 days)" : "") + "</span><br>" + esc(n.note || "") + "</li>";
+      }).join("");
+      const autoN = (c.autoNews || []).map(function (n) { return "<li><b>" + esc(n.t) + ":</b> " + link(n.url, n.title) + ' <span class="why">— ' + esc(shortDate(n.date)) + "</span></li>"; }).join("");
+      const watch = (c.watch || []).map(function (w) { return "<li>" + esc(w.text) + ' <span class="why">— ' + link(w.url, w.source) + ", " + esc(shortDate(w.date)) + "</span></li>"; }).join("");
+      const soon = (c.reportingSoon || []).length ? "<li>Board names in this cluster reporting in the next two weeks: " + c.reportingSoon.map(function (r) { return '<a href="#/stock/' + r.t + '">' + esc(r.t) + "</a> " + esc(shortDate(r.date)); }).join(", ") + ' (<a href="#/earnings">calendar</a>).</li>' : "";
+      const pead = (c.peadRecent || []).length ? "<li>Recent big earnings beats (15%+) in this cluster: " + c.peadRecent.map(function (t) { return '<a href="#/stock/' + t + '">' + esc(t) + "</a>"; }).join(", ") + ".</li>" : "";
+      const delta = c.delta ? '<p class="why">Since ' + esc(T.since ? T.since.prevLabel : "the last run") + ": " + c.delta.nFrom + " → " + c.delta.nTo + " names, share " + c.delta.from + "% → " + c.delta.to + "% (" + (c.delta.delta >= 0 ? "+" : "") + c.delta.delta + " pts).</p>" : "";
+      return '<article class="card mr-cluster"><h3>' + esc(c.theme) + "</h3>" +
+        '<div class="mr-flags">' + flagTxt(c).map(function (f) { return '<span class="chip ' + (/Over/.test(f) ? "add" : "wait") + '">' + esc(f) + "</span>"; }).join("") + "</div>" +
+        '<div class="mr-stats">' + stat + "</div><p class=\"why\">Mix: " + esc(mix) + ".</p>" +
+        '<h4 class="rigor-h">Names</h4><div class="mr-ex">' + exChips(c.examples, true) + "</div>" +
+        (c.flags && c.flags.act && (c.actExamples || []).length ? '<p class="why">On the Act today tab:</p><div class="mr-ex">' + exChips(c.actExamples, true) + "</div>" : "") +
+        '<h4 class="rigor-h">What puts them on the board</h4><ul>' + drivers.join("") + "</ul>" + delta +
+        '<h4 class="rigor-h">News that may be carrying it</h4>' +
+        (news ? "<ul>" + news + "</ul>" : '<p class="miss">No clear catalyst found.</p>') +
+        (autoN ? '<details class="mr-more"><summary>Headlines on member names (last 3 days)</summary><ul>' + autoN + "</ul></details>" : "") +
+        '<h4 class="rigor-h">What to watch</h4>' + ((watch || soon || pead) ? "<ul>" + watch + soon + pead + "</ul>" : '<p class="miss">Nothing scheduled in the loaded files.</p>') + "</article>";
+    }).join("");
+    // all themes: share of the board vs normal
+    const th = (T.cuts.board && T.cuts.board.themes) || {};
+    const base = (T.baseline && T.baseline.shares) || {};
+    const names = Object.keys(Object.assign({}, base, th)).filter(function (k) { return k !== "Other"; });
+    const maxv = Math.max.apply(null, names.map(function (k) { return Math.max((th[k] && th[k].share) || 0, base[k] || 0); }).concat([1]));
+    const bars = names.sort(function (a, b) { return ((th[b] && th[b].share) || 0) - ((th[a] && th[a].share) || 0); }).map(function (k) {
+      const s = (th[k] && th[k].share) || 0, b = base[k] || 0, a = T.cuts.act && T.cuts.act.themes[k];
+      return '<div class="bar-row"><div class="bar-l">' + esc(k) + '</div><div class="bar-t"><span class="bar bd" style="width:' + (s / maxv * 100).toFixed(1) + '%"></span><span class="bar bs" style="width:' + (b / maxv * 100).toFixed(1) + '%"></span></div><div class="bar-v">' + pctTxt(s) + " vs " + pctTxt(b) + (a ? ' · Act ' + a.n : "") + "</div></div>";
+    }).join("");
+    let since = '<p class="miss">First edition: no earlier snapshot to compare with.</p>';
+    if (T.since) {
+      const S = T.since;
+      const li = function (arr, ex) { return arr.length ? arr.slice(0, 6).map(function (x) { return esc(x[0]) + " " + x[1] + (ex && ex[x[0]] ? " (" + ex[x[0]].map(function (t) { return '<a href="#/stock/' + t + '">' + esc(t) + "</a>"; }).join(", ") + ")" : ""); }).join("; ") : "none"; };
+      since = '<p class="why">Compared with ' + esc(S.prevLabel) + (S.reconstructed ? " (tiers rebuilt from the saved site; the Act today tab did not exist then)" : "") + ". Default board " + S.prevBoardN + " → " + S.boardN + " names.</p><ul>" +
+        "<li><b>Biggest share moves:</b> " + S.shareShifts.slice(0, 4).map(function (x) { return esc(x.theme) + " " + (x.delta >= 0 ? "+" : "") + x.delta + " pts (" + x.from + "% → " + x.to + "%)"; }).join("; ") + ".</li>" +
+        "<li><b>New on the board, by theme:</b> " + li(S.newByTheme, S.newExamples) + ".</li>" +
+        "<li><b>Left the board, by theme:</b> " + li(S.goneByTheme) + ".</li>" +
+        "<li><b>Moved up a tier, by theme:</b> " + li(S.tierUpByTheme, S.tierUpExamples) + ".</li>" +
+        "<li><b>Moved down a tier, by theme:</b> " + li(S.tierDownByTheme) + ".</li></ul>";
+    }
+    return '<a class="back" href="#/today">← Today</a><p class="kicker">Research only · not investment advice</p><h1>Market read</h1>' +
+      '<p class="lede">' + esc(T.generatedLabel) + ". Board data as of " + esc(fmtCT(T.boardAsOf)) + ". Counts are computed from today’s board; news is researched and linked, never invented. It reads as context, not proof of cause.</p>" +
+      '<section class="card mr-head"><h2 class="sec-h">What the board is telling us</h2><ul class="mr-list">' + (T.headline || []).map(function (b) { return "<li>" + esc(b) + "</li>"; }).join("") + "</ul></section>" +
+      '<h2 class="sec-h">Top clusters</h2><div class="mr-grid">' + cards + "</div>" +
+      '<h2 class="sec-h">Every theme: share of the default board vs normal</h2><p class="why">Dark bar = this board, light bar = all US-listed stocks above $300M. Numbers are the share and the Act today count.</p><div class="bars">' + bars + "</div>" +
+      '<h2 class="sec-h">Since the last refresh</h2>' + since +
+      '<details class="mr-more"><summary>How this is measured</summary><p>' + esc(T.method) + "</p><p>Normal = " + esc(T.baseline.label) + ", " + T.baseline.n + " names, fetched " + esc(fmtCT(T.baseline.fetched)) + ".</p><p>" + esc(T.newsNote || "") + "</p></details>";
+  }
+
   function whyNowOf(s) {
     const bits = [];
     const srcs = countedSourcesOf(s).map(function (x) { return x.label; });
@@ -1054,7 +1158,7 @@
   }
   function renderToday() {
     return '<p class="kicker" style="margin-top:18px">Research and education only · not investment advice</p>' +
-      "<h1>Today</h1>" + holdingsStrip() + setupsHero() + whatChangedCard() + renderBoard();
+      "<h1>Today</h1>" + holdingsStrip() + setupsHero() + trendsTodayCard() + whatChangedCard() + renderBoard();
   }
   function renderBoard() {
     let rows = boardRows();
@@ -1561,6 +1665,7 @@
     return '<p class="kicker" style="margin-top:18px">Research only</p><h1>More</h1>' +
       '<p class="lede">The short list. Older lab tools are still reachable, just not on the home screen.</p>' +
       '<div class="more-list">' +
+        '<a href="#/trends"><h3>Market read</h3><p>Which sectors and themes crowd the board versus the whole market, what drives them, and the news that may be carrying them. Rebuilt on each refresh.</p></a>' +
         '<a href="#/earnings"><h3>Earnings calendar</h3><p>Holdings and board names reporting in the next 14 days, plus recent reports with a PEAD flag. Dates are sourced or n/a.</p></a>' +
         '<a href="#/validation"><h3>Validation</h3><p>Point-in-time results. No statistically supported beat is claimed until the file says so.</p></a>' +
         '<a href="#/exits"><h3>Exits and decay</h3><p>What the file shows after names leave a pack or cross 72 / 68.</p></a>' +
@@ -1842,6 +1947,7 @@
     if (view === "today") app.innerHTML = renderToday();
     else if (view === "holdings") app.innerHTML = renderHoldings();
     else if (view === "earnings") app.innerHTML = renderEarnings();
+    else if (view === "trends") app.innerHTML = renderTrends();
     else if (view === "options") app.innerHTML = renderOptions();
     else if (view === "performance") app.innerHTML = renderTrackRecord();
     else if (view === "validation") app.innerHTML = renderValidation();
