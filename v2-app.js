@@ -347,9 +347,13 @@
       (tip ? '<span class="chip-pop" role="tooltip">' + esc(tip) + "</span>" : "") + "</span>";
   }
   function chipsCellHtml(chips, limit) {
-    const max = limit == null ? chips.length : limit;
-    const shown = chips.slice(0, max);
-    const rest = chips.slice(max);
+    // Source chips always stay visible; +N only hides leftover screen / near-miss / hard-gate chips.
+    const sources = chips.filter(function (c) { return c.kind === "source"; });
+    const others = chips.filter(function (c) { return c.kind !== "source"; });
+    const maxOthers = limit == null ? others.length : limit;
+    const shownOthers = others.slice(0, maxOthers);
+    const rest = others.slice(maxOthers);
+    const shown = shownOthers.concat(sources);
     const more = rest.length
       ? ' <span class="chip-wrap"><span class="chip more" title="' + esc(rest.map(function (c) { return c.label + (c.title ? " — " + c.title : ""); }).join(" · ")) + '">+' + rest.length + "</span></span>"
       : "";
@@ -382,10 +386,54 @@
     const x = xMentionsOf(s.ticker);
     return Object.keys(x).length > 0;
   }
+  function andList(items) {
+    if (!items.length) return "";
+    if (items.length === 1) return items[0];
+    if (items.length === 2) return items[0] + " and " + items[1];
+    return items.slice(0, -1).join(", ") + ", and " + items[items.length - 1];
+  }
+  function countedSourcesOf(s) {
+    // Sources that qualify a name for SCREEN + SOURCE, or that count in the BOTH badge.
+    // Counted: TTF, TSM, TTG, X @SuperLuckeee, X @itsmichaelluu, Holding, Thesis card.
+    // Not counted: S5 lab, the uncaptioned-recap flag, or the TTG caption-gap flag (those are annotations).
+    const t = typeof s === "string" ? s : s.ticker;
+    const row = typeof s === "string" ? (stockOf(t) || { ticker: t }) : s;
+    const out = [];
+    const seen = {};
+    const add = function (id, label) {
+      if (seen[id]) return;
+      seen[id] = true;
+      out.push({ id: id, label: label });
+    };
+    (row.sources || []).forEach(function (src) {
+      if (src.id === "ttf" || src.id === "tsm" || src.id === "ttg") {
+        add(src.id, src.label || src.id.toUpperCase());
+      }
+    });
+    Object.keys(xMentionsOf(t)).sort().forEach(function (acct) {
+      add("x-" + acct, "X @" + acct);
+    });
+    if (HOLD_ORDER.indexOf(t) !== -1) add("holding", "Holding");
+    if (thesisTickers().indexOf(t) !== -1) add("thesis", "a thesis card");
+    return out;
+  }
   function tierOf(s) {
     const nPass = screensOf(s).length;
+    const srcs = countedSourcesOf(s);
+    const nSrc = srcs.length;
+    if (nPass && nSrc) {
+      const y = andList(srcs.map(function (x) { return x.label; }));
+      return {
+        key: "both",
+        label: "BOTH · " + nPass + " screen" + (nPass === 1 ? "" : "s") + " · " + nSrc + " source" + (nSrc === 1 ? "" : "s"),
+        hint: "Passes " + nPass + " screen" + (nPass === 1 ? "" : "s") + " and is mentioned by " + y,
+        cls: "tier-both",
+        nPass: nPass,
+        nSrc: nSrc
+      };
+    }
     if (nPass) return { key: "pass", label: "PASS", hint: "Passes " + nPass + " screen" + (nPass === 1 ? "" : "s"), cls: "tier-pass", nPass: nPass };
-    if (hasChannelOrX(s)) return { key: "sourced", label: "SOURCED", hint: "No screen pass; mentioned by a TTG, TTF, TSM, or X source", cls: "tier-sourced", nPass: 0 };
+    if (hasChannelOrX(s) || nSrc) return { key: "sourced", label: "SOURCED", hint: "No screen pass; mentioned by a TTG, TTF, TSM, X, holding, or thesis source", cls: "tier-sourced", nPass: 0, nSrc: nSrc };
     if (isHardGateFail(s.ticker)) {
       const g = hardGatesOf(s.ticker).map(function (x) { return x.label; }).join("; ");
       return { key: "hard", label: "HARD-GATE FAIL", hint: g || "Fails a hard gate (dilution, negative FCF, D/E>2, F-score ≤ 3, broken chart, or volume < 200k)", cls: "tier-hard", nPass: 0 };
@@ -395,13 +443,18 @@
     return { key: "unscreened", label: "UNSCREENED", hint: "No screen, no source", cls: "tier-unscreened", nPass: 0 };
   }
   function tierRank(key) {
-    const r = { pass: 0, sourced: 1, near: 2, hard: 3, unscreened: 4 };
+    const r = { both: 0, pass: 1, sourced: 2, near: 3, hard: 4, unscreened: 5 };
     return r[key] != null ? r[key] : 9;
   }
   function whyHereLine(s) {
     const parts = [];
     const passes = screensOf(s);
-    if (passes.length) parts.push("Passes " + passes.map(packChipName).join(", "));
+    const srcs = countedSourcesOf(s);
+    if (passes.length && srcs.length) {
+      parts.push("Passes " + passes.length + " screen" + (passes.length === 1 ? "" : "s") + " and is mentioned by " + andList(srcs.map(function (x) { return x.label; })) + " (" + passes.map(packChipName).join(", ") + ")");
+    } else if (passes.length) {
+      parts.push("Passes " + passes.map(packChipName).join(", "));
+    }
     const nears = nearMissesOf(s.ticker);
     if (nears.length && !passes.length) {
       parts.push("Near-miss: " + nears.map(function (n) {
@@ -417,6 +470,11 @@
       if (meta.stale) bit += ", stale: true";
       bit += ")";
       if (src.id === "ttg") bit += "; TTG caption gap";
+      // Already named in the BOTH lead; keep freshness details only.
+      if (passes.length && srcs.length) {
+        bit = name + " sourceAsOf " + (shortRefresh(meta.asOf) || "unknown") + (meta.stale ? ", stale: true" : "");
+        if (src.id === "ttg") bit += "; TTG caption gap";
+      }
       parts.push(bit);
     });
     const P = provenance();
@@ -425,9 +483,15 @@
     }
     const mentions = xMentionsOf(s.ticker);
     Object.keys(mentions).sort().forEach(function (acct) {
+      if (passes.length && srcs.length) return;
       parts.push("mentioned by X @" + acct);
     });
-    if (thesisTickers().indexOf(s.ticker) !== -1) parts.push("has a thesis card");
+    if (thesisTickers().indexOf(s.ticker) !== -1 && !(passes.length && srcs.length)) {
+      parts.push("has a thesis card");
+    }
+    if (HOLD_ORDER.indexOf(s.ticker) !== -1 && !(passes.length && srcs.length)) {
+      parts.push("is a holding");
+    }
     if (!parts.length) return "No screen, no source.";
     let line = parts[0].charAt(0).toUpperCase() + parts[0].slice(1);
     if (parts.length > 1) line += "; " + parts.slice(1).join("; ");
@@ -437,7 +501,7 @@
   function rowMatchesTier(s, mode) {
     const key = (s._tier && s._tier.key) || tierOf(s).key;
     if (!mode || mode === "all") return true;
-    if (mode === "pass-sourced") return key === "pass" || key === "sourced";
+    if (mode === "pass-sourced") return key === "both" || key === "pass" || key === "sourced";
     return key === mode;
   }
   function tierBadgeHtml(tier) {
@@ -614,6 +678,7 @@
     const nearCount = rows.filter((s) => s._tier.key === "near").length;
     const hardCount = rows.filter((s) => s._tier.key === "hard").length;
     const unscreenedCount = rows.filter((s) => s._tier.key === "unscreened").length;
+    const bothCount = rows.filter((s) => s._tier.key === "both").length;
     const passCount = rows.filter((s) => s._tier.key === "pass").length;
     const sourcedCount = rows.filter((s) => s._tier.key === "sourced").length;
     rows = rows.filter((s) => rowMatchesTier(s, state.boardTier));
@@ -710,6 +775,7 @@
             };
             const defaultOn = state.boardTier === "pass-sourced";
             return '<button type="button" class="tier-pill' + (state.boardTier === "all" ? " is-on" : "") + '" data-tier="all">All</button>' +
+              '<button type="button" class="tier-pill' + (state.boardTier === "both" || defaultOn ? " is-on" : "") + '" data-tier="both">Screen + source' + (bothCount ? " (" + bothCount + ")" : "") + "</button>" +
               '<button type="button" class="tier-pill' + (state.boardTier === "pass" || defaultOn ? " is-on" : "") + '" data-tier="pass">Pass' + (passCount ? " (" + passCount + ")" : "") + "</button>" +
               '<button type="button" class="tier-pill' + (state.boardTier === "sourced" || defaultOn ? " is-on" : "") + '" data-tier="sourced">Sourced' + (sourcedCount ? " (" + sourcedCount + ")" : "") + "</button>" +
               pill("near", "Near miss" + (nearCount ? " (" + nearCount + ")" : "")) +
@@ -721,7 +787,7 @@
       '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th>Screens</th></tr></thead><tbody>' +
       (body || '<tr><td colspan="6">No tickers match.</td></tr>') + "</tbody></table></div>" +
       '<div class="board-cards" aria-label="Today\'s stock board">' + (cards || '<p class="miss">No tickers match.</p>') + "</div>" +
-      '<p class="tbl-note">Showing ' + shown.length + " of " + total + " stocks." + (total > 40 && !state.boardAll ? ' <button type="button" class="show-all" id="board-more">Show all ' + total + "</button>" : "") + " Default view is PASS and SOURCED, sorted by trust tier then score. Scores are provisional equal-weight combined scores.</p>";
+      '<p class="tbl-note">Showing ' + shown.length + " of " + total + " stocks." + (total > 40 && !state.boardAll ? ' <button type="button" class="show-all" id="board-more">Show all ' + total + "</button>" : "") + " Default view is SCREEN + SOURCE, PASS, and SOURCED, sorted by trust tier then score. Scores are provisional equal-weight combined scores.</p>";
   }
 
   function renderHoldings() {

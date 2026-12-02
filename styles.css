@@ -451,6 +451,11 @@ button.chip {
   vertical-align: middle;
 }
 .tier-n { font-variant-numeric: tabular-nums; opacity: 0.85; }
+.tier-both {
+  background: linear-gradient(90deg, #dff6e4 0%, #f7e7a3 100%);
+  color: #3f5a12;
+  box-shadow: inset 0 0 0 1px #b8860b;
+}
 .tier-pass { background: var(--good-bg); color: var(--good); }
 .tier-sourced { background: var(--accent-soft); color: var(--accent); }
 .tier-near { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--line-strong); }
