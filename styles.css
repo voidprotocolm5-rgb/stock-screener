@@ -20,7 +20,7 @@
   --shadow: 0 1px 2px rgba(22,24,29,.04), 0 8px 24px rgba(22,24,29,.05);
   --font: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
-  --max: 1080px;
+  --max: 1280px;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
@@ -149,14 +149,15 @@ h1 { font-size: 32px; letter-spacing: -0.03em; margin: 0 0 8px; line-height: 1.1
   border-radius: var(--radius); overflow: auto; box-shadow: var(--shadow);
   margin-bottom: 12px;
   max-height: calc(100vh - 170px);
+  overflow-x: hidden;
 }
-table.board { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 780px; }
+table.board { width: 100%; max-width: 100%; border-collapse: collapse; font-size: 14px; min-width: 0; table-layout: fixed; }
 table.board th {
   text-align: left; font-size: 11px; letter-spacing: .05em; text-transform: uppercase;
   color: var(--muted); font-weight: 650; padding: 10px 12px; border-bottom: 1px solid var(--line);
   background: #faf7f0; position: sticky; top: 0; z-index: 4;
 }
-table.board td { padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.board td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; overflow: hidden; }
 table.board tr:last-child td { border-bottom: 0; }
 table.board tbody tr.tier-row { cursor: pointer; background: transparent; }
 table.board tbody tr.tier-row:hover,
@@ -342,7 +343,7 @@ details.more summary { cursor: pointer; font-weight: 650; color: var(--ink); }
 }
 @media (max-width: 560px) {
   .controls input { min-width: 0; width: 100%; }
-  table.board { min-width: 520px; }
+  table.board { min-width: 0; }
 }
 
 .fb label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); }
@@ -357,11 +358,21 @@ details.more summary { cursor: pointer; font-weight: 650; color: var(--ink); }
 .book-card h2, .card.panel h2 { font-size: 16px; }
 
 /* Screen / source chips on the board and ticker page */
+table.board th.num, table.board td.num { width: 1%; white-space: nowrap; }
+table.board th.screens-th { white-space: nowrap; width: 26%; }
 table.board td.screens {
-  line-height: 1; max-width: 280px;
-  display: flex; flex-wrap: nowrap; gap: 4px; align-items: center;
+  line-height: 1;
+  width: 26%;
+  min-width: 0;
+  max-width: none;
+  display: flex; flex-wrap: wrap; gap: 4px;
+  align-items: center; align-content: flex-start;
   overflow: hidden;
+  min-height: 44px;
+  max-height: 48px;
 }
+table.board td.col-tkr { min-width: 0; width: auto; }
+table.board col.tkr { width: auto; }
 .screens-cell, .screens-detail .chips {
   display: flex; flex-wrap: wrap; gap: 4px; align-items: center;
 }
@@ -465,17 +476,14 @@ button.chip:focus-visible, .tier-pill:focus-visible, .show-all:focus-visible {
 .tier-hard { background: rgba(196, 60, 60, 0.14); color: #c43c3c; }
 .tier-unscreened { background: #efece4; color: var(--muted); }
 .tkr-cell { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-.why-here, .facts-line {
+.why-here, .facts-line, .col-tkr .name-cell {
   display: block;
   font-size: 12px; font-weight: 400; color: var(--muted);
   margin-top: 3px; line-height: 1.35;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-  max-width: 280px;
+  max-width: 100%;
 }
-.facts-line { max-width: 340px; }
-.col-name .name-cell {
-  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 340px;
-}
+.col-tkr .name-cell { color: var(--ink); font-weight: 500; }
 .score-dim { color: var(--muted) !important; }
 .near-lbl {
   display: inline-block; margin-left: 4px;
@@ -548,10 +556,10 @@ button.chip:focus-visible, .tier-pill:focus-visible, .show-all:focus-visible {
 .chip-legend-body p { margin: 0 0 8px; }
 .chip-legend-body p:last-child { margin-bottom: 0; }
 
-.spark-td, .spark-th { width: 80px; text-align: left; }
+.spark-td, .spark-th { width: 56px; text-align: left; white-space: nowrap; }
 .spark-slot {
   display: inline-flex; align-items: center; justify-content: center;
-  min-width: 72px; min-height: 28px;
+  width: 56px; min-width: 56px; min-height: 22px;
   color: var(--muted); font-size: 11px;
 }
 .spark-slot svg.spark { display: block; }

@@ -157,8 +157,10 @@
     else if (rec.tech && rec.tech.aboveSma20 === false) vs20 = "below 20-day";
     const earn = nextEarningsOf(t);
     let earnLbl = null;
+    let earnSrc = null;
     if (earn && earn.date) {
       earnLbl = weekdayDate(earn.date) + (earn.timing ? ", " + earn.timing : "");
+      if (earn.source) earnSrc = earn.source;
     }
     return {
       score: score,
@@ -171,7 +173,8 @@
       vs20: vs20,
       mcap: s.marketCap != null ? s.marketCap : null,
       shares: rec.shareChangePct != null ? rec.shareChangePct : null,
-      earn: earnLbl
+      earn: earnLbl,
+      earnSrc: earnSrc
     };
   }
   function factsLine(f) {
@@ -197,7 +200,7 @@
     lines.push("Trend: " + [f.vs200 || "200-day n/a", f.vs20].filter(Boolean).join("; "));
     lines.push("Market cap " + (fmtMcap(f.mcap) || "n/a"));
     lines.push("Share change " + (f.shares != null ? ((f.shares > 0 ? "+" : "") + Number(f.shares).toFixed(1).replace(/\.0$/, "") + "%") : "n/a"));
-    lines.push("Next earnings " + na(f.earn));
+    lines.push("Next earnings " + na(f.earn) + (f.earnSrc ? " — " + f.earnSrc : ""));
     return lines.join("\n");
   }
   function gateOf(t) {
@@ -237,11 +240,18 @@
   function channelTip(id) {
     const meta = sourceAsOfMeta(id);
     if (!meta.name) return "";
-    let tip = meta.name + ". sourceAsOf: " + (meta.sourceAsOf || "not in the file") + ".";
-    if (meta.stale) tip += " stale: true (more than 30 days before the board quote date). This channel pack is stale since Sep 30, 2026 — it was not refreshed with TTF/TTG.";
-    else tip += " stale: false.";
-    if (id === "ttg") tip += " Caption gap: 12 of 31 new TTG recaps (mostly Oct 16–Oct 31, 2026) could not be captioned (YouTube rate-limited timedtext); titles and descriptions were used for those videos.";
+    let tip = meta.name + ". Last refreshed " + (meta.sourceAsOf || "date not in the file") + ".";
+    if (meta.stale) tip += " This pack is stale (more than 30 days before the board quote date) and was not refreshed with TTF/TTG.";
+    if (id === "ttg") tip += " Some TTG recaps (12 of 31 new videos, mostly Oct 16–Oct 31, 2026) had no captions because YouTube rate-limited transcripts; titles and descriptions were used for those videos.";
     return tip;
+  }
+  function channelFreshPhrase(id, label) {
+    const meta = sourceAsOfMeta(id);
+    const when = shortRefresh(meta.asOf) || "date not in the file";
+    const name = label || id.toUpperCase();
+    if (meta.stale) return name + " (last refreshed " + when + ", stale)";
+    if (id === "ttg") return name + " (last refreshed " + when + "; some videos had no captions)";
+    return name + " (last refreshed " + when + ")";
   }
   function sourceAsOfMeta(id) {
     const cr = channelRefresh();
@@ -330,7 +340,7 @@
       let label = src.label || id.toUpperCase();
       let cls = "src src-" + id;
       if (meta.stale) { label += " · stale"; cls += " stale"; }
-      if (id === "ttg") { label += " · caption gap"; cls += " gap"; }
+      if (id === "ttg") { label += " · no captions"; cls += " gap"; }
       add({
         kind: "source",
         filterId: id,
@@ -356,7 +366,7 @@
       const last = posts[0] || {};
       const snip = last.quote ? " “" + String(last.quote).slice(0, 140) + (String(last.quote).length > 140 ? "…" : "") + "”" : "";
       const when = last.date ? " Post dated " + fmtCT(last.date) + "." : "";
-      const asOf = X.generatedAt ? " sourceAsOf: " + fmtCT(X.generatedAt) + ". stale: false." : "";
+      const asOf = X.generatedAt ? " Last refreshed " + fmtCT(X.generatedAt) + "." : "";
       add({
         kind: "source",
         filterId: "x-" + acct,
@@ -553,18 +563,10 @@
     hardGatesOf(s.ticker).forEach(function (g) { parts.push("hard gate: " + g.label); });
     (s.sources || []).forEach(function (src) {
       if (src.id !== "ttf" && src.id !== "tsm" && src.id !== "ttg") return;
-      const meta = sourceAsOfMeta(src.id);
       const name = src.label || src.id.toUpperCase();
-      let bit = "mentioned by " + name + " (sourceAsOf " + (shortRefresh(meta.asOf) || "unknown");
-      if (meta.stale) bit += ", stale: true";
-      bit += ")";
-      if (src.id === "ttg") bit += "; TTG caption gap";
-      // Already named in the BOTH lead; keep freshness details only.
-      if (passes.length && srcs.length) {
-        bit = name + " sourceAsOf " + (shortRefresh(meta.asOf) || "unknown") + (meta.stale ? ", stale: true" : "");
-        if (src.id === "ttg") bit += "; TTG caption gap";
-      }
-      parts.push(bit);
+      const phrase = channelFreshPhrase(src.id, name);
+      if (passes.length && srcs.length) parts.push(phrase);
+      else parts.push("mentioned by " + phrase);
     });
     const P = provenance();
     if ((P.ttgCaptionGapMembership || []).indexOf(s.ticker) !== -1) {
@@ -827,8 +829,8 @@
       return "<tr class=\"tier-row " + esc(s._tier.cls) + "\" tabindex=\"0\" data-ticker=\"" + esc(s.ticker) + "\" data-why=\"" + esc(s._whyHere) + "\" data-facts=\"" + esc(fTip) + "\">" +
         "<td class=\"col-tkr\"><div class=\"tkr-cell\">" + tierBadgeHtml(s._tier) +
         ' <a href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a></div>" +
-        '<div class="why-here">' + esc(s._whyHere) + "</div></td>" +
-        "<td class=\"col-name\"><div class=\"name-cell\">" + esc(s.name || "") + "</div>" +
+        '<div class="name-cell">' + esc(s.name || "") + "</div>" +
+        '<div class="why-here">' + esc(s._whyHere) + "</div>" +
         '<div class="facts-line">' + esc(fLine) + "</div></td>" +
         '<td class="num">' + (s.price != null ? money(s.price) : '<span class="miss">Quote missing</span>') + "</td>" +
         '<td class="num ' + numCls(s.changePct) + '">' + (s.price != null && s.changePct != null ? pct(s.changePct) : "\u2014") + "</td>" +
@@ -845,6 +847,7 @@
       const fTip = factsTipText(facts);
       return '<article class="board-card ' + esc(s._tier.cls) + '" tabindex="0" data-ticker="' + esc(s.ticker) + '" data-why="' + esc(s._whyHere) + '" data-facts="' + esc(fTip) + '"><div class="board-card-hd">' +
         '<div><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" +
+        '<div class="name-cell">' + esc(s.name || "") + "</div>" +
         '<div class="why-here">' + esc(s._whyHere) + "</div>" +
         '<div class="facts-line">' + esc(fLine) + "</div></div>" +
         '<div class="px">' + (s.price != null ? money(s.price) : "Quote missing") +
@@ -893,8 +896,8 @@
           "<p><strong>Chip colors.</strong> Solid gray = cleared a screen. Outlined gray = near-miss. Red outline = hard gate. Amber = TTF. Cyan = TSM. Green = TTG. Blue = X. Purple = holding or thesis card. Yellow = S5 lab or an uncaptioned TTG recap. A stale TSM chip has a brown ring.</p>" +
           "<p>Combined scores are provisional. The enter line is 72 and the exit line is 68. Missing facts are shown as n/a, never invented. Hover a row or chip for the full why-line and facts; it does not change row height. Click a row to open the ticker page. The 5-day sparkline uses the existing charts/*_5d.json file when it is present.</p>" +
         "</div></details>" +
-      '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th>Name</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th class="spark-th">5d</th><th>Screens</th></tr></thead><tbody>' +
-      (body || '<tr><td colspan="8">No tickers match.</td></tr>') + "</tbody></table></div>" +
+      '<div class="tbl-wrap"><table class="board" aria-label="Today\'s stock board"><thead><tr><th>Ticker</th><th class="num">Price</th><th class="num">Day</th><th class="num">Score</th><th class="spark-th">5d</th><th class="screens-th">Screens</th></tr></thead><tbody>' +
+      (body || '<tr><td colspan="6">No tickers match.</td></tr>') + "</tbody></table></div>" +
       '<div class="board-cards" aria-label="Today\'s stock board">' + (cards || '<p class="miss">No tickers match.</p>') + "</div>" +
       '<p class="tbl-note">Showing ' + shown.length + " of " + total + " stocks." + (total > 40 && !state.boardAll ? ' <button type="button" class="show-all" id="board-more">Show all ' + total + "</button>" : "") + " Default view is SCREEN + SOURCE, PASS, and SOURCED, sorted by trust tier then score. Scores are provisional equal-weight combined scores.</p>";
   }
@@ -1634,7 +1637,7 @@
     });
   }
   function sparkSvg(closes) {
-    const w = 72, h = 28, p = 1;
+    const w = 56, h = 22, p = 1;
     const min = Math.min.apply(null, closes);
     const max = Math.max.apply(null, closes);
     const span = max - min || 1;
