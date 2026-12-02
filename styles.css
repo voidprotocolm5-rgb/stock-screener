@@ -498,7 +498,7 @@ button.chip:focus-visible, .tier-pill:focus-visible, .show-all:focus-visible {
 }
 .board-cards { display: none; }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
   .wrap { padding: 0 14px; overflow-x: hidden; }
   .tbl-wrap, table.board { display: none; }
   .board-cards { display: grid; gap: 8px; margin-bottom: 24px; }

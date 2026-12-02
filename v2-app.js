@@ -26,6 +26,9 @@
 
   const state = { view: "today", ticker: null, boardQ: "", boardSort: "tier-desc", boardPack: "all", boardAll: false, chartRange: "1M", boardTier: "pass-sourced", boardDecide: "all" };
   const loaded = {};
+  // MOBILE-OVERHAUL: phone layout helpers (layout only; no data is dropped, it moves behind taps)
+  const MQ = window.matchMedia ? window.matchMedia("(max-width: 640px)") : null;
+  function isMobile() { return !!(MQ && MQ.matches); }
 
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
     "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -923,7 +926,7 @@
       document.querySelectorAll('button[data-star="' + t + '"]').forEach(function (x) {
         x.classList.toggle("is-on", on); x.setAttribute("aria-pressed", on ? "true" : "false"); x.textContent = on ? "★" : "☆";
       });
-      if (state.view === "today" && state.boardDecide === "mine") refreshTodayBoard();
+      if ((state.view === "today" || state.view === "lists") && state.boardDecide === "mine") refreshTodayBoard();
     }, true);
   }
   // Act today / Watch / Ignore
@@ -1156,9 +1159,75 @@
       return Object.assign(s, { _gate: gateOf(s.ticker), _hold: dec[s.ticker] });
     });
   }
+
+  // MOBILE-OVERHAUL: compact list row for phones. Line 1: ticker, holding dot, star, 5d spark, price and day chip.
+  // Line 2: name, tier badge, score pill, at most one status chip. Tap the row: why-line, every fact, every chip.
+  function scoreCls(v) { return v == null ? "na" : (v >= 72 ? "hi" : (v >= 68 ? "mid" : "lo")); }
+  function statusChipOf(s) {
+    if (s._tier && s._tier.key === "hard") return '<span class="bc-st st-gate" title="Failed a hard gate">! Gate</span>';
+    const e = nextEarningsOf(s.ticker);
+    const d = e && e.date ? daysUntil(e.date) : null;
+    if (d != null && d >= 0 && d <= 7) return '<span class="bc-st st-earn" title="Earnings ' + esc(weekdayDate(e.date)) + '">Earnings ' + (d === 0 ? "today" : d + "d") + "</span>";
+    const C = window.SITE_CHANGES || {};
+    if ((C.added || []).some(function (x) { return x.t === s.ticker; })) return '<span class="bc-st st-new" title="New since the last refresh">New</span>';
+    return "";
+  }
+  function boardCardHtml(s) {
+    const allChips = boardChipsOf(s);
+    const dim = s._tier.key === "near" || s._tier.key === "hard" || s._tier.key === "unscreened";
+    const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "hard" ? "hard gate" : (s._tier.key === "unscreened" ? "no screen" : ""));
+    const facts = factsOf(s);
+    const fLine = factsLine(facts);
+    const fTip = factsTipText(facts);
+    const held = HOLD_ORDER.indexOf(s.ticker) !== -1;
+    const nScreens = allChips.filter(function (c) { return c.kind !== "source"; }).length;
+    const nSrc = allChips.filter(function (c) { return c.kind === "source"; }).length;
+    const chgPill = s.price != null && s.changePct != null ? '<span class="chg chg-pill ' + numCls(s.changePct) + '">' + pct(s.changePct) + "</span>" : '<span class="chg chg-pill">\u2014</span>';
+    return '<article class="board-card ' + esc(s._tier.cls) + '" tabindex="0" data-ticker="' + esc(s.ticker) + '" data-why="' + esc(s._whyHere) + '" data-facts="' + esc(fTip) + '">' +
+      '<div class="board-card-hd bc-row"><div class="bc-id"><div class="bc-t"><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" +
+        (held ? '<span class="hold-dot" title="Holding (Book 1 or 2)" aria-label="Holding"></span>' : "") + starHtml(s.ticker) + "</div>" +
+        '<div class="name-cell">' + esc(s.name || "") + "</div></div>" +
+        '<span class="spark-slot" data-spark="' + esc(s.ticker) + '">n/a</span>' +
+        '<div class="px bc-px">' + (s.price != null ? money(s.price) : '<span class="miss">Quote missing</span>') + chgPill + "</div></div>" +
+      '<div class="board-card-meta bc-meta">' + tierBadgeHtml(s._tier) +
+        '<span class="score sc-' + scoreCls(s._score) + (dim ? " score-dim" : "") + '" title="Combined score (enter 72 / exit 68)">' + (s._score != null ? s._score : "\u2014") +
+        (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</span>" + statusChipOf(s) +
+        '<span class="bc-cnt">' + nScreens + " screen" + (nScreens === 1 ? "" : "s") + " \u00b7 " + nSrc + " source" + (nSrc === 1 ? "" : "s") + "</span>" +
+        '<button type="button" class="bc-exp" aria-expanded="false" aria-label="Details for ' + esc(s.ticker) + '">\u25be</button></div>' +
+      '<div class="bc-more">' +
+        '<div class="why-here">' + esc(s._whyHere) + "</div>" +
+        '<div class="facts-line">' + esc(fLine) + "</div>" +
+        '<div class="bc-stats">' + fTip.split("\n").map(function (l) { return '<span class="stat-chip">' + esc(l) + "</span>"; }).join("") + "</div>" +
+        '<div class="screens">' + chipsCellHtml(allChips) + "</div>" +
+        '<a class="bc-open" href="#/stock/' + encodeURIComponent(s.ticker) + '">Open ' + esc(s.ticker) + " page \u2192</a></div></article>";
+  }
+  function boardTeaserHtml() {
+    // Phone Today: the first Act today rows plus one-tap links into every list. The full board lives on #/lists.
+    let rows = boardRows();
+    const mine = shortlist();
+    rows.forEach(function (s) { s._decide = decideOf(s); });
+    const cnt = { act: 0, watch: 0, ignore: 0, mine: 0, all: rows.length };
+    rows.forEach(function (s) { cnt[s._decide]++; if (mine.indexOf(s.ticker) !== -1) cnt.mine++; });
+    const act = rows.filter(function (s) { return s._decide === "act"; }).sort(function (a, b) {
+      const tr = tierRank(a._tier.key) - tierRank(b._tier.key); if (tr) return tr;
+      const as = a._score == null ? -1 : a._score, bs = b._score == null ? -1 : b._score; if (as !== bs) return bs - as;
+      return a.ticker.localeCompare(b.ticker);
+    });
+    const links = [["act", "Act today"], ["watch", "Watch"], ["ignore", "Ignore"], ["mine", "\u2605 My list"], ["all", "All tiers"]].map(function (p) {
+      return '<a class="m-seg-link d-' + p[0] + '" href="#/lists/' + p[0] + '">' + p[1] + ' <span class="n">' + cnt[p[0]] + "</span></a>";
+    }).join("");
+    return '<section class="m-teaser" aria-label="Act today, top rows"><div class="hd"><h2 class="sec-h">Act today</h2><a href="#/lists/act">All ' + cnt.act + " \u2192</a></div>" +
+      '<p class="decide-rule">' + esc(DECIDE_RULES.act) + "</p>" +
+      '<div class="board-cards">' + (act.slice(0, 5).map(boardCardHtml).join("") || '<p class="miss">No name meets the Act today rule right now.</p>') + "</div>" +
+      '<nav class="m-seg-links" aria-label="Open a list">' + links + "</nav>" +
+      '<p class="tbl-note">The full board (search, sort, screen filter, trust tiers, near misses, legend) is on the Lists tab.</p></section>';
+  }
+  function renderLists() {
+    return '<p class="kicker" style="margin-top:18px">Research and education only \u00b7 not investment advice</p><h1>Lists</h1>' + renderBoard();
+  }
   function renderToday() {
     return '<p class="kicker" style="margin-top:18px">Research and education only · not investment advice</p>' +
-      "<h1>Today</h1>" + holdingsStrip() + setupsHero() + trendsTodayCard() + whatChangedCard() + renderBoard();
+      "<h1>Today</h1>" + holdingsStrip() + setupsHero() + trendsTodayCard() + whatChangedCard() + (isMobile() ? boardTeaserHtml() : renderBoard());
   }
   function renderBoard() {
     let rows = boardRows();
@@ -1249,26 +1318,7 @@
         '<td class="spark-td"><span class="spark-slot" data-spark="' + esc(s.ticker) + '">n/a</span></td>' +
         '<td class="screens">' + chipsCellHtml(allChips, 3) + "</td></tr>";
     }).join("");
-    const cards = shown.map((s) => {
-      const allChips = boardChipsOf(s);
-      const dim = s._tier.key === "near" || s._tier.key === "hard" || s._tier.key === "unscreened";
-      const scoreLbl = s._tier.key === "near" ? "near miss" : (s._tier.key === "hard" ? "hard gate" : (s._tier.key === "unscreened" ? "no screen" : ""));
-      const facts = factsOf(s);
-      const fLine = factsLine(facts);
-      const fTip = factsTipText(facts);
-      return '<article class="board-card ' + esc(s._tier.cls) + '" tabindex="0" data-ticker="' + esc(s.ticker) + '" data-why="' + esc(s._whyHere) + '" data-facts="' + esc(fTip) + '"><div class="board-card-hd">' +
-        '<div><a class="tkr" href="#/stock/' + encodeURIComponent(s.ticker) + '">' + esc(s.ticker) + "</a>" + starHtml(s.ticker) +
-        '<div class="name-cell">' + esc(s.name || "") + "</div>" +
-        '<div class="why-here">' + esc(s._whyHere) + "</div>" +
-        '<div class="facts-line">' + esc(fLine) + "</div></div>" +
-        '<div class="px">' + (s.price != null ? money(s.price) : "Quote missing") +
-        (s.price != null && s.changePct != null ? ' <span class="chg ' + numCls(s.changePct) + '">' + pct(s.changePct) + "</span>" : "") +
-        "</div></div><div class=\"board-card-meta\">" + tierBadgeHtml(s._tier) +
-        '<span class="score' + (dim ? " score-dim" : "") + '">' + (s._score != null ? s._score : "\u2014") +
-        (scoreLbl ? ' <span class="near-lbl">' + scoreLbl + "</span>" : "") + "</span>" +
-        '<span class="spark-slot" data-spark="' + esc(s.ticker) + '">n/a</span></div>' +
-        '<div class="screens">' + chipsCellHtml(allChips, 3) + "</div></article>";
-    }).join("");
+    const cards = shown.map(boardCardHtml).join("");
     const opt = function (val, label) {
       return '<option value="' + val + '"' + (state.boardSort === val ? " selected" : "") + ">" + label + "</option>";
     };
@@ -1665,6 +1715,9 @@
     return '<p class="kicker" style="margin-top:18px">Research only</p><h1>More</h1>' +
       '<p class="lede">The short list. Older lab tools are still reachable, just not on the home screen.</p>' +
       '<div class="more-list">' +
+        '<a class="m-only" href="#/holdings"><h3>Holdings cockpit</h3><p>SEZL, MU, CRDO and PLTR: add, trim or wait rules, swap lines, gates and earnings.</p></a>' +
+        '<a class="m-only" href="#/options"><h3>Options watchlist</h3><p>Ranked research contracts with liquidity, delta and days to expiry. Not orders.</p></a>' +
+        '<a class="m-only" href="#/performance"><h3>Track record</h3><p>Each pack versus SPY and QQQ at 1, 4 and 12 weeks, backfill excluded.</p></a>' +
         '<a href="#/trends"><h3>Market read</h3><p>Which sectors and themes crowd the board versus the whole market, what drives them, and the news that may be carrying them. Rebuilt on each refresh.</p></a>' +
         '<a href="#/earnings"><h3>Earnings calendar</h3><p>Holdings and board names reporting in the next 14 days, plus recent reports with a PEAD flag. Dates are sourced or n/a.</p></a>' +
         '<a href="#/validation"><h3>Validation</h3><p>Point-in-time results. No statistically supported beat is claimed until the file says so.</p></a>' +
@@ -1921,6 +1974,7 @@
     let ticker = null;
     if (view === "stock" && parts[1]) { ticker = decodeURIComponent(parts[1]).toUpperCase(); view = "stock"; }
     if (view === "watchlist") view = "today";
+    if (view === "lists" && parts[1] && ["act", "watch", "ignore", "mine", "all"].indexOf(parts[1]) !== -1) { state.boardDecide = parts[1]; state.boardAll = false; }
     if (view === "lab") view = "more";
     if (view === "record") view = "performance";
     return { view: view, ticker: ticker };
@@ -1948,6 +2002,7 @@
     else if (view === "holdings") app.innerHTML = renderHoldings();
     else if (view === "earnings") app.innerHTML = renderEarnings();
     else if (view === "trends") app.innerHTML = renderTrends();
+    else if (view === "lists") app.innerHTML = renderLists();
     else if (view === "options") app.innerHTML = renderOptions();
     else if (view === "performance") app.innerHTML = renderTrackRecord();
     else if (view === "validation") app.innerHTML = renderValidation();
@@ -2033,6 +2088,7 @@
       return null;
     };
     root.addEventListener("pointerover", function (e) {
+      if (e.pointerType === "touch" || isMobile()) return;
       const hit = tipTarget(e);
       if (!hit) return;
       showFor(hit.el, hit.html, e.clientX, e.clientY);
@@ -2055,6 +2111,14 @@
       hideT = setTimeout(hide, 60);
     });
     root.addEventListener("click", function (e) {
+      const exp = e.target.closest("article.board-card .bc-exp");
+      const card = e.target.closest("article.board-card");
+      if (card && (exp || (isMobile() && !e.target.closest("a, button, select, input, label, summary, .bc-more")))) {
+        const open = !card.classList.contains("is-open");
+        card.classList.toggle("is-open", open);
+        const b = card.querySelector(".bc-exp"); if (b) b.setAttribute("aria-expanded", open ? "true" : "false");
+        return;
+      }
       if (e.target.closest("a, button, select, input, label, summary, .chip-wrap, .chip, .tier-pill, .tier-toggle, #board-more")) return;
       const row = e.target.closest("tr.tier-row, article.board-card");
       if (!row) return;
@@ -2229,8 +2293,8 @@
   }
   function refreshTodayBoard() {
     const app = document.getElementById("app");
-    if (!app || state.view !== "today") return;
-    app.innerHTML = renderToday();
+    if (!app || (state.view !== "today" && state.view !== "lists")) return;
+    app.innerHTML = state.view === "lists" ? renderLists() : renderToday();
     bindView();
   }
 
@@ -2240,6 +2304,8 @@
       fitBoardChips(document.getElementById("app"));
     });
   }
+  window.__bbpMobile = { state: state, refresh: refreshTodayBoard, isMobile: isMobile };
+  if (MQ && MQ.addEventListener) MQ.addEventListener("change", function () { route(); });
   window.addEventListener("hashchange", route);
   if (!location.hash) location.hash = "#/today";
   else route();
