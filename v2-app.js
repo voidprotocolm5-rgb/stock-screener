@@ -319,7 +319,7 @@
   }
   function hardGatesOf(t) {
     const P = provenance();
-    return (P.hardGateFail && P.hardGateFail[t]) || (P.hardGateOnSourced && P.hardGateOnSourced[t]) || [];
+    return (P.hardGateFail && P.hardGateFail[t]) || (P.hardGateOnSourced && P.hardGateOnSourced[t]) || (P.hardGateOnBoard && P.hardGateOnBoard[t]) || [];
   }
   function isHardGateFail(t) {
     const P = provenance();
@@ -937,6 +937,7 @@
     if (k === "hard" || k === "unscreened") return "ignore";
     const hasSrc = k === "both" || k === "sourced";
     if (!hasSrc && s._score != null && s._score < 68) return "ignore";
+    if ((k === "both" || k === "pass") && hardGatesOf(s.ticker).length) return "watch"; // Dec 3: a screen pass with a hard gate (negative FCF, broken chart, ...) is never Act
     if ((k === "both" || k === "pass") && s._score != null && s._score >= 72 && s.price != null) return "act";
     return "watch";
   }
