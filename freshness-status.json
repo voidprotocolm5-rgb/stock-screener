@@ -1,14 +1,14 @@
 {
   "id": "freshness-status",
   "timezone": "America/Chicago",
-  "generatedAt": "2026-12-03 09:22:07 CST",
-  "contentDate": "2026-12-03",
+  "generatedAt": "2026-12-04 09:14:33 CST",
+  "contentDate": "2026-12-04",
   "stale": false,
-  "quotesAt": "2026-12-03T11:02:39-06:00",
-  "capturedAt": "2026-12-03T08:37:19-06:00",
-  "marketContentDate": "2026-12-03",
-  "uniqueCount": 531,
-  "quotedCount": 527,
+  "quotesAt": "2026-12-04T09:16:43-06:00",
+  "capturedAt": "2026-12-04T09:07:38-06:00",
+  "marketContentDate": "2026-12-04",
+  "uniqueCount": 503,
+  "quotedCount": 499,
   "core": {
     "quotes": "ok",
     "market": "ok",
@@ -38,7 +38,7 @@
     "filings": "ok",
     "demand": "ok",
     "intraday": "ok",
-    "analysts": "stale",
+    "analysts": "ok",
     "scenario": "ok",
     "charts": "ok",
     "scout": "ok",
@@ -46,7 +46,7 @@
     "quant": "ok",
     "finviz_v21": "ok",
     "pit_fetch": "ok",
-    "upgrades": "stale",
+    "upgrades": "ok",
     "events": "ok",
     "snapshot": "ok",
     "profiles": "ok",
@@ -75,6 +75,11 @@
   },
   "manualRefreshOnly": true,
   "publishAttempted": false,
-  "notes": [],
-  "dataAsOfLabel": "Dec 3, 2026 11:02 AM CT (intraday)"
+  "notes": [
+    "upgrades: timed out in the main run at 9:32:57 AM CT (Yahoo HTTP 429 rate limit); rebuilt by a manual retry of build_upgrades.py that finished about 10:18 AM CT (upgrades.js generatedAt 2026-12-04T10:11).",
+    "gate_summary: rebuilt at 10:10:55 AM CT after the 9:17 AM run lost FCF/PEG to the Yahoo rate limit; EPS quality is still not reviewed (epsNotReviewed on all 28).",
+    "ADMA and CGAU re-quoted at 10:10 AM CT via yfinance fast_info (the refresh quote showed the prior close with 0.00% change).",
+    "Post-script steps (Dec 4): holdings cockpit, provenance audit/board, setups/earnings sidecars, trends rows and lenses sidecar rebuilt 10:10 AM CT."
+  ],
+  "dataAsOfLabel": "Dec 4, 2026 9:16 AM CT (intraday)"
 }
