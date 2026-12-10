@@ -1,14 +1,14 @@
 {
   "id": "freshness-status",
   "timezone": "America/Chicago",
-  "generatedAt": "2026-12-07 08:59:53 CST",
-  "contentDate": "2026-12-07",
+  "generatedAt": "2026-12-10 08:33:08 CST",
+  "contentDate": "2026-12-10",
   "stale": false,
-  "quotesAt": "2026-12-07T09:02:09-06:00",
-  "capturedAt": "2026-12-07T08:49:12-06:00",
-  "marketContentDate": "2026-12-07",
-  "uniqueCount": 478,
-  "quotedCount": 474,
+  "quotesAt": "2026-12-10T08:35:20-06:00",
+  "capturedAt": "2026-12-10T08:16:48-06:00",
+  "marketContentDate": "2026-12-10",
+  "uniqueCount": 503,
+  "quotedCount": 499,
   "core": {
     "quotes": "ok",
     "market": "ok",
@@ -76,5 +76,5 @@
   "manualRefreshOnly": true,
   "publishAttempted": false,
   "notes": [],
-  "dataAsOfLabel": "Dec 7, 2026 9:02 AM CT (intraday)"
+  "dataAsOfLabel": "Dec 10, 2026 8:35 AM CT (intraday)"
 }
