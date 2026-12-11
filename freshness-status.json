@@ -1,14 +1,14 @@
 {
   "id": "freshness-status",
   "timezone": "America/Chicago",
-  "generatedAt": "2026-12-10 08:33:08 CST",
-  "contentDate": "2026-12-10",
+  "generatedAt": "2026-12-11 09:23:58 CST",
+  "contentDate": "2026-12-11",
   "stale": false,
-  "quotesAt": "2026-12-10T08:35:20-06:00",
-  "capturedAt": "2026-12-10T08:16:48-06:00",
-  "marketContentDate": "2026-12-10",
-  "uniqueCount": 503,
-  "quotedCount": 499,
+  "quotesAt": "2026-12-11T09:24:15-06:00",
+  "capturedAt": "2026-12-11T09:07:14-06:00",
+  "marketContentDate": "2026-12-11",
+  "uniqueCount": 473,
+  "quotedCount": 469,
   "core": {
     "quotes": "ok",
     "market": "ok",
@@ -31,7 +31,7 @@
     "additive_overlay": "ok",
     "quotes": "ok",
     "fundamentals": "ok",
-    "sentiment": "ok",
+    "sentiment": "stale",
     "exchanges": "ok",
     "market": "ok",
     "finviz_additive": "ok",
@@ -76,5 +76,5 @@
   "manualRefreshOnly": true,
   "publishAttempted": false,
   "notes": [],
-  "dataAsOfLabel": "Dec 10, 2026 8:35 AM CT (intraday)"
+  "dataAsOfLabel": "Dec 11, 2026 9:24 AM CT (intraday)"
 }
