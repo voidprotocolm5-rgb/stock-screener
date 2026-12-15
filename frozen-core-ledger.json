@@ -1,0 +1,176 @@
+{
+ "ledger": "Bearish Bulls frozen-core model portfolio",
+ "appendOnly": true,
+ "rule": "Frozen core (Momentum + Quality minus red-flag names), top 25 equal weight, 7-name sector cap. Incepted at the Dec 15, 2026 closes. Each refresh Atlas asks for appends a valuation snapshot; the first refresh in a new calendar month also rebalances. Snapshots are never edited; each stores its SHA-256 and the previous hash.",
+ "snapshots": [
+  {
+   "seq": 1,
+   "kind": "inception",
+   "recordedAt": "2026-12-15T16:01:43-06:00",
+   "priceDate": "2026-12-15",
+   "priceLabel": "2026-12-15 close",
+   "freezeHash": "3c9aacafc856ddf4bb242cdc1347c446537d65c8487670d38ee98117dc9ff115",
+   "nav": 100.0,
+   "spyIdx": 100.0,
+   "rspIdx": 100.0,
+   "benchAdj": {
+    "SPY": 688.5700073242188,
+    "RSP": 207.44000244140625
+   },
+   "holdings": [
+    {
+     "ticker": "SEZL",
+     "weight": 0.04,
+     "close": 141.85,
+     "adjClose": 141.85
+    },
+    {
+     "ticker": "HNGE",
+     "weight": 0.04,
+     "close": 119.69,
+     "adjClose": 119.69
+    },
+    {
+     "ticker": "XERS",
+     "weight": 0.04,
+     "close": 20.24,
+     "adjClose": 20.24
+    },
+    {
+     "ticker": "FIGS",
+     "weight": 0.04,
+     "close": 21.84,
+     "adjClose": 21.84
+    },
+    {
+     "ticker": "EXEL",
+     "weight": 0.04,
+     "close": 66.4,
+     "adjClose": 66.4
+    },
+    {
+     "ticker": "LQDA",
+     "weight": 0.04,
+     "close": 67.76,
+     "adjClose": 67.76
+    },
+    {
+     "ticker": "DCTH",
+     "weight": 0.04,
+     "close": 20.96,
+     "adjClose": 20.96
+    },
+    {
+     "ticker": "CDNA",
+     "weight": 0.04,
+     "close": 81.7,
+     "adjClose": 81.7
+    },
+    {
+     "ticker": "ZETA",
+     "weight": 0.04,
+     "close": 33.52,
+     "adjClose": 33.52
+    },
+    {
+     "ticker": "KNSA",
+     "weight": 0.04,
+     "close": 104.0,
+     "adjClose": 104.0
+    },
+    {
+     "ticker": "GRDN",
+     "weight": 0.04,
+     "close": 50.6,
+     "adjClose": 50.6
+    },
+    {
+     "ticker": "CROX",
+     "weight": 0.04,
+     "close": 142.13,
+     "adjClose": 142.13
+    },
+    {
+     "ticker": "DAVE",
+     "weight": 0.04,
+     "close": 222.04,
+     "adjClose": 222.04
+    },
+    {
+     "ticker": "TVTX",
+     "weight": 0.04,
+     "close": 58.94,
+     "adjClose": 58.94
+    },
+    {
+     "ticker": "KRT",
+     "weight": 0.04,
+     "close": 35.14,
+     "adjClose": 35.14
+    },
+    {
+     "ticker": "FTNT",
+     "weight": 0.04,
+     "close": 171.6,
+     "adjClose": 171.6
+    },
+    {
+     "ticker": "ANF",
+     "weight": 0.04,
+     "close": 174.67,
+     "adjClose": 174.67
+    },
+    {
+     "ticker": "ELF",
+     "weight": 0.04,
+     "close": 108.75,
+     "adjClose": 108.75
+    },
+    {
+     "ticker": "TGT",
+     "weight": 0.04,
+     "close": 158.61,
+     "adjClose": 158.61
+    },
+    {
+     "ticker": "HAS",
+     "weight": 0.04,
+     "close": 116.12,
+     "adjClose": 116.12
+    },
+    {
+     "ticker": "WWW",
+     "weight": 0.04,
+     "close": 21.35,
+     "adjClose": 21.35
+    },
+    {
+     "ticker": "PRCH",
+     "weight": 0.04,
+     "close": 22.81,
+     "adjClose": 22.81
+    },
+    {
+     "ticker": "CL",
+     "weight": 0.04,
+     "close": 94.74,
+     "adjClose": 94.74
+    },
+    {
+     "ticker": "TENB",
+     "weight": 0.04,
+     "close": 52.39,
+     "adjClose": 52.39
+    },
+    {
+     "ticker": "SEIC",
+     "weight": 0.04,
+     "close": 96.68,
+     "adjClose": 96.68
+    }
+   ],
+   "prevHash": null,
+   "hash": "b757a443bc1f2d3c242d7ed48385d5fade69951b7a1ad8b8ee24e173114fa18a"
+  }
+ ]
+}
