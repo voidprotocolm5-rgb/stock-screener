@@ -1,0 +1,4022 @@
+{
+ "id": "list-track-record",
+ "generatedAt": "2026-12-15T14:27-06:00",
+ "pricesThrough": "2026-12-14",
+ "priceSource": "Yahoo Finance daily closes adjusted for splits and dividends (yfinance), one batch download on Dec 15, 2026. The Dec 15 bar was still intraday and is not used.",
+ "horizons": [
+  5,
+  10,
+  20,
+  30,
+  60
+ ],
+ "method": [
+  "Lists are rebuilt from the saved copies of the site in its git history: the last published copy of each day, Oct 15 to Dec 15, 2026.",
+  "Top tier = names flagged Top tier by the site score that day (combined investor-principles score from Oct 20; the older 5-factor score on Oct 15 to 19).",
+  "Act today = the site's Act today rule applied to that day's saved board: Screen + source or Pass, combined score 72 or higher, a live quote, no hard-gate fail; a holding only when the cockpit says Add. The rebuilt Dec 15 list matches the live Act today tab exactly.",
+  "Before Dec 1 the hard-gate list was not saved separately, and before Nov 30 the holdings cockpit was not saved, so earlier Act lists are approximate. Before Dec 2 the Act today tab did not exist; the rule is applied to the saved board.",
+  "Start price = the closing price on the list date (the prior close if the list date had no session). Return = close N trading days later versus that start price.",
+  "Excess return = the stock's return minus SPY's return over the same days. Beat SPY = excess above zero.",
+  "Each name on each list date counts once, so a name that stays on the list for many days counts many times. 'Average by list' weights each day's list equally.",
+  "A window is shown only when N trading days have passed since the list date. Past results do not predict future results."
+ ],
+ "summary": {
+  "topTier": {
+   "5": {
+    "status": "complete",
+    "n": 733,
+    "lists": 33,
+    "firstList": "2026-10-15",
+    "lastList": "2026-12-07",
+    "hitRate": 49.7,
+    "avgRet": -2.21,
+    "avgSpy": -1.57,
+    "avgExcess": -0.64,
+    "medianExcess": -0.08,
+    "avgExcessByList": -0.61,
+    "best": {
+     "t": "EVER",
+     "date": "2026-10-28",
+     "ret": 42.46,
+     "excess": 43.17
+    },
+    "worst": {
+     "t": "NRIX",
+     "date": "2026-10-28",
+     "ret": -41.49,
+     "excess": -40.78
+    }
+   },
+   "10": {
+    "status": "complete",
+    "n": 596,
+    "lists": 28,
+    "firstList": "2026-10-15",
+    "lastList": "2026-11-30",
+    "hitRate": 43.3,
+    "avgRet": -4.04,
+    "avgSpy": -2.11,
+    "avgExcess": -1.93,
+    "medianExcess": -1.76,
+    "avgExcessByList": -1.77,
+    "best": {
+     "t": "IRWD",
+     "date": "2026-11-02",
+     "ret": 40.17,
+     "excess": 41.79
+    },
+    "worst": {
+     "t": "NRIX",
+     "date": "2026-10-30",
+     "ret": -42.24,
+     "excess": -42.06
+    }
+   },
+   "20": {
+    "status": "complete",
+    "n": 474,
+    "lists": 22,
+    "firstList": "2026-10-15",
+    "lastList": "2026-11-13",
+    "hitRate": 38.8,
+    "avgRet": -7.54,
+    "avgSpy": -4.9,
+    "avgExcess": -2.64,
+    "medianExcess": -3.28,
+    "avgExcessByList": -3.56,
+    "best": {
+     "t": "IRWD",
+     "date": "2026-11-04",
+     "ret": 61.27,
+     "excess": 64.88
+    },
+    "worst": {
+     "t": "SNDK",
+     "date": "2026-10-28",
+     "ret": -58.08,
+     "excess": -50.88
+    }
+   },
+   "30": {
+    "status": "complete",
+    "n": 268,
+    "lists": 13,
+    "firstList": "2026-10-15",
+    "lastList": "2026-10-31",
+    "hitRate": 41.4,
+    "avgRet": -8.44,
+    "avgSpy": -6.13,
+    "avgExcess": -2.31,
+    "medianExcess": -3.52,
+    "avgExcessByList": -4.85,
+    "best": {
+     "t": "IRWD",
+     "date": "2026-10-30",
+     "ret": 69.43,
+     "excess": 77.14
+    },
+    "worst": {
+     "t": "SNDK",
+     "date": "2026-10-20",
+     "ret": -47.23,
+     "excess": -43.3
+    }
+   },
+   "60": {
+    "status": "not enough history yet",
+    "n": 0,
+    "lists": 0
+   }
+  },
+  "act": {
+   "5": {
+    "status": "complete",
+    "n": 172,
+    "lists": 33,
+    "firstList": "2026-10-15",
+    "lastList": "2026-12-07",
+    "hitRate": 46.5,
+    "avgRet": -2.95,
+    "avgSpy": -1.97,
+    "avgExcess": -0.98,
+    "medianExcess": -0.49,
+    "avgExcessByList": -1.44,
+    "best": {
+     "t": "QNST",
+     "date": "2026-12-03",
+     "ret": 13.86,
+     "excess": 18.69
+    },
+    "worst": {
+     "t": "PAYS",
+     "date": "2026-11-06",
+     "ret": -35.19,
+     "excess": -37.79
+    }
+   },
+   "10": {
+    "status": "complete",
+    "n": 104,
+    "lists": 28,
+    "firstList": "2026-10-15",
+    "lastList": "2026-11-30",
+    "hitRate": 28.8,
+    "avgRet": -7.22,
+    "avgSpy": -2.21,
+    "avgExcess": -5.01,
+    "medianExcess": -5.35,
+    "avgExcessByList": -3.92,
+    "best": {
+     "t": "TDC",
+     "date": "2026-11-06",
+     "ret": 11.48,
+     "excess": 17.66
+    },
+    "worst": {
+     "t": "PAYS",
+     "date": "2026-10-29",
+     "ret": -33.82,
+     "excess": -32.23
+    }
+   },
+   "20": {
+    "status": "complete",
+    "n": 83,
+    "lists": 22,
+    "firstList": "2026-10-15",
+    "lastList": "2026-11-13",
+    "hitRate": 12.0,
+    "avgRet": -11.88,
+    "avgSpy": -4.81,
+    "avgExcess": -7.07,
+    "medianExcess": -6.76,
+    "avgExcessByList": -6.75,
+    "best": {
+     "t": "TDC",
+     "date": "2026-11-06",
+     "ret": 10.94,
+     "excess": 12.87
+    },
+    "worst": {
+     "t": "PAYS",
+     "date": "2026-10-23",
+     "ret": -34.38,
+     "excess": -25.15
+    }
+   },
+   "30": {
+    "status": "complete",
+    "n": 59,
+    "lists": 13,
+    "firstList": "2026-10-15",
+    "lastList": "2026-10-31",
+    "hitRate": 39.0,
+    "avgRet": -10.98,
+    "avgSpy": -6.08,
+    "avgExcess": -4.9,
+    "medianExcess": -5.02,
+    "avgExcessByList": -5.42,
+    "best": {
+     "t": "INSW",
+     "date": "2026-10-28",
+     "ret": -1.75,
+     "excess": 7.16
+    },
+    "worst": {
+     "t": "NVDA",
+     "date": "2026-10-15",
+     "ret": -30.72,
+     "excess": -25.09
+    }
+   },
+   "60": {
+    "status": "not enough history yet",
+    "n": 0,
+    "lists": 0
+   }
+  }
+ },
+ "lists": [
+  {
+   "date": "2026-10-15",
+   "commit": "dbdd4f3f",
+   "entryClose": "2026-10-15",
+   "topTierN": 8,
+   "actN": 4,
+   "topTier": [
+    "AUPH",
+    "CVE",
+    "DAVE",
+    "DELL",
+    "LPG",
+    "MU",
+    "NVDA",
+    "OSCR"
+   ],
+   "act": [
+    "AUPH",
+    "CVE",
+    "LPG",
+    "NVDA"
+   ],
+   "topTierBasis": "legacy 5-factor score, Top tier (combined score did not exist yet)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 8,
+      "spy": -1.01,
+      "avgRet": -1.48,
+      "avgExcess": -0.46,
+      "beatSpy": 4
+     },
+     "10": {
+      "status": "complete",
+      "n": 8,
+      "spy": -0.31,
+      "avgRet": -1.6,
+      "avgExcess": -1.28,
+      "beatSpy": 5
+     },
+     "20": {
+      "status": "complete",
+      "n": 8,
+      "spy": -1.9,
+      "avgRet": -14.07,
+      "avgExcess": -12.17,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 8,
+      "spy": -5.63,
+      "avgRet": -23.14,
+      "avgExcess": -17.51,
+      "beatSpy": 0
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 4,
+      "spy": -1.01,
+      "avgRet": -0.69,
+      "avgExcess": 0.32,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 4,
+      "spy": -0.31,
+      "avgRet": 0.9,
+      "avgExcess": 1.21,
+      "beatSpy": 3
+     },
+     "20": {
+      "status": "complete",
+      "n": 4,
+      "spy": -1.9,
+      "avgRet": -11.18,
+      "avgExcess": -9.28,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 4,
+      "spy": -5.63,
+      "avgRet": -17.32,
+      "avgExcess": -11.69,
+      "beatSpy": 0
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "commit": "9102a5b5",
+   "entryClose": "2026-10-16",
+   "topTierN": 7,
+   "actN": 2,
+   "topTier": [
+    "CVE",
+    "DAVE",
+    "DELL",
+    "LPG",
+    "MU",
+    "NVDA",
+    "OSCR"
+   ],
+   "act": [
+    "CVE",
+    "LPG"
+   ],
+   "topTierBasis": "legacy 5-factor score, Top tier (combined score did not exist yet)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 7,
+      "spy": -0.43,
+      "avgRet": -0.87,
+      "avgExcess": -0.44,
+      "beatSpy": 4
+     },
+     "10": {
+      "status": "complete",
+      "n": 7,
+      "spy": -0.99,
+      "avgRet": -3.9,
+      "avgExcess": -2.92,
+      "beatSpy": 3
+     },
+     "20": {
+      "status": "complete",
+      "n": 7,
+      "spy": -1.16,
+      "avgRet": -15.09,
+      "avgExcess": -13.92,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 7,
+      "spy": -3.97,
+      "avgRet": -21.78,
+      "avgExcess": -17.8,
+      "beatSpy": 0
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 2,
+      "spy": -0.43,
+      "avgRet": 0.34,
+      "avgExcess": 0.77,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 2,
+      "spy": -0.99,
+      "avgRet": 0.46,
+      "avgExcess": 1.44,
+      "beatSpy": 2
+     },
+     "20": {
+      "status": "complete",
+      "n": 2,
+      "spy": -1.16,
+      "avgRet": -9.68,
+      "avgExcess": -8.52,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 2,
+      "spy": -3.97,
+      "avgRet": -13.4,
+      "avgExcess": -9.43,
+      "beatSpy": 0
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "commit": "4c8140ed",
+   "entryClose": "2026-10-19",
+   "topTierN": 7,
+   "actN": 2,
+   "topTier": [
+    "AUPH",
+    "CVE",
+    "DAVE",
+    "DELL",
+    "MU",
+    "NVDA",
+    "OSCR"
+   ],
+   "act": [
+    "AUPH",
+    "CVE"
+   ],
+   "topTierBasis": "legacy 5-factor score, Top tier (combined score did not exist yet)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 7,
+      "spy": -0.14,
+      "avgRet": -1.33,
+      "avgExcess": -1.19,
+      "beatSpy": 3
+     },
+     "10": {
+      "status": "complete",
+      "n": 7,
+      "spy": -1.88,
+      "avgRet": -7.63,
+      "avgExcess": -5.76,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 7,
+      "spy": -3.46,
+      "avgRet": -18.15,
+      "avgExcess": -14.69,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 7,
+      "spy": -3.58,
+      "avgRet": -21.35,
+      "avgExcess": -17.78,
+      "beatSpy": 0
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 2,
+      "spy": -0.14,
+      "avgRet": 1.59,
+      "avgExcess": 1.74,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 2,
+      "spy": -1.88,
+      "avgRet": -4.9,
+      "avgExcess": -3.02,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 2,
+      "spy": -3.46,
+      "avgRet": -10.59,
+      "avgExcess": -7.12,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 2,
+      "spy": -3.58,
+      "avgRet": -13.21,
+      "avgExcess": -9.63,
+      "beatSpy": 0
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "commit": "9e393f0c",
+   "entryClose": "2026-10-20",
+   "topTierN": 20,
+   "actN": 3,
+   "topTier": [
+    "AUGO",
+    "AUPH",
+    "CGAU",
+    "EXEL",
+    "FRO",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "LLY",
+    "MU",
+    "NEM",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "SEZL",
+    "SKHY",
+    "SNDK",
+    "TAL",
+    "ZM"
+   ],
+   "act": [
+    "AUPH",
+    "FRO",
+    "PARR"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 20,
+      "spy": 0.08,
+      "avgRet": -1.21,
+      "avgExcess": -1.29,
+      "beatSpy": 8
+     },
+     "10": {
+      "status": "complete",
+      "n": 20,
+      "spy": -1.91,
+      "avgRet": -4.26,
+      "avgExcess": -2.35,
+      "beatSpy": 8
+     },
+     "20": {
+      "status": "complete",
+      "n": 20,
+      "spy": -4.76,
+      "avgRet": -9.08,
+      "avgExcess": -4.32,
+      "beatSpy": 6
+     },
+     "30": {
+      "status": "complete",
+      "n": 20,
+      "spy": -3.93,
+      "avgRet": -7.96,
+      "avgExcess": -4.03,
+      "beatSpy": 7
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": 0.08,
+      "avgRet": -0.84,
+      "avgExcess": -0.92,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": -1.91,
+      "avgRet": -4.36,
+      "avgExcess": -2.45,
+      "beatSpy": 2
+     },
+     "20": {
+      "status": "complete",
+      "n": 3,
+      "spy": -4.76,
+      "avgRet": -11.76,
+      "avgExcess": -7.0,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 3,
+      "spy": -3.93,
+      "avgRet": -12.52,
+      "avgExcess": -8.59,
+      "beatSpy": 1
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-21",
+   "commit": "db8a81cc",
+   "entryClose": "2026-10-21",
+   "topTierN": 24,
+   "actN": 3,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "CGAU",
+    "ECO",
+    "EVER",
+    "EXEL",
+    "FRO",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "LLY",
+    "MU",
+    "NEM",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "SNDK",
+    "TAL",
+    "ZM"
+   ],
+   "act": [
+    "ECO",
+    "FRO",
+    "PARR"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 24,
+      "spy": -0.1,
+      "avgRet": 0.07,
+      "avgExcess": 0.17,
+      "beatSpy": 14
+     },
+     "10": {
+      "status": "complete",
+      "n": 24,
+      "spy": -0.81,
+      "avgRet": -3.32,
+      "avgExcess": -2.51,
+      "beatSpy": 10
+     },
+     "20": {
+      "status": "complete",
+      "n": 24,
+      "spy": -5.55,
+      "avgRet": -9.77,
+      "avgExcess": -4.23,
+      "beatSpy": 9
+     },
+     "30": {
+      "status": "complete",
+      "n": 24,
+      "spy": -4.39,
+      "avgRet": -5.51,
+      "avgExcess": -1.13,
+      "beatSpy": 10
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": -0.1,
+      "avgRet": 1.32,
+      "avgExcess": 1.42,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": -0.81,
+      "avgRet": -10.06,
+      "avgExcess": -9.25,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 3,
+      "spy": -5.55,
+      "avgRet": -15.2,
+      "avgExcess": -9.65,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 3,
+      "spy": -4.39,
+      "avgRet": -11.99,
+      "avgExcess": -7.6,
+      "beatSpy": 1
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "commit": "20c72a56",
+   "entryClose": "2026-10-22",
+   "topTierN": 23,
+   "actN": 5,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "AUPH",
+    "CRMD",
+    "ECO",
+    "EVER",
+    "EXEL",
+    "FRO",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "LLY",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "SNDK",
+    "ZM"
+   ],
+   "act": [
+    "AUPH",
+    "ECO",
+    "FRO",
+    "INSW",
+    "PARR"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 23,
+      "spy": 0.71,
+      "avgRet": 2.05,
+      "avgExcess": 1.34,
+      "beatSpy": 12
+     },
+     "10": {
+      "status": "complete",
+      "n": 23,
+      "spy": -4.05,
+      "avgRet": -8.29,
+      "avgExcess": -4.24,
+      "beatSpy": 7
+     },
+     "20": {
+      "status": "complete",
+      "n": 23,
+      "spy": -6.29,
+      "avgRet": -12.3,
+      "avgExcess": -6.01,
+      "beatSpy": 8
+     },
+     "30": {
+      "status": "complete",
+      "n": 23,
+      "spy": -4.7,
+      "avgRet": -5.76,
+      "avgExcess": -1.06,
+      "beatSpy": 10
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 5,
+      "spy": 0.71,
+      "avgRet": 3.76,
+      "avgExcess": 3.05,
+      "beatSpy": 3
+     },
+     "10": {
+      "status": "complete",
+      "n": 5,
+      "spy": -4.05,
+      "avgRet": -11.25,
+      "avgExcess": -7.2,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 5,
+      "spy": -6.29,
+      "avgRet": -12.89,
+      "avgExcess": -6.59,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 5,
+      "spy": -4.7,
+      "avgRet": -8.5,
+      "avgExcess": -3.8,
+      "beatSpy": 2
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-23",
+   "commit": "6959a9ac",
+   "entryClose": "2026-10-23",
+   "topTierN": 25,
+   "actN": 6,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "CRMD",
+    "DHT",
+    "ECO",
+    "EVER",
+    "EXEL",
+    "FRO",
+    "GRND",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "LLY",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "SNDK",
+    "VLO",
+    "ZM"
+   ],
+   "act": [
+    "DHT",
+    "ECO",
+    "FRO",
+    "INSW",
+    "PAYS",
+    "VLO"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 25,
+      "spy": -0.56,
+      "avgRet": -0.61,
+      "avgExcess": -0.05,
+      "beatSpy": 15
+     },
+     "10": {
+      "status": "complete",
+      "n": 25,
+      "spy": -3.25,
+      "avgRet": -7.01,
+      "avgExcess": -3.76,
+      "beatSpy": 10
+     },
+     "20": {
+      "status": "complete",
+      "n": 25,
+      "spy": -9.23,
+      "avgRet": -13.81,
+      "avgExcess": -4.57,
+      "beatSpy": 10
+     },
+     "30": {
+      "status": "complete",
+      "n": 25,
+      "spy": -5.11,
+      "avgRet": -4.66,
+      "avgExcess": 0.45,
+      "beatSpy": 12
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 6,
+      "spy": -0.56,
+      "avgRet": 0.98,
+      "avgExcess": 1.54,
+      "beatSpy": 4
+     },
+     "10": {
+      "status": "complete",
+      "n": 6,
+      "spy": -3.25,
+      "avgRet": -12.11,
+      "avgExcess": -8.87,
+      "beatSpy": 1
+     },
+     "20": {
+      "status": "complete",
+      "n": 6,
+      "spy": -9.23,
+      "avgRet": -16.02,
+      "avgExcess": -6.79,
+      "beatSpy": 1
+     },
+     "30": {
+      "status": "complete",
+      "n": 6,
+      "spy": -5.11,
+      "avgRet": -6.07,
+      "avgExcess": -0.96,
+      "beatSpy": 4
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-26",
+   "commit": "2db67211",
+   "entryClose": "2026-10-26",
+   "topTierN": 25,
+   "actN": 6,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "CRMD",
+    "DHT",
+    "EVER",
+    "EXEL",
+    "FRO",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "LLY",
+    "LPG",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "RDN",
+    "SEZL",
+    "SKHY",
+    "SNDK",
+    "STNG",
+    "VLO",
+    "ZM"
+   ],
+   "act": [
+    "FRO",
+    "INSW",
+    "LPG",
+    "PAYS",
+    "STNG",
+    "VLO"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 25,
+      "spy": -1.73,
+      "avgRet": -3.81,
+      "avgExcess": -2.07,
+      "beatSpy": 12
+     },
+     "10": {
+      "status": "complete",
+      "n": 25,
+      "spy": -1.66,
+      "avgRet": -6.08,
+      "avgExcess": -4.43,
+      "beatSpy": 9
+     },
+     "20": {
+      "status": "complete",
+      "n": 25,
+      "spy": -5.63,
+      "avgRet": -10.64,
+      "avgExcess": -5.01,
+      "beatSpy": 8
+     },
+     "30": {
+      "status": "complete",
+      "n": 25,
+      "spy": -5.36,
+      "avgRet": -5.99,
+      "avgExcess": -0.63,
+      "beatSpy": 14
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 6,
+      "spy": -1.73,
+      "avgRet": -5.04,
+      "avgExcess": -3.3,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 6,
+      "spy": -1.66,
+      "avgRet": -14.44,
+      "avgExcess": -12.78,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 6,
+      "spy": -5.63,
+      "avgRet": -16.66,
+      "avgExcess": -11.03,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 6,
+      "spy": -5.36,
+      "avgRet": -7.13,
+      "avgExcess": -1.78,
+      "beatSpy": 4
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "commit": "dbed1232",
+   "entryClose": "2026-10-27",
+   "topTierN": 26,
+   "actN": 7,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "AUPH",
+    "CRMD",
+    "DHT",
+    "EVER",
+    "EXEL",
+    "FRO",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "LLY",
+    "LPG",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "RDN",
+    "SEZL",
+    "SKHY",
+    "SNDK",
+    "STNG",
+    "VLO",
+    "ZM"
+   ],
+   "act": [
+    "AUPH",
+    "FRO",
+    "INSW",
+    "LPG",
+    "PARR",
+    "STNG",
+    "VLO"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 26,
+      "spy": -1.99,
+      "avgRet": -2.0,
+      "avgExcess": -0.01,
+      "beatSpy": 12
+     },
+     "10": {
+      "status": "complete",
+      "n": 26,
+      "spy": -2.56,
+      "avgRet": -6.91,
+      "avgExcess": -4.35,
+      "beatSpy": 9
+     },
+     "20": {
+      "status": "complete",
+      "n": 26,
+      "spy": -6.61,
+      "avgRet": -10.17,
+      "avgExcess": -3.56,
+      "beatSpy": 10
+     },
+     "30": {
+      "status": "complete",
+      "n": 26,
+      "spy": -5.84,
+      "avgRet": -5.0,
+      "avgExcess": 0.83,
+      "beatSpy": 14
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 7,
+      "spy": -1.99,
+      "avgRet": -2.66,
+      "avgExcess": -0.67,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 7,
+      "spy": -2.56,
+      "avgRet": -10.41,
+      "avgExcess": -7.85,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 7,
+      "spy": -6.61,
+      "avgRet": -11.96,
+      "avgExcess": -5.35,
+      "beatSpy": 1
+     },
+     "30": {
+      "status": "complete",
+      "n": 7,
+      "spy": -5.84,
+      "avgRet": -7.22,
+      "avgExcess": -1.38,
+      "beatSpy": 4
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "commit": "6e01faca",
+   "entryClose": "2026-10-28",
+   "topTierN": 25,
+   "actN": 3,
+   "topTier": [
+    "ABUS",
+    "ASML",
+    "AUGO",
+    "CRMD",
+    "DHT",
+    "EVER",
+    "EXEL",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "LLY",
+    "LPG",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "RDN",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "SNDK",
+    "VLO",
+    "ZM"
+   ],
+   "act": [
+    "INSW",
+    "LPG",
+    "PAYS"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 25,
+      "spy": -0.71,
+      "avgRet": -4.32,
+      "avgExcess": -3.61,
+      "beatSpy": 10
+     },
+     "10": {
+      "status": "complete",
+      "n": 25,
+      "spy": -1.62,
+      "avgRet": -5.29,
+      "avgExcess": -3.68,
+      "beatSpy": 9
+     },
+     "20": {
+      "status": "complete",
+      "n": 25,
+      "spy": -7.2,
+      "avgRet": -11.72,
+      "avgExcess": -4.52,
+      "beatSpy": 10
+     },
+     "30": {
+      "status": "complete",
+      "n": 25,
+      "spy": -8.91,
+      "avgRet": -9.1,
+      "avgExcess": -0.19,
+      "beatSpy": 13
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": -0.71,
+      "avgRet": -3.33,
+      "avgExcess": -2.62,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": -1.62,
+      "avgRet": -17.1,
+      "avgExcess": -15.48,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 3,
+      "spy": -7.2,
+      "avgRet": -14.8,
+      "avgExcess": -7.6,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 3,
+      "spy": -8.91,
+      "avgRet": -3.31,
+      "avgExcess": 5.6,
+      "beatSpy": 3
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-29",
+   "commit": "539aaf1e",
+   "entryClose": "2026-10-29",
+   "topTierN": 26,
+   "actN": 6,
+   "topTier": [
+    "ABUS",
+    "ASML",
+    "AUGO",
+    "CRMD",
+    "CVE",
+    "DHT",
+    "DINO",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "INCY",
+    "INSW",
+    "IRWD",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PSX",
+    "RDN",
+    "SEZL",
+    "SKHY",
+    "SNDK",
+    "VLO",
+    "ZM"
+   ],
+   "act": [
+    "CVE",
+    "DHT",
+    "DINO",
+    "INSW",
+    "PAYS",
+    "PSX"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 26,
+      "spy": -4.73,
+      "avgRet": -9.14,
+      "avgExcess": -4.41,
+      "beatSpy": 9
+     },
+     "10": {
+      "status": "complete",
+      "n": 26,
+      "spy": -1.59,
+      "avgRet": -6.41,
+      "avgExcess": -4.81,
+      "beatSpy": 10
+     },
+     "20": {
+      "status": "complete",
+      "n": 26,
+      "spy": -5.33,
+      "avgRet": -10.87,
+      "avgExcess": -5.54,
+      "beatSpy": 8
+     },
+     "30": {
+      "status": "complete",
+      "n": 26,
+      "spy": -8.33,
+      "avgRet": -10.3,
+      "avgExcess": -1.97,
+      "beatSpy": 10
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 6,
+      "spy": -4.73,
+      "avgRet": -11.95,
+      "avgExcess": -7.23,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 6,
+      "spy": -1.59,
+      "avgRet": -12.52,
+      "avgExcess": -10.92,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 6,
+      "spy": -5.33,
+      "avgRet": -14.42,
+      "avgExcess": -9.09,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 6,
+      "spy": -8.33,
+      "avgRet": -13.99,
+      "avgExcess": -5.66,
+      "beatSpy": 2
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "commit": "7d6782ea",
+   "entryClose": "2026-10-30",
+   "topTierN": 26,
+   "actN": 6,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "AUPH",
+    "AYA",
+    "CRMD",
+    "CVE",
+    "DHT",
+    "DINO",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "INSW",
+    "IRWD",
+    "LPG",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PSX",
+    "RDN",
+    "SEZL",
+    "SKHY",
+    "VLO",
+    "ZM"
+   ],
+   "act": [
+    "AUPH",
+    "DINO",
+    "INSW",
+    "LPG",
+    "PAYS",
+    "PSX"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 26,
+      "spy": -2.7,
+      "avgRet": -4.42,
+      "avgExcess": -1.71,
+      "beatSpy": 11
+     },
+     "10": {
+      "status": "complete",
+      "n": 26,
+      "spy": -0.18,
+      "avgRet": -4.02,
+      "avgExcess": -3.84,
+      "beatSpy": 8
+     },
+     "20": {
+      "status": "complete",
+      "n": 26,
+      "spy": -3.02,
+      "avgRet": -6.76,
+      "avgExcess": -3.74,
+      "beatSpy": 8
+     },
+     "30": {
+      "status": "complete",
+      "n": 26,
+      "spy": -7.71,
+      "avgRet": -8.19,
+      "avgExcess": -0.48,
+      "beatSpy": 11
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 6,
+      "spy": -2.7,
+      "avgRet": -8.54,
+      "avgExcess": -5.83,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 6,
+      "spy": -0.18,
+      "avgRet": -11.55,
+      "avgExcess": -11.37,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 6,
+      "spy": -3.02,
+      "avgRet": -13.9,
+      "avgExcess": -10.88,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 6,
+      "spy": -7.71,
+      "avgRet": -15.49,
+      "avgExcess": -7.77,
+      "beatSpy": 1
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "commit": "57e6902e",
+   "entryClose": "2026-10-30",
+   "topTierN": 26,
+   "actN": 6,
+   "topTier": [
+    "ABUS",
+    "AUPH",
+    "AYA",
+    "CVE",
+    "DHT",
+    "DINO",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "INSW",
+    "IRWD",
+    "LPG",
+    "MU",
+    "NRIX",
+    "NVDA",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PSX",
+    "RDN",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "VLO",
+    "ZM"
+   ],
+   "act": [
+    "AUPH",
+    "DINO",
+    "INSW",
+    "LPG",
+    "PAYS",
+    "PSX"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 26,
+      "spy": -2.7,
+      "avgRet": -5.61,
+      "avgExcess": -2.91,
+      "beatSpy": 10
+     },
+     "10": {
+      "status": "complete",
+      "n": 26,
+      "spy": -0.18,
+      "avgRet": -4.42,
+      "avgExcess": -4.24,
+      "beatSpy": 7
+     },
+     "20": {
+      "status": "complete",
+      "n": 26,
+      "spy": -3.02,
+      "avgRet": -7.81,
+      "avgExcess": -4.8,
+      "beatSpy": 7
+     },
+     "30": {
+      "status": "complete",
+      "n": 26,
+      "spy": -7.71,
+      "avgRet": -9.46,
+      "avgExcess": -1.75,
+      "beatSpy": 10
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 6,
+      "spy": -2.7,
+      "avgRet": -8.54,
+      "avgExcess": -5.83,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 6,
+      "spy": -0.18,
+      "avgRet": -11.55,
+      "avgExcess": -11.37,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 6,
+      "spy": -3.02,
+      "avgRet": -13.9,
+      "avgExcess": -10.88,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "complete",
+      "n": 6,
+      "spy": -7.71,
+      "avgRet": -15.49,
+      "avgExcess": -7.77,
+      "beatSpy": 1
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-02",
+   "commit": "c0e866e2",
+   "entryClose": "2026-11-02",
+   "topTierN": 23,
+   "actN": 3,
+   "topTier": [
+    "ABUS",
+    "AYA",
+    "DHT",
+    "DINO",
+    "EVER",
+    "EXEL",
+    "FRO",
+    "GFI",
+    "INSW",
+    "IRWD",
+    "MU",
+    "NRIX",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PSX",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "SNDK",
+    "STNG",
+    "VLO"
+   ],
+   "act": [
+    "DINO",
+    "FRO",
+    "STNG"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 23,
+      "spy": 0.08,
+      "avgRet": -3.33,
+      "avgExcess": -3.41,
+      "beatSpy": 7
+     },
+     "10": {
+      "status": "complete",
+      "n": 23,
+      "spy": -1.62,
+      "avgRet": -5.27,
+      "avgExcess": -3.66,
+      "beatSpy": 7
+     },
+     "20": {
+      "status": "complete",
+      "n": 23,
+      "spy": -1.74,
+      "avgRet": -5.53,
+      "avgExcess": -3.8,
+      "beatSpy": 7
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": 0.08,
+      "avgRet": -11.23,
+      "avgExcess": -11.31,
+      "beatSpy": 0
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": -1.62,
+      "avgRet": -9.41,
+      "avgExcess": -7.8,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 3,
+      "spy": -1.74,
+      "avgRet": -9.29,
+      "avgExcess": -7.55,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "commit": "021c09e3",
+   "entryClose": "2026-11-04",
+   "topTierN": 21,
+   "actN": 4,
+   "topTier": [
+    "ABUS",
+    "AUPH",
+    "AYA",
+    "ECO",
+    "EXEL",
+    "GFI",
+    "INSW",
+    "IRWD",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "SNDK",
+    "STNG",
+    "VLO",
+    "ZVRA"
+   ],
+   "act": [
+    "AUPH",
+    "ECO",
+    "PAYS",
+    "STNG"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 21,
+      "spy": -0.91,
+      "avgRet": -1.13,
+      "avgExcess": -0.22,
+      "beatSpy": 11
+     },
+     "10": {
+      "status": "complete",
+      "n": 21,
+      "spy": -4.77,
+      "avgRet": -8.1,
+      "avgExcess": -3.32,
+      "beatSpy": 7
+     },
+     "20": {
+      "status": "complete",
+      "n": 21,
+      "spy": -3.6,
+      "avgRet": -3.05,
+      "avgExcess": 0.56,
+      "beatSpy": 8
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 4,
+      "spy": -0.91,
+      "avgRet": -11.45,
+      "avgExcess": -10.54,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 4,
+      "spy": -4.77,
+      "avgRet": -13.69,
+      "avgExcess": -8.92,
+      "beatSpy": 1
+     },
+     "20": {
+      "status": "complete",
+      "n": 4,
+      "spy": -3.6,
+      "avgRet": -9.62,
+      "avgExcess": -6.02,
+      "beatSpy": 1
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "commit": "53aab790",
+   "entryClose": "2026-11-05",
+   "topTierN": 17,
+   "actN": 2,
+   "topTier": [
+    "ABUS",
+    "AYA",
+    "EXEL",
+    "GFI",
+    "INSW",
+    "IRWD",
+    "MPC",
+    "MU",
+    "NEM",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "SEZL",
+    "SLDE",
+    "TDC",
+    "VLO"
+   ],
+   "act": [
+    "NEM",
+    "TDC"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 17,
+      "spy": 3.29,
+      "avgRet": 2.14,
+      "avgExcess": -1.15,
+      "beatSpy": 9
+     },
+     "10": {
+      "status": "complete",
+      "n": 17,
+      "spy": -2.34,
+      "avgRet": -5.23,
+      "avgExcess": -2.89,
+      "beatSpy": 7
+     },
+     "20": {
+      "status": "complete",
+      "n": 17,
+      "spy": -0.67,
+      "avgRet": 2.61,
+      "avgExcess": 3.28,
+      "beatSpy": 8
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 2,
+      "spy": 3.29,
+      "avgRet": -0.72,
+      "avgExcess": -4.01,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 2,
+      "spy": -2.34,
+      "avgRet": -3.8,
+      "avgExcess": -1.46,
+      "beatSpy": 1
+     },
+     "20": {
+      "status": "complete",
+      "n": 2,
+      "spy": -0.67,
+      "avgRet": 2.98,
+      "avgExcess": 3.65,
+      "beatSpy": 1
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "commit": "517ab7b8",
+   "entryClose": "2026-11-06",
+   "topTierN": 22,
+   "actN": 4,
+   "topTier": [
+    "AYA",
+    "CARG",
+    "EXEL",
+    "FIGS",
+    "GFI",
+    "INSW",
+    "IRWD",
+    "MO",
+    "MPC",
+    "MU",
+    "NEM",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "RDN",
+    "RGA",
+    "SEZL",
+    "SKHY",
+    "TDC",
+    "VLO",
+    "ZVRA"
+   ],
+   "act": [
+    "PAYS",
+    "RDN",
+    "RGA",
+    "TDC"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 22,
+      "spy": 2.59,
+      "avgRet": 1.12,
+      "avgExcess": -1.48,
+      "beatSpy": 14
+     },
+     "10": {
+      "status": "complete",
+      "n": 22,
+      "spy": -6.19,
+      "avgRet": -9.13,
+      "avgExcess": -2.94,
+      "beatSpy": 10
+     },
+     "20": {
+      "status": "complete",
+      "n": 22,
+      "spy": -1.92,
+      "avgRet": 0.24,
+      "avgExcess": 2.16,
+      "beatSpy": 13
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 4,
+      "spy": 2.59,
+      "avgRet": -4.74,
+      "avgExcess": -7.33,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 4,
+      "spy": -6.19,
+      "avgRet": -4.3,
+      "avgExcess": 1.89,
+      "beatSpy": 3
+     },
+     "20": {
+      "status": "complete",
+      "n": 4,
+      "spy": -1.92,
+      "avgRet": 2.05,
+      "avgExcess": 3.97,
+      "beatSpy": 3
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "commit": "4cf4b63d",
+   "entryClose": "2026-11-09",
+   "topTierN": 26,
+   "actN": 2,
+   "topTier": [
+    "AUGO",
+    "AUPH",
+    "AYA",
+    "ETON",
+    "EXEL",
+    "FIGS",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "JXN",
+    "MO",
+    "MPC",
+    "MU",
+    "NEM",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "RGA",
+    "SEZL",
+    "SKHY",
+    "SNDK",
+    "VLO",
+    "ZVRA"
+   ],
+   "act": [
+    "AUPH",
+    "JXN"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 26,
+      "spy": -1.69,
+      "avgRet": -5.37,
+      "avgExcess": -3.68,
+      "beatSpy": 12
+     },
+     "10": {
+      "status": "complete",
+      "n": 26,
+      "spy": -4.04,
+      "avgRet": -10.51,
+      "avgExcess": -6.47,
+      "beatSpy": 8
+     },
+     "20": {
+      "status": "complete",
+      "n": 26,
+      "spy": -3.76,
+      "avgRet": -5.46,
+      "avgExcess": -1.69,
+      "beatSpy": 9
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 2,
+      "spy": -1.69,
+      "avgRet": -2.66,
+      "avgExcess": -0.97,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 2,
+      "spy": -4.04,
+      "avgRet": -6.84,
+      "avgExcess": -2.8,
+      "beatSpy": 1
+     },
+     "20": {
+      "status": "complete",
+      "n": 2,
+      "spy": -3.76,
+      "avgRet": -11.56,
+      "avgExcess": -7.79,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "commit": "33160506",
+   "entryClose": "2026-11-10",
+   "topTierN": 23,
+   "actN": 2,
+   "topTier": [
+    "AUGO",
+    "AYA",
+    "CARG",
+    "ETON",
+    "EXEL",
+    "FIGS",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "JXN",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "VLO",
+    "ZVRA"
+   ],
+   "act": [
+    "CARG",
+    "JXN"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 23,
+      "spy": -2.33,
+      "avgRet": -4.06,
+      "avgExcess": -1.72,
+      "beatSpy": 11
+     },
+     "10": {
+      "status": "complete",
+      "n": 23,
+      "spy": -4.15,
+      "avgRet": -8.91,
+      "avgExcess": -4.76,
+      "beatSpy": 7
+     },
+     "20": {
+      "status": "complete",
+      "n": 23,
+      "spy": -3.36,
+      "avgRet": -1.98,
+      "avgExcess": 1.38,
+      "beatSpy": 14
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 2,
+      "spy": -2.33,
+      "avgRet": -2.33,
+      "avgExcess": -0.0,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 2,
+      "spy": -4.15,
+      "avgRet": -6.39,
+      "avgExcess": -2.24,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 2,
+      "spy": -3.36,
+      "avgRet": -7.43,
+      "avgExcess": -4.08,
+      "beatSpy": 1
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "commit": "791b47c9",
+   "entryClose": "2026-11-11",
+   "topTierN": 25,
+   "actN": 3,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "AYA",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "JXN",
+    "KYIV",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SKHY",
+    "SNDK",
+    "VLO",
+    "ZVRA"
+   ],
+   "act": [
+    "CXW",
+    "JXN",
+    "KYIV"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 25,
+      "spy": -3.9,
+      "avgRet": -8.16,
+      "avgExcess": -4.26,
+      "beatSpy": 7
+     },
+     "10": {
+      "status": "complete",
+      "n": 25,
+      "spy": -5.67,
+      "avgRet": -10.42,
+      "avgExcess": -4.74,
+      "beatSpy": 10
+     },
+     "20": {
+      "status": "complete",
+      "n": 25,
+      "spy": -7.41,
+      "avgRet": -5.6,
+      "avgExcess": 1.81,
+      "beatSpy": 11
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": -3.9,
+      "avgRet": -5.63,
+      "avgExcess": -1.74,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": -5.67,
+      "avgRet": -9.79,
+      "avgExcess": -4.12,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 3,
+      "spy": -7.41,
+      "avgRet": -11.68,
+      "avgExcess": -4.27,
+      "beatSpy": 1
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "commit": "944ba9d5",
+   "entryClose": "2026-11-12",
+   "topTierN": 24,
+   "actN": 1,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "AYA",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "JXN",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SKHY",
+    "SNDK",
+    "VLO",
+    "ZVRA"
+   ],
+   "act": [
+    "JXN"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 24,
+      "spy": -5.45,
+      "avgRet": -9.32,
+      "avgExcess": -3.88,
+      "beatSpy": 6
+     },
+     "10": {
+      "status": "complete",
+      "n": 24,
+      "spy": -3.8,
+      "avgRet": -5.69,
+      "avgExcess": -1.89,
+      "beatSpy": 12
+     },
+     "20": {
+      "status": "complete",
+      "n": 24,
+      "spy": -6.85,
+      "avgRet": -4.13,
+      "avgExcess": 2.71,
+      "beatSpy": 15
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 1,
+      "spy": -5.45,
+      "avgRet": -6.54,
+      "avgExcess": -1.09,
+      "beatSpy": 0
+     },
+     "10": {
+      "status": "complete",
+      "n": 1,
+      "spy": -3.8,
+      "avgRet": -5.35,
+      "avgExcess": -1.55,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "complete",
+      "n": 1,
+      "spy": -6.85,
+      "avgRet": -20.11,
+      "avgExcess": -13.26,
+      "beatSpy": 0
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "commit": "00bfa466",
+   "entryClose": "2026-11-13",
+   "topTierN": 25,
+   "actN": 3,
+   "topTier": [
+    "ABUS",
+    "AUGO",
+    "AYA",
+    "ECO",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "JXN",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "SNDK",
+    "VLO"
+   ],
+   "act": [
+    "ECO",
+    "ETON",
+    "JXN"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 25,
+      "spy": -8.56,
+      "avgRet": -10.95,
+      "avgExcess": -2.39,
+      "beatSpy": 12
+     },
+     "10": {
+      "status": "complete",
+      "n": 25,
+      "spy": -2.84,
+      "avgRet": -3.39,
+      "avgExcess": -0.55,
+      "beatSpy": 12
+     },
+     "20": {
+      "status": "complete",
+      "n": 25,
+      "spy": -7.55,
+      "avgRet": -5.18,
+      "avgExcess": 2.37,
+      "beatSpy": 15
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": -8.56,
+      "avgRet": -3.01,
+      "avgExcess": 5.55,
+      "beatSpy": 3
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": -2.84,
+      "avgRet": -0.21,
+      "avgExcess": 2.63,
+      "beatSpy": 2
+     },
+     "20": {
+      "status": "complete",
+      "n": 3,
+      "spy": -7.55,
+      "avgRet": -10.96,
+      "avgExcess": -3.41,
+      "beatSpy": 1
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "commit": "3f9ecc1d",
+   "entryClose": "2026-11-17",
+   "topTierN": 21,
+   "actN": 3,
+   "topTier": [
+    "ABUS",
+    "AYA",
+    "CARG",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SLDE",
+    "VLO"
+   ],
+   "act": [
+    "CARG",
+    "CXW",
+    "EXEL"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 21,
+      "spy": -1.86,
+      "avgRet": -3.9,
+      "avgExcess": -2.04,
+      "beatSpy": 9
+     },
+     "10": {
+      "status": "complete",
+      "n": 21,
+      "spy": 0.88,
+      "avgRet": 2.14,
+      "avgExcess": 1.26,
+      "beatSpy": 10
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": -1.86,
+      "avgRet": -5.49,
+      "avgExcess": -3.62,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": 0.88,
+      "avgRet": -2.7,
+      "avgExcess": -3.58,
+      "beatSpy": 0
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "commit": "e9ad11ca",
+   "entryClose": "2026-11-18",
+   "topTierN": 21,
+   "actN": 3,
+   "topTier": [
+    "ABUS",
+    "CARG",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "VLO"
+   ],
+   "act": [
+    "CARG",
+    "CXW",
+    "EXEL"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 21,
+      "spy": -1.85,
+      "avgRet": -2.27,
+      "avgExcess": -0.42,
+      "beatSpy": 11
+     },
+     "10": {
+      "status": "complete",
+      "n": 21,
+      "spy": 1.23,
+      "avgRet": 5.53,
+      "avgExcess": 4.3,
+      "beatSpy": 11
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 3,
+      "spy": -1.85,
+      "avgRet": -4.71,
+      "avgExcess": -2.86,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 3,
+      "spy": 1.23,
+      "avgRet": -1.43,
+      "avgExcess": -2.66,
+      "beatSpy": 1
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "commit": "645d2eac",
+   "entryClose": "2026-11-19",
+   "topTierN": 19,
+   "actN": 2,
+   "topTier": [
+    "ABUS",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SLDE",
+    "VLO"
+   ],
+   "act": [
+    "ETON",
+    "EXEL"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 19,
+      "spy": 1.74,
+      "avgRet": 3.02,
+      "avgExcess": 1.28,
+      "beatSpy": 12
+     },
+     "10": {
+      "status": "complete",
+      "n": 19,
+      "spy": 1.71,
+      "avgRet": 8.91,
+      "avgExcess": 7.2,
+      "beatSpy": 15
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 2,
+      "spy": 1.74,
+      "avgRet": 5.85,
+      "avgExcess": 4.11,
+      "beatSpy": 2
+     },
+     "10": {
+      "status": "complete",
+      "n": 2,
+      "spy": 1.71,
+      "avgRet": 12.21,
+      "avgExcess": 10.51,
+      "beatSpy": 2
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "commit": "02fce12d",
+   "entryClose": "2026-11-20",
+   "topTierN": 19,
+   "actN": 2,
+   "topTier": [
+    "ABUS",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "HRB",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SLDE",
+    "VLO"
+   ],
+   "act": [
+    "ETON",
+    "EXEL"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 19,
+      "spy": 6.25,
+      "avgRet": 6.38,
+      "avgExcess": 0.13,
+      "beatSpy": 9
+     },
+     "10": {
+      "status": "complete",
+      "n": 19,
+      "spy": 4.54,
+      "avgRet": 10.16,
+      "avgExcess": 5.62,
+      "beatSpy": 12
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 2,
+      "spy": 6.25,
+      "avgRet": 5.64,
+      "avgExcess": -0.61,
+      "beatSpy": 1
+     },
+     "10": {
+      "status": "complete",
+      "n": 2,
+      "spy": 4.54,
+      "avgRet": 4.27,
+      "avgExcess": -0.27,
+      "beatSpy": 1
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "commit": "344a1c0b",
+   "entryClose": "2026-11-25",
+   "topTierN": 19,
+   "actN": 1,
+   "topTier": [
+    "ABUS",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "HRB",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SKHY",
+    "VLO"
+   ],
+   "act": [
+    "EXEL"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; holdings cockpit not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 19,
+      "spy": 3.14,
+      "avgRet": 8.46,
+      "avgExcess": 5.32,
+      "beatSpy": 14
+     },
+     "10": {
+      "status": "complete",
+      "n": 19,
+      "spy": -1.84,
+      "avgRet": 5.53,
+      "avgExcess": 7.37,
+      "beatSpy": 16
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 1,
+      "spy": 3.14,
+      "avgRet": 2.3,
+      "avgExcess": -0.83,
+      "beatSpy": 0
+     },
+     "10": {
+      "status": "complete",
+      "n": 1,
+      "spy": -1.84,
+      "avgRet": 1.84,
+      "avgExcess": 3.69,
+      "beatSpy": 1
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "commit": "e9fe88e2",
+   "entryClose": "2026-11-30",
+   "topTierN": 23,
+   "actN": 10,
+   "topTier": [
+    "ABUS",
+    "ASND",
+    "AYA",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "HRB",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "SEZL",
+    "SKHY",
+    "VLO"
+   ],
+   "act": [
+    "ASND",
+    "CXW",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IRWD",
+    "MPC",
+    "PTGX",
+    "SEZL",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; hard-gate list (provenance board) not published yet; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 23,
+      "spy": -1.61,
+      "avgRet": 3.63,
+      "avgExcess": 5.23,
+      "beatSpy": 19
+     },
+     "10": {
+      "status": "complete",
+      "n": 23,
+      "spy": -4.84,
+      "avgRet": -0.84,
+      "avgExcess": 4.0,
+      "beatSpy": 19
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 10,
+      "spy": -1.61,
+      "avgRet": 2.47,
+      "avgExcess": 4.08,
+      "beatSpy": 8
+     },
+     "10": {
+      "status": "complete",
+      "n": 10,
+      "spy": -4.84,
+      "avgRet": -0.15,
+      "avgExcess": 4.69,
+      "beatSpy": 9
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "commit": "7ba33f40",
+   "entryClose": "2026-12-01",
+   "topTierN": 26,
+   "actN": 13,
+   "topTier": [
+    "ABUS",
+    "ASND",
+    "AYA",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "HRB",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "JXN",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "RGA",
+    "SEZL",
+    "SKHY",
+    "VLO"
+   ],
+   "act": [
+    "ASND",
+    "CXW",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IRWD",
+    "JXN",
+    "LPG",
+    "MPC",
+    "PTGX",
+    "RGA",
+    "SEZL",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab did not exist yet, rule applied to the saved board",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 26,
+      "spy": -1.99,
+      "avgRet": 2.45,
+      "avgExcess": 4.44,
+      "beatSpy": 20
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 13,
+      "spy": -1.99,
+      "avgRet": 0.64,
+      "avgExcess": 2.62,
+      "beatSpy": 9
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "commit": "e88f6682",
+   "entryClose": "2026-12-02",
+   "topTierN": 29,
+   "actN": 18,
+   "topTier": [
+    "ABUS",
+    "ASND",
+    "AYA",
+    "BAM",
+    "CMBT",
+    "ELMT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "HRB",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "JXN",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "OVV",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "RGA",
+    "RIGL",
+    "SEZL",
+    "SKHY",
+    "VLO"
+   ],
+   "act": [
+    "AMAL",
+    "ASND",
+    "BAM",
+    "CENX",
+    "CXW",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "IRWD",
+    "JXN",
+    "MPC",
+    "OVV",
+    "PTGX",
+    "RGA",
+    "RIGL",
+    "SEZL",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab existed",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 29,
+      "spy": -1.91,
+      "avgRet": 0.84,
+      "avgExcess": 2.75,
+      "beatSpy": 18
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 18,
+      "spy": -1.91,
+      "avgRet": -1.79,
+      "avgExcess": 0.12,
+      "beatSpy": 7
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "commit": "f915bc14",
+   "entryClose": "2026-12-03",
+   "topTierN": 27,
+   "actN": 13,
+   "topTier": [
+    "ABUS",
+    "ASND",
+    "AYA",
+    "BAM",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "QNST",
+    "RGA",
+    "RIGL",
+    "SEZL",
+    "SKHY",
+    "VLO"
+   ],
+   "act": [
+    "ANET",
+    "ASND",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "IRWD",
+    "MPC",
+    "PTGX",
+    "QNST",
+    "RGA",
+    "SEZL",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab existed",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 27,
+      "spy": -4.83,
+      "avgRet": -1.88,
+      "avgExcess": 2.95,
+      "beatSpy": 19
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 13,
+      "spy": -4.83,
+      "avgRet": -3.6,
+      "avgExcess": 1.23,
+      "beatSpy": 7
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "commit": "a1ff7751",
+   "entryClose": "2026-12-04",
+   "topTierN": 28,
+   "actN": 10,
+   "topTier": [
+    "ABUS",
+    "ASND",
+    "AYA",
+    "BAM",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "KNSA",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "QNST",
+    "RGA",
+    "RIGL",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "VLO"
+   ],
+   "act": [
+    "BAM",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "IRWD",
+    "MPC",
+    "PTGX",
+    "RGA",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab existed",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 28,
+      "spy": -3.13,
+      "avgRet": -3.08,
+      "avgExcess": 0.05,
+      "beatSpy": 12
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 10,
+      "spy": -3.13,
+      "avgRet": -4.84,
+      "avgExcess": -1.71,
+      "beatSpy": 3
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "commit": "5b21c6cd",
+   "entryClose": "2026-12-07",
+   "topTierN": 27,
+   "actN": 14,
+   "topTier": [
+    "ABUS",
+    "ASND",
+    "AYA",
+    "BAM",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "KNSA",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "QNST",
+    "RGA",
+    "SEZL",
+    "SKHY",
+    "VLO"
+   ],
+   "act": [
+    "ASND",
+    "BAM",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "LPG",
+    "MPC",
+    "PTGX",
+    "QNST",
+    "RGA",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab existed",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "complete",
+      "n": 27,
+      "spy": -3.29,
+      "avgRet": -4.33,
+      "avgExcess": -1.05,
+      "beatSpy": 8
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "complete",
+      "n": 14,
+      "spy": -3.29,
+      "avgRet": -4.23,
+      "avgExcess": -0.94,
+      "beatSpy": 5
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "commit": "9d938ecb",
+   "entryClose": "2026-12-10",
+   "topTierN": 32,
+   "actN": 17,
+   "topTier": [
+    "ABUS",
+    "ASC",
+    "ASND",
+    "AYA",
+    "BAM",
+    "CARG",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "HALO",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "KNSA",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PTGX",
+    "QNST",
+    "RGA",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "VIRT",
+    "VLO"
+   ],
+   "act": [
+    "ASC",
+    "ASND",
+    "BAM",
+    "CARG",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "IRWD",
+    "LPG",
+    "MO",
+    "MPC",
+    "PAYS",
+    "PTGX",
+    "RGA",
+    "SKHY",
+    "VIRT"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab existed",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "not enough history yet"
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "not enough history yet"
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "commit": "feedcefa",
+   "entryClose": "2026-12-11",
+   "topTierN": 30,
+   "actN": 13,
+   "topTier": [
+    "ABUS",
+    "ASND",
+    "AYA",
+    "BAM",
+    "CARG",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "HALO",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "KNSA",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PLTR",
+    "PTGX",
+    "QNST",
+    "SEZL",
+    "SKHY",
+    "VIRT",
+    "VLO"
+   ],
+   "act": [
+    "ASND",
+    "BAM",
+    "ETON",
+    "EXEL",
+    "GFI",
+    "IAG",
+    "IRWD",
+    "LPG",
+    "MO",
+    "MPC",
+    "PAYS",
+    "PTGX",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab existed",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "not enough history yet"
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "not enough history yet"
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "commit": "7f16b7f2",
+   "entryClose": "2026-12-14",
+   "topTierN": 30,
+   "actN": 8,
+   "topTier": [
+    "ABUS",
+    "APP",
+    "ASND",
+    "AYA",
+    "CARG",
+    "CMBT",
+    "ETON",
+    "EVER",
+    "EXEL",
+    "GFI",
+    "HALO",
+    "IAG",
+    "INSW",
+    "IRWD",
+    "KNSA",
+    "LPG",
+    "MO",
+    "MPC",
+    "MU",
+    "OSCR",
+    "PARR",
+    "PAYS",
+    "PBF",
+    "PLTR",
+    "PTGX",
+    "QNST",
+    "SEZL",
+    "SKHY",
+    "SLDE",
+    "VLO"
+   ],
+   "act": [
+    "ETON",
+    "EXEL",
+    "GFI",
+    "MO",
+    "MPC",
+    "QNST",
+    "SEZL",
+    "SKHY"
+   ],
+   "topTierBasis": "combined investor-principles score, Top tier (enter 72 / exit 68)",
+   "actBasis": "Act today rule; Act today tab existed",
+   "windows": {
+    "topTier": {
+     "5": {
+      "status": "not enough history yet"
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    },
+    "act": {
+     "5": {
+      "status": "not enough history yet"
+     },
+     "10": {
+      "status": "not enough history yet"
+     },
+     "20": {
+      "status": "not enough history yet"
+     },
+     "30": {
+      "status": "not enough history yet"
+     },
+     "60": {
+      "status": "not enough history yet"
+     }
+    }
+   }
+  }
+ ],
+ "skippedDates": [
+  {
+   "date": "2026-10-09",
+   "commit": "f83904c4",
+   "skipped": "no scores.js or data.js published"
+  },
+  {
+   "date": "2026-10-12",
+   "commit": "01367329",
+   "skipped": "no scores.js or data.js published"
+  },
+  {
+   "date": "2026-10-13",
+   "commit": "8e68aeac",
+   "skipped": "no scores.js or data.js published"
+  },
+  {
+   "date": "2026-10-14",
+   "commit": "16a3679c",
+   "skipped": "no scores.js or data.js published"
+  }
+ ]
+}
