@@ -1,0 +1,183 @@
+{
+ "ledger": "Bearish Bulls model portfolio",
+ "appendOnly": true,
+ "rule": "Starts with the Momentum + Quality top 25, equal weight, at the inception closes. Each refresh Atlas asks for appends a new valuation snapshot; earlier snapshots are never edited. Each snapshot stores the SHA-256 of its content plus the previous snapshot's hash.",
+ "snapshots": [
+  {
+   "seq": 1,
+   "kind": "inception",
+   "inceptionAt": "2026-12-15T15:21:47-06:00",
+   "inceptionLabel": "Dec 15, 2026 3:21 PM CT",
+   "priceDate": "2026-12-15",
+   "priceLabel": "Dec 15, 2026 close",
+   "strategy": "Momentum + Quality top 25, equal weight, 30% sector cap",
+   "holdings": [
+    {
+     "ticker": "SNDK",
+     "weight": 0.04,
+     "close": 82.25,
+     "adjClose": 82.25
+    },
+    {
+     "ticker": "SEZL",
+     "weight": 0.04,
+     "close": 141.85,
+     "adjClose": 141.85
+    },
+    {
+     "ticker": "HNGE",
+     "weight": 0.04,
+     "close": 119.69,
+     "adjClose": 119.69
+    },
+    {
+     "ticker": "XERS",
+     "weight": 0.04,
+     "close": 20.24,
+     "adjClose": 20.24
+    },
+    {
+     "ticker": "ETON",
+     "weight": 0.04,
+     "close": 67.11,
+     "adjClose": 67.11
+    },
+    {
+     "ticker": "FIGS",
+     "weight": 0.04,
+     "close": 21.84,
+     "adjClose": 21.84
+    },
+    {
+     "ticker": "ALEC",
+     "weight": 0.04,
+     "close": 3.29,
+     "adjClose": 3.29
+    },
+    {
+     "ticker": "EXEL",
+     "weight": 0.04,
+     "close": 66.4,
+     "adjClose": 66.4
+    },
+    {
+     "ticker": "LQDA",
+     "weight": 0.04,
+     "close": 67.76,
+     "adjClose": 67.76
+    },
+    {
+     "ticker": "DCTH",
+     "weight": 0.04,
+     "close": 20.96,
+     "adjClose": 20.96
+    },
+    {
+     "ticker": "CDNA",
+     "weight": 0.04,
+     "close": 81.7,
+     "adjClose": 81.7
+    },
+    {
+     "ticker": "MU",
+     "weight": 0.04,
+     "close": 743.26,
+     "adjClose": 743.26
+    },
+    {
+     "ticker": "SN",
+     "weight": 0.04,
+     "close": 243.33,
+     "adjClose": 243.33
+    },
+    {
+     "ticker": "FNKO",
+     "weight": 0.04,
+     "close": 6.88,
+     "adjClose": 6.88
+    },
+    {
+     "ticker": "ZETA",
+     "weight": 0.04,
+     "close": 33.52,
+     "adjClose": 33.52
+    },
+    {
+     "ticker": "RSKD",
+     "weight": 0.04,
+     "close": 10.18,
+     "adjClose": 10.18
+    },
+    {
+     "ticker": "GRDN",
+     "weight": 0.04,
+     "close": 50.6,
+     "adjClose": 50.6
+    },
+    {
+     "ticker": "CROX",
+     "weight": 0.04,
+     "close": 142.13,
+     "adjClose": 142.13
+    },
+    {
+     "ticker": "HTFL",
+     "weight": 0.04,
+     "close": 41.76,
+     "adjClose": 41.76
+    },
+    {
+     "ticker": "DAVE",
+     "weight": 0.04,
+     "close": 222.04,
+     "adjClose": 222.04
+    },
+    {
+     "ticker": "KRT",
+     "weight": 0.04,
+     "close": 35.14,
+     "adjClose": 35.14
+    },
+    {
+     "ticker": "FTNT",
+     "weight": 0.04,
+     "close": 171.6,
+     "adjClose": 171.6
+    },
+    {
+     "ticker": "ANF",
+     "weight": 0.04,
+     "close": 174.67,
+     "adjClose": 174.67
+    },
+    {
+     "ticker": "ELF",
+     "weight": 0.04,
+     "close": 108.75,
+     "adjClose": 108.75
+    },
+    {
+     "ticker": "RMNI",
+     "weight": 0.04,
+     "close": 4.93,
+     "adjClose": 4.93
+    }
+   ],
+   "benchmarks": {
+    "SPY": {
+     "close": 688.57,
+     "adj": 688.57
+    },
+    "RSP": {
+     "close": 207.44,
+     "adj": 207.44
+    }
+   },
+   "portfolioReturnPct": 0.0,
+   "spyReturnPct": 0.0,
+   "rspReturnPct": 0.0,
+   "prevHash": null,
+   "hash": "621ab20b094c1a728e376947fc04d6c703ddb1854857ad99743b8781efd890f4"
+  }
+ ]
+}
