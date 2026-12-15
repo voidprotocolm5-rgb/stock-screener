@@ -43,6 +43,47 @@
     });
     return h + "</tbody></table></div>";
   }
+
+  /* ADDITION (Dec 15, 2026): fairer scoreboard views + tracked rows (reads D.fair). */
+  var VIEW = "spy", FGRP = null;
+  var VIEWS = [["spy", "vs SPY"], ["rsp", "vs equal-weight S&P (RSP)"], ["sectorNeutral", "Sector-neutral"], ["once", "Each name once"]];
+  var GLABEL = { topTier: "Top tier", act: "Act today", topExCyc: "Top tier without cyclicals (tracked)", actConfirmed: "Act-confirmed (tracked, testing since Dec 15)" };
+  var VSHORT = { spy: "SPY", rsp: "RSP", sectorNeutral: "its sector", once: "SPY" };
+  function fairTable(D, g, v) {
+    var S = D.fair.summary[g] || {};
+    var h = '<div class="tbl-wrap"><table aria-label="Fairer scoreboard"><thead><tr><th>Holding period</th><th>Beat ' + VSHORT[v] + '</th><th>Avg vs ' + VSHORT[v] + '</th><th>Median vs ' + VSHORT[v] + '</th><th>Avg return</th><th>' + VSHORT[v] + ' same days</th><th>Sample</th></tr></thead><tbody>';
+    D.horizons.forEach(function (n) {
+      var s = ((S[String(n)] || {})[v]) || {};
+      if (s.status !== "complete") { h += "<tr><td>" + n + " trading days</td><td colspan=\"6\" style=\"text-align:left\">Not enough history yet</td></tr>"; return; }
+      h += "<tr><td>" + n + " trading days</td><td>" + s.hitRate.toFixed(0) + "%</td><td class=\"" + cls(s.avgExcess) + "\">" + pct(s.avgExcess) + "</td><td class=\"" + cls(s.medianExcess) + "\">" + pct(s.medianExcess) +
+        "</td><td class=\"" + cls(s.avgRet) + "\">" + pct(s.avgRet) + "</td><td>" + pct(s.avgBench) + "</td><td>" + s.n + (v === "once" ? " names" : " picks") + " · " + s.lists + " lists</td></tr>";
+    });
+    return h + "</tbody></table></div>";
+  }
+  function fairCompare(D, v) {
+    var h = '<div class="tbl-wrap"><table aria-label="20-day comparison"><thead><tr><th>List (20 trading days)</th><th>Beat ' + VSHORT[v] + '</th><th>Avg vs ' + VSHORT[v] + '</th><th>Sample</th></tr></thead><tbody>';
+    ["topTier", "act", "topExCyc", "actConfirmed"].forEach(function (g) {
+      var s = (((D.fair.summary[g] || {})["20"] || {})[v]) || {};
+      h += "<tr><td>" + GLABEL[g] + "</td>" + (s.status === "complete" ? "<td>" + s.hitRate.toFixed(0) + "%</td><td class=\"" + cls(s.avgExcess) + "\">" + pct(s.avgExcess) + "</td><td>" + s.n + (v === "once" ? " names" : " picks") + "</td>" : '<td colspan="3" style="text-align:left">Not enough history yet</td>') + "</tr>";
+    });
+    return h + "</tbody></table></div>";
+  }
+  function fairHtml(D, g) {
+    if (!D.fair) return "";
+    var fg = FGRP || g, v = VIEW;
+    var s20 = (((D.fair.summary[fg] || {})["20"] || {})[v]) || {};
+    var take = s20.status === "complete" ? GLABEL[fg] + ": beat " + (v === "sectorNeutral" ? "the average stock in its sector" : v === "rsp" ? "the equal-weight S&P 500 (RSP)" : "SPY") + " " + s20.hitRate.toFixed(0) + "% of the time over 20 trading days, averaging " + pct(s20.avgExcess) + " (" + s20.n + (v === "once" ? " names, each counted once" : " picks from " + s20.lists + " lists") + ")." : "";
+    var btn = function (attr, val, label, on) { return '<button type="button" ' + attr + '="' + val + '" class="' + (on ? "is-on" : "") + '">' + label + "</button>"; };
+    return '<div id="ltr-fair" style="margin-top:18px"><h3 style="margin:0 0 6px">Fairer scoreboard</h3>' +
+      '<p class="why">Same lists and real closing prices, measured four ways, plus two tracked labels that do not change the Act list.</p>' +
+      '<div class="ltr-tabs ltr-views" role="tablist" style="margin-bottom:6px">' + VIEWS.map(function (p) { return btn("data-view", p[0], p[1], v === p[0]); }).join("") + "</div>" +
+      '<div class="ltr-tabs ltr-fgrp" role="tablist" style="margin-bottom:6px">' + ["topTier", "act", "topExCyc", "actConfirmed"].map(function (k) { return btn("data-fgrp", k, GLABEL[k], fg === k); }).join("") + "</div>" +
+      (take ? "<p><b>" + esc(take) + "</b></p>" : "") +
+      fairTable(D, fg, v) +
+      '<details open><summary>Side by side at 20 trading days</summary>' + fairCompare(D, v) + "</details>" +
+      '<details><summary>Learn more: what these views mean</summary><ul>' + VIEWS.map(function (p) { return "<li><b>" + p[1] + ":</b> " + esc(D.fair.views[p[0]]) + "</li>"; }).join("") +
+      "<li>" + esc(D.fair.rows.topExCyc) + "</li><li>" + esc(D.fair.rows.actConfirmed) + "</li><li>" + esc(D.fair.rows.early) + "</li></ul></details></div>";
+  }
   function render(D, grp) {
     grp = grp || "topTier";
     var S20 = D.summary[grp]["20"], S5 = D.summary[grp]["5"];
@@ -61,6 +102,7 @@
       table(D, grp) +
       '<p class="why">Beat SPY = share of picks that did better than SPY. Avg vs SPY = average pick return minus SPY over the same days. Best and Worst are vs SPY. Sample = picks counted; a name on the list several days counts each day.</p>' +
       '<details><summary>Each list by date</summary>' + byDate(D, grp) + "</details>" +
+      fairHtml(D, grp) +
       '<details><summary>Learn more: how this is measured</summary><ul>' + D.method.map(function (m) { return "<li>" + esc(m) + "</li>"; }).join("") + "</ul><p class=\"why\">" + esc(D.priceSource) + "</p></details>" +
       "</section>";
   }
@@ -75,8 +117,18 @@
       app.appendChild(holder.firstChild);
       var sec = document.getElementById("list-track-record");
       sec.addEventListener("click", function (e) {
+        var fb = e.target.closest("button[data-view], button[data-fgrp]");
+        if (fb) {
+          if (fb.hasAttribute("data-view")) VIEW = fb.getAttribute("data-view"); else FGRP = fb.getAttribute("data-fgrp");
+          var on = sec.querySelector("button[data-grp].is-on");
+          var t2 = document.createElement("div");
+          t2.innerHTML = render(D, on ? on.getAttribute("data-grp") : "topTier");
+          sec.replaceWith(t2.firstChild);
+          return;
+        }
         var b = e.target.closest("button[data-grp]");
         if (!b) return;
+        FGRP = null;
         var tmp = document.createElement("div");
         tmp.innerHTML = render(D, b.getAttribute("data-grp"));
         sec.replaceWith(tmp.firstChild);
