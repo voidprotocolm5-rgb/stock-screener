@@ -36,9 +36,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -82,7 +82,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -128,9 +128,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 71.7,
+    "underlying": 69.75,
     "trigger": null
    }
   },
@@ -167,7 +167,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -213,9 +213,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 198.96,
+    "underlying": 193.98,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-11"
@@ -255,9 +255,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 81.6,
+    "underlying": 79.35,
     "trigger": {
      "kind": "stop",
      "date": "2026-11-23"
@@ -304,9 +304,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -350,7 +350,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -396,9 +396,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 339.45,
+    "underlying": 328.76,
     "trigger": null
    }
   },
@@ -442,9 +442,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 106.15,
+    "underlying": 104.73,
     "trigger": null
    }
   },
@@ -488,9 +488,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 433.32,
+    "underlying": 423.26,
     "trigger": null
    }
   },
@@ -534,9 +534,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 254.32,
+    "underlying": 254.63,
     "trigger": null
    }
   },
@@ -580,9 +580,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -629,9 +629,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -678,9 +678,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -727,9 +727,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -776,9 +776,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-11-18"
@@ -825,9 +825,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-11-18"
@@ -874,9 +874,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.85,
+    "underlying": 93.92,
     "trigger": null
    }
   },
@@ -920,9 +920,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 90.54,
+    "underlying": 85.51,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -969,9 +969,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-11-18"
@@ -1018,9 +1018,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -1060,9 +1060,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 31.68,
+    "underlying": 31.24,
     "trigger": null
    }
   },
@@ -1099,7 +1099,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -1145,9 +1145,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -1191,7 +1191,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -1237,9 +1237,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 433.32,
+    "underlying": 423.26,
     "trigger": null
    }
   },
@@ -1283,9 +1283,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 254.32,
+    "underlying": 254.63,
     "trigger": null
    }
   },
@@ -1322,9 +1322,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 44.87,
+    "underlying": 41.83,
     "trigger": null
    }
   },
@@ -1368,9 +1368,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -1417,9 +1417,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": null
    }
   },
@@ -1463,9 +1463,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-11-18"
@@ -1512,9 +1512,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -1561,9 +1561,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-11-18"
@@ -1610,9 +1610,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -1659,9 +1659,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 151.66,
+    "underlying": 160.77,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -1708,9 +1708,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-11-18"
@@ -1750,9 +1750,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 106.15,
+    "underlying": 104.73,
     "trigger": null
    }
   },
@@ -1789,9 +1789,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 31.68,
+    "underlying": 31.24,
     "trigger": null
    }
   },
@@ -1828,9 +1828,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -1874,9 +1874,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 339.45,
+    "underlying": 328.76,
     "trigger": null
    }
   },
@@ -1920,9 +1920,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 254.32,
+    "underlying": 254.63,
     "trigger": null
    }
   },
@@ -1966,9 +1966,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -2012,9 +2012,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -2061,9 +2061,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -2110,9 +2110,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -2159,9 +2159,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -2208,9 +2208,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -2257,9 +2257,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -2306,9 +2306,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 151.66,
+    "underlying": 160.77,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -2355,9 +2355,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 167.78,
+    "underlying": 161.55,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -2404,9 +2404,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -2450,9 +2450,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 339.45,
+    "underlying": 328.76,
     "trigger": null
    }
   },
@@ -2496,9 +2496,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 433.32,
+    "underlying": 423.26,
     "trigger": null
    }
   },
@@ -2535,9 +2535,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 22.52,
+    "underlying": null,
     "trigger": null
    }
   },
@@ -2581,9 +2581,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 254.32,
+    "underlying": 254.63,
     "trigger": null
    }
   },
@@ -2627,9 +2627,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": null
    }
   },
@@ -2673,9 +2673,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -2722,9 +2722,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -2771,9 +2771,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": null
    }
   },
@@ -2817,9 +2817,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -2866,9 +2866,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.85,
+    "underlying": 93.92,
     "trigger": {
      "kind": "target",
      "date": "2026-11-20"
@@ -2915,9 +2915,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": null
    }
   },
@@ -2961,9 +2961,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 63.44,
+    "underlying": 63.65,
     "trigger": {
      "kind": "target",
      "date": "2026-11-19"
@@ -3003,9 +3003,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -3049,7 +3049,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -3095,9 +3095,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -3141,9 +3141,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 339.45,
+    "underlying": 328.76,
     "trigger": null
    }
   },
@@ -3187,9 +3187,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 106.15,
+    "underlying": 104.73,
     "trigger": null
    }
   },
@@ -3226,9 +3226,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 22.52,
+    "underlying": null,
     "trigger": null
    }
   },
@@ -3272,9 +3272,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 433.32,
+    "underlying": 423.26,
     "trigger": null
    }
   },
@@ -3318,9 +3318,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 44.87,
+    "underlying": 41.83,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-10"
@@ -3367,9 +3367,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 168.07,
+    "underlying": 161.85,
     "trigger": null
    }
   },
@@ -3413,9 +3413,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 179.9,
+    "underlying": 175.65,
     "trigger": null
    }
   },
@@ -3459,9 +3459,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.67,
+    "underlying": 93.5,
     "trigger": null
    }
   },
@@ -3505,9 +3505,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -3551,9 +3551,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-11-24"
@@ -3600,9 +3600,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-01"
@@ -3649,9 +3649,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 90.54,
+    "underlying": 85.51,
     "trigger": {
      "kind": "target",
      "date": "2026-12-07"
@@ -3698,9 +3698,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": {
      "kind": "target",
      "date": "2026-12-11"
@@ -3747,9 +3747,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-11-24"
@@ -3796,9 +3796,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": null
    }
   },
@@ -3842,9 +3842,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": {
      "kind": "target",
      "date": "2026-12-07"
@@ -3891,9 +3891,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.85,
+    "underlying": 93.92,
     "trigger": null
    }
   },
@@ -3937,9 +3937,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -3979,9 +3979,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -4018,9 +4018,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 49.51,
+    "underlying": 47.22,
     "trigger": null
    }
   },
@@ -4057,7 +4057,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -4096,9 +4096,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 51.85,
+    "underlying": 49.46,
     "trigger": null
    }
   },
@@ -4142,9 +4142,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -4188,9 +4188,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 339.45,
+    "underlying": 328.76,
     "trigger": null
    }
   },
@@ -4234,9 +4234,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 254.17,
+    "underlying": 251.24,
     "trigger": null
    }
   },
@@ -4280,9 +4280,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 103.91,
+    "underlying": null,
     "trigger": null
    }
   },
@@ -4319,9 +4319,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 106.15,
+    "underlying": 104.73,
     "trigger": null
    }
   },
@@ -4365,9 +4365,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 433.32,
+    "underlying": 423.26,
     "trigger": null
    }
   },
@@ -4404,7 +4404,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -4443,9 +4443,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 44.87,
+    "underlying": 41.83,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-10"
@@ -4492,9 +4492,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 71.18,
+    "underlying": 70.23,
     "trigger": null
    }
   },
@@ -4538,9 +4538,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 168.07,
+    "underlying": 161.85,
     "trigger": null
    }
   },
@@ -4584,7 +4584,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -4630,9 +4630,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -4676,9 +4676,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -4725,9 +4725,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-01"
@@ -4774,9 +4774,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 90.54,
+    "underlying": 85.51,
     "trigger": {
      "kind": "target",
      "date": "2026-12-08"
@@ -4823,9 +4823,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -4872,9 +4872,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": null
    }
   },
@@ -4918,9 +4918,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-01"
@@ -4967,9 +4967,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.85,
+    "underlying": 93.92,
     "trigger": null
    }
   },
@@ -5013,10 +5013,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
-    "trigger": null
+    "underlying": 121.45,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -5059,9 +5062,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -5101,9 +5104,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -5140,7 +5143,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -5186,9 +5189,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 339.45,
+    "underlying": 328.76,
     "trigger": null
    }
   },
@@ -5232,9 +5235,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 254.17,
+    "underlying": 251.24,
     "trigger": null
    }
   },
@@ -5278,9 +5281,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 106.15,
+    "underlying": 104.73,
     "trigger": null
    }
   },
@@ -5324,9 +5327,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 433.32,
+    "underlying": 423.26,
     "trigger": null
    }
   },
@@ -5363,7 +5366,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -5402,9 +5405,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 71.18,
+    "underlying": 70.23,
     "trigger": null
    }
   },
@@ -5448,9 +5451,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 168.07,
+    "underlying": 161.85,
     "trigger": null
    }
   },
@@ -5487,9 +5490,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 19.32,
+    "underlying": 18.79,
     "trigger": null
    }
   },
@@ -5533,7 +5536,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -5572,10 +5575,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 28.92,
-    "trigger": null
+    "underlying": 26.88,
+    "trigger": {
+     "kind": "stop",
+     "date": "2026-12-15"
+    }
    }
   },
   {
@@ -5618,9 +5624,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": null
    }
   },
@@ -5664,9 +5670,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": null
    }
   },
@@ -5710,9 +5716,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 90.54,
+    "underlying": 85.51,
     "trigger": null
    }
   },
@@ -5756,9 +5762,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": null
    }
   },
@@ -5802,9 +5808,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": null
    }
   },
@@ -5848,9 +5854,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 151.66,
+    "underlying": 160.77,
     "trigger": null
    }
   },
@@ -5894,9 +5900,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": null
    }
   },
@@ -5940,9 +5946,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.85,
+    "underlying": 93.92,
     "trigger": null
    }
   },
@@ -5986,10 +5992,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
-    "trigger": null
+    "underlying": 121.45,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -6032,9 +6041,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -6074,9 +6083,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -6113,9 +6122,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 51.85,
+    "underlying": 49.46,
     "trigger": null
    }
   },
@@ -6159,7 +6168,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -6198,7 +6207,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -6244,9 +6253,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 119.61,
+    "underlying": 118.08,
     "trigger": null
    }
   },
@@ -6290,9 +6299,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 186.9,
+    "underlying": 191.18,
     "trigger": null
    }
   },
@@ -6329,7 +6338,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -6375,9 +6384,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 253.16,
+    "underlying": 244.18,
     "trigger": null
    }
   },
@@ -6414,9 +6423,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 12.66,
+    "underlying": 13.15,
     "trigger": null
    }
   },
@@ -6460,9 +6469,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -6506,7 +6515,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -6552,10 +6561,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 85.49,
-    "trigger": null
+    "underlying": 84.12,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-15"
+    }
    }
   },
   {
@@ -6598,9 +6610,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -6644,9 +6656,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": null
    }
   },
@@ -6690,9 +6702,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -6739,9 +6751,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -6788,9 +6800,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": null
    }
   },
@@ -6834,9 +6846,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": null
    }
   },
@@ -6880,9 +6892,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.85,
+    "underlying": 93.92,
     "trigger": null
    }
   },
@@ -6926,9 +6938,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": null
    }
   },
@@ -6972,9 +6984,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": null
    }
   },
@@ -7011,9 +7023,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 51.85,
+    "underlying": 49.46,
     "trigger": null
    }
   },
@@ -7057,7 +7069,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -7103,7 +7115,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -7142,7 +7154,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -7188,9 +7200,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 119.61,
+    "underlying": 118.08,
     "trigger": null
    }
   },
@@ -7234,9 +7246,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 186.9,
+    "underlying": 191.18,
     "trigger": null
    }
   },
@@ -7280,9 +7292,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 198.96,
+    "underlying": 193.98,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-11"
@@ -7322,9 +7334,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 81.6,
+    "underlying": 79.35,
     "trigger": {
      "kind": "stop",
      "date": "2026-12-11"
@@ -7371,9 +7383,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -7417,9 +7429,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 85.49,
+    "underlying": 84.12,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -7466,9 +7478,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -7512,9 +7524,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": null
    }
   },
@@ -7558,9 +7570,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 24.32,
+    "underlying": 23.06,
     "trigger": null
    }
   },
@@ -7604,9 +7616,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -7653,9 +7665,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": null
    }
   },
@@ -7699,9 +7711,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 146.5,
+    "underlying": 152.35,
     "trigger": null
    }
   },
@@ -7745,9 +7757,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -7794,9 +7806,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": null
    }
   },
@@ -7840,10 +7852,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
-    "trigger": null
+    "underlying": 121.45,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -7886,9 +7901,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 186.9,
+    "underlying": 191.18,
     "trigger": null
    }
   },
@@ -7932,7 +7947,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -7978,9 +7993,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 178.03,
+    "underlying": 179.4,
     "trigger": null
    }
   },
@@ -8017,9 +8032,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -8063,7 +8078,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -8102,10 +8117,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 100.0,
-    "trigger": null
+    "underlying": 92.21,
+    "trigger": {
+     "kind": "stop",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -8148,9 +8166,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
     "trigger": null
    }
   },
@@ -8194,9 +8212,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 94.85,
+    "underlying": 93.92,
     "trigger": null
    }
   },
@@ -8240,9 +8258,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 168.16,
+    "underlying": 174.26,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -8282,9 +8300,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 17.55,
+    "underlying": 17.25,
     "trigger": null
    }
   },
@@ -8321,9 +8339,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 31.68,
+    "underlying": 31.24,
     "trigger": null
    }
   },
@@ -8360,9 +8378,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 51.85,
+    "underlying": 49.46,
     "trigger": null
    }
   },
@@ -8406,7 +8424,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -8452,7 +8470,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -8491,9 +8509,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -8530,7 +8548,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -8576,9 +8594,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 107.82,
+    "underlying": 103.73,
     "trigger": null
    }
   },
@@ -8615,7 +8633,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -8661,9 +8679,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 253.16,
+    "underlying": 244.18,
     "trigger": null
    }
   },
@@ -8700,9 +8718,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 12.66,
+    "underlying": 13.15,
     "trigger": null
    }
   },
@@ -8746,9 +8764,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -8788,9 +8806,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 13.21,
+    "underlying": 11.68,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -8837,9 +8855,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": {
      "kind": "target",
      "date": "2026-12-04"
@@ -8886,9 +8904,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 85.49,
+    "underlying": 84.12,
     "trigger": null
    }
   },
@@ -8932,9 +8950,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -8978,9 +8996,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-12-07"
@@ -9027,9 +9045,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 90.54,
+    "underlying": 85.51,
     "trigger": {
      "kind": "target",
      "date": "2026-12-08"
@@ -9076,9 +9094,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 24.32,
+    "underlying": 23.06,
     "trigger": null
    }
   },
@@ -9122,9 +9140,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": null
    }
   },
@@ -9168,10 +9186,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
-    "trigger": null
+    "underlying": 121.45,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -9207,9 +9228,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -9253,7 +9274,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -9299,9 +9320,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 119.61,
+    "underlying": 118.08,
     "trigger": null
    }
   },
@@ -9345,9 +9366,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 186.9,
+    "underlying": 191.18,
     "trigger": null
    }
   },
@@ -9391,9 +9412,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 253.16,
+    "underlying": 244.18,
     "trigger": null
    }
   },
@@ -9437,10 +9458,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 100.0,
-    "trigger": null
+    "underlying": 92.21,
+    "trigger": {
+     "kind": "stop",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -9483,9 +9507,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-12-07"
@@ -9525,9 +9549,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 13.21,
+    "underlying": 11.68,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -9574,10 +9598,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
-    "trigger": null
+    "underlying": 90.44,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-15"
+    }
    }
   },
   {
@@ -9620,9 +9647,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -9666,9 +9693,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 90.54,
+    "underlying": 85.51,
     "trigger": {
      "kind": "target",
      "date": "2026-12-08"
@@ -9715,9 +9742,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 85.49,
+    "underlying": 84.12,
     "trigger": null
    }
   },
@@ -9761,9 +9788,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 24.32,
+    "underlying": 23.06,
     "trigger": null
    }
   },
@@ -9807,10 +9834,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
-    "trigger": null
+    "underlying": 121.45,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -9853,9 +9883,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": null
    }
   },
@@ -9899,9 +9929,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 151.66,
+    "underlying": 160.77,
     "trigger": null
    }
   },
@@ -9945,9 +9975,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 107.82,
+    "underlying": 103.73,
     "trigger": null
    }
   },
@@ -9984,9 +10014,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -10030,9 +10060,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 186.9,
+    "underlying": 191.18,
     "trigger": null
    }
   },
@@ -10076,9 +10106,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 253.16,
+    "underlying": 244.18,
     "trigger": null
    }
   },
@@ -10122,10 +10152,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 100.0,
-    "trigger": null
+    "underlying": 92.21,
+    "trigger": {
+     "kind": "stop",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -10168,9 +10201,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -10214,9 +10247,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 259.16,
+    "underlying": 256.23,
     "trigger": null
    }
   },
@@ -10260,9 +10293,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 184.74,
+    "underlying": 180.97,
     "trigger": null
    }
   },
@@ -10306,9 +10339,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": {
      "kind": "target",
      "date": "2026-12-11"
@@ -10348,9 +10381,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 13.21,
+    "underlying": 11.68,
     "trigger": {
      "kind": "target",
      "date": "2026-12-10"
@@ -10397,9 +10430,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 90.54,
+    "underlying": 85.51,
     "trigger": {
      "kind": "target",
      "date": "2026-12-08"
@@ -10446,9 +10479,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -10492,9 +10525,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": null
    }
   },
@@ -10538,9 +10571,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 85.49,
+    "underlying": 84.12,
     "trigger": null
    }
   },
@@ -10584,10 +10617,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
-    "trigger": null
+    "underlying": 121.45,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -10630,9 +10666,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 179.71,
+    "underlying": 174.27,
     "trigger": null
    }
   },
@@ -10676,9 +10712,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 97.98,
+    "underlying": 108.45,
     "trigger": null
    }
   },
@@ -10722,9 +10758,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 67.85,
+    "underlying": 64.91,
     "trigger": null
    }
   },
@@ -10761,9 +10797,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 76.53,
+    "underlying": 75.63,
     "trigger": null
    }
   },
@@ -10800,7 +10836,7 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
     "underlying": null,
     "trigger": null
@@ -10846,9 +10882,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 446.23,
+    "underlying": 433.71,
     "trigger": null
    }
   },
@@ -10892,9 +10928,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 186.9,
+    "underlying": 191.18,
     "trigger": null
    }
   },
@@ -10938,9 +10974,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 178.03,
+    "underlying": 179.4,
     "trigger": null
    }
   },
@@ -10984,9 +11020,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
+    "underlying": 57.53,
     "trigger": null
    }
   },
@@ -11023,9 +11059,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 13.21,
+    "underlying": 11.68,
     "trigger": {
      "kind": "target",
      "date": "2026-12-11"
@@ -11072,9 +11108,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -11118,9 +11154,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 85.49,
+    "underlying": 84.12,
     "trigger": null
    }
   },
@@ -11164,9 +11200,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": null
    }
   },
@@ -11210,9 +11246,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 24.32,
+    "underlying": 23.06,
     "trigger": null
    }
   },
@@ -11256,9 +11292,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
+    "underlying": 76.95,
     "trigger": {
      "kind": "target",
      "date": "2026-12-11"
@@ -11305,9 +11341,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 54.04,
+    "underlying": 51.92,
     "trigger": null
    }
   },
@@ -11351,9 +11387,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": null
    }
   },
@@ -11397,9 +11433,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 151.66,
+    "underlying": 160.77,
     "trigger": null
    }
   },
@@ -11443,10 +11479,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 100.0,
-    "trigger": null
+    "underlying": 92.21,
+    "trigger": {
+     "kind": "stop",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -11482,9 +11521,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 17.91,
+    "underlying": 17.35,
     "trigger": null
    }
   },
@@ -11528,9 +11567,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 189.8,
+    "underlying": 183.3,
     "trigger": null
    }
   },
@@ -11574,9 +11613,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 184.74,
+    "underlying": 180.97,
     "trigger": null
    }
   },
@@ -11620,9 +11659,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 176.27,
+    "underlying": 171.06,
     "trigger": null
    }
   },
@@ -11666,10 +11705,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 61.53,
-    "trigger": null
+    "underlying": 57.53,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -11705,10 +11747,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 13.21,
-    "trigger": null
+    "underlying": 11.68,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-14"
+    }
    }
   },
   {
@@ -11751,9 +11796,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 84.9,
+    "underlying": 86.3,
     "trigger": null
    }
   },
@@ -11797,9 +11842,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 85.49,
+    "underlying": 84.12,
     "trigger": null
    }
   },
@@ -11843,9 +11888,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 24.32,
+    "underlying": 23.06,
     "trigger": null
    }
   },
@@ -11889,9 +11934,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 125.65,
+    "underlying": 121.45,
     "trigger": null
    }
   },
@@ -11935,10 +11980,13 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 77.82,
-    "trigger": null
+    "underlying": 76.95,
+    "trigger": {
+     "kind": "target",
+     "date": "2026-12-15"
+    }
    }
   },
   {
@@ -11981,9 +12029,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 72.19,
+    "underlying": 70.53,
     "trigger": null
    }
   },
@@ -12027,9 +12075,9 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 99.32,
+    "underlying": 90.44,
     "trigger": null
    }
   },
@@ -12066,13 +12114,820 @@
    "status": "open",
    "final": null,
    "last": {
-    "date": "2026-12-11",
+    "date": "2026-12-15",
     "retPct": null,
-    "underlying": 21.74,
+    "underlying": 21.34,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|CXW|call|CXW Jan 15 '27 $29 C",
+   "date": "2026-12-15",
+   "t": "CXW",
+   "name": "CoreCivic, Inc.",
+   "side": "call",
+   "contract": "CXW Jan 15 '27 $29 C",
+   "structure": "outright",
+   "setup": "20-day reclaim or 50-day failure test (B3)",
+   "setupType": "20-day reclaim or 50-day failure test",
+   "entryUnderlying": 31.11,
+   "entryPremium": 3.18,
+   "cost": 318,
+   "quoteTime": "2026-12-15T09:42-06:00",
+   "legs": [
+    {
+     "sym": "CXW270115C00029000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 29.0,
+     "entryMid": 3.17
+    }
+   ],
+   "stopLevel": 28.19,
+   "target": 36.55,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 73,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 31.24,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|FOXA|call|FOXA Jan 15 '27 $70 C / Jan 15 '27 $75 C",
+   "date": "2026-12-15",
+   "t": "FOXA",
+   "name": "Fox Corporation Class A",
+   "side": "call",
+   "contract": "FOXA Jan 15 '27 $70 C / Jan 15 '27 $75 C",
+   "structure": "debit spread",
+   "setup": "Pullback to 20-day or base breakout (B1/B4)",
+   "setupType": "Pullback or base breakout",
+   "entryUnderlying": 70.22,
+   "entryPremium": 1.8,
+   "cost": 180,
+   "quoteTime": "2026-12-15T09:43-06:00",
+   "legs": [
+    {
+     "sym": "FOXA270115C00070000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 70.0,
+     "entryMid": 2.88
+    },
+    {
+     "sym": "FOXA270115C00075000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 75.0,
+     "entryMid": 1.07
+    }
+   ],
+   "stopLevel": 61.83,
+   "target": 77.4,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 63,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 70.23,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|ABNB|call|ABNB Jan 15 '27 $180 C / Jan 15 '27 $190 C",
+   "date": "2026-12-15",
+   "t": "ABNB",
+   "name": "Airbnb, Inc. Class A",
+   "side": "call",
+   "contract": "ABNB Jan 15 '27 $180 C / Jan 15 '27 $190 C",
+   "structure": "debit spread",
+   "setup": "Pullback to 20-day or base breakout (B1/B4)",
+   "setupType": "Pullback or base breakout",
+   "entryUnderlying": 183.55,
+   "entryPremium": 4.9,
+   "cost": 490,
+   "quoteTime": "2026-12-15T09:43-06:00",
+   "legs": [
+    {
+     "sym": "ABNB270115C00180000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 180.0,
+     "entryMid": 9.95
+    },
+    {
+     "sym": "ABNB270115C00190000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 190.0,
+     "entryMid": 5.05
+    }
+   ],
+   "stopLevel": 164.58,
+   "target": 206.32,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 62,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 183.3,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|ANF|call|ANF Jan 15 '27 $180 C / Jan 15 '27 $185 C",
+   "date": "2026-12-15",
+   "t": "ANF",
+   "name": "Abercrombie & Fitch Co. Class A",
+   "side": "call",
+   "contract": "ANF Jan 15 '27 $180 C / Jan 15 '27 $185 C",
+   "structure": "debit spread",
+   "setup": "Pullback to 20-day or base breakout (B1/B4)",
+   "setupType": "Pullback or base breakout",
+   "entryUnderlying": 181.04,
+   "entryPremium": 2.45,
+   "cost": 245,
+   "quoteTime": "2026-12-15T09:43-06:00",
+   "legs": [
+    {
+     "sym": "ANF270115C00180000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 180.0,
+     "entryMid": 11.55
+    },
+    {
+     "sym": "ANF270115C00185000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 185.0,
+     "entryMid": 9.1
+    }
+   ],
+   "stopLevel": 134.24,
+   "target": 228.02,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 62,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 180.97,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|FTNT|call|FTNT Jan 15 '27 $170 C / Jan 15 '27 $175 C",
+   "date": "2026-12-15",
+   "t": "FTNT",
+   "name": "Fortinet, Inc.",
+   "side": "call",
+   "contract": "FTNT Jan 15 '27 $170 C / Jan 15 '27 $175 C",
+   "structure": "debit spread",
+   "setup": "Pullback to 20-day or base breakout (B1/B4)",
+   "setupType": "Pullback or base breakout",
+   "entryUnderlying": 171.27,
+   "entryPremium": 2.18,
+   "cost": 218,
+   "quoteTime": "2026-12-15T09:43-06:00",
+   "legs": [
+    {
+     "sym": "FTNT270115C00170000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 170.0,
+     "entryMid": 11.68
+    },
+    {
+     "sym": "FTNT270115C00175000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 175.0,
+     "entryMid": 9.5
+    }
+   ],
+   "stopLevel": 117.8,
+   "target": 218.06,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 61,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 171.06,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|BEKE|call|BEKE Jan 15 '27 $18 C",
+   "date": "2026-12-15",
+   "t": "BEKE",
+   "name": "KE Holdings, Inc. Sponsored ADR Class A",
+   "side": "call",
+   "contract": "BEKE Jan 15 '27 $18 C",
+   "structure": "outright",
+   "setup": "Pullback to 20-day or base breakout (B1/B4)",
+   "setupType": "Pullback or base breakout",
+   "entryUnderlying": 18.79,
+   "entryPremium": 3.68,
+   "cost": 368,
+   "quoteTime": "2026-12-15T09:44-06:00",
+   "legs": [
+    {
+     "sym": "BEKE270115C00018000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 18.0,
+     "entryMid": 1.23
+    }
+   ],
+   "stopLevel": 17.6,
+   "target": 20.26,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 60,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 18.79,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|V|call|V Jan 15 '27 $425 C / Jan 15 '27 $430 C",
+   "date": "2026-12-15",
+   "t": "V",
+   "name": "Visa Inc. Class A",
+   "side": "call",
+   "contract": "V Jan 15 '27 $425 C / Jan 15 '27 $430 C",
+   "structure": "debit spread",
+   "setup": "20-day reclaim or 50-day failure test (B3)",
+   "setupType": "20-day reclaim or 50-day failure test",
+   "entryUnderlying": 424.12,
+   "entryPremium": 2.5,
+   "cost": 250,
+   "quoteTime": "2026-12-15T09:44-06:00",
+   "legs": [
+    {
+     "sym": "V270115C00425000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 425.0,
+     "entryMid": 11.7
+    },
+    {
+     "sym": "V270115C00430000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 430.0,
+     "entryMid": 9.2
+    }
+   ],
+   "stopLevel": 398.84,
+   "target": 464.87,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 59,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 423.26,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|TGT|call|TGT Jan 15 '27 $160 C / Jan 15 '27 $165 C",
+   "date": "2026-12-15",
+   "t": "TGT",
+   "name": "Target Corporation",
+   "side": "call",
+   "contract": "TGT Jan 15 '27 $160 C / Jan 15 '27 $165 C",
+   "structure": "debit spread",
+   "setup": "20-day reclaim or 50-day failure test (B3)",
+   "setupType": "20-day reclaim or 50-day failure test",
+   "entryUnderlying": 162.3,
+   "entryPremium": 2.65,
+   "cost": 265,
+   "quoteTime": "2026-12-15T09:44-06:00",
+   "legs": [
+    {
+     "sym": "TGT270115C00160000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 160.0,
+     "entryMid": 7.8
+    },
+    {
+     "sym": "TGT270115C00165000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 165.0,
+     "entryMid": 5.15
+    }
+   ],
+   "stopLevel": 154.95,
+   "target": 180.86,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 58,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 161.85,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|HIMS|put|HIMS Jan 15 '27 $13 P",
+   "date": "2026-12-15",
+   "t": "HIMS",
+   "name": "Hims & Hers Health, Inc. Class A",
+   "side": "put",
+   "contract": "HIMS Jan 15 '27 $13 P",
+   "structure": "outright",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 11.74,
+   "entryPremium": 3.69,
+   "cost": 369,
+   "quoteTime": "2026-12-15T09:44-06:00",
+   "legs": [
+    {
+     "sym": "HIMS270115P00013000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 13.0,
+     "entryMid": 1.84
+    }
+   ],
+   "stopLevel": 13.79,
+   "target": 11.62,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 22,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 11.68,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|CRDO|put|CRDO Jan 15 '27 $90 P / Jan 15 '27 $85 P",
+   "date": "2026-12-15",
+   "t": "CRDO",
+   "name": "Credo Technology Group Holding Ltd.",
+   "side": "put",
+   "contract": "CRDO Jan 15 '27 $90 P / Jan 15 '27 $85 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 85.93,
+   "entryPremium": 2.85,
+   "cost": 285,
+   "quoteTime": "2026-12-15T09:45-06:00",
+   "legs": [
+    {
+     "sym": "CRDO270115P00090000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 90.0,
+     "entryMid": 11.4
+    },
+    {
+     "sym": "CRDO270115P00085000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 85.0,
+     "entryMid": 8.55
+    }
+   ],
+   "stopLevel": 99.49,
+   "target": 44.63,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 56,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 85.51,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|NBIS|put|NBIS Jan 15 '27 $95 P / Jan 15 '27 $85 P",
+   "date": "2026-12-15",
+   "t": "NBIS",
+   "name": "Nebius Group N.V. Class A",
+   "side": "put",
+   "contract": "NBIS Jan 15 '27 $95 P / Jan 15 '27 $85 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 86.07,
+   "entryPremium": 5.75,
+   "cost": 575,
+   "quoteTime": "2026-12-15T09:44-06:00",
+   "legs": [
+    {
+     "sym": "NBIS270115P00095000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 95.0,
+     "entryMid": 16.65
+    },
+    {
+     "sym": "NBIS270115P00085000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 85.0,
+     "entryMid": 10.9
+    }
+   ],
+   "stopLevel": 100.26,
+   "target": 73.52,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 30,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 86.3,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|ASTS|put|ASTS Jan 15 '27 $25 P / Jan 15 '27 $17.5 P",
+   "date": "2026-12-15",
+   "t": "ASTS",
+   "name": "AST SpaceMobile, Inc. Class A",
+   "side": "put",
+   "contract": "ASTS Jan 15 '27 $25 P / Jan 15 '27 $17.5 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 23.14,
+   "entryPremium": 3.18,
+   "cost": 318,
+   "quoteTime": "2026-12-15T09:44-06:00",
+   "legs": [
+    {
+     "sym": "ASTS270115P00025000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 25.0,
+     "entryMid": 3.88
+    },
+    {
+     "sym": "ASTS270115P00017500",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 17.5,
+     "entryMid": 0.69
+    }
+   ],
+   "stopLevel": 26.61,
+   "target": 15.96,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 19,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 23.06,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|SNDK|put|SNDK Jan 15 '27 $88.75 P / Jan 15 '27 $81.25 P",
+   "date": "2026-12-15",
+   "t": "SNDK",
+   "name": "Sandisk Corporation",
+   "side": "put",
+   "contract": "SNDK Jan 15 '27 $88.75 P / Jan 15 '27 $81.25 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 20-day or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 84.2,
+   "entryPremium": 3.75,
+   "cost": 375,
+   "quoteTime": "2026-12-15T09:45-06:00",
+   "legs": [
+    {
+     "sym": "SNDK270115P00088750",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 88.75,
+     "entryMid": 12.25
+    },
+    {
+     "sym": "SNDK270115P00081250",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 81.25,
+     "entryMid": 8.5
+    }
+   ],
+   "stopLevel": 98.27,
+   "target": 67.02,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 79,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 84.12,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|COIN|put|COIN Jan 15 '27 $95 P / Jan 15 '27 $90 P",
+   "date": "2026-12-15",
+   "t": "COIN",
+   "name": "Coinbase Global, Inc. Class A",
+   "side": "put",
+   "contract": "COIN Jan 15 '27 $95 P / Jan 15 '27 $90 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 91.0,
+   "entryPremium": 2.62,
+   "cost": 262,
+   "quoteTime": "2026-12-15T09:45-06:00",
+   "legs": [
+    {
+     "sym": "COIN270115P00095000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 95.0,
+     "entryMid": 10.5
+    },
+    {
+     "sym": "COIN270115P00090000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 90.0,
+     "entryMid": 7.88
+    }
+   ],
+   "stopLevel": 104.12,
+   "target": 90.32,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 27,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 90.44,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|NOW|put|NOW Jan 15 '27 $82 P / Jan 15 '27 $74 P",
+   "date": "2026-12-15",
+   "t": "NOW",
+   "name": "ServiceNow, Inc.",
+   "side": "put",
+   "contract": "NOW Jan 15 '27 $82 P / Jan 15 '27 $74 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 76.89,
+   "entryPremium": 3.95,
+   "cost": 395,
+   "quoteTime": "2026-12-15T09:45-06:00",
+   "legs": [
+    {
+     "sym": "NOW270115P00082000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 82.0,
+     "entryMid": 7.22
+    },
+    {
+     "sym": "NOW270115P00074000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 74.0,
+     "entryMid": 3.27
+    }
+   ],
+   "stopLevel": 82.63,
+   "target": 55.75,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 38,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 76.95,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|CRWV|put|CRWV Jan 15 '27 $45 P / Jan 15 '27 $37.5 P",
+   "date": "2026-12-15",
+   "t": "CRWV",
+   "name": "CoreWeave, Inc. Class A",
+   "side": "put",
+   "contract": "CRWV Jan 15 '27 $45 P / Jan 15 '27 $37.5 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 41.21,
+   "entryPremium": 3.9,
+   "cost": 390,
+   "quoteTime": "2026-12-15T09:45-06:00",
+   "legs": [
+    {
+     "sym": "CRWV270115P00045000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 45.0,
+     "entryMid": 7.45
+    },
+    {
+     "sym": "CRWV270115P00037500",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 37.5,
+     "entryMid": 3.55
+    }
+   ],
+   "stopLevel": 47.8,
+   "target": 37.4,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 16,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 40.98,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|LRCX|put|LRCX Jan 15 '27 $180 P / Jan 15 '27 $175 P",
+   "date": "2026-12-15",
+   "t": "LRCX",
+   "name": "Lam Research Corporation",
+   "side": "put",
+   "contract": "LRCX Jan 15 '27 $180 P / Jan 15 '27 $175 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 173.88,
+   "entryPremium": 2.55,
+   "cost": 255,
+   "quoteTime": "2026-12-15T09:45-06:00",
+   "legs": [
+    {
+     "sym": "LRCX270115P00180000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 180.0,
+     "entryMid": 17.25
+    },
+    {
+     "sym": "LRCX270115P00175000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 175.0,
+     "entryMid": 14.7
+    }
+   ],
+   "stopLevel": 192.28,
+   "target": 152.9,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 55,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 174.27,
+    "trigger": null
+   }
+  },
+  {
+   "id": "2026-12-15|CRM|put|CRM Jan 15 '27 $165 P / Jan 15 '27 $160 P",
+   "date": "2026-12-15",
+   "t": "CRM",
+   "name": "Salesforce, Inc.",
+   "side": "put",
+   "contract": "CRM Jan 15 '27 $165 P / Jan 15 '27 $160 P",
+   "structure": "debit spread",
+   "setup": "Failed bounce at the 3-day high or breakdown (B3)",
+   "setupType": "Failed bounce or breakdown",
+   "entryUnderlying": 161.47,
+   "entryPremium": 2.5,
+   "cost": 250,
+   "quoteTime": "2026-12-15T09:46-06:00",
+   "legs": [
+    {
+     "sym": "CRM270115P00165000",
+     "action": "buy",
+     "exp": "2027-01-15",
+     "strike": 165.0,
+     "entryMid": 9.12
+    },
+    {
+     "sym": "CRM270115P00160000",
+     "action": "sell",
+     "exp": "2027-01-15",
+     "strike": 160.0,
+     "entryMid": 6.62
+    }
+   ],
+   "stopLevel": 173.51,
+   "target": 146.06,
+   "stopPct": -35,
+   "tp1Pct": 35,
+   "exitBy": "2026-12-24",
+   "score": 51,
+   "marks": [],
+   "status": "open",
+   "final": null,
+   "last": {
+    "date": "2026-12-15",
+    "retPct": null,
+    "underlying": 161.55,
     "trigger": null
    }
   }
  ],
- "updatedAt": "2026-12-11T09:43:06-06:00",
- "dataAsOf": "2026-12-11"
+ "updatedAt": "2026-12-15T09:46:43-06:00",
+ "dataAsOf": "2026-12-15"
 }
