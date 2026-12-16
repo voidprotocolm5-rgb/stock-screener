@@ -2,9 +2,9 @@
 window.BOOKS_ALIGN = {
   "id": "books-align",
   "version": "1.0",
-  "generatedAt": "2026-12-15T09:26:10-06:00",
+  "generatedAt": "2026-12-16T12:28:10-06:00",
   "disclaimer": "Research organizer only — not investment advice. Book labels are Finviz-pack proxies; no PEG/FCF/IV/VAP/chart data invented.",
-  "boardTickerCount": 458,
+  "boardTickerCount": 452,
   "books": {
     "lynch": {
       "label": "Lynch",
@@ -110,9 +110,9 @@ window.BOOKS_ALIGN = {
   ],
   "counts": {
     "lynch": 61,
-    "chan": 35,
-    "mayer100": 5,
-    "booksAlign": 67
+    "chan": 34,
+    "mayer100": 8,
+    "booksAlign": 68
   },
   "tickers": {
     "ADMA": {
@@ -133,11 +133,25 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
+    "AMTM": {
+      "books": [
+        {
+          "id": "lynch",
+          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+        },
+        {
+          "id": "chan",
+          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
+        }
+      ],
+      "booksAlign": true
+    },
     "ANET": {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
+          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen. Quality-gate sample (Lynch GARP, 2026-09-30): pass.",
+          "note": "gate:pass"
         },
         {
           "id": "chan",
@@ -160,20 +174,6 @@ window.BOOKS_ALIGN = {
         {
           "id": "lynch",
           "why": "Finviz pack: Cyclical Quality → Lynch category screen."
-        }
-      ],
-      "booksAlign": true
-    },
-    "AZN": {
-      "books": [
-        {
-          "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality, Cyclical Quality → Lynch category screen. Quality-gate sample (Lynch GARP, 2026-09-30): pass.",
-          "note": "gate:pass"
-        },
-        {
-          "id": "chan",
-          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
         }
       ],
       "booksAlign": true
@@ -237,11 +237,11 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "COLM": {
+    "CTS": {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+          "why": "Finviz pack: Lynch Fast Grower GARP → Lynch category screen."
         }
       ],
       "booksAlign": true
@@ -259,6 +259,19 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
+    "DIS": {
+      "books": [
+        {
+          "id": "lynch",
+          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+        },
+        {
+          "id": "chan",
+          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
+        }
+      ],
+      "booksAlign": true
+    },
     "EMBJ": {
       "books": [
         {
@@ -268,11 +281,11 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "EPAM": {
+    "ENSG": {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+          "why": "Finviz pack: Lynch Fast Grower GARP → Lynch category screen."
         }
       ],
       "booksAlign": true
@@ -306,19 +319,6 @@ window.BOOKS_ALIGN = {
         {
           "id": "lynch",
           "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
-        },
-        {
-          "id": "chan",
-          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
-        }
-      ],
-      "booksAlign": true
-    },
-    "FLS": {
-      "books": [
-        {
-          "id": "lynch",
-          "why": "Finviz pack: Stalwart Quality, Cyclical Quality → Lynch category screen."
         },
         {
           "id": "chan",
@@ -386,7 +386,8 @@ window.BOOKS_ALIGN = {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality, Cyclical Quality → Lynch category screen."
+          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality, Cyclical Quality → Lynch category screen. Quality-gate sample (Lynch GARP, 2026-09-30): pass.",
+          "note": "gate:pass"
         },
         {
           "id": "chan",
@@ -399,11 +400,20 @@ window.BOOKS_ALIGN = {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Stalwart Quality → Lynch category screen."
+          "why": "Finviz pack: Stalwart Quality, Cyclical Quality → Lynch category screen."
         },
         {
           "id": "chan",
           "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
+        }
+      ],
+      "booksAlign": true
+    },
+    "GDYN": {
+      "books": [
+        {
+          "id": "mayer100",
+          "why": "Finviz pack: Micro Insider Compounders → Mayer owner-operator / skin-in-the-game theme (Bookey summary source)."
         }
       ],
       "booksAlign": true
@@ -439,12 +449,28 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "IA": {
+    "HRMY": {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP → Lynch category screen. Quality-gate sample (Lynch GARP, 2026-09-30): pass.",
-          "note": "gate:pass"
+          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+        }
+      ],
+      "booksAlign": true
+    },
+    "IBN": {
+      "books": [
+        {
+          "id": "lynch",
+          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
+        },
+        {
+          "id": "chan",
+          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
+        },
+        {
+          "id": "mayer100",
+          "why": "Finviz pack: Hidden Gem Low-Inst + 4 packs → Mayer underfollowed / lesser-known compounder theme (Bookey summary source)."
         }
       ],
       "booksAlign": true
@@ -455,24 +481,6 @@ window.BOOKS_ALIGN = {
           "id": "lynch",
           "why": "Finviz pack: Stalwart Quality, Cyclical Quality → Lynch category screen."
         },
-        {
-          "id": "chan",
-          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
-        }
-      ],
-      "booksAlign": true
-    },
-    "INFY": {
-      "books": [
-        {
-          "id": "lynch",
-          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
-        }
-      ],
-      "booksAlign": true
-    },
-    "IOT": {
-      "books": [
         {
           "id": "chan",
           "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
@@ -515,11 +523,15 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "MMS": {
+    "MPWR": {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
+        },
+        {
+          "id": "chan",
+          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
         }
       ],
       "booksAlign": true
@@ -544,6 +556,41 @@ window.BOOKS_ALIGN = {
       "booksAlign": true
     },
     "NDAQ": {
+      "books": [
+        {
+          "id": "lynch",
+          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
+        },
+        {
+          "id": "chan",
+          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
+        }
+      ],
+      "booksAlign": true
+    },
+    "NEXN": {
+      "books": [
+        {
+          "id": "mayer100",
+          "why": "Finviz pack: Micro Insider Compounders → Mayer owner-operator / skin-in-the-game theme (Bookey summary source)."
+        }
+      ],
+      "booksAlign": true
+    },
+    "NXPI": {
+      "books": [
+        {
+          "id": "lynch",
+          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality, Cyclical Quality → Lynch category screen."
+        },
+        {
+          "id": "chan",
+          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
+        }
+      ],
+      "booksAlign": true
+    },
+    "NYT": {
       "books": [
         {
           "id": "lynch",
@@ -628,7 +675,8 @@ window.BOOKS_ALIGN = {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP → Lynch category screen."
+          "why": "Finviz pack: Lynch Fast Grower GARP → Lynch category screen. Quality-gate sample (Lynch GARP, 2026-09-30): pass.",
+          "note": "gate:pass"
         }
       ],
       "booksAlign": true
@@ -659,19 +707,6 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "ROP": {
-      "books": [
-        {
-          "id": "lynch",
-          "why": "Finviz pack: Stalwart Quality → Lynch category screen."
-        },
-        {
-          "id": "chan",
-          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
-        }
-      ],
-      "booksAlign": true
-    },
     "RSKD": {
       "books": [
         {
@@ -681,7 +716,7 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "RYAAY": {
+    "SARO": {
       "books": [
         {
           "id": "lynch",
@@ -716,11 +751,29 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
+    "SNN": {
+      "books": [
+        {
+          "id": "lynch",
+          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+        }
+      ],
+      "booksAlign": true
+    },
+    "SNY": {
+      "books": [
+        {
+          "id": "lynch",
+          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
+        }
+      ],
+      "booksAlign": true
+    },
     "STE": {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality, Cyclical Quality → Lynch category screen."
+          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
         },
         {
           "id": "chan",
@@ -761,19 +814,6 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "TXRH": {
-      "books": [
-        {
-          "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
-        },
-        {
-          "id": "chan",
-          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
-        }
-      ],
-      "booksAlign": true
-    },
     "TYL": {
       "books": [
         {
@@ -800,28 +840,6 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "WIT": {
-      "books": [
-        {
-          "id": "lynch",
-          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
-        }
-      ],
-      "booksAlign": true
-    },
-    "WPM": {
-      "books": [
-        {
-          "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
-        },
-        {
-          "id": "chan",
-          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
-        }
-      ],
-      "booksAlign": true
-    },
     "WTW": {
       "books": [
         {
@@ -835,20 +853,16 @@ window.BOOKS_ALIGN = {
       ],
       "booksAlign": true
     },
-    "WWD": {
+    "YMM": {
       "books": [
         {
           "id": "lynch",
-          "why": "Finviz pack: Lynch Fast Grower GARP, Stalwart Quality → Lynch category screen."
-        },
-        {
-          "id": "chan",
-          "why": "Finviz pack: Mid Momentum Pullback → pack-proxy for Chan momentum/mean-reversion process (not a backtested Chan signal)."
+          "why": "Finviz pack: Cyclical Quality → Lynch category screen."
         }
       ],
       "booksAlign": true
     },
-    "YMM": {
+    "YUMC": {
       "books": [
         {
           "id": "lynch",

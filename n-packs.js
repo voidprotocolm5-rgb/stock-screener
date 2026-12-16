@@ -3,8 +3,8 @@ window.N_PACKS = {
   "id": "n-packs-v1",
   "series": "N screens v1",
   "seriesStart": "2026-11-30",
-  "asOf": "2026-12-15T09:26:10-06:00",
-  "day": "2026-12-15",
+  "asOf": "2026-12-16T12:28:10-06:00",
+  "day": "2026-12-16",
   "firstCaptureStatus": "captured-intraday-not-official",
   "official": false,
   "note": "New series running in parallel with frozen v2.1 packs and TTF×Books. No invented backfill, and this file is not spliced onto v2.1 track-record history. First official capture is the post-close Finviz run on 2026-11-30.",
@@ -24,17 +24,16 @@ window.N_PACKS = {
       "ABX",
       "ACMR",
       "AG",
-      "AMAT",
       "ASM",
       "BKV",
       "BLBD",
-      "BLLN",
       "BROS",
       "BULL",
       "BUR",
       "BVN",
       "CAI",
       "CAMT",
+      "CDE",
       "CENX",
       "CRDO",
       "CRGY",
@@ -42,8 +41,8 @@ window.N_PACKS = {
       "DKS",
       "DY",
       "EOSE",
+      "EQX",
       "ERO",
-      "FICO",
       "FIS",
       "GIL",
       "GRAB",
@@ -51,17 +50,16 @@ window.N_PACKS = {
       "HBM",
       "HE",
       "HIMX",
-      "ICHR",
       "INOD",
-      "KLIC",
+      "INTR",
       "KOPN",
       "KVYO",
       "LBRT",
       "LIF",
-      "LRCX",
       "MDB",
+      "MGTX",
       "MNR",
-      "NBIS",
+      "NESR",
       "NEXA",
       "NMAX",
       "NOW",
@@ -75,43 +73,40 @@ window.N_PACKS = {
       "PBF",
       "PBR",
       "PBR-A",
-      "PENG",
       "PICS",
       "PUMP",
       "PWP",
-      "Q",
       "SAFE",
       "SBSW",
-      "SMCI",
-      "SNDK",
+      "SHLS",
       "SOFI",
       "SSL",
       "SYM",
       "TEAM",
       "TGB",
-      "UCTT",
       "UPST",
       "VG",
-      "VICR"
+      "VIST"
     ],
-    "count": 73
+    "count": 67
   },
   "s6Context": {
     "id": "scr-sector-rotation",
     "name": "S6 Sector rotation (market context)",
     "count": 199,
     "tickersSample": [
+      "ACHC",
       "ACM",
       "ADMA",
       "ADT",
       "ALEC",
       "ALH",
+      "ALKS",
       "AMC",
       "AMGN",
       "AMPL",
       "AMTM",
       "ANF",
-      "APLE",
       "APP",
       "APPN",
       "ARDT",
@@ -124,23 +119,22 @@ window.N_PACKS = {
       "BAH",
       "BB",
       "BBIO",
-      "BEP",
-      "BEPC",
       "BGS",
       "BHC",
       "BIIB",
       "BILL",
-      "BLMN",
       "BMBL",
       "BOBS",
       "BOX",
       "BRBR",
-      "BRVE",
       "BRZE",
-      "CAE",
+      "CART",
       "CASY",
       "CBIO",
-      "CBOE"
+      "CBLL",
+      "CBOE",
+      "CCL",
+      "CDNA"
     ]
   },
   "packs": [
@@ -177,30 +171,32 @@ window.N_PACKS = {
       ],
       "notes": null,
       "status": "captured",
-      "capturedAt": "2026-12-15T09:25:49-06:00",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
       "captureSession": "intraday",
-      "finvizCount": 11,
+      "finvizCount": 12,
       "finvizTickers": [
         "ETON",
         "NUE",
-        "CGAU",
+        "GLBE",
         "QNST",
         "GCT",
-        "EXEL",
+        "MPWR",
         "PLMR",
+        "EXEL",
         "ANET",
         "RGLD",
-        "AMZN",
-        "IBN"
+        "IBN",
+        "EXLS"
       ],
       "tickers": [
         "QNST",
         "GCT",
+        "MPWR",
         "EXEL",
         "ANET",
-        "AMZN"
+        "EXLS"
       ],
-      "count": 5,
+      "count": 6,
       "nearMiss": [
         {
           "ticker": "ETON",
@@ -213,8 +209,8 @@ window.N_PACKS = {
           "missing": []
         },
         {
-          "ticker": "CGAU",
-          "why": "Lynch category is cyclical, not a fast grower or stalwart",
+          "ticker": "GLBE",
+          "why": "share count up 5.2% (dilution check)",
           "missing": []
         },
         {
@@ -238,11 +234,19 @@ window.N_PACKS = {
       "badges": {
         "EXEL": [
           "SEPA / pullback setup"
+        ],
+        "EXLS": [
+          "SEPA / pullback setup"
         ]
       },
-      "openNotes": {},
+      "openNotes": {
+        "MPWR": [
+          "Lynch category not in the file"
+        ]
+      },
       "s1Overlay": [
-        "EXEL"
+        "EXEL",
+        "EXLS"
       ],
       "filtersDroppedByFinviz": []
     },
@@ -287,7 +291,7 @@ window.N_PACKS = {
       ],
       "notes": null,
       "status": "captured",
-      "capturedAt": "2026-12-15T09:25:49-06:00",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
       "captureSession": "intraday",
       "finvizCount": 20,
       "finvizTickers": [
@@ -326,21 +330,17 @@ window.N_PACKS = {
         "QLYS",
         "DECK",
         "EXEL",
+        "AU",
         "GFI",
         "ASML",
         "SKHY",
         "MU"
       ],
-      "count": 17,
+      "count": 18,
       "nearMiss": [
         {
           "ticker": "IAG",
           "why": "gross profitability is below the 0.33 books cut (kept, flagged); share count up 6.5%",
-          "missing": []
-        },
-        {
-          "ticker": "AU",
-          "why": "share count up 18.2%",
           "missing": []
         },
         {
@@ -418,9 +418,9 @@ window.N_PACKS = {
       ],
       "notes": null,
       "status": "captured",
-      "capturedAt": "2026-12-15T09:25:49-06:00",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
       "captureSession": "intraday",
-      "finvizCount": 40,
+      "finvizCount": 42,
       "finvizTickers": [
         "DK",
         "BKE",
@@ -428,6 +428,7 @@ window.N_PACKS = {
         "MPC",
         "PBF",
         "HPQ",
+        "XZO",
         "NRIX",
         "IT",
         "PARR",
@@ -439,6 +440,7 @@ window.N_PACKS = {
         "VLO",
         "LOPE",
         "INSW",
+        "IESC",
         "BLBD",
         "APAM",
         "DECK",
@@ -484,8 +486,10 @@ window.N_PACKS = {
         },
         {
           "ticker": "BKE",
-          "why": "below the 200-day average without F-score 8+",
-          "missing": []
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score"
+          ]
         },
         {
           "ticker": "KRT",
@@ -496,6 +500,13 @@ window.N_PACKS = {
           "ticker": "PBF",
           "why": "F-score 4 is below 7; below the 200-day average without F-score 8+",
           "missing": []
+        },
+        {
+          "ticker": "XZO",
+          "why": "F-score missing — near-miss, not a silent pass; below the 200-day average without F-score 8+",
+          "missing": [
+            "F-score"
+          ]
         },
         {
           "ticker": "NRIX",
@@ -548,18 +559,19 @@ window.N_PACKS = {
           "missing": []
         },
         {
+          "ticker": "IESC",
+          "why": "below the 200-day average without F-score 8+",
+          "missing": []
+        },
+        {
           "ticker": "BLBD",
-          "why": "F-score missing — near-miss, not a silent pass",
-          "missing": [
-            "F-score"
-          ]
+          "why": "F-score 6 is below 7; below the 200-day average without F-score 8+",
+          "missing": []
         },
         {
           "ticker": "APAM",
-          "why": "F-score missing — near-miss, not a silent pass",
-          "missing": [
-            "F-score"
-          ]
+          "why": "F-score 3 is below 7; below the 200-day average without F-score 8+",
+          "missing": []
         },
         {
           "ticker": "DECK",
@@ -676,16 +688,353 @@ window.N_PACKS = {
         }
       ],
       "notes": null,
-      "status": "pending-first-capture",
-      "capturedAt": null,
-      "captureSession": null,
-      "finvizCount": null,
-      "finvizTickers": [],
-      "tickers": [],
-      "count": 0,
-      "nearMiss": [],
+      "status": "captured",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
+      "captureSession": "intraday",
+      "finvizCount": 42,
+      "finvizTickers": [
+        "CTVA",
+        "TBLA",
+        "FOR",
+        "WGO",
+        "DMC",
+        "PURR",
+        "VSNT",
+        "GIII",
+        "MBUU",
+        "SD",
+        "HUBG",
+        "STRA",
+        "XPRO",
+        "KE",
+        "MTH",
+        "CHRD",
+        "THO",
+        "IMKTA",
+        "LEN",
+        "IPI",
+        "PBF",
+        "SPB",
+        "OPY",
+        "PLAB",
+        "MHO",
+        "TRC",
+        "COF",
+        "ONDS",
+        "MTUS",
+        "TDS",
+        "TRS",
+        "LZB",
+        "GPRE",
+        "SCSC",
+        "ETD",
+        "NBBK",
+        "CNX",
+        "MHK",
+        "NOV",
+        "BCC",
+        "CRMD"
+      ],
+      "tickers": [
+        "WGO",
+        "SPB",
+        "LZB",
+        "SCSC"
+      ],
+      "count": 4,
+      "nearMiss": [
+        {
+          "ticker": "CTVA",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "TBLA",
+          "why": "F-score 6 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "FOR",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "DMC",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "PURR",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "VSNT",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "GIII",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "MBUU",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "SD",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "HUBG",
+          "why": "F-score 6 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "STRA",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "XPRO",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "KE",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "MTH",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "CHRD",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "THO",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "IMKTA",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "LEN",
+          "why": "F-score 3 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "IPI",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "PBF",
+          "why": "F-score 4 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "OPY",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "PLAB",
+          "why": "F-score 6 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "MHO",
+          "why": "F-score 4 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "TRC",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "COF",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "ONDS",
+          "why": "F-score 5 is below 7; share count up 217.2%",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "MTUS",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "TDS",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "TRS",
+          "why": "F-score 6 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "GPRE",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "ETD",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "NBBK",
+          "why": "F-score missing — near-miss, not a silent pass",
+          "missing": [
+            "F-score",
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "CNX",
+          "why": "F-score 6 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "MHK",
+          "why": "F-score 6 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "NOV",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "BCC",
+          "why": "F-score 5 is below 7",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        },
+        {
+          "ticker": "CRMD",
+          "why": "F-score 6 is below 7; share count up 36.4%",
+          "missing": [
+            "Sloan accruals (cash vs earnings) not in the file"
+          ]
+        }
+      ],
       "badges": {},
-      "openNotes": {},
+      "openNotes": {
+        "WGO": [
+          "Sloan accruals (cash vs earnings) not in the file"
+        ],
+        "SPB": [
+          "Sloan accruals (cash vs earnings) not in the file"
+        ],
+        "LZB": [
+          "Sloan accruals (cash vs earnings) not in the file"
+        ],
+        "SCSC": [
+          "Sloan accruals (cash vs earnings) not in the file"
+        ]
+      },
       "s1Overlay": [],
       "filtersDroppedByFinviz": []
     },
@@ -731,17 +1080,83 @@ window.N_PACKS = {
         }
       ],
       "notes": "Finviz cannot encode both price>SMA50 and SMA50>SMA200 (same ta_sma50 key). URL keeps SMA50>SMA200; price above the 50-day is a post-filter. 26-week RS is also a post-filter / sort, not a second ta_perf key.",
-      "status": "pending-first-capture",
-      "capturedAt": null,
-      "captureSession": null,
-      "finvizCount": null,
-      "finvizTickers": [],
-      "tickers": [],
-      "count": 0,
-      "nearMiss": [],
-      "badges": {},
+      "status": "captured",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
+      "captureSession": "intraday",
+      "finvizCount": 13,
+      "finvizTickers": [
+        "CDNA",
+        "GCT",
+        "ETON",
+        "FIGS",
+        "SN",
+        "SLDE",
+        "EXLS",
+        "CBOE",
+        "FOXA",
+        "FOX",
+        "ANET",
+        "ASND",
+        "TRGP"
+      ],
+      "tickers": [
+        "CDNA",
+        "GCT",
+        "ETON",
+        "FIGS",
+        "SN",
+        "EXLS",
+        "CBOE",
+        "FOXA",
+        "FOX",
+        "ANET",
+        "ASND"
+      ],
+      "count": 11,
+      "nearMiss": [
+        {
+          "ticker": "SLDE",
+          "why": "price is not above the 50-day average",
+          "missing": []
+        },
+        {
+          "ticker": "TRGP",
+          "why": "price is not above the 50-day average",
+          "missing": []
+        }
+      ],
+      "badges": {
+        "CDNA": [
+          "S3 RS leader"
+        ],
+        "GCT": [
+          "S3 RS leader"
+        ],
+        "ETON": [
+          "S3 RS leader"
+        ],
+        "FIGS": [
+          "S3 RS leader"
+        ],
+        "SN": [
+          "S3 RS leader"
+        ],
+        "EXLS": [
+          "S3 RS leader",
+          "SEPA / pullback setup"
+        ],
+        "CBOE": [
+          "S3 RS leader"
+        ],
+        "ASND": [
+          "SEPA / pullback setup"
+        ]
+      },
       "openNotes": {},
-      "s1Overlay": [],
+      "s1Overlay": [
+        "EXLS",
+        "ASND"
+      ],
       "filtersDroppedByFinviz": []
     },
     {
@@ -775,14 +1190,753 @@ window.N_PACKS = {
         }
       ],
       "notes": null,
-      "status": "pending-first-capture",
-      "capturedAt": null,
-      "captureSession": null,
-      "finvizCount": null,
-      "finvizTickers": [],
-      "tickers": [],
-      "count": 0,
-      "nearMiss": [],
+      "status": "captured",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
+      "captureSession": "intraday",
+      "finvizCount": 114,
+      "finvizTickers": [
+        "LFST",
+        "ETON",
+        "ATRC",
+        "CMBT",
+        "CDNA",
+        "CTRI",
+        "ZETA",
+        "DCTH",
+        "FNKO",
+        "RELY",
+        "PTGX",
+        "ELMT",
+        "RKT",
+        "HLIT",
+        "GDYN",
+        "ATRO",
+        "ALEC",
+        "CALY",
+        "TENB",
+        "VIAV",
+        "MAIR",
+        "SOLS",
+        "TLS",
+        "LSCC",
+        "EQPT",
+        "QNST",
+        "SUPN",
+        "THC",
+        "AVAH",
+        "ASND",
+        "DD",
+        "MRCY",
+        "PAYS",
+        "PRCH",
+        "JBL",
+        "EXTR",
+        "PUBM",
+        "CHYM",
+        "VCEL",
+        "AXGN",
+        "WWW",
+        "ELAN",
+        "DNLI",
+        "FLYW",
+        "BB",
+        "SANM",
+        "KNSA",
+        "FROG",
+        "FOSL",
+        "AAON",
+        "AMC",
+        "POWW",
+        "PTRN",
+        "GKOS",
+        "CVLT",
+        "PGNY",
+        "FIGS",
+        "CODI",
+        "TBBB",
+        "PRVA",
+        "ANGX",
+        "GRDN",
+        "AVGO",
+        "SEZL",
+        "ANET",
+        "RSKD",
+        "SN",
+        "YOU",
+        "BTSG",
+        "ALGT",
+        "APP",
+        "ATI",
+        "NEO",
+        "MGNI",
+        "HAS",
+        "NTSK",
+        "ANF",
+        "COHR",
+        "DRS",
+        "CSCO",
+        "RCEL",
+        "BBIO",
+        "IRWD",
+        "RMBS",
+        "PAY",
+        "PAR",
+        "WDC",
+        "PCOR",
+        "HWM",
+        "MPWR",
+        "ADMA",
+        "CPAY",
+        "AVPT",
+        "NNBR",
+        "BLZE",
+        "ABNB",
+        "GCT",
+        "NXPI",
+        "RGLD",
+        "CHWY",
+        "ATEN",
+        "REGN",
+        "S",
+        "HTHT",
+        "EQIX",
+        "NUVB",
+        "BOOT",
+        "EXLS",
+        "O",
+        "SIBN",
+        "LINC",
+        "EXEL"
+      ],
+      "tickers": [
+        "ETON",
+        "ZETA",
+        "PTGX",
+        "QNST",
+        "ASND",
+        "PAYS",
+        "FLYW",
+        "KNSA",
+        "FROG",
+        "FIGS",
+        "AVGO",
+        "SEZL",
+        "ANET",
+        "SN",
+        "APP",
+        "NTSK",
+        "CSCO",
+        "IRWD",
+        "PAY",
+        "ABNB",
+        "GCT",
+        "NXPI",
+        "RGLD",
+        "EXLS",
+        "EXEL"
+      ],
+      "count": 25,
+      "nearMiss": [
+        {
+          "ticker": "LFST",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ATRC",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "CMBT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "CDNA",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "CTRI",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "DCTH",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "FNKO",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "RELY",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ELMT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "RKT",
+          "why": "no forward estimate was raised in the latest cycle on file",
+          "missing": []
+        },
+        {
+          "ticker": "HLIT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "GDYN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ATRO",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ALEC",
+          "why": "F-score 1 looks weak even as estimates are in the screen",
+          "missing": []
+        },
+        {
+          "ticker": "CALY",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "TENB",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "VIAV",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "MAIR",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "SOLS",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "TLS",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "LSCC",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "EQPT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "SUPN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "THC",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "AVAH",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "DD",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "MRCY",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "PRCH",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "JBL",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "EXTR",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "PUBM",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "CHYM",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "VCEL",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "AXGN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "WWW",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ELAN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "DNLI",
+          "why": "revisions data missing — not a silent pass; F-score 3 looks weak even as estimates are in the screen",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "BB",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "SANM",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "FOSL",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "AAON",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "AMC",
+          "why": "F-score 2 looks weak even as estimates are in the screen",
+          "missing": []
+        },
+        {
+          "ticker": "POWW",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "PTRN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "GKOS",
+          "why": "F-score 3 looks weak even as estimates are in the screen",
+          "missing": []
+        },
+        {
+          "ticker": "CVLT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "PGNY",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "CODI",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "TBBB",
+          "why": "revisions data missing — not a silent pass; F-score 3 looks weak even as estimates are in the screen",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "PRVA",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ANGX",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "GRDN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "RSKD",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "YOU",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "BTSG",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ALGT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ATI",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "NEO",
+          "why": "revisions data missing — not a silent pass; F-score 3 looks weak even as estimates are in the screen",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "MGNI",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "HAS",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ANF",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "COHR",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "DRS",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "RCEL",
+          "why": "revisions data missing — not a silent pass; F-score 3 looks weak even as estimates are in the screen",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "BBIO",
+          "why": "F-score 3 looks weak even as estimates are in the screen",
+          "missing": []
+        },
+        {
+          "ticker": "RMBS",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "PAR",
+          "why": "revisions data missing — not a silent pass; F-score 3 looks weak even as estimates are in the screen",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "WDC",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "PCOR",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "HWM",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "MPWR",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ADMA",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "CPAY",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "AVPT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "NNBR",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "BLZE",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "CHWY",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "ATEN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "REGN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "S",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "HTHT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "EQIX",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "NUVB",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "BOOT",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "O",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "SIBN",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        },
+        {
+          "ticker": "LINC",
+          "why": "revisions data missing — not a silent pass",
+          "missing": [
+            "EPS revisions"
+          ]
+        }
+      ],
       "badges": {},
       "openNotes": {},
       "s1Overlay": [],
@@ -825,17 +1979,99 @@ window.N_PACKS = {
         }
       ],
       "notes": null,
-      "status": "pending-first-capture",
-      "capturedAt": null,
-      "captureSession": null,
-      "finvizCount": null,
-      "finvizTickers": [],
-      "tickers": [],
-      "count": 0,
-      "nearMiss": [],
-      "badges": {},
+      "status": "captured",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
+      "captureSession": "intraday",
+      "finvizCount": 19,
+      "finvizTickers": [
+        "QNST",
+        "PLMR",
+        "EXEL",
+        "CTS",
+        "GCT",
+        "NXPI",
+        "RGLD",
+        "PCTY",
+        "FSS",
+        "G",
+        "NYT",
+        "HAYW",
+        "ENSG",
+        "MSA",
+        "EXLS",
+        "TW",
+        "PAY",
+        "STE",
+        "NDAQ"
+      ],
+      "tickers": [
+        "QNST",
+        "EXEL",
+        "CTS",
+        "GCT",
+        "NXPI",
+        "PCTY",
+        "FSS",
+        "G",
+        "NYT",
+        "HAYW",
+        "ENSG",
+        "MSA",
+        "EXLS",
+        "TW",
+        "PAY",
+        "STE",
+        "NDAQ"
+      ],
+      "count": 17,
+      "nearMiss": [
+        {
+          "ticker": "PLMR",
+          "why": "share count up 4.8%",
+          "missing": []
+        },
+        {
+          "ticker": "RGLD",
+          "why": "share count up 5.8%",
+          "missing": []
+        }
+      ],
+      "badges": {
+        "PCTY": [
+          "insider ownership ≥ 10%",
+          "SEPA / pullback setup"
+        ],
+        "NYT": [
+          "insider ownership ≥ 10%"
+        ],
+        "NDAQ": [
+          "insider ownership ≥ 10%"
+        ],
+        "EXEL": [
+          "SEPA / pullback setup"
+        ],
+        "G": [
+          "SEPA / pullback setup"
+        ],
+        "HAYW": [
+          "SEPA / pullback setup"
+        ],
+        "EXLS": [
+          "SEPA / pullback setup"
+        ],
+        "STE": [
+          "SEPA / pullback setup"
+        ]
+      },
       "openNotes": {},
-      "s1Overlay": [],
+      "s1Overlay": [
+        "EXEL",
+        "PCTY",
+        "G",
+        "HAYW",
+        "EXLS",
+        "STE"
+      ],
       "filtersDroppedByFinviz": []
     },
     {
@@ -872,14 +2108,93 @@ window.N_PACKS = {
         }
       ],
       "notes": null,
-      "status": "pending-first-capture",
-      "capturedAt": null,
-      "captureSession": null,
-      "finvizCount": null,
-      "finvizTickers": [],
-      "tickers": [],
-      "count": 0,
-      "nearMiss": [],
+      "status": "captured",
+      "capturedAt": "2026-12-16T12:26:07-06:00",
+      "captureSession": "intraday",
+      "finvizCount": 32,
+      "finvizTickers": [
+        "CMCSA",
+        "HRMY",
+        "G",
+        "SIRI",
+        "FOX",
+        "ANF",
+        "YMM",
+        "FOXA",
+        "GCT",
+        "ITRI",
+        "ADMA",
+        "OGS",
+        "AMTM",
+        "YUMC",
+        "ATAT",
+        "NXPI",
+        "HAYW",
+        "WTW",
+        "GD",
+        "SNN",
+        "DIS",
+        "OPCH",
+        "BEKE",
+        "BRO",
+        "ICE",
+        "TGLS",
+        "ZBH",
+        "SNY",
+        "SARO",
+        "EMBJ",
+        "TPC",
+        "BDX"
+      ],
+      "tickers": [
+        "CMCSA",
+        "HRMY",
+        "G",
+        "SIRI",
+        "FOX",
+        "ANF",
+        "YMM",
+        "FOXA",
+        "GCT",
+        "ITRI",
+        "ADMA",
+        "OGS",
+        "AMTM",
+        "YUMC",
+        "ATAT",
+        "HAYW",
+        "WTW",
+        "GD",
+        "SNN",
+        "DIS",
+        "OPCH",
+        "ICE",
+        "TGLS",
+        "ZBH",
+        "SNY",
+        "SARO",
+        "EMBJ",
+        "TPC",
+        "BDX"
+      ],
+      "count": 29,
+      "nearMiss": [
+        {
+          "ticker": "NXPI",
+          "why": "F-score 4 is below 5",
+          "missing": []
+        },
+        {
+          "ticker": "BEKE",
+          "why": "F-score 3 is below 5",
+          "missing": []
+        },
+        {
+          "ticker": "BRO",
+          "why": "F-score 4 is below 5",
+          "missing": []
+        }
+      ],
       "badges": {},
       "openNotes": {},
       "s1Overlay": [],

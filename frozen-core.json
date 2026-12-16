@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15T16:01:43-06:00",
- "asOfLabel": "Dec 15, 2026 4:01 PM CT",
- "priceDate": "2026-12-15",
- "completeClose": true,
+ "generatedAt": "2026-12-16T13:40:36-06:00",
+ "asOfLabel": "Dec 16, 2026 1:40 PM CT",
+ "priceDate": "2026-12-16",
+ "completeClose": false,
  "stale": false,
  "staleReason": null,
  "rules": {
@@ -27,37 +27,39 @@
   "duringFreeze": "New research (PEAD, estimate revisions, sell rules, inverse-vol sizing, exit watch) is tracked / info only and does not change live rules until Jun 15, 2027 unless Atlas says otherwise."
  },
  "freeze": {
-  "ok": true,
+  "ok": false,
   "freezeHash": "3c9aacafc856ddf4bb242cdc1347c446537d65c8487670d38ee98117dc9ff115",
   "frozenAt": "2026-12-15",
   "frozenUntil": "2027-06-15",
-  "changed": [],
+  "changed": [
+   "/workspace/trade-thesis/watchlist/additive-packs.json"
+  ],
   "missing": []
  },
- "eligible": 450,
- "clean": 342,
+ "eligible": 447,
+ "clean": 325,
  "core": [
   {
    "rank": 1,
    "ticker": "SEZL",
    "name": "Sezzle Inc.",
    "sector": "Finance",
-   "mqScore": 96.8,
-   "mqRank": 2,
-   "close": 141.85,
-   "ivWeight": 0.0288,
+   "mqScore": 97.4,
+   "mqRank": 3,
+   "close": 143.12,
+   "ivWeight": 0.0323,
    "holding": true,
    "exit": {
     "available": true,
     "coreRank": 1,
-    "mqRank": 2,
-    "fromHighPct": -24.8,
-    "vs200dPct": 16.9,
+    "mqRank": 3,
+    "fromHighPct": -24.1,
+    "vs200dPct": 17.6,
     "redFlags": [],
     "triggered": [
      "trail20"
     ],
-    "vol63": 0.7
+    "vol63": 0.695
    },
    "revisions": {
     "up30": 6,
@@ -71,20 +73,20 @@
    "ticker": "HNGE",
    "name": "Hinge Health, Inc. Class A",
    "sector": "Technology Services",
-   "mqScore": 96.3,
-   "mqRank": 3,
-   "close": 119.69,
-   "ivWeight": 0.0449,
+   "mqScore": 96.4,
+   "mqRank": 4,
+   "close": 124.18,
+   "ivWeight": 0.0495,
    "holding": false,
    "exit": {
     "available": true,
     "coreRank": 2,
-    "mqRank": 3,
-    "fromHighPct": -2.9,
-    "vs200dPct": 51.5,
+    "mqRank": 4,
+    "fromHighPct": 0.0,
+    "vs200dPct": 56.4,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.449
+    "vol63": 0.454
    },
    "revisions": {
     "up30": 12,
@@ -98,47 +100,76 @@
    "ticker": "XERS",
    "name": "Xeris Biopharma Holdings, Inc.",
    "sector": "Health Technology",
-   "mqScore": 95.8,
-   "mqRank": 4,
-   "close": 20.24,
-   "ivWeight": 0.0268,
+   "mqScore": 95.0,
+   "mqRank": 6,
+   "close": 20.0,
+   "ivWeight": 0.0299,
    "holding": false,
    "exit": {
     "available": true,
     "coreRank": 3,
-    "mqRank": 4,
-    "fromHighPct": 0.0,
-    "vs200dPct": 124.7,
+    "mqRank": 6,
+    "fromHighPct": -1.2,
+    "vs200dPct": 120.3,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.752
+    "vol63": 0.751
    },
    "revisions": {
     "up30": 0,
     "down30": 1,
-    "fyEpsChg90dPct": -70.4,
+    "fyEpsChg90dPct": -93.5,
     "flag": "falling"
    }
   },
   {
    "rank": 4,
-   "ticker": "FIGS",
-   "name": "FIGS, Inc. Class A",
-   "sector": "Consumer Non-Durables",
-   "mqScore": 93.9,
-   "mqRank": 6,
-   "close": 21.84,
-   "ivWeight": 0.0336,
+   "ticker": "PTRN",
+   "name": "Pattern Group, Inc. Class A",
+   "sector": "Commercial Services",
+   "mqScore": 94.1,
+   "mqRank": 9,
+   "close": 19.42,
+   "ivWeight": 0.0373,
    "holding": false,
    "exit": {
     "available": true,
     "coreRank": 4,
-    "mqRank": 6,
-    "fromHighPct": -6.7,
-    "vs200dPct": 45.4,
+    "mqRank": 9,
+    "fromHighPct": -34.0,
+    "vs200dPct": 3.6,
+    "redFlags": [],
+    "triggered": [
+     "trail20"
+    ],
+    "vol63": 0.602
+   },
+   "revisions": {
+    "up30": 2,
+    "down30": 0,
+    "fyEpsChg90dPct": 1.7,
+    "flag": "rising"
+   }
+  },
+  {
+   "rank": 5,
+   "ticker": "FIGS",
+   "name": "FIGS, Inc. Class A",
+   "sector": "Consumer Non-Durables",
+   "mqScore": 93.2,
+   "mqRank": 10,
+   "close": 22.63,
+   "ivWeight": 0.0372,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 5,
+    "mqRank": 10,
+    "fromHighPct": -3.3,
+    "vs200dPct": 50.3,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.6
+    "vol63": 0.603
    },
    "revisions": {
     "up30": 5,
@@ -148,24 +179,78 @@
    }
   },
   {
-   "rank": 5,
-   "ticker": "EXEL",
-   "name": "Exelixis, Inc.",
+   "rank": 6,
+   "ticker": "CDNA",
+   "name": "CareDx, Inc.",
    "sector": "Health Technology",
-   "mqScore": 93.1,
-   "mqRank": 8,
-   "close": 66.4,
-   "ivWeight": 0.0712,
+   "mqScore": 91.6,
+   "mqRank": 11,
+   "close": 87.37,
+   "ivWeight": 0.0291,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 5,
-    "mqRank": 8,
-    "fromHighPct": -8.7,
-    "vs200dPct": 21.2,
+    "coreRank": 6,
+    "mqRank": 11,
+    "fromHighPct": -1.2,
+    "vs200dPct": 101.6,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.283
+    "vol63": 0.772
+   },
+   "revisions": {
+    "up30": 2,
+    "down30": 0,
+    "fyEpsChg90dPct": 47.8,
+    "flag": "rising"
+   }
+  },
+  {
+   "rank": 7,
+   "ticker": "DCTH",
+   "name": "Delcath Systems, Inc.",
+   "sector": "Health Technology",
+   "mqScore": 91.4,
+   "mqRank": 13,
+   "close": 20.69,
+   "ivWeight": 0.0268,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 7,
+    "mqRank": 13,
+    "fromHighPct": -5.0,
+    "vs200dPct": 49.2,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.837
+   },
+   "revisions": {
+    "up30": 0,
+    "down30": 1,
+    "fyEpsChg90dPct": -233.3,
+    "flag": "falling"
+   }
+  },
+  {
+   "rank": 8,
+   "ticker": "EXEL",
+   "name": "Exelixis, Inc.",
+   "sector": "Health Technology",
+   "mqScore": 91.3,
+   "mqRank": 14,
+   "close": 67.99,
+   "ivWeight": 0.0799,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 8,
+    "mqRank": 14,
+    "fromHighPct": -6.5,
+    "vs200dPct": 23.8,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.281
    },
    "revisions": {
     "up30": 6,
@@ -175,21 +260,21 @@
    }
   },
   {
-   "rank": 6,
+   "rank": 9,
    "ticker": "LQDA",
    "name": "Liquidia Corporation",
    "sector": "Health Technology",
-   "mqScore": 92.9,
-   "mqRank": 9,
-   "close": 67.76,
-   "ivWeight": 0.014,
+   "mqScore": 91.2,
+   "mqRank": 15,
+   "close": 66.91,
+   "ivWeight": 0.0156,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 6,
-    "mqRank": 9,
-    "fromHighPct": -25.6,
-    "vs200dPct": 18.8,
+    "coreRank": 9,
+    "mqRank": 15,
+    "fromHighPct": -26.5,
+    "vs200dPct": 16.9,
     "redFlags": [],
     "triggered": [
      "trail20"
@@ -204,78 +289,24 @@
    }
   },
   {
-   "rank": 7,
-   "ticker": "DCTH",
-   "name": "Delcath Systems, Inc.",
-   "sector": "Health Technology",
-   "mqScore": 92.7,
-   "mqRank": 10,
-   "close": 20.96,
-   "ivWeight": 0.0241,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 7,
-    "mqRank": 10,
-    "fromHighPct": -3.7,
-    "vs200dPct": 51.8,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.836
-   },
-   "revisions": {
-    "up30": 0,
-    "down30": 1,
-    "fyEpsChg90dPct": -233.3,
-    "flag": "falling"
-   }
-  },
-  {
-   "rank": 8,
-   "ticker": "CDNA",
-   "name": "CareDx, Inc.",
-   "sector": "Health Technology",
-   "mqScore": 92.0,
-   "mqRank": 11,
-   "close": 81.7,
-   "ivWeight": 0.0265,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 8,
-    "mqRank": 11,
-    "fromHighPct": -7.7,
-    "vs200dPct": 90.1,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.762
-   },
-   "revisions": {
-    "up30": 2,
-    "down30": 0,
-    "fyEpsChg90dPct": 47.8,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 9,
+   "rank": 10,
    "ticker": "ZETA",
    "name": "Zeta Global Holdings Corp. Class A",
    "sector": "Technology Services",
-   "mqScore": 90.8,
-   "mqRank": 16,
-   "close": 33.52,
-   "ivWeight": 0.0337,
+   "mqScore": 90.5,
+   "mqRank": 17,
+   "close": 34.2,
+   "ivWeight": 0.0375,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 9,
-    "mqRank": 16,
-    "fromHighPct": -11.2,
-    "vs200dPct": 34.4,
+    "coreRank": 10,
+    "mqRank": 17,
+    "fromHighPct": -9.4,
+    "vs200dPct": 36.7,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.598
+    "vol63": 0.599
    },
    "revisions": {
     "up30": 10,
@@ -285,51 +316,51 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 11,
    "ticker": "KNSA",
    "name": "Kiniksa Pharmaceuticals International, plc Class A",
    "sector": "Health Technology",
-   "mqScore": 89.7,
-   "mqRank": 18,
-   "close": 104.0,
-   "ivWeight": 0.0311,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 10,
-    "mqRank": 18,
-    "fromHighPct": -6.2,
-    "vs200dPct": 51.1,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.648
-   },
-   "revisions": {
-    "up30": 4,
-    "down30": 0,
-    "fyEpsChg90dPct": 27.0,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 11,
-   "ticker": "GRDN",
-   "name": "Guardian Pharmacy Services, Inc. Class A",
-   "sector": "Retail Trade",
-   "mqScore": 89.4,
-   "mqRank": 19,
-   "close": 50.6,
-   "ivWeight": 0.0416,
+   "mqScore": 88.9,
+   "mqRank": 20,
+   "close": 104.58,
+   "ivWeight": 0.0347,
    "holding": false,
    "exit": {
     "available": true,
     "coreRank": 11,
-    "mqRank": 19,
-    "fromHighPct": -8.2,
-    "vs200dPct": 24.2,
+    "mqRank": 20,
+    "fromHighPct": -5.7,
+    "vs200dPct": 51.3,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.485
+    "vol63": 0.647
+   },
+   "revisions": {
+    "up30": 4,
+    "down30": 0,
+    "fyEpsChg90dPct": 34.2,
+    "flag": "rising"
+   }
+  },
+  {
+   "rank": 12,
+   "ticker": "GRDN",
+   "name": "Guardian Pharmacy Services, Inc. Class A",
+   "sector": "Retail Trade",
+   "mqScore": 87.9,
+   "mqRank": 22,
+   "close": 51.19,
+   "ivWeight": 0.0467,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 12,
+    "mqRank": 22,
+    "fromHighPct": -7.1,
+    "vs200dPct": 25.3,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.48
    },
    "revisions": {
     "up30": 7,
@@ -339,24 +370,24 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
    "ticker": "CROX",
    "name": "Crocs, Inc.",
    "sector": "Consumer Non-Durables",
-   "mqScore": 89.0,
-   "mqRank": 20,
-   "close": 142.13,
-   "ivWeight": 0.0318,
+   "mqScore": 87.7,
+   "mqRank": 23,
+   "close": 144.89,
+   "ivWeight": 0.0361,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 12,
-    "mqRank": 20,
-    "fromHighPct": -13.7,
-    "vs200dPct": 17.9,
+    "coreRank": 13,
+    "mqRank": 23,
+    "fromHighPct": -12.0,
+    "vs200dPct": 19.9,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.633
+    "vol63": 0.622
    },
    "revisions": {
     "up30": 14,
@@ -366,27 +397,27 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 14,
    "ticker": "DAVE",
    "name": "Dave, Inc. Class A",
    "sector": "Finance",
-   "mqScore": 86.7,
-   "mqRank": 23,
-   "close": 222.04,
-   "ivWeight": 0.0281,
+   "mqScore": 87.2,
+   "mqRank": 24,
+   "close": 227.24,
+   "ivWeight": 0.0313,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 13,
-    "mqRank": 23,
-    "fromHighPct": -49.8,
-    "vs200dPct": -25.8,
+    "coreRank": 14,
+    "mqRank": 24,
+    "fromHighPct": -48.6,
+    "vs200dPct": -24.1,
     "redFlags": [],
     "triggered": [
      "trail20",
      "below200d"
     ],
-    "vol63": 0.716
+    "vol63": 0.717
    },
    "revisions": {
     "up30": 11,
@@ -396,54 +427,137 @@
    }
   },
   {
-   "rank": 14,
-   "ticker": "TVTX",
-   "name": "Travere Therapeutics, Inc.",
-   "sector": "Health Technology",
-   "mqScore": 85.6,
+   "rank": 15,
+   "ticker": "RELY",
+   "name": "Remitly Global, Inc.",
+   "sector": "Commercial Services",
+   "mqScore": 86.8,
    "mqRank": 25,
-   "close": 58.94,
-   "ivWeight": 0.0438,
+   "close": 24.41,
+   "ivWeight": 0.0353,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 14,
+    "coreRank": 15,
     "mqRank": 25,
-    "fromHighPct": -12.7,
-    "vs200dPct": 17.4,
+    "fromHighPct": -9.9,
+    "vs200dPct": 11.3,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.46
+    "vol63": 0.637
    },
    "revisions": {
-    "up30": 0,
-    "down30": 2,
-    "fyEpsChg90dPct": -55.0,
-    "flag": "falling"
+    "up30": 2,
+    "down30": 0,
+    "fyEpsChg90dPct": 3.1,
+    "flag": "rising"
    }
   },
   {
-   "rank": 15,
-   "ticker": "KRT",
-   "name": "Karat Packaging, Inc.",
-   "sector": "Process Industries",
+   "rank": 16,
+   "ticker": "EXTR",
+   "name": "Extreme Networks, Inc.",
+   "sector": "Electronic Technology",
+   "mqScore": 85.7,
+   "mqRank": 27,
+   "close": 30.03,
+   "ivWeight": 0.0363,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 16,
+    "mqRank": 27,
+    "fromHighPct": -10.9,
+    "vs200dPct": 25.5,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.619
+   },
+   "revisions": {
+    "up30": 7,
+    "down30": 0,
+    "fyEpsChg90dPct": 4.6,
+    "flag": "rising"
+   }
+  },
+  {
+   "rank": 17,
+   "ticker": "CHYM",
+   "name": "Chime Financial, Inc. Class A",
+   "sector": "Technology Services",
    "mqScore": 85.0,
-   "mqRank": 28,
-   "close": 35.14,
-   "ivWeight": 0.0246,
+   "mqRank": 29,
+   "close": 33.55,
+   "ivWeight": 0.0517,
    "holding": false,
    "exit": {
     "available": true,
     "coreRank": 17,
-    "mqRank": 28,
-    "fromHighPct": -34.8,
-    "vs200dPct": -6.4,
+    "mqRank": 29,
+    "fromHighPct": -8.7,
+    "vs200dPct": 32.3,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.434
+   },
+   "revisions": {
+    "up30": 0,
+    "down30": 0,
+    "fyEpsChg90dPct": null,
+    "flag": null
+   }
+  },
+  {
+   "rank": 18,
+   "ticker": "TXG",
+   "name": "10x Genomics Inc Class A",
+   "sector": "Health Technology",
+   "mqScore": 84.7,
+   "mqRank": 30,
+   "close": 70.69,
+   "ivWeight": 0.0229,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 18,
+    "mqRank": 30,
+    "fromHighPct": -27.7,
+    "vs200dPct": 50.7,
+    "redFlags": [],
+    "triggered": [
+     "trail20"
+    ],
+    "vol63": 0.982
+   },
+   "revisions": {
+    "up30": 0,
+    "down30": 0,
+    "fyEpsChg90dPct": 138.1,
+    "flag": "rising"
+   }
+  },
+  {
+   "rank": 19,
+   "ticker": "KRT",
+   "name": "Karat Packaging, Inc.",
+   "sector": "Process Industries",
+   "mqScore": 82.7,
+   "mqRank": 33,
+   "close": 35.88,
+   "ivWeight": 0.0274,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 21,
+    "mqRank": 33,
+    "fromHighPct": -33.4,
+    "vs200dPct": -4.6,
     "redFlags": [],
     "triggered": [
      "trail20",
      "below200d"
     ],
-    "vol63": 0.819
+    "vol63": 0.82
    },
    "revisions": {
     "up30": 0,
@@ -453,21 +567,48 @@
    }
   },
   {
-   "rank": 16,
-   "ticker": "FTNT",
-   "name": "Fortinet, Inc.",
-   "sector": "Technology Services",
-   "mqScore": 83.3,
-   "mqRank": 29,
-   "close": 171.6,
-   "ivWeight": 0.0287,
+   "rank": 20,
+   "ticker": "TBBB",
+   "name": "BBB Foods, Inc. Class A",
+   "sector": "Retail Trade",
+   "mqScore": 81.9,
+   "mqRank": 35,
+   "close": 65.5,
+   "ivWeight": 0.066,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 18,
-    "mqRank": 29,
-    "fromHighPct": -11.9,
-    "vs200dPct": 24.3,
+    "coreRank": 22,
+    "mqRank": 35,
+    "fromHighPct": -6.5,
+    "vs200dPct": 40.2,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.34
+   },
+   "revisions": {
+    "up30": 1,
+    "down30": 0,
+    "fyEpsChg90dPct": -19.3,
+    "flag": "falling"
+   }
+  },
+  {
+   "rank": 21,
+   "ticker": "FTNT",
+   "name": "Fortinet, Inc.",
+   "sector": "Technology Services",
+   "mqScore": 81.9,
+   "mqRank": 36,
+   "close": 173.83,
+   "ivWeight": 0.032,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 23,
+    "mqRank": 36,
+    "fromHighPct": -10.7,
+    "vs200dPct": 25.5,
     "redFlags": [],
     "triggered": [],
     "vol63": 0.702
@@ -480,213 +621,24 @@
    }
   },
   {
-   "rank": 17,
-   "ticker": "ANF",
-   "name": "Abercrombie & Fitch Co. Class A",
-   "sector": "Retail Trade",
-   "mqScore": 83.3,
-   "mqRank": 30,
-   "close": 174.67,
-   "ivWeight": 0.033,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 19,
-    "mqRank": 30,
-    "fromHighPct": -8.7,
-    "vs200dPct": 51.6,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.611
-   },
-   "revisions": {
-    "up30": 7,
-    "down30": 0,
-    "fyEpsChg90dPct": 3.0,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 18,
-   "ticker": "ELF",
-   "name": "e.l.f. Beauty, Inc.",
-   "sector": "Consumer Non-Durables",
-   "mqScore": 82.9,
-   "mqRank": 32,
-   "close": 108.75,
-   "ivWeight": 0.0468,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 20,
-    "mqRank": 32,
-    "fromHighPct": -13.2,
-    "vs200dPct": 26.9,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.431
-   },
-   "revisions": {
-    "up30": 19,
-    "down30": 0,
-    "fyEpsChg90dPct": 8.1,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 19,
-   "ticker": "TGT",
-   "name": "Target Corporation",
-   "sector": "Retail Trade",
-   "mqScore": 81.9,
-   "mqRank": 34,
-   "close": 158.61,
-   "ivWeight": 0.0622,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 21,
-    "mqRank": 34,
-    "fromHighPct": -11.2,
-    "vs200dPct": 11.3,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.324
-   },
-   "revisions": {
-    "up30": 26,
-    "down30": 0,
-    "fyEpsChg90dPct": 6.3,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 20,
-   "ticker": "HAS",
-   "name": "Hasbro, Inc.",
-   "sector": "Consumer Durables",
-   "mqScore": 81.0,
-   "mqRank": 35,
-   "close": 116.12,
-   "ivWeight": 0.0599,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 22,
-    "mqRank": 35,
-    "fromHighPct": -5.8,
-    "vs200dPct": 21.3,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.337
-   },
-   "revisions": {
-    "up30": 0,
-    "down30": 0,
-    "fyEpsChg90dPct": 15.5,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 21,
-   "ticker": "WWW",
-   "name": "Wolverine World Wide, Inc.",
-   "sector": "Consumer Non-Durables",
-   "mqScore": 80.9,
-   "mqRank": 36,
-   "close": 21.35,
-   "ivWeight": 0.0401,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 23,
-    "mqRank": 36,
-    "fromHighPct": -18.8,
-    "vs200dPct": 12.3,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.502
-   },
-   "revisions": {
-    "up30": 11,
-    "down30": 0,
-    "fyEpsChg90dPct": 21.5,
-    "flag": "rising"
-   }
-  },
-  {
    "rank": 22,
-   "ticker": "PRCH",
-   "name": "Porch Group, Inc.",
-   "sector": "Finance",
-   "mqScore": 80.3,
-   "mqRank": 39,
-   "close": 22.81,
-   "ivWeight": 0.0274,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 25,
-    "mqRank": 39,
-    "fromHighPct": -4.4,
-    "vs200dPct": 61.1,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.735
-   },
-   "revisions": {
-    "up30": 0,
-    "down30": 0,
-    "fyEpsChg90dPct": 81.2,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 23,
-   "ticker": "CL",
-   "name": "Colgate-Palmolive Company",
-   "sector": "Consumer Non-Durables",
-   "mqScore": 80.2,
-   "mqRank": 41,
-   "close": 94.74,
-   "ivWeight": 0.0864,
-   "holding": false,
-   "exit": {
-    "available": true,
-    "coreRank": 26,
-    "mqRank": 41,
-    "fromHighPct": -6.2,
-    "vs200dPct": 4.5,
-    "redFlags": [],
-    "triggered": [],
-    "vol63": 0.233
-   },
-   "revisions": {
-    "up30": 0,
-    "down30": 2,
-    "fyEpsChg90dPct": 1.2,
-    "flag": "rising"
-   }
-  },
-  {
-   "rank": 24,
    "ticker": "TENB",
    "name": "Tenable Holdings, Inc.",
    "sector": "Technology Services",
-   "mqScore": 80.0,
-   "mqRank": 42,
-   "close": 52.39,
-   "ivWeight": 0.0283,
+   "mqScore": 81.2,
+   "mqRank": 37,
+   "close": 52.62,
+   "ivWeight": 0.0315,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 27,
-    "mqRank": 42,
-    "fromHighPct": -9.0,
-    "vs200dPct": 59.7,
+    "coreRank": 24,
+    "mqRank": 37,
+    "fromHighPct": -8.6,
+    "vs200dPct": 59.6,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.713
+    "vol63": 0.712
    },
    "revisions": {
     "up30": 20,
@@ -696,46 +648,108 @@
    }
   },
   {
-   "rank": 25,
-   "ticker": "SEIC",
-   "name": "SEI Investments Company",
-   "sector": "Finance",
-   "mqScore": 79.9,
-   "mqRank": 44,
-   "close": 96.68,
-   "ivWeight": 0.0826,
+   "rank": 23,
+   "ticker": "HAS",
+   "name": "Hasbro, Inc.",
+   "sector": "Consumer Durables",
+   "mqScore": 80.9,
+   "mqRank": 38,
+   "close": 117.87,
+   "ivWeight": 0.0667,
    "holding": false,
    "exit": {
     "available": true,
-    "coreRank": 29,
-    "mqRank": 44,
-    "fromHighPct": -13.4,
-    "vs200dPct": 0.4,
+    "coreRank": 25,
+    "mqRank": 38,
+    "fromHighPct": -4.4,
+    "vs200dPct": 23.0,
     "redFlags": [],
     "triggered": [],
-    "vol63": 0.244
+    "vol63": 0.336
    },
    "revisions": {
     "up30": 0,
+    "down30": 0,
+    "fyEpsChg90dPct": 15.5,
+    "flag": "rising"
+   }
+  },
+  {
+   "rank": 24,
+   "ticker": "TGT",
+   "name": "Target Corporation",
+   "sector": "Retail Trade",
+   "mqScore": 80.6,
+   "mqRank": 39,
+   "close": 162.58,
+   "ivWeight": 0.07,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 26,
+    "mqRank": 39,
+    "fromHighPct": -9.0,
+    "vs200dPct": 13.9,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.321
+   },
+   "revisions": {
+    "up30": 26,
+    "down30": 0,
+    "fyEpsChg90dPct": 6.3,
+    "flag": "rising"
+   }
+  },
+  {
+   "rank": 25,
+   "ticker": "YOU",
+   "name": "Clear Secure, Inc. Class A",
+   "sector": "Technology Services",
+   "mqScore": 80.4,
+   "mqRank": 40,
+   "close": 52.51,
+   "ivWeight": 0.0365,
+   "holding": false,
+   "exit": {
+    "available": true,
+    "coreRank": 27,
+    "mqRank": 40,
+    "fromHighPct": -15.0,
+    "vs200dPct": 3.5,
+    "redFlags": [],
+    "triggered": [],
+    "vol63": 0.616
+   },
+   "revisions": {
+    "up30": 1,
     "down30": 1,
-    "fyEpsChg90dPct": 1.7,
+    "fyEpsChg90dPct": 1.6,
     "flag": "rising"
    }
   }
  ],
  "removedTopByRedFlags": [
   {
-   "ticker": "SNDK",
+   "ticker": "RCEL",
    "mqRank": 1,
+   "redFlags": [
+    "altman",
+    "piotroski"
+   ]
+  },
+  {
+   "ticker": "SNDK",
+   "mqRank": 2,
    "redFlags": [
     "beneish"
    ]
   },
   {
-   "ticker": "ETON",
+   "ticker": "FOSL",
    "mqRank": 5,
    "redFlags": [
-    "beneish"
+    "piotroski"
    ]
   },
   {
@@ -743,6 +757,13 @@
    "mqRank": 7,
    "redFlags": [
     "altman"
+   ]
+  },
+  {
+   "ticker": "ETON",
+   "mqRank": 8,
+   "redFlags": [
+    "beneish"
    ]
   },
   {
@@ -754,28 +775,21 @@
   },
   {
    "ticker": "GKOS",
-   "mqRank": 13,
+   "mqRank": 16,
    "redFlags": [
     "piotroski"
    ]
   },
   {
    "ticker": "SN",
-   "mqRank": 14,
+   "mqRank": 18,
    "redFlags": [
     "piotroski"
    ]
   },
   {
-   "ticker": "FNKO",
-   "mqRank": 15,
-   "redFlags": [
-    "altman"
-   ]
-  },
-  {
    "ticker": "RSKD",
-   "mqRank": 17,
+   "mqRank": 19,
    "redFlags": [
     "piotroski"
    ]
@@ -789,45 +803,23 @@
   },
   {
    "ticker": "AGEN",
-   "mqRank": 22,
+   "mqRank": 26,
    "redFlags": [
     "altman"
    ]
   },
   {
    "ticker": "IRWD",
-   "mqRank": 24,
+   "mqRank": 28,
    "redFlags": [
     "altman"
-   ]
-  },
-  {
-   "ticker": "NTRA",
-   "mqRank": 31,
-   "redFlags": [
-    "piotroski"
    ]
   },
   {
    "ticker": "RMNI",
-   "mqRank": 33,
+   "mqRank": 34,
    "redFlags": [
     "altman"
-   ]
-  },
-  {
-   "ticker": "MIRM",
-   "mqRank": 38,
-   "redFlags": [
-    "altman",
-    "piotroski"
-   ]
-  },
-  {
-   "ticker": "ALAB",
-   "mqRank": 40,
-   "redFlags": [
-    "beneish"
    ]
   }
  ],
@@ -837,17 +829,17 @@
    "exit": {
     "available": true,
     "coreRank": 1,
-    "mqRank": 2,
-    "fromHighPct": -24.8,
-    "vs200dPct": 16.9,
+    "mqRank": 3,
+    "fromHighPct": -24.1,
+    "vs200dPct": 17.6,
     "redFlags": [],
     "triggered": [
      "trail20"
     ],
-    "vol63": 0.7
+    "vol63": 0.695
    },
-   "ivWeightInHoldings": 0.274,
-   "ivWeightInCore": 0.0288,
+   "ivWeightInHoldings": 0.2764,
+   "ivWeightInCore": 0.0323,
    "revisions": {
     "up30": 6,
     "down30": 0,
@@ -861,25 +853,24 @@
     "available": true,
     "coreRank": null,
     "mqRank": 12,
-    "fromHighPct": -38.7,
-    "vs200dPct": -6.6,
+    "fromHighPct": -34.0,
+    "vs200dPct": 0.4,
     "redFlags": [
      "beneish"
     ],
     "triggered": [
      "outTop50",
      "trail20",
-     "below200d",
      "redFlag"
     ],
-    "vol63": 0.944
+    "vol63": 0.951
    },
-   "ivWeightInHoldings": 0.203,
+   "ivWeightInHoldings": 0.202,
    "ivWeightInCore": null,
    "revisions": {
     "up30": 1,
     "down30": 4,
-    "fyEpsChg90dPct": 11.8,
+    "fyEpsChg90dPct": 11.6,
     "flag": "rising"
    }
   },
@@ -888,9 +879,9 @@
    "exit": {
     "available": true,
     "coreRank": null,
-    "mqRank": 275,
-    "fromHighPct": -72.1,
-    "vs200dPct": -53.0,
+    "mqRank": 287,
+    "fromHighPct": -70.0,
+    "vs200dPct": -49.4,
     "redFlags": [
      "beneish"
     ],
@@ -900,14 +891,14 @@
      "below200d",
      "redFlag"
     ],
-    "vol63": 1.132
+    "vol63": 1.14
    },
-   "ivWeightInHoldings": 0.1694,
+   "ivWeightInHoldings": 0.1685,
    "ivWeightInCore": null,
    "revisions": {
     "up30": 12,
     "down30": 5,
-    "fyEpsChg90dPct": 0.1,
+    "fyEpsChg90dPct": -0.1,
     "flag": "flat"
    }
   },
@@ -915,17 +906,17 @@
    "inCore": false,
    "exit": {
     "available": true,
-    "coreRank": 186,
-    "mqRank": 227,
-    "fromHighPct": -14.9,
-    "vs200dPct": 13.2,
+    "coreRank": 184,
+    "mqRank": 235,
+    "fromHighPct": -12.8,
+    "vs200dPct": 15.8,
     "redFlags": [],
     "triggered": [
      "outTop50"
     ],
-    "vol63": 0.542
+    "vol63": 0.544
    },
-   "ivWeightInHoldings": 0.3535,
+   "ivWeightInHoldings": 0.3531,
    "ivWeightInCore": null,
    "revisions": {
     "up30": 25,
@@ -945,7 +936,7 @@
   "snapshots": 1,
   "chainValid": true,
   "latestHash": "b757a443bc1f2d3c242d7ed48385d5fade69951b7a1ad8b8ee24e173114fa18a",
-  "note": "inception snapshot written",
+  "note": "no snapshot appended: prices not complete closes or download failed",
   "inceptionHoldings": [
    "SEZL",
    "HNGE",

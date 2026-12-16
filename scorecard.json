@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-16T12:10:13-06:00",
- "asOfLabel": "Dec 16, 2026 12:10 PM CT",
+ "generatedAt": "2026-12-16T13:40:47-06:00",
+ "asOfLabel": "Dec 16, 2026 1:40 PM CT",
  "priceDate": "2026-12-15",
- "stale": true,
- "staleReason": "price download skipped (--no-fetch); valued from ledger snapshots",
+ "stale": false,
+ "staleReason": null,
  "note": "no row appended: 2026-12-15 already recorded",
  "chainValid": true,
  "rows": [
