@@ -1,0 +1,30 @@
+{
+ "ledger": "Bearish Bulls stock scorecard",
+ "appendOnly": true,
+ "rule": "One timestamped row per refresh Atlas asks for, valued at the latest complete close: frozen core (frozen-core-ledger.json rules) and the Momentum + Quality model portfolio vs SPY and RSP, indexed to 100 at the Dec 15, 2026 inception closes. Rows are never edited; each stores its SHA-256 and the previous hash. Tracked / info only.",
+ "rows": [
+  {
+   "seq": 1,
+   "recordedAt": "2026-12-16T11:57:03-06:00",
+   "recordedLabel": "Dec 16, 2026 11:57 AM CT",
+   "priceDate": "2026-12-15",
+   "priceLabel": "2026-12-15 close",
+   "frozenCore": 100.0,
+   "mqModel": 100.0,
+   "spy": 100.0,
+   "rsp": 100.0,
+   "mqSpy": 100.0,
+   "mqRsp": 100.0,
+   "frozenCoreVsSpy": -0.0,
+   "mqModelVsSpy": -0.0,
+   "sourceSnapshots": {
+    "frozenCore": 1,
+    "mqModel": 1
+   },
+   "stale": false,
+   "staleReason": null,
+   "prevHash": null,
+   "hash": "e80332e238e940b6576569b907a7cdf29220bf9e599db1a4cdaa6494c1a26784"
+  }
+ ]
+}

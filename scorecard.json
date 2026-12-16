@@ -1,0 +1,63 @@
+{
+ "generatedAt": "2026-12-16T12:10:13-06:00",
+ "asOfLabel": "Dec 16, 2026 12:10 PM CT",
+ "priceDate": "2026-12-15",
+ "stale": true,
+ "staleReason": "price download skipped (--no-fetch); valued from ledger snapshots",
+ "note": "no row appended: 2026-12-15 already recorded",
+ "chainValid": true,
+ "rows": [
+  {
+   "seq": 1,
+   "recordedAt": "2026-12-16T11:57:03-06:00",
+   "recordedLabel": "Dec 16, 2026 11:57 AM CT",
+   "priceDate": "2026-12-15",
+   "priceLabel": "2026-12-15 close",
+   "frozenCore": 100.0,
+   "mqModel": 100.0,
+   "spy": 100.0,
+   "rsp": 100.0,
+   "mqSpy": 100.0,
+   "mqRsp": 100.0,
+   "frozenCoreVsSpy": -0.0,
+   "mqModelVsSpy": -0.0,
+   "sourceSnapshots": {
+    "frozenCore": 1,
+    "mqModel": 1
+   },
+   "stale": false,
+   "staleReason": null,
+   "prevHash": null,
+   "hash": "e80332e238e940b6576569b907a7cdf29220bf9e599db1a4cdaa6494c1a26784"
+  }
+ ],
+ "months": [
+  {
+   "month": "2026-12",
+   "through": "2026-12-15",
+   "partial": true,
+   "frozenCore": 0.0,
+   "mqModel": 0.0,
+   "spy": 0.0,
+   "rsp": 0.0
+  }
+ ],
+ "sinceInception": {
+  "inceptionDate": "2026-12-15",
+  "latestDate": "2026-12-15",
+  "frozenCore": 0.0,
+  "mqModel": 0.0,
+  "spy": 0.0,
+  "rsp": 0.0
+ },
+ "label": "Tracked / info only. Rules frozen Dec 15, 2026 to Jun 15, 2027.",
+ "series": [
+  {
+   "date": "2026-12-15",
+   "frozenCore": 100.0,
+   "mqModel": 100.0,
+   "spy": 100.0,
+   "rsp": 100.0
+  }
+ ]
+}
