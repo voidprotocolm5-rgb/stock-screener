@@ -1,32 +1,34 @@
 {
- "asOf": "2026-12-16 13:45 CT",
- "scoresDate": "2026-12-16",
+ "asOf": "2026-12-17 11:28 CT",
+ "scoresDate": "2026-12-17",
  "combinedScoreAvailable": true,
- "boardMedianQST": 53.67,
+ "boardMedianQST": 53.33,
  "medianBasis": "median of the average of the quality, balance-sheet strength and technical family scores, over every scored name that day",
  "cyclicalRule": "Sector is Energy Minerals, Transportation, Non-Energy Minerals or Process Industries, or the ticker is a memory/storage name (MU, SNDK, SKHY, WDC, STX). Same rule as the Dec 15 diagnosis.",
  "actConfirmedRule": "Top tier, not cyclical, and the average of quality, balance-sheet strength and technical is at or above the median of all scored names. Tracked, testing since Dec 15. The Act list is unchanged.",
  "cyclical": [
   "AA",
   "AEM",
-  "ALGT",
   "ATI",
+  "AU",
   "AUGO",
+  "AYA",
   "B",
   "BP",
   "CCJ",
   "CENX",
-  "CGAU",
   "CHRD",
   "CHRW",
   "CLF",
   "CMBT",
-  "CNX",
   "CSX",
+  "CTVA",
   "CVX",
   "DD",
   "DK",
+  "DMC",
   "EQT",
+  "EXPD",
   "FANG",
   "FCX",
   "FDX",
@@ -40,6 +42,7 @@
   "KGC",
   "KRT",
   "LEU",
+  "LPG",
   "MP",
   "MPC",
   "MTUS",
@@ -50,16 +53,21 @@
   "PBF",
   "PFGC",
   "RGLD",
-  "RYAAY",
   "SARO",
+  "SB",
+  "SCZM",
+  "SD",
   "SKHY",
   "SNDK",
   "SOLS",
+  "STX",
   "TMC",
   "TTE",
   "UBER",
   "UPS",
   "VLO",
+  "WDC",
+  "WPM",
   "XOM"
  ],
  "cyclicalWhy": {
@@ -69,13 +77,16 @@
   "AEM": [
    "Non-Energy Minerals"
   ],
-  "ALGT": [
-   "Transportation"
-  ],
   "ATI": [
    "Non-Energy Minerals"
   ],
+  "AU": [
+   "Non-Energy Minerals"
+  ],
   "AUGO": [
+   "Non-Energy Minerals"
+  ],
+  "AYA": [
    "Non-Energy Minerals"
   ],
   "B": [
@@ -90,9 +101,6 @@
   "CENX": [
    "Non-Energy Minerals"
   ],
-  "CGAU": [
-   "Non-Energy Minerals"
-  ],
   "CHRD": [
    "Energy Minerals"
   ],
@@ -105,11 +113,11 @@
   "CMBT": [
    "Transportation"
   ],
-  "CNX": [
-   "Energy Minerals"
-  ],
   "CSX": [
    "Transportation"
+  ],
+  "CTVA": [
+   "Process Industries"
   ],
   "CVX": [
    "Energy Minerals"
@@ -120,8 +128,14 @@
   "DK": [
    "Energy Minerals"
   ],
+  "DMC": [
+   "Process Industries"
+  ],
   "EQT": [
    "Energy Minerals"
+  ],
+  "EXPD": [
+   "Transportation"
   ],
   "FANG": [
    "Energy Minerals"
@@ -162,6 +176,9 @@
   "LEU": [
    "Non-Energy Minerals"
   ],
+  "LPG": [
+   "Transportation"
+  ],
   "MP": [
    "Non-Energy Minerals"
   ],
@@ -192,11 +209,17 @@
   "RGLD": [
    "Non-Energy Minerals"
   ],
-  "RYAAY": [
-   "Transportation"
-  ],
   "SARO": [
    "Transportation"
+  ],
+  "SB": [
+   "Transportation"
+  ],
+  "SCZM": [
+   "Non-Energy Minerals"
+  ],
+  "SD": [
+   "Energy Minerals"
   ],
   "SKHY": [
    "memory/storage"
@@ -206,6 +229,9 @@
   ],
   "SOLS": [
    "Process Industries"
+  ],
+  "STX": [
+   "memory/storage"
   ],
   "TMC": [
    "Non-Energy Minerals"
@@ -222,6 +248,12 @@
   "VLO": [
    "Energy Minerals"
   ],
+  "WDC": [
+   "memory/storage"
+  ],
+  "WPM": [
+   "Non-Energy Minerals"
+  ],
   "XOM": [
    "Energy Minerals"
   ]
@@ -229,35 +261,36 @@
  "cyclicalOnBoard": [
   "AA",
   "AEM",
-  "ALGT",
   "ATI",
+  "AU",
   "AUGO",
   "B",
   "BP",
   "CCJ",
   "CENX",
-  "CGAU",
   "CHRD",
   "CHRW",
   "CLF",
   "CMBT",
-  "CNX",
   "CSX",
+  "CTVA",
   "CVX",
   "DD",
+  "DMC",
   "EQT",
+  "EXPD",
   "FANG",
   "FCX",
   "FDX",
   "FNV",
   "GFI",
   "GPRE",
-  "HUBG",
   "IAG",
   "INSW",
   "KGC",
   "KRT",
   "LEU",
+  "LPG",
   "MP",
   "MPC",
   "MU",
@@ -267,32 +300,41 @@
   "PBF",
   "PFGC",
   "RGLD",
-  "RYAAY",
   "SARO",
+  "SB",
+  "SCZM",
+  "SD",
   "SKHY",
   "SNDK",
   "SOLS",
+  "STX",
   "TMC",
   "TTE",
   "UBER",
   "UPS",
   "VLO",
+  "WDC",
+  "WPM",
   "XOM"
  ],
  "topTier": [
   "ABUS",
   "APP",
   "ASND",
+  "AYA",
   "CMBT",
+  "ELMT",
   "ETON",
   "EVER",
   "EXEL",
   "GFI",
+  "GLBE",
   "HALO",
   "IAG",
   "INSW",
   "IRWD",
   "KNSA",
+  "LPG",
   "MO",
   "MPC",
   "MU",
@@ -302,6 +344,7 @@
   "PAYS",
   "PBF",
   "PLTR",
+  "PLX",
   "PTGX",
   "QNST",
   "SEZL",
@@ -310,10 +353,12 @@
   "VLO"
  ],
  "topTierCyclical": [
+  "AYA",
   "CMBT",
   "GFI",
   "IAG",
   "INSW",
+  "LPG",
   "MPC",
   "MU",
   "PARR",
@@ -328,6 +373,7 @@
   "ETON",
   "EVER",
   "EXEL",
+  "GLBE",
   "HALO",
   "IRWD",
   "KNSA",
@@ -335,6 +381,7 @@
   "NBIX",
   "PAYS",
   "PLTR",
+  "PLX",
   "PTGX",
   "QNST",
   "SEZL",
@@ -374,63 +421,78 @@
  },
  "qst": {
   "ABUS": [
-   92,
+   93,
    62,
-   38
+   36
   ],
   "APP": [
    97,
    62,
-   43
+   46
   ],
   "ASND": [
    81,
-   57,
+   58,
    91
+  ],
+  "AYA": [
+   79,
+   43,
+   59
   ],
   "CMBT": [
    48,
    38,
    91
   ],
+  "ELMT": [
+   null,
+   68,
+   null
+  ],
   "ETON": [
    86,
    55,
-   75
+   76
   ],
   "EVER": [
    75,
    75,
-   75
+   76
   ],
   "EXEL": [
    94,
-   78,
+   80,
    91
   ],
   "GFI": [
    85,
    62,
-   22
+   33
+  ],
+  "GLBE": [
+   62,
+   59,
+   76
   ],
   "HALO": [
-   82,
-   55,
+   81,
+   56,
    91
   ],
   "IAG": [
    77,
-   60,
+   61,
    33
   ],
   "INSW": [
    78,
-   67,
-   53
+   68,
+   76
   ],
   "IRWD": [
    98,
-   65,
+   66,
    44
   ],
   "KNSA": [
@@ -438,20 +500,25 @@
    79,
    91
   ],
+  "LPG": [
+   71,
+   68,
+   76
+  ],
   "MO": [
    90,
    72,
    91
   ],
   "MPC": [
-   52,
-   65,
-   66
+   53,
+   64,
+   76
   ],
   "MU": [
    93,
    60,
-   31
+   59
   ],
   "NBIX": [
    79,
@@ -460,38 +527,43 @@
   ],
   "OSCR": [
    64,
-   40,
-   30
+   41,
+   36
   ],
   "PARR": [
    55,
-   73,
-   41
+   72,
+   43
   ],
   "PAYS": [
    64,
    68,
-   75
+   76
   ],
   "PBF": [
-   44,
+   45,
    63,
-   41
+   43
   ],
   "PLTR": [
    87,
    64,
-   75
+   76
+  ],
+  "PLX": [
+   76,
+   54,
+   76
   ],
   "PTGX": [
    82,
    80,
-   75
+   76
   ],
   "QNST": [
    44,
-   61,
-   75
+   62,
+   76
   ],
   "SEZL": [
    95,
@@ -499,19 +571,19 @@
    59
   ],
   "SKHY": [
-   91,
-   53,
+   92,
+   54,
    null
   ],
   "SLDE": [
-   96,
-   72,
+   95,
+   71,
    91
   ],
   "VLO": [
    54,
-   72,
-   81
+   71,
+   91
   ]
  }
 }
