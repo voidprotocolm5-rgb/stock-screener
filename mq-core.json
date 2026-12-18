@@ -5,7 +5,7 @@
  "priceLabel": "2026-12-16 close (scores.js)",
  "completeClose": false,
  "stale": true,
- "staleReason": "Yahoo price download failed (RuntimeError); momentum and prices from scores.js last complete close",
+ "staleReason": "Dec 18 refresh: Yahoo rate-limited the price batch and build_mq_core.py crashed (IndexError on empty benchmark series) before writing; prior Dec 17 output kept, based on Dec 16 closes. Not retried.",
  "scoresDate": "2026-12-17",
  "method": "Momentum + Quality = average of the percentile ranks of 12-1 momentum (price 1 month ago / price 12 months ago - 1) and gross profitability (gross profit / total assets). Top 25, equal weight, max 7 names per sector. Same definition as strategy D3 in the Dec 15 10-year backtest.",
  "universe": "Screener combined-score universe (scores.js), ETFs removed; names need both inputs.",
