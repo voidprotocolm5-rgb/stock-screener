@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-18T07:49:20-06:00",
- "asOfLabel": "Dec 18, 2026 7:49 AM CT",
- "priceDate": "2026-12-15",
- "stale": true,
- "staleReason": "Yahoo price download failed (IndexError); valued from ledger snapshots",
- "note": "no row appended: 2026-12-15 already recorded",
+ "generatedAt": "2026-12-21T12:00:15-06:00",
+ "asOfLabel": "Dec 21, 2026 12:00 PM CT",
+ "priceDate": "2026-12-18",
+ "stale": false,
+ "staleReason": null,
+ "note": "row appended",
  "chainValid": true,
  "rows": [
   {
@@ -29,26 +29,49 @@
    "staleReason": null,
    "prevHash": null,
    "hash": "e80332e238e940b6576569b907a7cdf29220bf9e599db1a4cdaa6494c1a26784"
+  },
+  {
+   "seq": 2,
+   "recordedAt": "2026-12-21T12:00:15-06:00",
+   "recordedLabel": "Dec 21, 2026 12:00 PM CT",
+   "priceDate": "2026-12-18",
+   "priceLabel": "2026-12-18 close",
+   "frozenCore": 104.63,
+   "mqModel": 105.36,
+   "spy": 105.64,
+   "rsp": 103.66,
+   "mqSpy": 105.64,
+   "mqRsp": 103.66,
+   "frozenCoreVsSpy": -1.01,
+   "mqModelVsSpy": -0.28,
+   "sourceSnapshots": {
+    "frozenCore": 1,
+    "mqModel": 1
+   },
+   "stale": false,
+   "staleReason": null,
+   "prevHash": "e80332e238e940b6576569b907a7cdf29220bf9e599db1a4cdaa6494c1a26784",
+   "hash": "ec8400edcbe0ad9fc5fb68e9e9d1baff9660f0bf7470d8ebecc875fcf94ebf54"
   }
  ],
  "months": [
   {
    "month": "2026-12",
-   "through": "2026-12-15",
+   "through": "2026-12-18",
    "partial": true,
-   "frozenCore": 0.0,
-   "mqModel": 0.0,
-   "spy": 0.0,
-   "rsp": 0.0
+   "frozenCore": 4.63,
+   "mqModel": 5.36,
+   "spy": 5.64,
+   "rsp": 3.66
   }
  ],
  "sinceInception": {
   "inceptionDate": "2026-12-15",
-  "latestDate": "2026-12-15",
-  "frozenCore": 0.0,
-  "mqModel": 0.0,
-  "spy": 0.0,
-  "rsp": 0.0
+  "latestDate": "2026-12-18",
+  "frozenCore": 4.63,
+  "mqModel": 5.36,
+  "spy": 5.64,
+  "rsp": 3.66
  },
  "label": "Tracked / info only. Rules frozen Dec 15, 2026 to Jun 15, 2027.",
  "series": [
@@ -58,6 +81,13 @@
    "mqModel": 100.0,
    "spy": 100.0,
    "rsp": 100.0
+  },
+  {
+   "date": "2026-12-18",
+   "frozenCore": 104.63,
+   "mqModel": 105.36,
+   "spy": 105.64,
+   "rsp": 103.66
   }
  ]
 }
