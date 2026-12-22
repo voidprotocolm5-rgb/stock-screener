@@ -974,5 +974,8 @@ window.TV_SYMBOLS = {
 "JMIA": "NYSE:JMIA",
 "LB": "NYSE:LB",
 "AXON": "NASDAQ:AXON",
-"KLAR": "NYSE:KLAR"
+"KLAR": "NYSE:KLAR",
+"FLOC": "NYSE:FLOC",
+"HDB": "NYSE:HDB",
+"TME": "NYSE:TME"
 };

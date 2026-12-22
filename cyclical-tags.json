@@ -1,8 +1,8 @@
 {
- "asOf": "2026-12-21 11:58 CT",
- "scoresDate": "2026-12-21",
+ "asOf": "2026-12-22 08:49 CT",
+ "scoresDate": "2026-12-22",
  "combinedScoreAvailable": true,
- "boardMedianQST": 52.67,
+ "boardMedianQST": 53,
  "medianBasis": "median of the average of the quality, balance-sheet strength and technical family scores, over every scored name that day",
  "cyclicalRule": "Sector is Energy Minerals, Transportation, Non-Energy Minerals or Process Industries, or the ticker is a memory/storage name (MU, SNDK, SKHY, WDC, STX). Same rule as the Dec 15 diagnosis.",
  "actConfirmedRule": "Top tier, not cyclical, and the average of quality, balance-sheet strength and technical is at or above the median of all scored names. Tracked, testing since Dec 15. The Act list is unchanged.",
@@ -11,7 +11,6 @@
   "AEM",
   "ASC",
   "ATI",
-  "AU",
   "AUGO",
   "AYA",
   "B",
@@ -22,11 +21,9 @@
   "CHRW",
   "CLF",
   "CMBT",
-  "CNX",
   "CSX",
   "CTVA",
   "CVX",
-  "DASH",
   "DD",
   "DHT",
   "DK",
@@ -37,9 +34,11 @@
   "FCX",
   "FDX",
   "FNV",
+  "FRO",
   "GFI",
   "GPRE",
   "HAFN",
+  "HUBG",
   "IAG",
   "INSW",
   "IPI",
@@ -69,7 +68,6 @@
   "STX",
   "TMC",
   "TRMD",
-  "TS",
   "TTE",
   "UBER",
   "UPS",
@@ -89,9 +87,6 @@
    "Transportation"
   ],
   "ATI": [
-   "Non-Energy Minerals"
-  ],
-  "AU": [
    "Non-Energy Minerals"
   ],
   "AUGO": [
@@ -124,9 +119,6 @@
   "CMBT": [
    "Transportation"
   ],
-  "CNX": [
-   "Energy Minerals"
-  ],
   "CSX": [
    "Transportation"
   ],
@@ -135,9 +127,6 @@
   ],
   "CVX": [
    "Energy Minerals"
-  ],
-  "DASH": [
-   "Transportation"
   ],
   "DD": [
    "Process Industries"
@@ -169,6 +158,9 @@
   "FNV": [
    "Non-Energy Minerals"
   ],
+  "FRO": [
+   "Transportation"
+  ],
   "GFI": [
    "Non-Energy Minerals"
   ],
@@ -176,6 +168,9 @@
    "Process Industries"
   ],
   "HAFN": [
+   "Transportation"
+  ],
+  "HUBG": [
    "Transportation"
   ],
   "IAG": [
@@ -265,9 +260,6 @@
   "TRMD": [
    "Transportation"
   ],
-  "TS": [
-   "Non-Energy Minerals"
-  ],
   "TTE": [
    "Energy Minerals"
   ],
@@ -295,7 +287,6 @@
   "AEM",
   "ASC",
   "ATI",
-  "AU",
   "AUGO",
   "B",
   "BP",
@@ -305,11 +296,9 @@
   "CHRW",
   "CLF",
   "CMBT",
-  "CNX",
   "CSX",
   "CTVA",
   "CVX",
-  "DASH",
   "DD",
   "DHT",
   "DMC",
@@ -319,9 +308,11 @@
   "FCX",
   "FDX",
   "FNV",
+  "FRO",
   "GFI",
   "GPRE",
   "HAFN",
+  "HUBG",
   "IAG",
   "INSW",
   "KGC",
@@ -349,7 +340,6 @@
   "STX",
   "TMC",
   "TRMD",
-  "TS",
   "TTE",
   "UBER",
   "UPS",
@@ -361,19 +351,21 @@
  "topTier": [
   "ABUS",
   "APP",
+  "ASC",
   "ASND",
   "AYA",
   "BAM",
   "CARG",
   "CMBT",
   "DHT",
-  "ELMT",
   "ETON",
   "EVER",
   "EXEL",
+  "FRO",
   "GFI",
   "GLBE",
   "HALO",
+  "HRB",
   "IAG",
   "INSW",
   "IRWD",
@@ -387,8 +379,6 @@
   "PARR",
   "PAYS",
   "PBF",
-  "PLTR",
-  "PLX",
   "PTGX",
   "QNST",
   "SBLK",
@@ -399,9 +389,11 @@
   "VLO"
  ],
  "topTierCyclical": [
+  "ASC",
   "AYA",
   "CMBT",
   "DHT",
+  "FRO",
   "GFI",
   "IAG",
   "INSW",
@@ -426,13 +418,13 @@
   "EXEL",
   "GLBE",
   "HALO",
+  "HRB",
   "IRWD",
   "KNSA",
   "MO",
   "NBIX",
+  "OSCR",
   "PAYS",
-  "PLTR",
-  "PLX",
   "PTGX",
   "QNST",
   "SEZL",
@@ -465,201 +457,201 @@
   "PLTR": {
    "cyclical": false,
    "why": [],
-   "topTier": true,
-   "actConfirmed": true,
+   "topTier": false,
+   "actConfirmed": false,
    "sector": "Technology Services"
   }
  },
  "qst": {
   "ABUS": [
-   93,
-   63,
-   28
+   92,
+   62,
+   29
   ],
   "APP": [
    97,
+   61,
+   28
+  ],
+  "ASC": [
+   57,
    62,
-   25
+   86
   ],
   "ASND": [
-   81,
-   59,
-   88
+   80,
+   58,
+   86
   ],
   "AYA": [
    80,
-   44,
-   69
+   43,
+   55
   ],
   "BAM": [
    74,
-   37,
-   88
+   36,
+   86
   ],
   "CARG": [
    88,
    74,
-   53
+   51
   ],
   "CMBT": [
-   49,
-   39,
-   88
+   48,
+   38,
+   86
   ],
   "DHT": [
-   71,
-   73,
-   69
-  ],
-  "ELMT": [
-   null,
-   62,
-   null
+   70,
+   72,
+   66
   ],
   "ETON": [
    86,
-   53,
-   69
+   52,
+   66
   ],
   "EVER": [
    75,
    75,
-   69
+   66
   ],
   "EXEL": [
-   94,
-   80,
-   88
+   93,
+   79,
+   86
+  ],
+  "FRO": [
+   77,
+   56,
+   66
   ],
   "GFI": [
    85,
-   64,
-   23
+   63,
+   26
   ],
   "GLBE": [
-   63,
+   62,
    59,
-   88
+   86
   ],
   "HALO": [
    82,
-   56,
-   88
+   55,
+   86
+  ],
+  "HRB": [
+   80,
+   66,
+   86
   ],
   "IAG": [
-   78,
-   62,
-   23
+   77,
+   61,
+   26
   ],
   "INSW": [
    78,
-   68,
-   69
+   67,
+   66
   ],
   "IRWD": [
    98,
-   65,
-   40
+   64,
+   36
   ],
   "KNSA": [
-   68,
-   79,
-   88
+   66,
+   78,
+   86
   ],
   "LPG": [
-   72,
-   69,
-   69
+   71,
+   68,
+   99
   ],
   "MO": [
-   90,
+   89,
    72,
-   88
+   86
   ],
   "MPC": [
-   53,
+   52,
    64,
-   88
+   86
   ],
   "MU": [
-   95,
+   94,
    61,
-   44
+   24
   ],
   "NBIX": [
-   79,
-   68,
-   88
+   78,
+   67,
+   86
   ],
   "OSCR": [
    63,
-   42,
-   36
+   41,
+   66
   ],
   "PARR": [
-   57,
+   55,
    72,
-   36
+   34
   ],
   "PAYS": [
    64,
-   68,
-   40
+   67,
+   36
   ],
   "PBF": [
-   45,
+   44,
    63,
-   100
-  ],
-  "PLTR": [
-   87,
-   64,
-   69
-  ],
-  "PLX": [
-   76,
-   54,
-   58
+   66
   ],
   "PTGX": [
-   82,
+   81,
    80,
-   69
+   66
   ],
   "QNST": [
-   45,
+   44,
    62,
-   69
+   66
   ],
   "SBLK": [
-   53,
-   61,
-   88
+   52,
+   60,
+   86
   ],
   "SEZL": [
-   96,
-   64,
-   53
+   95,
+   63,
+   51
   ],
   "SKHY": [
-   92,
-   56,
+   91,
+   55,
    null
   ],
   "SLDE": [
    95,
-   70,
-   88
+   69,
+   100
   ],
   "TRMD": [
-   63,
-   59,
-   88
+   62,
+   58,
+   86
   ],
   "VLO": [
-   56,
+   54,
    71,
-   88
+   86
   ]
  }
 }

@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T12:00:15-06:00",
- "asOfLabel": "Dec 21, 2026 12:00 PM CT",
- "priceDate": "2026-12-18",
+ "generatedAt": "2026-12-22T08:55:31-06:00",
+ "asOfLabel": "Dec 22, 2026 8:55 AM CT",
+ "priceDate": "2026-12-21",
  "stale": false,
  "staleReason": null,
  "note": "row appended",
@@ -52,26 +52,49 @@
    "staleReason": null,
    "prevHash": "e80332e238e940b6576569b907a7cdf29220bf9e599db1a4cdaa6494c1a26784",
    "hash": "ec8400edcbe0ad9fc5fb68e9e9d1baff9660f0bf7470d8ebecc875fcf94ebf54"
+  },
+  {
+   "seq": 3,
+   "recordedAt": "2026-12-22T08:55:31-06:00",
+   "recordedLabel": "Dec 22, 2026 8:55 AM CT",
+   "priceDate": "2026-12-21",
+   "priceLabel": "2026-12-21 close",
+   "frozenCore": 103.27,
+   "mqModel": 104.43,
+   "spy": 106.23,
+   "rsp": 103.54,
+   "mqSpy": 106.23,
+   "mqRsp": 103.54,
+   "frozenCoreVsSpy": -2.96,
+   "mqModelVsSpy": -1.8,
+   "sourceSnapshots": {
+    "frozenCore": 1,
+    "mqModel": 1
+   },
+   "stale": false,
+   "staleReason": null,
+   "prevHash": "ec8400edcbe0ad9fc5fb68e9e9d1baff9660f0bf7470d8ebecc875fcf94ebf54",
+   "hash": "f4913de8e6289a7549ffb70312e543602972d1120b294e8febddc63865443eb1"
   }
  ],
  "months": [
   {
    "month": "2026-12",
-   "through": "2026-12-18",
+   "through": "2026-12-21",
    "partial": true,
-   "frozenCore": 4.63,
-   "mqModel": 5.36,
-   "spy": 5.64,
-   "rsp": 3.66
+   "frozenCore": 3.27,
+   "mqModel": 4.43,
+   "spy": 6.23,
+   "rsp": 3.54
   }
  ],
  "sinceInception": {
   "inceptionDate": "2026-12-15",
-  "latestDate": "2026-12-18",
-  "frozenCore": 4.63,
-  "mqModel": 5.36,
-  "spy": 5.64,
-  "rsp": 3.66
+  "latestDate": "2026-12-21",
+  "frozenCore": 3.27,
+  "mqModel": 4.43,
+  "spy": 6.23,
+  "rsp": 3.54
  },
  "label": "Tracked / info only. Rules frozen Dec 15, 2026 to Jun 15, 2027.",
  "series": [
@@ -88,6 +111,13 @@
    "mqModel": 105.36,
    "spy": 105.64,
    "rsp": 103.66
+  },
+  {
+   "date": "2026-12-21",
+   "frozenCore": 103.27,
+   "mqModel": 104.43,
+   "spy": 106.23,
+   "rsp": 103.54
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
   "id": "freshness-status",
   "timezone": "America/Chicago",
-  "generatedAt": "2026-12-21 12:04:35 CST",
-  "contentDate": "2026-12-21",
+  "generatedAt": "2026-12-22 08:56:00 CST",
+  "contentDate": "2026-12-22",
   "stale": false,
-  "quotesAt": "2026-12-21T11:56:20-06:00",
-  "capturedAt": "2026-12-21T11:47:27-06:00",
-  "marketContentDate": "2026-12-21",
-  "uniqueCount": 509,
-  "quotedCount": 505,
+  "quotesAt": "2026-12-22T08:49:12-06:00",
+  "capturedAt": "2026-12-22T08:41:00-06:00",
+  "marketContentDate": "2026-12-22",
+  "uniqueCount": 501,
+  "quotedCount": 496,
   "core": {
     "finviz_v21": "ok",
     "finviz_additive": "ok",
@@ -79,11 +79,11 @@
   "manualRefreshOnly": true,
   "publishAttempted": false,
   "notes": [
-    "Lean refresh on 2026-12-17: heavy modules were skipped and keep their last outputs (see lean-status.js).",
     "Lean refresh on 2026-12-18: heavy modules were skipped and keep their last outputs (see lean-status.js).",
     "Lean refresh on 2026-12-21: heavy modules were skipped and keep their last outputs (see lean-status.js).",
-    "Dec 21, 2026: Yahoo rate-limited yfinance; quotes and the Dec 15+ layers were served by the Yahoo chart API backup (Dec 19 fallback). Estimate-revision flags could not be fetched (Yahoo rate limit)."
+    "Dec 21, 2026: Yahoo rate-limited yfinance; quotes and the Dec 15+ layers were served by the Yahoo chart API backup (Dec 19 fallback). Estimate-revision flags could not be fetched (Yahoo rate limit).",
+    "Lean refresh on 2026-12-22 (8:55 AM CT intraday): heavy modules skipped and keep their last outputs (see lean-status.js). All Dec 15+ layers (M+Q, regime, book factors, frozen core, scorecard Dec 21 close row, insider buying, lenses) fresh."
   ],
-  "dataAsOfLabel": "Dec 16, 2026 12:27 PM CT (intraday)",
+  "dataAsOfLabel": "Dec 22, 2026 8:55 AM CT (intraday)",
   "refreshMode": "lean"
 }

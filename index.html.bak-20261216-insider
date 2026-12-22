@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1ea">
+  <meta name="bbp-build" content="v2-rebuild-r1r2">
+  <meta name="description" content="Bearish Bulls Picks — research organizer only, not investment advice.">
+  <meta property="og:title" content="Bearish Bulls Picks">
+  <meta property="og:description" content="Bearish Bulls Picks — research organizer only, not investment advice.">
+  <title>Bearish Bulls Picks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet" media="(min-width: 641px)">
+  <link rel="stylesheet" href="styles.css?v=202612151615">
+  <link rel="stylesheet" href="mobile.css?v=202612151615">
+  <script>(function(){try{var m=matchMedia("(max-width: 640px)").matches,s=localStorage.getItem("bbp-theme");document.documentElement.setAttribute("data-theme",m?(s||"dark"):"light");}catch(e){}})();</script>
+  <script src="data.js?v=202612151615"></script>
+  <script src="scores.js?v=202612151615"></script>
+  <script src="freshness.js?v=202612151615"></script>
+  <script src="crdo-preprint.js?v=202612151615"></script>
+  <script src="holdings-cockpit.js?v=202612151615"></script>
+  <script src="gate-summary.js?v=202612151615"></script>
+  <script src="n-packs.js?v=202612151615"></script>
+  <script src="x-sources.js?v=202612151615"></script>
+  <script src="provenance-board.js?v=202612151615"></script>
+  <script src="thesis-cards.js?v=202612151615"></script>
+  <script src="books-r3.js?v=202612151615"></script>
+  <script src="additive-packs.js?v=202612151615"></script>
+  <script src="crdo-results.js?v=202612151615"></script>
+  <script src="setups.js?v=202612151615"></script>
+  <script src="earnings-cal.js?v=202612151615"></script>
+  <script src="site-changes.js?v=202612151615"></script>
+  <script src="trends.js?v=202612151615"></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <div class="site-head-inner">
+        <a class="brand" href="#/today"><span class="logo">BB</span> Bearish Bulls Picks</a>
+        <span class="badge">Research only</span>
+        <div class="stamp" id="head-stamp"></div>
+      </div>
+      <nav class="tabs" aria-label="Primary">
+        <a href="#/today" data-nav="today">Today</a>
+        <a href="#/holdings" data-nav="holdings">Holdings</a>
+        <a href="#/options" data-nav="options">Options</a>
+        <a href="#/performance" data-nav="performance">Track record</a>
+        <a href="#/more" data-nav="more">More</a>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap">
+    <p class="fresh-line" id="fresh-line"></p>
+    <div class="events" id="event-chips"></div>
+  </div>
+  <main class="wrap" id="app"></main>
+  <div class="wrap">
+    <footer class="site-foot">
+      <div>
+        <p><strong style="color:var(--ink)">Research and education only, not investment advice.</strong> Does not place orders or connect to a broker. Informational watchlist for personal research.</p>
+      </div>
+      <div>
+        <h3>Send feedback</h3>
+        <p>Questions or something that looks wrong? Email <a href="mailto:bearishbulls@mail.grokbot.com">bearishbulls@mail.grokbot.com</a>. The form on More opens a draft in your mail app — nothing is sent automatically.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="v2-app.js?v=202612151615"></script>
+  <script src="mobile.js?v=202612151615"></script>
+  <script src="list-track-ui.js?v=202612151615"></script>
+  <script src="cyclical-tags.js?v=202612151615"></script>
+  <script src="cyclical-tags-ui.js?v=202612151615"></script>
+  <script src="mq-core.js?v=202612151615"></script>
+  <script src="mq-core-ui.js?v=202612151615"></script>
+  <script src="books-investors.js?v=202612151615"></script>
+  <script src="book-factors.js?v=202612151615"></script>
+  <script src="book-factors-ui.js?v=202612151615"></script>
+  <script src="frozen-core.js?v=202612151615"></script>
+  <script src="frozen-core-ui.js?v=202612151615"></script>
+</body>
+</html>
