@@ -1,7 +1,7 @@
 {
   "mode": "lean",
-  "leanRunAt": "2026-12-22T08:49-06:00",
-  "leanRunLabel": "Dec 22, 2026 8:49 AM CT",
+  "leanRunAt": "2026-12-28T13:51-06:00",
+  "leanRunLabel": "Dec 28, 2026 1:51 PM CT",
   "note": "This refresh ran in lean mode: Finviz packs, quotes, scores and top tier, the Act list, the holdings cockpit and the Market read were updated. The sections below were not rebuilt and still show their last full-refresh output.",
   "kept": [
     {
@@ -11,7 +11,7 @@
       "lastUpdated": "2026-12-16T12:28:37-06:00",
       "lastUpdatedLabel": "Dec 16, 2026 12:28 PM CT",
       "stampSource": "file field generatedAt",
-      "wasStale": false
+      "wasStale": true
     },
     {
       "module": "x_sources",
@@ -188,8 +188,8 @@
       "module": "track_record",
       "label": "Pack track record",
       "file": "performance.js",
-      "lastUpdated": "2026-12-16T12:28:15-06:00",
-      "lastUpdatedLabel": "Dec 16, 2026 12:28 PM CT",
+      "lastUpdated": "2026-12-23T11:04:51-06:00",
+      "lastUpdatedLabel": "Dec 23, 2026 11:04 AM CT",
       "stampSource": "file field generatedAt",
       "wasStale": false
     },

@@ -1,0 +1,316 @@
+{
+  "generatedAt": "2026-12-28T13:55:55-06:00",
+  "generatedLabel": "Dec 28, 2026 1:55 PM CT",
+  "inceptionDate": "2026-12-15",
+  "latestCloseDate": "2026-12-24",
+  "tradingDays": 8,
+  "basis": "Daily complete closes from inception (Dec 15, 2026 = 100.0), equal-weight Momentum + Quality Top 25 and Frozen Core Top 25 vs SPY and RSP. Incomplete intraday bars excluded. Real historical prices only.",
+  "summary": {
+    "modelReturnPct": 3.13,
+    "frozenCoreReturnPct": 2.83,
+    "spyReturnPct": 7.5,
+    "rspReturnPct": 5.02,
+    "modelAlphaPct": -4.37,
+    "modelAlphaBps": -437,
+    "frozenAlphaPct": -4.67,
+    "frozenAlphaBps": -467,
+    "modelMaxDrawdownPct": -2.65,
+    "frozenMaxDrawdownPct": -2.13,
+    "spyMaxDrawdownPct": -0.38,
+    "dailyBeatSpyRateModelPct": 14.3,
+    "dailyBeatSpyRateFrozenPct": 28.6,
+    "dailyDays": 7
+  },
+  "holdingsBreadth": {
+    "model": {
+      "count": 25,
+      "positiveCount": 19,
+      "positiveRatePct": 76.0,
+      "beatSpyCount": 3,
+      "beatSpyRatePct": 12.0,
+      "topWinners": [
+        {
+          "ticker": "FTNT",
+          "entryClose": 171.6,
+          "latestClose": 202.14,
+          "returnPct": 17.8,
+          "vsSpyPct": 10.3
+        },
+        {
+          "ticker": "ZETA",
+          "entryClose": 33.52,
+          "latestClose": 37.25,
+          "returnPct": 11.13,
+          "vsSpyPct": 3.63
+        },
+        {
+          "ticker": "HNGE",
+          "entryClose": 119.69,
+          "latestClose": 131.26,
+          "returnPct": 9.67,
+          "vsSpyPct": 2.17
+        },
+        {
+          "ticker": "DAVE",
+          "entryClose": 222.04,
+          "latestClose": 237.96,
+          "returnPct": 7.17,
+          "vsSpyPct": -0.33
+        },
+        {
+          "ticker": "ANF",
+          "entryClose": 174.67,
+          "latestClose": 186.39,
+          "returnPct": 6.71,
+          "vsSpyPct": -0.79
+        }
+      ],
+      "topLaggards": [
+        {
+          "ticker": "ELF",
+          "entryClose": 108.75,
+          "latestClose": 96.14,
+          "returnPct": -11.6,
+          "vsSpyPct": -19.1
+        },
+        {
+          "ticker": "LQDA",
+          "entryClose": 67.76,
+          "latestClose": 65.15,
+          "returnPct": -3.85,
+          "vsSpyPct": -11.35
+        },
+        {
+          "ticker": "DCTH",
+          "entryClose": 20.96,
+          "latestClose": 20.22,
+          "returnPct": -3.53,
+          "vsSpyPct": -11.03
+        },
+        {
+          "ticker": "ALEC",
+          "entryClose": 3.29,
+          "latestClose": 3.23,
+          "returnPct": -1.82,
+          "vsSpyPct": -9.32
+        },
+        {
+          "ticker": "RMNI",
+          "entryClose": 4.93,
+          "latestClose": 4.87,
+          "returnPct": -1.22,
+          "vsSpyPct": -8.72
+        }
+      ]
+    },
+    "frozenCore": {
+      "count": 25,
+      "positiveCount": 18,
+      "positiveRatePct": 72.0,
+      "beatSpyCount": 5,
+      "beatSpyRatePct": 20.0,
+      "topWinners": [
+        {
+          "ticker": "FTNT",
+          "entryClose": 171.6,
+          "latestClose": 202.14,
+          "returnPct": 17.8,
+          "vsSpyPct": 10.3
+        },
+        {
+          "ticker": "ZETA",
+          "entryClose": 33.52,
+          "latestClose": 37.25,
+          "returnPct": 11.13,
+          "vsSpyPct": 3.63
+        },
+        {
+          "ticker": "HNGE",
+          "entryClose": 119.69,
+          "latestClose": 131.26,
+          "returnPct": 9.67,
+          "vsSpyPct": 2.17
+        },
+        {
+          "ticker": "WWW",
+          "entryClose": 21.35,
+          "latestClose": 23.27,
+          "returnPct": 8.99,
+          "vsSpyPct": 1.49
+        },
+        {
+          "ticker": "TENB",
+          "entryClose": 52.39,
+          "latestClose": 56.62,
+          "returnPct": 8.07,
+          "vsSpyPct": 0.57
+        }
+      ],
+      "topLaggards": [
+        {
+          "ticker": "ELF",
+          "entryClose": 108.75,
+          "latestClose": 96.14,
+          "returnPct": -11.6,
+          "vsSpyPct": -19.1
+        },
+        {
+          "ticker": "HAS",
+          "entryClose": 116.12,
+          "latestClose": 107.53,
+          "returnPct": -7.4,
+          "vsSpyPct": -14.9
+        },
+        {
+          "ticker": "LQDA",
+          "entryClose": 67.76,
+          "latestClose": 65.15,
+          "returnPct": -3.85,
+          "vsSpyPct": -11.35
+        },
+        {
+          "ticker": "DCTH",
+          "entryClose": 20.96,
+          "latestClose": 20.22,
+          "returnPct": -3.53,
+          "vsSpyPct": -11.03
+        },
+        {
+          "ticker": "TGT",
+          "entryClose": 158.61,
+          "latestClose": 157.95,
+          "returnPct": -0.42,
+          "vsSpyPct": -7.92
+        }
+      ]
+    }
+  },
+  "curve": [
+    {
+      "date": "2026-12-15",
+      "model": 100.0,
+      "frozenCore": 100.0,
+      "spy": 100.0,
+      "rsp": 100.0,
+      "alphaModelVsSpyPct": 0.0,
+      "alphaFrozenVsSpyPct": 0.0
+    },
+    {
+      "date": "2026-12-16",
+      "model": 101.68,
+      "frozenCore": 101.75,
+      "spy": 101.1,
+      "rsp": 100.73,
+      "alphaModelVsSpyPct": 0.58,
+      "alphaFrozenVsSpyPct": 0.65
+    },
+    {
+      "date": "2026-12-17",
+      "model": 104.72,
+      "frozenCore": 103.44,
+      "spy": 104.44,
+      "rsp": 102.47,
+      "alphaModelVsSpyPct": 0.28,
+      "alphaFrozenVsSpyPct": -1.0
+    },
+    {
+      "date": "2026-12-18",
+      "model": 105.36,
+      "frozenCore": 104.63,
+      "spy": 105.64,
+      "rsp": 103.66,
+      "alphaModelVsSpyPct": -0.28,
+      "alphaFrozenVsSpyPct": -1.01
+    },
+    {
+      "date": "2026-12-21",
+      "model": 104.43,
+      "frozenCore": 103.27,
+      "spy": 106.23,
+      "rsp": 103.54,
+      "alphaModelVsSpyPct": -1.8,
+      "alphaFrozenVsSpyPct": -2.96
+    },
+    {
+      "date": "2026-12-22",
+      "model": 103.07,
+      "frozenCore": 102.44,
+      "spy": 105.83,
+      "rsp": 103.41,
+      "alphaModelVsSpyPct": -2.76,
+      "alphaFrozenVsSpyPct": -3.39
+    },
+    {
+      "date": "2026-12-23",
+      "model": 102.57,
+      "frozenCore": 102.4,
+      "spy": 106.66,
+      "rsp": 104.16,
+      "alphaModelVsSpyPct": -4.09,
+      "alphaFrozenVsSpyPct": -4.26
+    },
+    {
+      "date": "2026-12-24",
+      "model": 103.13,
+      "frozenCore": 102.83,
+      "spy": 107.5,
+      "rsp": 105.02,
+      "alphaModelVsSpyPct": -4.37,
+      "alphaFrozenVsSpyPct": -4.67
+    }
+  ],
+  "auditTrail": [
+    {
+      "seq": 1,
+      "recordedLabel": "Dec 16, 2026 11:57 AM CT",
+      "priceDate": "2026-12-15",
+      "mqModel": 100.0,
+      "frozenCore": 100.0,
+      "spy": 100.0,
+      "rsp": 100.0,
+      "mqModelVsSpy": -0.0,
+      "frozenCoreVsSpy": -0.0,
+      "stale": false,
+      "hashShort": "e80332e238e9"
+    },
+    {
+      "seq": 2,
+      "recordedLabel": "Dec 21, 2026 12:00 PM CT",
+      "priceDate": "2026-12-18",
+      "mqModel": 105.36,
+      "frozenCore": 104.63,
+      "spy": 105.64,
+      "rsp": 103.66,
+      "mqModelVsSpy": -0.28,
+      "frozenCoreVsSpy": -1.01,
+      "stale": false,
+      "hashShort": "ec8400edcbe0"
+    },
+    {
+      "seq": 3,
+      "recordedLabel": "Dec 22, 2026 8:55 AM CT",
+      "priceDate": "2026-12-21",
+      "mqModel": 104.43,
+      "frozenCore": 103.27,
+      "spy": 106.23,
+      "rsp": 103.54,
+      "mqModelVsSpy": -1.8,
+      "frozenCoreVsSpy": -2.96,
+      "stale": false,
+      "hashShort": "f4913de8e628"
+    },
+    {
+      "seq": 4,
+      "recordedLabel": "Dec 28, 2026 1:52 PM CT",
+      "priceDate": "2026-12-24",
+      "mqModel": 103.13,
+      "frozenCore": 102.83,
+      "spy": 107.5,
+      "rsp": 105.02,
+      "mqModelVsSpy": -4.37,
+      "frozenCoreVsSpy": -4.68,
+      "stale": false,
+      "hashShort": "7672fb6bd708"
+    }
+  ]
+}

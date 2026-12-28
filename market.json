@@ -1,26 +1,16 @@
 {
-  "updatedAt": "2026-12-21T11:56:21-06:00",
+  "updatedAt": "2026-12-28T13:50:05-06:00",
   "timezone": "America/Chicago",
   "disclaimer": "Research organizer only — not investment advice. Headlines are cited from live sources at fetch time; never fabricated. Does not place trades or connect to a broker.",
-  "angle": "Monday midday (about 11:45 AM CT): stocks are higher for a fourth straight session, led by megacaps, while chip stocks pull back. Friday Dec 18 closes: S&P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%), Dow 49,574.63 (+1.23%), Russell 2000 2,687.17 (+0.72%). At 11:44 AM CT Monday (Nexqual), the S&P 500 was 7,341.20 (+0.55%), Nasdaq 24,986.53 (+0.40%), Dow 49,779.48 (+0.41%); SPY $730.95 (+0.5%), QQQ $676.82 (-0.2%) on Yahoo chart at 11:45 AM CT; VIX 17.76; 10-year yield about 5.01%. SMH chip ETF about -2% midday (CNBC). Holdings intraday: MU $797.68, CRDO $98.62, PLTR $209.16, SEZL $156.96.",
+  "angle": "Monday midday (1:40 PM CT): U.S. equities pared early losses after U.S. military strikes on Cuba while chip stocks remain under heavy pressure after President Trump said he will not veto the China AI chip export-control bill (effective Jan 1). Live Yahoo Finance intraday quotes (1:40 PM CT): S&P 500 7,420.54 (+1.63% vs prior close), Nasdaq 25,080.98 (+0.77%), Dow 50,541.69 (+1.95%), SPY $738.89 (+1.58%), QQQ $678.30 (+0.06%), SMH $449.16 (-4.56%), VIX 15.65 (-9.80%), 10-year Treasury yield 5.034% (+0.48%). Holdings intraday: MU $744.18 (-7.71%), CRDO $92.48 (-9.70%), PLTR $207.42 (+1.55%), SEZL $140.52 (-12.42%).",
   "briefingWindow": "intraday",
-  "contentDate": "2026-12-21",
+  "contentDate": "2026-12-28",
   "stale": false,
   "sourceGaps": [
     {
-      "source": "House chip-export vote",
-      "status": "pending",
-      "note": "The House was scheduled to vote Monday on the Senate-passed China chip-export package (ETF.net, Dec 21); no result found as of about 11:50 AM CT."
-    },
-    {
-      "source": "Wednesday Nov PCE",
-      "status": "not yet released",
-      "note": "Futures markets put the odds of a January Fed hike near 83% ahead of Wednesday's PCE report (ETF.net, Dec 21)."
-    },
-    {
-      "source": "CRDO company news",
-      "status": "none confirmed",
-      "note": "A Yahoo headline said Credo pulled back after its revenue beat fell short of high expectations; the article could not be loaded, so its date and details are not confirmed."
+      "source": "Thin year-end holiday liquidity",
+      "status": "note",
+      "note": "Final full trading week of 2026; intraday swings in semiconductors and small/mid-cap growth names are amplified by year-end tax-loss and rebalancing flows."
     }
   ],
   "sections": [
@@ -29,76 +19,77 @@
       "title": "Macro / Headlines",
       "items": [
         {
-          "id": "1221-close",
-          "title": "Friday Dec 18 close: S&P 500 7,301.33 (+1.46%, third gain in a row), Nasdaq 24,888.18 (+1.92%), Dow 49,574.63 (+1.23%), Russell 2000 2,687.17 (+0.72%). Apple, Microsoft and NVIDIA led; Micron -6.22% after earnings (Portfolio Terminal). SPY closed $727.39, QQQ $677.90, VIX 17.39 (Yahoo chart). S&P 500 +3.33% for the week, still 6.62% below its Oct 6 record.",
-          "whyItMatters": "Third straight up day to end last week, with leadership broadening to megacaps even as Micron fell after its beat-and-raise.",
+          "id": "1228-cuba-nasdaq",
+          "title": "Stocks pare morning losses after U.S. strikes on Cuba; Nasdaq lags as chip export curbs weigh",
+          "whyItMatters": "Broad indexes shrugged off early geopolitical risk-off selling after strikes on a Havana military facility and naval shipyard, but tech/semiconductor leadership stays under pressure.",
           "source": {
-            "name": "Portfolio Terminal Dec 18 close; Yahoo chart data",
-            "url": "https://portfolio-terminal.com/markets/stock-market-close/december-18-2026",
-            "fetchedAt": "2026-12-21T11:50:00-06:00"
+            "name": "WSJ Live Dec 28",
+            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026",
+            "fetchedAt": "2026-12-28T13:45:00-06:00"
           },
           "matchedTickers": [
             "SPY",
-            "QQQ",
-            "AAPL",
-            "MSFT",
-            "NVDA",
-            "MU",
-            "VIX"
+            "QQQ"
           ],
           "tags": [
-            "market"
+            "macro",
+            "geopolitics",
+            "indices"
           ],
           "offWatchlistMentions": []
         },
         {
-          "id": "1221-intraday",
-          "title": "Monday midday: S&P 500 7,341.20 (+0.55%), Nasdaq 24,986.53 (+0.40%), Dow 49,779.48 (+0.41%), Russell 2000 2,689.51 (+0.09%) at 11:44 AM CT (Nexqual). Communications +1.88% led sectors; consumer defensive -1.15%, technology about flat (+0.02%). The SMH chip ETF was down about 2%, on course to snap a three-day rally, with KLA off more than 5% and Applied Materials and Lam down more than 4% (CNBC). Anthropic, which joined the Nasdaq-100 Monday replacing CoreWeave, fell about 8-10%. Before the open, S&P 500 futures were +0.56% (WiseView, 8:31 AM ET).",
-          "whyItMatters": "A fourth straight gain for the index, but chip stocks are giving back part of last week's rally while megacaps hold the market up.",
+          "id": "1228-chip-bill",
+          "title": "Chip stocks slide as President Trump says he will not veto China AI chip export-control bill taking effect Jan 1; Singapore charges Megaspeed in Nvidia chip-smuggling probe",
+          "whyItMatters": "Bars export licenses for top-tier AI chips and chipmaking equipment to China, hitting semiconductor and AI optical/connectivity names (SMH -4.56%, MU -7.71%, CRDO -9.70% intraday).",
           "source": {
-            "name": "Nexqual Dec 21; CNBC big movers Dec 21; WiseView pre-market Dec 21",
-            "url": "https://www.cnbc.com/2026/12/21/stocks-with-big-moves-premarket-monday-coreweave-anthropic-nike-more.html",
-            "fetchedAt": "2026-12-21T11:50:00-06:00"
+            "name": "StockAnalysis Dec 28",
+            "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/",
+            "fetchedAt": "2026-12-28T13:45:00-06:00"
           },
           "matchedTickers": [
-            "SPY",
-            "QQQ",
             "SMH",
-            "LRCX",
-            "CRWV",
-            "SNAP"
+            "NVDA",
+            "AMD",
+            "MRVL",
+            "MU",
+            "CRDO",
+            "ARM",
+            "INTC"
           ],
           "tags": [
-            "market",
-            "intraday"
+            "semiconductors",
+            "export-controls",
+            "china"
           ],
-          "offWatchlistMentions": [
-            "KLAC",
-            "AMAT",
-            "ANT"
-          ]
+          "offWatchlistMentions": []
         }
       ]
     },
     {
       "id": "rates",
-      "title": "Rates / Fed / Oil",
+      "title": "Rates / Fed / Oil / Commodities",
       "items": [
         {
-          "id": "1221-rates",
-          "title": "10-year Treasury yield about 5.01% at 11:30 AM CT, up from 4.98% at Friday's close (Yahoo chart). Futures markets put the odds of a quarter-point Fed hike in January at about 83%, and Wednesday's November PCE inflation report is the next test; the House votes Monday on a Senate-passed package of chip-export curbs aimed at China (ETF.net, Dec 21). WTI crude about $81.32 (+0.8%); bitcoin about $44,950 (-3.1%) (Nexqual, 11:44 AM CT).",
-          "whyItMatters": "The 10-year back above 5% and rising odds of another Fed hike keep pressure on high-multiple growth stocks.",
+          "id": "1228-rates-metals",
+          "title": "10-year Treasury yield holds above 5.03% (effective fed funds 4.14%); gold (-1.3% to ~$3,599) and silver (-2.1%) pull back alongside miners (GDX -1.65%)",
+          "whyItMatters": "A 5%+ 10-year yield keeps valuation pressure on high-multiple growth and compresses precious-metals miners after a strong 2026 run.",
           "source": {
-            "name": "Yahoo chart data; ETF.net Dec 21; Nexqual Dec 21",
-            "url": "https://etf.net/news/stock-futures-rise-before-chip-vote-2026-12-21",
-            "fetchedAt": "2026-12-21T11:50:00-06:00"
+            "name": "EEI Briefings / Investing.com Dec 28",
+            "url": "https://briefings.eagleeyeinsightsllc.com/markets/2026-12-28",
+            "fetchedAt": "2026-12-28T13:45:00-06:00"
           },
           "matchedTickers": [
-            "TLT",
-            "NET"
+            "SPY",
+            "GDX",
+            "NEM",
+            "WPM",
+            "FNV"
           ],
           "tags": [
-            "rates"
+            "rates",
+            "treasuries",
+            "metals"
           ],
           "offWatchlistMentions": []
         }
@@ -106,26 +97,30 @@
     },
     {
       "id": "earnings",
-      "title": "Earnings",
+      "title": "Earnings & Catalysts",
       "items": [
         {
-          "id": "1221-mu",
-          "title": "Micron follow-through: MU fell 6.22% to $806.37 on Friday after its Dec 17 beat-and-raise quarter, and traded $797.68 (-1.1%) at 11:45 AM CT Monday (Yahoo chart). Cantor Fitzgerald named Micron one of its top three chip stocks for 2027 (AMD, Broadcom, Micron) amid a 'mid-cycle' sell-off (TipRanks, Dec 21); Barron's listed reasons for optimism after the post-earnings pullback. No new earnings from the holdings today.",
-          "whyItMatters": "MU is still digesting Friday's post-earnings drop while analysts stay bullish; chip weakness today weighs on memory names.",
+          "id": "1228-biotech-jpm",
+          "title": "Biotech & pharma stocks rally ahead of early-January J.P. Morgan Healthcare Conference on AI drug-discovery and licensing deal expectations",
+          "whyItMatters": "Healthcare/biotech is showing relative strength as money rotates out of export-exposed semiconductors into JPM conference catalysts.",
           "source": {
-            "name": "Yahoo chart data; StockAnalysis MU news Dec 21",
-            "url": "https://stockanalysis.com/stocks/mu/",
-            "fetchedAt": "2026-12-21T11:50:00-06:00"
+            "name": "MoneyToday Dec 28",
+            "url": "https://www.mt.co.kr/en/stock/2026/12/28/2026122815583267456",
+            "fetchedAt": "2026-12-28T13:45:00-06:00"
           },
           "matchedTickers": [
-            "MU",
-            "AMD",
-            "AVGO"
+            "LLY",
+            "ABBV",
+            "AMGN"
           ],
           "tags": [
-            "earnings"
+            "biotech",
+            "pharma",
+            "catalyst"
           ],
-          "offWatchlistMentions": []
+          "offWatchlistMentions": [
+            "GILD"
+          ]
         }
       ]
     },
@@ -134,35 +129,31 @@
       "title": "Single-name / Watchlist",
       "items": [
         {
-          "id": "1221-holdings",
-          "title": "Holdings and portfolio names (Yahoo chart; Friday close -> Monday 11:45 AM CT): MU $806.37 -> $797.68 (-1.1%); CRDO $102.41 -> $98.62 (-3.7%), extending its pullback with chip stocks; PLTR $204.26 -> $209.16 (+2.4%), near its 52-week high of $212.94 on FAA contract buzz and enterprise AI demand (Benzinga, Dec 21); SEZL $160.45 -> $156.96 (-2.2%); EXLS $44.59 -> $44.75 (+0.4%), upgraded to Strong-Buy by Wall Street Zen (Markets Daily, Dec 21); ORCL $120.46 -> $122.24 (+1.5%); DLO $12.85 -> $12.90 (+0.4%); COIN $93.67 -> $98.11 (+4.7%) even as bitcoin fell about 3%.",
-          "whyItMatters": "PLTR and COIN are leading today while the chip holdings MU and CRDO lag with the semiconductor pullback.",
+          "id": "1228-holdings-tape",
+          "title": "Holdings divergence: PLTR holds green (+1.55% to $207.42) while semis & fintech sell off (MU -7.71%, CRDO -9.70%, SEZL -12.42%)",
+          "whyItMatters": "Semiconductor export-control overhang is driving correlated downside across MU and CRDO, reinforcing why semis concentration and swap-line discipline matter.",
           "source": {
-            "name": "Yahoo chart data; Benzinga PLTR Dec 21; Markets Daily EXLS Dec 21",
-            "url": "https://www.benzinga.com/markets/tech/26/12/64333783/palantir-stock-nears-52-week-high-on-faa-contract-buzz-and-surging-enterprise-ai-demand",
-            "fetchedAt": "2026-12-21T11:50:00-06:00"
+            "name": "Yahoo Finance Live Dec 28",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
+            "fetchedAt": "2026-12-28T13:45:00-06:00"
           },
           "matchedTickers": [
             "MU",
             "CRDO",
             "PLTR",
-            "SEZL",
-            "EXLS",
-            "ORCL",
-            "COIN",
-            "AS"
+            "SEZL"
           ],
           "tags": [
-            "holdings"
+            "holdings",
+            "semiconductors",
+            "fintech"
           ],
-          "offWatchlistMentions": [
-            "DLO"
-          ]
+          "offWatchlistMentions": []
         }
       ]
     }
   ],
-  "watchlistTickerCount": 508,
+  "watchlistTickerCount": 493,
   "itemCount": 5,
-  "matchedTickerCount": 22
+  "matchedTickerCount": 19
 }
