@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T13:50:03-06:00",
+  "updatedAt": "2026-12-28T14:18:06-06:00",
   "capturedAt": "2026-12-28T13:41:37-06:00",
   "source": "/workspace/trade-thesis/finviz/2026-12-28",
-  "uniqueCount": 494,
-  "quotedCount": 490,
+  "uniqueCount": 502,
+  "quotedCount": 502,
   "ttfCount": 76,
   "tsmCount": 172,
   "ttgCount": 112,
@@ -11387,11 +11387,11 @@
     },
     {
       "ticker": "MPW",
-      "name": null,
-      "price": null,
-      "changePct": null,
-      "change": null,
-      "volume": null,
+      "name": "Medical Properties Trust, Inc.",
+      "price": 2.055,
+      "changePct": -4.4186,
+      "change": -0.095,
+      "volume": 7489629,
       "marketCap": null,
       "packs": [],
       "packIds": [],
@@ -15321,10 +15321,10 @@
     {
       "ticker": "ROKU",
       "name": "Roku, Inc.",
-      "price": null,
-      "changePct": null,
-      "change": null,
-      "volume": null,
+      "price": 160.52,
+      "changePct": 0.0935,
+      "change": 0.15,
+      "volume": 11521849,
       "marketCap": 23933745152,
       "packs": [],
       "packIds": [],
@@ -19372,11 +19372,11 @@
     },
     {
       "ticker": "VIX",
-      "name": null,
-      "price": null,
-      "changePct": null,
-      "change": null,
-      "volume": null,
+      "name": "CBOE Volatility Index",
+      "price": 15.62,
+      "changePct": -9.9712,
+      "change": -1.73,
+      "volume": 0,
       "marketCap": null,
       "packs": [],
       "packIds": [],
@@ -19778,10 +19778,10 @@
     {
       "ticker": "WBD",
       "name": "Warner Bros. Discovery, Inc. - ",
-      "price": null,
-      "changePct": null,
-      "change": null,
-      "volume": null,
+      "price": 30.95,
+      "changePct": 0.0,
+      "change": 0.0,
+      "volume": 40,
       "marketCap": 77595885568,
       "packs": [],
       "packIds": [],
@@ -21862,6 +21862,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "PIPR",
+      "name": "Piper Sandler Companies",
+      "price": 54.685,
+      "changePct": -0.5366,
+      "change": -0.295,
+      "volume": 196888,
+      "marketCap": 3843480576,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "AEM",
       "name": "Agnico Eagle Mines Limited",
       "price": 169.67,
@@ -21961,6 +21972,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "BKE",
+      "name": "Buckle, Inc. (The)",
+      "price": 40.085,
+      "changePct": 1.0716,
+      "change": 0.425,
+      "volume": 195124,
+      "marketCap": 2064872320,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "KRT",
       "name": "Karat Packaging Inc.",
       "price": 35.5343,
@@ -22016,6 +22038,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "EXPE",
+      "name": "Expedia Group, Inc.",
+      "price": 232.625,
+      "changePct": -1.3799,
+      "change": -3.255,
+      "volume": 544099,
+      "marketCap": 27583346688,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "VLO",
       "name": "Valero Energy Corporation",
       "price": 365.06,
@@ -22045,28 +22078,6 @@
       "change": 1.715,
       "volume": 173353,
       "marketCap": 5679522816,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BLBD",
-      "name": "Blue Bird Corporation",
-      "price": 37.5,
-      "changePct": -1.1076,
-      "change": -0.42,
-      "volume": 240522,
-      "marketCap": 1275857152,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "APAM",
-      "name": "Artisan Partners Asset Manageme",
-      "price": 31.86,
-      "changePct": 0.3781,
-      "change": 0.12,
-      "volume": 303507,
-      "marketCap": 2262668800,
       "packIds": [],
       "hasNpack": true
     },
@@ -22126,6 +22137,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "CENX",
+      "name": "Century Aluminum Company",
+      "price": 27.645,
+      "changePct": 1.1526,
+      "change": 0.315,
+      "volume": 797822,
+      "marketCap": 2736669696,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "HRB",
       "name": "H&R Block, Inc.",
       "price": 47.8,
@@ -22181,6 +22203,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "CTVA",
+      "name": "Corteva, Inc.",
+      "price": 7.785,
+      "changePct": 0.712,
+      "change": 0.055,
+      "volume": 5212725,
+      "marketCap": 5195109376,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "FOR",
       "name": "Forestar Group Inc",
       "price": 19.825,
@@ -22214,6 +22247,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "DMC",
+      "name": "Del Monte Corporation",
+      "price": 26.37,
+      "changePct": 2.2489,
+      "change": 0.58,
+      "volume": 332569,
+      "marketCap": 1243283968,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "KBH",
       "name": "KB Home",
       "price": 40.04,
@@ -22225,24 +22269,35 @@
       "hasNpack": true
     },
     {
-      "ticker": "HUBG",
-      "name": "Hub Group, Inc.",
-      "price": 18.66,
-      "changePct": -0.4269,
-      "change": -0.08,
-      "volume": 614734,
-      "marketCap": 1141124480,
+      "ticker": "MTH",
+      "name": "Meritage Homes Corporation",
+      "price": 56.55,
+      "changePct": 0.444,
+      "change": 0.25,
+      "volume": 356259,
+      "marketCap": 3643133184,
       "packIds": [],
       "hasNpack": true
     },
     {
-      "ticker": "LEN",
-      "name": "Lennar Corporation",
-      "price": 64.105,
-      "changePct": 1.4962,
-      "change": 0.945,
-      "volume": 3175073,
-      "marketCap": 15250595840,
+      "ticker": "SD",
+      "name": "SandRidge Energy, Inc.",
+      "price": 11.165,
+      "changePct": -0.5788,
+      "change": -0.065,
+      "volume": 276044,
+      "marketCap": 414302336,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "STRA",
+      "name": "Strategic Education, Inc.",
+      "price": 50.69,
+      "changePct": -0.3147,
+      "change": -0.16,
+      "volume": 76659,
+      "marketCap": 1109204992,
       "packIds": [],
       "hasNpack": true
     },
@@ -22265,6 +22320,28 @@
       "change": -0.015,
       "volume": 80334,
       "marketCap": 396898624,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "KE",
+      "name": "Kimball Electronics, Inc.",
+      "price": 18.85,
+      "changePct": 1.1809,
+      "change": 0.22,
+      "volume": 142480,
+      "marketCap": 451952128,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "IMKTA",
+      "name": "Ingles Markets, Incorporated",
+      "price": 72.99,
+      "changePct": 0.7036,
+      "change": 0.51,
+      "volume": 73854,
+      "marketCap": 1386399488,
       "packIds": [],
       "hasNpack": true
     },
@@ -22302,13 +22379,35 @@
       "hasNpack": true
     },
     {
-      "ticker": "PLAB",
-      "name": "Photronics, Inc.",
-      "price": 19.8,
-      "changePct": 4.1009,
-      "change": 0.78,
-      "volume": 772593,
-      "marketCap": 1163406080,
+      "ticker": "LZB",
+      "name": "La-Z-Boy Incorporated",
+      "price": 22.46,
+      "changePct": 0.5822,
+      "change": 0.13,
+      "volume": 478666,
+      "marketCap": 874766464,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "MHO",
+      "name": "M/I Homes, Inc.",
+      "price": 114.97,
+      "changePct": -0.2083,
+      "change": -0.24,
+      "volume": 73965,
+      "marketCap": 2877840896,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "TRC",
+      "name": "Tejon Ranch Co",
+      "price": 15.8981,
+      "changePct": 1.0044,
+      "change": 0.1581,
+      "volume": 96735,
+      "marketCap": 429793184,
       "packIds": [],
       "hasNpack": true
     },
@@ -22324,13 +22423,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "BCC",
-      "name": "Boise Cascade, L.L.C.",
-      "price": 55.07,
-      "changePct": -0.9532,
-      "change": -0.53,
-      "volume": 204738,
-      "marketCap": 1916589056,
+      "ticker": "ETD",
+      "name": "Ethan Allen Interiors Inc.",
+      "price": 13.64,
+      "changePct": 0.2941,
+      "change": 0.04,
+      "volume": 663150,
+      "marketCap": 343788256,
       "packIds": [],
       "hasNpack": true
     },
@@ -22423,6 +22522,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "TRGP",
+      "name": "Targa Resources, Inc.",
+      "price": 316.01,
+      "changePct": -0.1611,
+      "change": -0.51,
+      "volume": 308080,
+      "marketCap": 67772903424,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "HEI-A",
       "name": "Heico Corporation",
       "price": 257.87,
@@ -22456,6 +22566,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "LGN",
+      "name": "Legence Corp.",
+      "price": 40.21,
+      "changePct": -0.5442,
+      "change": -0.22,
+      "volume": 212889,
+      "marketCap": 6238344192,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "COLD",
       "name": "Americold Realty Trust, Inc.",
       "price": 16.165,
@@ -22463,6 +22584,17 @@
       "change": 0.295,
       "volume": 1626780,
       "marketCap": 4637712384,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "BLSH",
+      "name": "Bullish",
+      "price": 25.05,
+      "changePct": -4.3893,
+      "change": -1.15,
+      "volume": 1522695,
+      "marketCap": 3798791168,
       "packIds": [],
       "hasNpack": true
     },
@@ -22533,13 +22665,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "CTRI",
-      "name": "Centuri Holdings, Inc.",
-      "price": 25.36,
-      "changePct": -0.8988,
-      "change": -0.23,
-      "volume": 360208,
-      "marketCap": 2560538112,
+      "ticker": "ZETA",
+      "name": "Zeta Global Holdings Corp.",
+      "price": 36.46,
+      "changePct": -2.1208,
+      "change": -0.79,
+      "volume": 1656028,
+      "marketCap": 9586993152,
       "packIds": [],
       "hasNpack": true
     },
@@ -22566,13 +22698,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "RELY",
-      "name": "Remitly Global, Inc.",
-      "price": 27.23,
-      "changePct": -0.5842,
-      "change": -0.16,
-      "volume": 1007024,
-      "marketCap": 5827562496,
+      "ticker": "FNKO",
+      "name": "Funko, Inc.",
+      "price": 7.055,
+      "changePct": -2.0125,
+      "change": -0.145,
+      "volume": 478424,
+      "marketCap": 397552960,
       "packIds": [],
       "hasNpack": true
     },
@@ -22610,13 +22742,35 @@
       "hasNpack": true
     },
     {
-      "ticker": "WTTR",
-      "name": "Select Water Solutions, Inc.",
-      "price": 16.75,
-      "changePct": 0.2994,
-      "change": 0.05,
-      "volume": 624773,
-      "marketCap": 2516208128,
+      "ticker": "KGS",
+      "name": "Kodiak Gas Services, Inc.",
+      "price": 46.55,
+      "changePct": -0.4065,
+      "change": -0.19,
+      "volume": 326714,
+      "marketCap": 4719121408,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "HLIT",
+      "name": "Harmonic Inc.",
+      "price": 11.005,
+      "changePct": -1.4772,
+      "change": -0.165,
+      "volume": 228273,
+      "marketCap": 1182490368,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "PTON",
+      "name": "Peloton Interactive, Inc.",
+      "price": 5.8211,
+      "changePct": 1.2365,
+      "change": 0.0711,
+      "volume": 3694729,
+      "marketCap": 2595340032,
       "packIds": [],
       "hasNpack": true
     },
@@ -22643,6 +22797,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "FPS",
+      "name": "Forgent Power Solutions, Inc.",
+      "price": 23.63,
+      "changePct": -0.2954,
+      "change": -0.07,
+      "volume": 3067375,
+      "marketCap": 7193654784,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "CALY",
       "name": "Callaway Golf Company",
       "price": 17.16,
@@ -22650,17 +22815,6 @@
       "change": 0.05,
       "volume": 480082,
       "marketCap": 3006021120,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BAND",
-      "name": "Bandwidth Inc.",
-      "price": 42.8941,
-      "changePct": 0.785,
-      "change": 0.3341,
-      "volume": 201429,
-      "marketCap": 1389057280,
       "packIds": [],
       "hasNpack": true
     },
@@ -22698,17 +22852,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "SFL",
-      "name": "SFL Corporation Ltd",
-      "price": 11.585,
-      "changePct": 0.6516,
-      "change": 0.075,
-      "volume": 326502,
-      "marketCap": 1781698304,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "SOLS",
       "name": "Solstice Advanced Materials Inc",
       "price": 71.74,
@@ -22716,6 +22859,17 @@
       "change": -0.19,
       "volume": 289561,
       "marketCap": 11278319616,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "OPRT",
+      "name": "Oportun Financial Corporation",
+      "price": 10.965,
+      "changePct": 1.4358,
+      "change": 0.155,
+      "volume": 165139,
+      "marketCap": 505265248,
       "packIds": [],
       "hasNpack": true
     },
@@ -22742,6 +22896,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "EQPT",
+      "name": "EquipmentShare.com Inc",
+      "price": 18.655,
+      "changePct": 1.6068,
+      "change": 0.295,
+      "volume": 1359274,
+      "marketCap": 4733524480,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "ALGM",
       "name": "Allegro MicroSystems, Inc.",
       "price": 33.25,
@@ -22760,28 +22925,6 @@
       "change": 0.095,
       "volume": 1212864,
       "marketCap": 1184954752,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "THC",
-      "name": "Tenet Healthcare Corporation",
-      "price": 312.115,
-      "changePct": 0.4554,
-      "change": 1.415,
-      "volume": 131510,
-      "marketCap": 24840607744,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AVAH",
-      "name": "Aveanna Healthcare Holdings Inc",
-      "price": 13.395,
-      "changePct": 2.7224,
-      "change": 0.355,
-      "volume": 1047382,
-      "marketCap": 2925596672,
       "packIds": [],
       "hasNpack": true
     },
@@ -22841,6 +22984,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "NP",
+      "name": "Neptune Insurance Holdings Inc.",
+      "price": 29.51,
+      "changePct": -1.139,
+      "change": -0.34,
+      "volume": 211196,
+      "marketCap": 4061432576,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "BXP",
       "name": "BXP, Inc.",
       "price": 64.37,
@@ -22863,13 +23017,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "EXTR",
-      "name": "Extreme Networks, Inc.",
-      "price": 33.19,
-      "changePct": 0.6062,
-      "change": 0.2,
-      "volume": 534264,
-      "marketCap": 4354225664,
+      "ticker": "JBL",
+      "name": "Jabil Inc.",
+      "price": 298.34,
+      "changePct": -0.864,
+      "change": -2.6,
+      "volume": 270701,
+      "marketCap": 30622140416,
       "packIds": [],
       "hasNpack": true
     },
@@ -22907,6 +23061,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "GM",
+      "name": "General Motors Company",
+      "price": 90.955,
+      "changePct": -0.78,
+      "change": -0.715,
+      "volume": 1718224,
+      "marketCap": 76725043200,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "VCEL",
       "name": "Vericel Corporation",
       "price": 62.79,
@@ -22925,28 +23090,6 @@
       "change": -0.15,
       "volume": 267428,
       "marketCap": 769065920,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "KRMN",
-      "name": "Karman Holdings Inc.",
-      "price": 37.8,
-      "changePct": -0.5001,
-      "change": -0.19,
-      "volume": 561029,
-      "marketCap": 5009774080,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CNK",
-      "name": "Cinemark Holdings Inc Cinemark ",
-      "price": 39.46,
-      "changePct": -1.1523,
-      "change": -0.46,
-      "volume": 614299,
-      "marketCap": 4573016064,
       "packIds": [],
       "hasNpack": true
     },
@@ -22980,17 +23123,6 @@
       "change": -0.495,
       "volume": 1356372,
       "marketCap": 13217927168,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "DNLI",
-      "name": "Denali Therapeutics Inc.",
-      "price": 22.33,
-      "changePct": -0.7996,
-      "change": -0.18,
-      "volume": 528120,
-      "marketCap": 3579287808,
       "packIds": [],
       "hasNpack": true
     },
@@ -23039,6 +23171,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "KNSA",
+      "name": "Kiniksa Pharmaceuticals Interna",
+      "price": 104.05,
+      "changePct": -1.2621,
+      "change": -1.33,
+      "volume": 130099,
+      "marketCap": 8175386112,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "FROG",
       "name": "JFrog Ltd.",
       "price": 116.105,
@@ -23046,6 +23189,17 @@
       "change": -1.355,
       "volume": 379047,
       "marketCap": 14469297152,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "AAON",
+      "name": "AAON, Inc.",
+      "price": 85.83,
+      "changePct": -1.6839,
+      "change": -1.47,
+      "volume": 250236,
+      "marketCap": 7077759488,
       "packIds": [],
       "hasNpack": true
     },
@@ -23072,13 +23226,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "PTRN",
-      "name": "Pattern Group Inc. - Series A",
-      "price": 21.08,
-      "changePct": -1.1489,
-      "change": -0.245,
-      "volume": 203778,
-      "marketCap": 3724850944,
+      "ticker": "XMTR",
+      "name": "Xometry, Inc.",
+      "price": 119.075,
+      "changePct": -0.9524,
+      "change": -1.145,
+      "volume": 134149,
+      "marketCap": 6863234048,
       "packIds": [],
       "hasNpack": true
     },
@@ -23090,17 +23244,6 @@
       "change": -1.7,
       "volume": 332363,
       "marketCap": 52118360064,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CVLT",
-      "name": "Commvault Systems, Inc.",
-      "price": 186.6,
-      "changePct": 0.9795,
-      "change": 1.81,
-      "volume": 353482,
-      "marketCap": 7634289664,
       "packIds": [],
       "hasNpack": true
     },
@@ -23127,17 +23270,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "BW",
-      "name": "Babcock & Wilcox Enterprises, I",
-      "price": 4.5799,
-      "changePct": 0.8798,
-      "change": 0.0399,
-      "volume": 1902795,
-      "marketCap": 666128128,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "CODI",
       "name": "D/B/A Compass Diversified Holdi",
       "price": 13.9,
@@ -23149,35 +23281,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "KDK",
-      "name": "Kodiak AI, Inc.",
-      "price": 1.485,
-      "changePct": 2.0619,
-      "change": 0.03,
-      "volume": 3998902,
-      "marketCap": 307361824,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "TBBB",
-      "name": "BBB Foods Inc.",
-      "price": 64.28,
-      "changePct": -0.0777,
-      "change": -0.05,
-      "volume": 190279,
-      "marketCap": 7749774848,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EOSE",
-      "name": "Eos Energy Enterprises, Inc.",
-      "price": 1.845,
-      "changePct": 7.2674,
-      "change": 0.125,
-      "volume": 24405499,
-      "marketCap": 675941568,
+      "ticker": "FTRE",
+      "name": "Fortrea Holdings Inc.",
+      "price": 23.29,
+      "changePct": 1.2609,
+      "change": 0.29,
+      "volume": 248338,
+      "marketCap": 2247485184,
       "packIds": [],
       "hasNpack": true
     },
@@ -23215,17 +23325,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "ANGX",
-      "name": "Angel Studios, Inc.",
-      "price": 5.48,
-      "changePct": 6.8226,
-      "change": 0.35,
-      "volume": 1592874,
-      "marketCap": 1076855040,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "GRDN",
       "name": "Guardian Pharmacy Services, Inc",
       "price": 51.06,
@@ -23244,17 +23343,6 @@
       "change": 0.045,
       "volume": 443488,
       "marketCap": 2174713088,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "LION",
-      "name": "Lionsgate Studios Corp",
-      "price": 13.37,
-      "changePct": 0.2249,
-      "change": 0.03,
-      "volume": 456782,
-      "marketCap": 3982353920,
       "packIds": [],
       "hasNpack": true
     },
@@ -23281,17 +23369,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "BTSG",
-      "name": "BrightSpring Health Services, I",
-      "price": 69.21,
-      "changePct": -0.0289,
-      "change": -0.02,
-      "volume": 320247,
-      "marketCap": 13771724800,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "APP",
       "name": "Applovin Corporation",
       "price": 497.855,
@@ -23299,17 +23376,6 @@
       "change": -7.795,
       "volume": 1560477,
       "marketCap": 164950360064,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "FIGR",
-      "name": "Figure Technology Solutions, In",
-      "price": 26.43,
-      "changePct": -1.7472,
-      "change": -0.47,
-      "volume": 1401674,
-      "marketCap": 5960979968,
       "packIds": [],
       "hasNpack": true
     },
@@ -23336,17 +23402,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "NEO",
-      "name": "NeoGenomics, Inc.",
-      "price": 18.06,
-      "changePct": -1.3115,
-      "change": -0.24,
-      "volume": 300746,
-      "marketCap": 2336773632,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "MGNI",
       "name": "Magnite, Inc.",
       "price": 32.85,
@@ -23358,6 +23413,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "AMRC",
+      "name": "Ameresco, Inc.",
+      "price": 23.23,
+      "changePct": 3.8444,
+      "change": 0.86,
+      "volume": 186425,
+      "marketCap": 1233777280,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "FIX",
       "name": "Comfort Systems USA, Inc.",
       "price": 1186.13,
@@ -23365,6 +23431,17 @@
       "change": -5.2,
       "volume": 116841,
       "marketCap": 41497829376,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "QMCO",
+      "name": "Quantum Corporation",
+      "price": 20.135,
+      "changePct": -3.4756,
+      "change": -0.725,
+      "volume": 615229,
+      "marketCap": 796488128,
       "packIds": [],
       "hasNpack": true
     },
@@ -23424,6 +23501,28 @@
       "hasNpack": true
     },
     {
+      "ticker": "COHR",
+      "name": "Coherent Corp.",
+      "price": 252.53,
+      "changePct": -1.892,
+      "change": -4.87,
+      "volume": 2708150,
+      "marketCap": 49737973760,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "AS",
+      "name": "Amer Sports, Inc.",
+      "price": 31.229,
+      "changePct": 2.3231,
+      "change": 0.709,
+      "volume": 1743394,
+      "marketCap": 18169718784,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "DRS",
       "name": "Leonardo DRS, Inc.",
       "price": 37.6,
@@ -23446,17 +23545,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "RCEL",
-      "name": "Avita Medical, Inc.",
-      "price": 19.84,
-      "changePct": 1.3797,
-      "change": 0.27,
-      "volume": 235780,
-      "marketCap": 628684992,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "RMBS",
       "name": "Rambus, Inc.",
       "price": 94.49,
@@ -23468,6 +23556,17 @@
       "hasNpack": true
     },
     {
+      "ticker": "SEI",
+      "name": "Solaris Energy Infrastructure, ",
+      "price": 70.76,
+      "changePct": -0.4082,
+      "change": -0.29,
+      "volume": 604130,
+      "marketCap": 7066164224,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "WDC",
       "name": "Western Digital Corporation",
       "price": 357.375,
@@ -23475,6 +23574,17 @@
       "change": -2.395,
       "volume": 3152453,
       "marketCap": 133773778944,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "VIA",
+      "name": "Via Transportation, Inc.",
+      "price": 42.5,
+      "changePct": 0.9022,
+      "change": 0.38,
+      "volume": 191975,
+      "marketCap": 3497405184,
       "packIds": [],
       "hasNpack": true
     },
@@ -23512,24 +23622,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "CPAY",
-      "name": "Corpay, Inc.",
-      "price": 470.205,
-      "changePct": -0.137,
-      "change": -0.645,
-      "volume": 199946,
-      "marketCap": 30079873024,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "AVPT",
-      "name": "AvePoint, Inc.",
-      "price": 18.97,
-      "changePct": -0.1579,
-      "change": -0.03,
-      "volume": 893934,
-      "marketCap": 3985154560,
+      "ticker": "MRVI",
+      "name": "Maravai LifeSciences Holdings, ",
+      "price": 8.115,
+      "changePct": -1.3973,
+      "change": -0.115,
+      "volume": 445382,
+      "marketCap": 2109401216,
       "packIds": [],
       "hasNpack": true
     },
@@ -23556,24 +23655,13 @@
       "hasNpack": true
     },
     {
-      "ticker": "NNBR",
-      "name": "NN, Inc.",
-      "price": 4.07,
-      "changePct": 0.0,
-      "change": 0.0,
-      "volume": 595324,
-      "marketCap": 381539072,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "BLZE",
-      "name": "Backblaze, Inc.",
-      "price": 10.2,
-      "changePct": -2.3923,
-      "change": -0.25,
-      "volume": 368412,
-      "marketCap": 644640000,
+      "ticker": "CHWY",
+      "name": "Chewy, Inc.",
+      "price": 26.395,
+      "changePct": -1.7312,
+      "change": -0.465,
+      "volume": 6735595,
+      "marketCap": 10368717824,
       "packIds": [],
       "hasNpack": true
     },
@@ -23585,17 +23673,6 @@
       "change": 0.94,
       "volume": 356763,
       "marketCap": 17714468864,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "CON",
-      "name": "Concentra Group Holdings Parent",
-      "price": 46.23,
-      "changePct": 1.3593,
-      "change": 0.62,
-      "volume": 557576,
-      "marketCap": 5811930624,
       "packIds": [],
       "hasNpack": true
     },
@@ -23666,6 +23743,39 @@
       "hasNpack": true
     },
     {
+      "ticker": "HTHT",
+      "name": "H World Group Limited",
+      "price": 53.42,
+      "changePct": -0.1122,
+      "change": -0.06,
+      "volume": 343971,
+      "marketCap": 16848987136,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "EQIX",
+      "name": "Equinix, Inc.",
+      "price": 1074.43,
+      "changePct": 0.137,
+      "change": 1.4701,
+      "volume": 165384,
+      "marketCap": 106356023296,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
+      "ticker": "NUVB",
+      "name": "Nuvation Bio Inc.",
+      "price": 5.195,
+      "changePct": -3.7963,
+      "change": -0.205,
+      "volume": 2090310,
+      "marketCap": 1833926656,
+      "packIds": [],
+      "hasNpack": true
+    },
+    {
       "ticker": "ON",
       "name": "ON Semiconductor Corporation",
       "price": 68.87,
@@ -23732,17 +23842,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "SIBN",
-      "name": "SI-BONE, Inc.",
-      "price": 24.72,
-      "changePct": -2.1765,
-      "change": -0.55,
-      "volume": 182951,
-      "marketCap": 1115195520,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "LINC",
       "name": "Lincoln Educational Services Co",
       "price": 26.32,
@@ -23765,17 +23864,6 @@
       "hasNpack": true
     },
     {
-      "ticker": "EOLS",
-      "name": "Evolus, Inc. Common Stock",
-      "price": 7.345,
-      "changePct": -2.1971,
-      "change": -0.165,
-      "volume": 167465,
-      "marketCap": 486153536,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
       "ticker": "KMI",
       "name": "Kinder Morgan, Inc.",
       "price": 33.855,
@@ -23783,17 +23871,6 @@
       "change": -0.205,
       "volume": 3527980,
       "marketCap": 75419303936,
-      "packIds": [],
-      "hasNpack": true
-    },
-    {
-      "ticker": "EAT",
-      "name": "Brinker International, Inc.",
-      "price": 218.805,
-      "changePct": -0.4164,
-      "change": -0.915,
-      "volume": 315298,
-      "marketCap": 9089750016,
       "packIds": [],
       "hasNpack": true
     },
@@ -23807,24 +23884,18 @@
       "marketCap": 19965884416,
       "packIds": [],
       "hasNpack": true
+    },
+    {
+      "ticker": "OGS",
+      "name": "ONE Gas, Inc.",
+      "price": 85.4226,
+      "changePct": -0.2539,
+      "change": -0.2175,
+      "volume": 165503,
+      "marketCap": 5369417728,
+      "packIds": [],
+      "hasNpack": true
     }
   ],
-  "failures": [
-    {
-      "ticker": "MPW",
-      "reason": "missing price or changePct"
-    },
-    {
-      "ticker": "ROKU",
-      "reason": "missing price or changePct"
-    },
-    {
-      "ticker": "VIX",
-      "reason": "missing price or changePct"
-    },
-    {
-      "ticker": "WBD",
-      "reason": "missing price or changePct"
-    }
-  ]
+  "failures": []
 }

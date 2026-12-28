@@ -1,13 +1,24 @@
-/* Bearish Bulls Picks — v3 Upgrades (Dec 28, 2026)
-   1. Apple-clean 3-Tab Top Navigation (Today&#39;s Act List | Holdings & Swap Checker | Track Record vs. SPY)
-   2. Unified Quote verification badge + Buffett (Q1-Q5) & Thiel (D1-D5) Lens chips + Hard-Gate enforcement
-   3. 2x-Better Swap Checker (side-by-side Holdings vs Top Act-List Challengers)
-   4. Live Track Record vs. SPY SVG Equity Curve + KPI Strip + SHA-256 Audit Table
-   5. Ticker Detail Drawer (tucks deep modules cleanly behind one tap; preserves all routes & parity)
+/* Bearish Bulls Picks — v3 + Phase 2 Upgrades (Dec 28, 2026)
+   v3:
+     1. Apple-clean 3-Tab Top Navigation (Today's Act List | Holdings & Swap Checker | Track Record vs. SPY)
+     2. Unified Quote verification badge + Buffett (Q1-Q5) & Thiel (D1-D5) Lens chips + Hard-Gate enforcement
+     3. 2x-Better Swap Checker (side-by-side Holdings vs Top Act-List Challengers)
+     4. Live Track Record vs. SPY SVG Equity Curve + KPI Strip + SHA-256 Audit Table
+     5. Ticker Detail Drawer (tucks deep modules cleanly behind one tap; preserves all routes & parity)
+   Phase 2:
+     6. Your Holdings (SEZL, MU, CRDO, PLTR) vs. SPY toggle + Sector Attribution horizontal bar chart
+     7. Buy-Zone & Drawdown Panel on Holdings Cockpit (52W DD, 50D/200D distances, Fwd P/E & EV/Sales vs peers, zone badge)
+     8. Real Earnings Countdown badges (Act List, Holdings, Drawer, Stock page) + Dated Catalyst & Risk Strip
+     9. One-click Export / Print Tear Sheet (Ticker Detail Drawer + Track Record vs. SPY)
    Research only. Never invents data.
 */
 (function () {
   "use strict";
+
+  var perfState = {
+    includeHoldings: true,
+    attrMode: "model"
+  };
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -27,6 +38,11 @@
     if (v == null || v === "" || isNaN(Number(v))) return "n/a";
     return Number(v).toFixed(d == null ? 1 : d);
   }
+  function fmtBps(v) {
+    if (v == null || v === "" || isNaN(Number(v))) return "n/a";
+    var n = Number(v);
+    return (n > 0 ? "+" : "") + n + " bps";
+  }
   function curView() {
     var h = (location.hash || "#/today").replace(/^#\/?/, "");
     return (h.split("/")[0] || "today").toLowerCase();
@@ -39,7 +55,7 @@
 
   function getQuoteMap() {
     var map = {};
-    var D = window.DATA || window.QUOTES || {};
+    var D = window.WATCHLIST || window.DATA || window.QUOTES || {};
     var list = D.stocks || D.quotes || D.tickers || D.rows || [];
     if (Array.isArray(list)) {
       list.forEach(function (r) {
@@ -59,6 +75,20 @@
   function getLensEntry(tk) {
     var L = window.LENSES;
     return (L && L.tickers && L.tickers[tk]) || null;
+  }
+
+  function getEarningsCountdown(tk) {
+    var EC = window.EARNINGS_COUNTDOWN;
+    if (EC && EC.byTicker && EC.byTicker[tk]) return EC.byTicker[tk];
+    return null;
+  }
+
+  function earningsBadgeHtml(tk) {
+    var e = getEarningsCountdown(tk);
+    if (!e || e.days == null || !e.label) return "";
+    var soon = e.days <= 21;
+    var lbl = e.days === 0 ? "Earnings today · " + e.label : "Earnings in " + e.days + "d · " + e.label;
+    return '<span class="v3-earn-badge' + (soon ? " is-soon" : "") + '" title="Upcoming earnings (' + esc(e.source || "vendor est.") + ')">' + esc(lbl) + "</span>";
   }
 
   function lensChipsHtml(tk, compact) {
@@ -106,16 +136,16 @@
     });
   }
 
-  /* ---------- 2. Today&#39;s Act List: Buffett/Thiel Chips + Quick Market Read Banner + Inspect Drawer ---------- */
+  /* ---------- 2. Today's Act List: Buffett/Thiel Chips + Earnings Countdown + Inspect Drawer ---------- */
   function enhanceToday() {
     var app = document.getElementById("app");
     if (!app) return;
 
-    // Add concise Buffett/Thiel & Market Read banner once
     if (!document.getElementById("v3-today-banner")) {
       var L = window.LENSES;
       var T = window.TRENDS;
       var MQ = window.MQ_CORE;
+      var EC = window.EARNINGS_COUNTDOWN;
       var assisted = (L && L.lensAssisted) || [];
       var regime = (MQ && MQ.regime && (MQ.regime.label || MQ.regime.headline || MQ.regime.state)) || "Live regime active";
       var trendLine = (T && T.headline && T.headline[0]) ? T.headline[0] : "Market read updated for today.";
@@ -132,33 +162,137 @@
           '</div>' +
           '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">' +
             '<span class="v3-chip v3-chip-accent">Regime: ' + esc(regime) + '</span>' +
-            '<span class="v3-chip v3-chip-good">Buffett &amp; Thiel Lenses: ' + esc(L ? Object.keys(L.tickers || {}).length : 0) + ' scored</span>' +
+            '<span class="v3-chip v3-chip-good">Buffett &amp; Thiel: ' + esc(L ? Object.keys(L.tickers || {}).length : 0) + ' scored</span>' +
+            (EC && EC.count ? '<span class="v3-chip">Earnings dates: ' + esc(EC.count) + ' tracked</span>' : '') +
             (assisted.length ? '<span class="v3-chip v3-chip-warn">Lens-assisted: ' + esc(assisted.join(", ")) + '</span>' : '') +
           '</div>' +
         '</div>' +
-        '<p class="v3-sub" style="margin:0"><strong>Rule discipline:</strong> Buffett (Q1–Q5) and Thiel (D1–D5) chips show additive quality/durability scores (bonus capped at +4). <strong>Hard gates always win</strong> and are never rescued by lens points. Tap <em>Inspect</em> on any ticker to open its deep-research drawer.</p>';
+        '<p class="v3-sub" style="margin:0"><strong>Rule discipline:</strong> Buffett (Q1–Q5) and Thiel (D1–D5) chips show additive quality/durability scores (bonus capped at +4). <strong>Hard gates always win</strong> and are never rescued by lens points. Tap <em>Inspect</em> on any ticker to open its deep-research drawer &amp; printable tear sheet.</p>';
       app.insertBefore(banner, app.firstChild);
     }
 
-    // Attach Buffett/Thiel chips + Inspect button to ticker links in board tables/cards
     var links = app.querySelectorAll('a[href^="#/stock/"]');
     links.forEach(function (a) {
       if (a.dataset.v3Enhanced) return;
-      if (a.closest("#v3-today-banner") || a.closest("#v3-swap-checker") || a.closest("#v3-spy-card")) return;
+      if (a.closest("#v3-today-banner") || a.closest("#v3-swap-checker") || a.closest("#v3-spy-card") || a.closest("#v3-buy-zone")) return;
       var href = a.getAttribute("href") || "";
       var tk = decodeURIComponent(href.replace("#/stock/", "").split(/[?#]/)[0]).toUpperCase();
       if (!tk || !/^[A-Z0-9.-]{1,6}$/.test(tk)) return;
       a.dataset.v3Enhanced = "1";
       var chips = lensChipsHtml(tk, true);
-      if (chips) {
+      var earn = earningsBadgeHtml(tk);
+      if (chips || earn) {
         var wrap = document.createElement("span");
-        wrap.innerHTML = chips + '<button type="button" class="v3-inspect-btn" data-v3-inspect="' + esc(tk) + '">Inspect</button>';
+        wrap.innerHTML = chips + (earn ? " " + earn : "") + '<button type="button" class="v3-inspect-btn" data-v3-inspect="' + esc(tk) + '">Inspect</button>';
         a.insertAdjacentElement("afterend", wrap);
       }
     });
   }
 
-  /* ---------- 3. Holdings & Swap Checker ---------- */
+  /* ---------- 3. Holdings & Swap Checker + Buy-Zone Panel + Dated Catalyst Strip ---------- */
+  function buildBuyZoneHtml() {
+    var HC = window.HOLDINGS_COCKPIT;
+    if (!HC || !HC.holdings) return "";
+    var order = ["SEZL", "MU", "CRDO", "PLTR"].filter(function (t) { return HC.holdings[t] && HC.holdings[t].buy_zone; });
+    if (!order.length) return "";
+
+    var cards = order.map(function (t) {
+      var h = HC.holdings[t];
+      var bz = h.buy_zone;
+      var live = (h.price && h.price.live) || {};
+      var toneCls = bz.zone_tone === "good" ? "v3-chip-good" : bz.zone_tone === "warn" ? "v3-chip-warn" : bz.zone_tone === "bad" ? "v3-chip-bad" : "v3-chip-accent";
+      var rangePct = 50;
+      if (bz.high_52w && bz.low_52w != null && bz.high_52w > bz.low_52w && bz.price_used != null) {
+        rangePct = Math.max(2, Math.min(100, Math.round(((bz.price_used - bz.low_52w) / (bz.high_52w - bz.low_52w)) * 100)));
+      }
+      var fpePeer = bz.peer_median_fwd_pe != null ? "vs " + fmtNum(bz.peer_median_fwd_pe, 1) + "× sector" : "";
+      var evPeer = bz.peer_median_ev_sales != null ? "vs " + fmtNum(bz.peer_median_ev_sales, 1) + "× sector" : "";
+      var chgCls = typeof live.change_pct === "number" ? (live.change_pct >= 0 ? "up" : "dn") : "";
+
+      return (
+        '<div class="v3-bz-card">' +
+          '<div class="v3-bz-top">' +
+            '<div>' +
+              '<div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">' +
+                '<a href="#/stock/' + encodeURIComponent(t) + '" class="v3-bz-tk">' + esc(t) + '</a>' +
+                '<span class="v3-bz-px">' + fmtMoney(live.last_price) + '</span>' +
+                (live.change_pct != null ? '<span class="' + chgCls + '" style="font-size:12px;font-weight:600">' + fmtPct(live.change_pct, 2) + '</span>' : '') +
+              '</div>' +
+              '<div style="margin-top:4px;display:flex;flex-wrap:wrap;gap:5px;align-items:center">' +
+                '<span class="v3-chip ' + toneCls + '">' + esc(bz.zone_badge) + '</span>' +
+                earningsBadgeHtml(t) +
+              '</div>' +
+            '</div>' +
+            '<button type="button" class="v3-inspect-btn" data-v3-inspect="' + esc(t) + '">Inspect</button>' +
+          '</div>' +
+          '<div>' +
+            '<div style="display:flex;justify-content:space-between;font-size:11px;color:var(--v3-muted)">' +
+              '<span>52W Low ' + fmtMoney(bz.low_52w) + '</span>' +
+              '<span><strong>' + fmtPct(bz.drawdown_from_52w_high_pct, 1) + '</strong> from 52W High ' + fmtMoney(bz.high_52w) + '</span>' +
+            '</div>' +
+            '<div class="v3-range-bar" title="Position inside 52-week range: ' + rangePct + '%"><div class="v3-range-fill" style="width:' + rangePct + '%"></div></div>' +
+          '</div>' +
+          '<div class="v3-bz-metrics">' +
+            '<div class="v3-bz-stat"><div class="v3-bz-stat-lbl">vs 50-Day SMA</div><div class="v3-bz-stat-val" style="color:' + (bz.dist_sma50_pct >= 0 ? "var(--v3-good)" : "var(--v3-bad)") + '">' + fmtPct(bz.dist_sma50_pct, 1) + '</div><div class="v3-bz-stat-sub">50D: ' + fmtMoney(bz.sma50) + '</div></div>' +
+            '<div class="v3-bz-stat"><div class="v3-bz-stat-lbl">vs 200-Day SMA</div><div class="v3-bz-stat-val" style="color:' + (bz.dist_sma200_pct >= 0 ? "var(--v3-good)" : "var(--v3-bad)") + '">' + fmtPct(bz.dist_sma200_pct, 1) + '</div><div class="v3-bz-stat-sub">200D: ' + fmtMoney(bz.sma200) + '</div></div>' +
+            '<div class="v3-bz-stat"><div class="v3-bz-stat-lbl">Forward P/E</div><div class="v3-bz-stat-val">' + (bz.forward_pe != null ? fmtNum(bz.forward_pe, 1) + "×" : "n/a") + '</div><div class="v3-bz-stat-sub">' + esc(fpePeer || (bz.pe_ttm != null ? "TTM " + fmtNum(bz.pe_ttm, 1) + "×" : "")) + '</div></div>' +
+            '<div class="v3-bz-stat"><div class="v3-bz-stat-lbl">P/FCF · EV/Sales</div><div class="v3-bz-stat-val">' + (bz.p_fcf != null ? fmtNum(bz.p_fcf, 1) + "×" : "n/a") + ' · ' + (bz.ev_sales != null ? fmtNum(bz.ev_sales, 1) + "×" : "n/a") + '</div><div class="v3-bz-stat-sub">' + esc(evPeer) + '</div></div>' +
+          '</div>' +
+          '<p class="v3-bz-note">' + esc(bz.zone_note) + '</p>' +
+        '</div>'
+      );
+    }).join("");
+
+    return (
+      '<div class="v3-card-head">' +
+        '<div>' +
+          '<p class="v3-kicker">Actionable Entry &amp; Risk Context · Unified Live Quotes</p>' +
+          '<h2 class="v3-title">Buy-Zone &amp; Drawdown Panel</h2>' +
+          '<p class="v3-sub">Real distance from 52-week highs, 50-day/200-day moving averages, and forward multiples vs. board sector medians — distinguishing constructive pullbacks from thesis checks.</p>' +
+        '</div>' +
+      '</div>' +
+      '<div class="v3-bz-grid">' + cards + '</div>'
+    );
+  }
+
+  function buildCatalystStripHtml() {
+    var HC = window.HOLDINGS_COCKPIT;
+    var items = (HC && HC.catalysts) || [];
+    if (!items.length) return "";
+    var cards = items.slice(0, 6).map(function (c) {
+      var tags = (c.tags || []).map(function (tg) {
+        var cls = (tg === "MU" || tg === "CRDO" || tg === "SEZL" || tg === "PLTR") ? "v3-chip-warn" : "v3-chip-accent";
+        return '<span class="v3-chip ' + cls + '">' + esc(tg) + '</span>';
+      }).join("");
+      var srcHtml = c.url
+        ? '<a href="' + esc(c.url) + '" target="_blank" rel="noopener noreferrer">' + esc(c.source) + '</a>'
+        : esc(c.source);
+      return (
+        '<div class="v3-cat-item' + (c.affectsHoldings ? " is-holding-hit" : "") + '">' +
+          '<div class="v3-cat-meta">' +
+            '<span><strong>' + esc(c.date) + '</strong></span>' +
+            (c.eventDate ? '<span class="v3-chip v3-chip-bad">Event: ' + esc(c.eventDate) + '</span>' : '') +
+            '<span>· ' + srcHtml + '</span>' +
+          '</div>' +
+          '<div class="v3-cat-title">' + esc(c.title) + '</div>' +
+          (c.whyItMatters ? '<div class="v3-cat-why">' + esc(c.whyItMatters) + '</div>' : '') +
+          '<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:auto">' + tags + '</div>' +
+        '</div>'
+      );
+    }).join("");
+
+    return (
+      '<div class="v3-card-head">' +
+        '<div>' +
+          '<p class="v3-kicker">Event Risk &amp; Macro Drivers · Cited Sources Only</p>' +
+          '<h2 class="v3-title">Dated Catalyst &amp; Risk Strip</h2>' +
+          '<p class="v3-sub">Live dated catalysts relevant to your holdings and active board sectors — check before scaling in or swapping.</p>' +
+        '</div>' +
+      '</div>' +
+      '<div class="v3-cat-list">' + cards + '</div>'
+    );
+  }
+
   function buildSwapCheckerHtml(selectedHolding) {
     var HC = window.HOLDINGS_COCKPIT;
     if (!HC || !HC.holdings) return "";
@@ -260,25 +394,60 @@
       app.insertBefore(b, app.firstChild);
     }
 
-    // 2. 2x-Better Swap Checker Card
+    var anchor = document.getElementById("v3-unified-banner");
+
+    // 2. Buy-Zone & Drawdown Panel
+    if (!document.getElementById("v3-buy-zone")) {
+      var bzHtml = buildBuyZoneHtml();
+      if (bzHtml) {
+        var bzCard = document.createElement("section");
+        bzCard.id = "v3-buy-zone";
+        bzCard.className = "v3-card";
+        bzCard.innerHTML = bzHtml;
+        if (anchor) anchor.insertAdjacentElement("afterend", bzCard);
+        else app.insertBefore(bzCard, app.firstChild);
+        anchor = bzCard;
+      }
+    } else {
+      anchor = document.getElementById("v3-buy-zone");
+    }
+
+    // 3. Dated Catalyst & Risk Strip
+    if (!document.getElementById("v3-catalyst-strip")) {
+      var catHtml = buildCatalystStripHtml();
+      if (catHtml) {
+        var catCard = document.createElement("section");
+        catCard.id = "v3-catalyst-strip";
+        catCard.className = "v3-card";
+        catCard.innerHTML = catHtml;
+        if (anchor) anchor.insertAdjacentElement("afterend", catCard);
+        else app.insertBefore(catCard, app.firstChild);
+        anchor = catCard;
+      }
+    } else {
+      anchor = document.getElementById("v3-catalyst-strip");
+    }
+
+    // 4. 2x-Better Swap Checker Card
     if (!document.getElementById("v3-swap-checker")) {
       var card = document.createElement("section");
       card.id = "v3-swap-checker";
       card.className = "v3-card";
       card.innerHTML = buildSwapCheckerHtml("MU");
-      var banner = document.getElementById("v3-unified-banner");
-      if (banner) banner.insertAdjacentElement("afterend", card);
+      if (anchor) anchor.insertAdjacentElement("afterend", card);
       else app.insertBefore(card, app.firstChild);
     }
   }
 
-  /* ---------- 4. Track Record vs. SPY SVG Equity Curve ---------- */
-  function buildSpySvg(curve) {
+  /* ---------- 4. Track Record vs. SPY + Your Holdings Toggle + Sector Attribution ---------- */
+  function buildSpySvg(curve, includeHoldings) {
     if (!curve || curve.length < 2) return '<p class="v3-sub">Not enough complete close dates yet to plot an equity curve.</p>';
-    var W = 820, H = 270, padL = 52, padR = 72, padT = 18, padB = 34;
+    var W = 820, H = 280, padL = 52, padR = 96, padT = 18, padB = 34;
+    var keys = ["model", "frozenCore", "spy", "rsp"];
+    if (includeHoldings) keys.push("yourHoldings");
     var vals = [];
     curve.forEach(function (c) {
-      ["model", "frozenCore", "spy", "rsp"].forEach(function (k) {
+      keys.forEach(function (k) {
         if (typeof c[k] === "number") vals.push(c[k]);
       });
     });
@@ -297,7 +466,6 @@
       grid += '<line x1="' + padL + '" y1="' + gy.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + gy.toFixed(1) + '" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="3,3"/>';
       grid += '<text x="' + (padL - 8) + '" y="' + (gy + 4).toFixed(1) + '" text-anchor="end" font-size="11" fill="currentColor" opacity="0.65">' + gv.toFixed(0) + '</text>';
     }
-    // 100 baseline
     if (minV <= 100 && maxV >= 100) {
       var y100 = yOf(100);
       grid += '<line x1="' + padL + '" y1="' + y100.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + y100.toFixed(1) + '" stroke="currentColor" stroke-opacity="0.30" stroke-width="1.2"/>';
@@ -314,9 +482,12 @@
     var series = [
       { key: "spy", label: "SPY", color: "#0b7a45", width: 2.6, dash: "" },
       { key: "model", label: "M+Q Model", color: "#1e4fd7", width: 2.8, dash: "" },
-      { key: "frozenCore", label: "Frozen Core", color: "#6b4ea0", width: 2.2, dash: "5,3" },
-      { key: "rsp", label: "RSP", color: "#9a6700", width: 1.8, dash: "2,3" }
+      { key: "frozenCore", label: "Frozen Core", color: "#6b4ea0", width: 2.0, dash: "5,3" },
+      { key: "rsp", label: "RSP", color: "#9a6700", width: 1.7, dash: "2,3" }
     ];
+    if (includeHoldings) {
+      series.unshift({ key: "yourHoldings", label: "Holdings", color: "#d9480f", width: 2.9, dash: "" });
+    }
 
     var paths = "";
     var endLabels = "";
@@ -336,21 +507,47 @@
       }
     });
 
-    return '<svg viewBox="0 0 ' + W + " " + H + '" style="display:block;width:100%;height:auto;max-width:100%;color:var(--v3-ink)" role="img" aria-label="Model Portfolio vs SPY Equity Curve">' +
+    return '<svg viewBox="0 0 ' + W + " " + H + '" style="display:block;width:100%;height:auto;max-width:100%;color:var(--v3-ink)" role="img" aria-label="Model Portfolio and Holdings vs SPY Equity Curve">' +
       grid + xLabels + paths + endLabels + "</svg>";
   }
 
-  function enhancePerformance() {
-    var app = document.getElementById("app");
-    var SB = window.SPY_BENCHMARK;
-    if (!app || !SB || document.getElementById("v3-spy-card")) return;
+  function buildSectorAttributionHtml(SB, mode) {
+    var attr = (SB && SB.sectorAttribution && SB.sectorAttribution[mode]) || [];
+    if (!attr.length) return "";
+    var maxAbs = Math.max.apply(null, attr.map(function (r) { return Math.abs(r.vsSpyBps || 0); }).concat([50]));
+    var rows = attr.map(function (r) {
+      var bps = r.vsSpyBps || 0;
+      var wPct = Math.min(48, Math.max(2, Math.round((Math.abs(bps) / maxAbs) * 48)));
+      var tks = (r.tickers || []).slice(0, 4).map(function (x) { return x.ticker + " " + fmtPct(x.returnPct, 1); }).join(" · ");
+      return (
+        '<div class="v3-attr-row" title="' + esc(tks) + '">' +
+          '<div class="v3-attr-sec">' + esc(r.sector) + '<small>' + esc(r.count) + ' names · ' + fmtNum(r.weightPct, 1) + '% wt · avg ' + fmtPct(r.avgReturnPct, 1) + '</small></div>' +
+          '<div class="v3-attr-track"><div class="v3-attr-zero"></div><div class="v3-attr-bar ' + (bps >= 0 ? "is-pos" : "is-neg") + '" style="width:' + wPct + '%"></div></div>' +
+          '<div class="v3-attr-val ' + (bps >= 0 ? "up" : "dn") + '">' + fmtBps(bps) + ' <span style="color:var(--v3-muted);font-weight:400">(' + fmtBps(r.contributionBps) + ')</span></div>' +
+        '</div>'
+      );
+    }).join("");
 
+    return (
+      '<div class="v3-attr-wrap" id="v3-sector-attr">' +
+        '<div class="v3-attr-head">' +
+          '<div>' +
+            '<strong style="font-size:13.5px">Sector Attribution vs. SPY (bps)</strong>' +
+            '<div style="font-size:11.5px;color:var(--v3-muted)">Bar shows relative alpha vs SPY (bps); parentheses show total portfolio contribution (bps). Hover any row for tickers.</div>' +
+          '</div>' +
+          '<div class="v3-pill-bar" style="margin:0">' +
+            '<button type="button" class="v3-pill' + (mode === "model" ? " is-on" : "") + '" data-v3-attr-mode="model">M+Q Model (25)</button>' +
+            '<button type="button" class="v3-pill' + (mode === "yourHoldings" ? " is-on" : "") + '" data-v3-attr-mode="yourHoldings">Your Holdings (4)</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="v3-attr-rows">' + rows + '</div>' +
+      '</div>'
+    );
+  }
+
+  function renderPerformanceInner(SB) {
     var s = SB.summary || {};
     var bModel = (SB.holdingsBreadth && SB.holdingsBreadth.model) || {};
-    var card = document.createElement("section");
-    card.id = "v3-spy-card";
-    card.className = "v3-card";
-
     var auditRows = (SB.auditTrail || []).map(function (r) {
       return '<tr>' +
         '<td>#' + esc(r.seq) + '</td>' +
@@ -371,29 +568,34 @@
       return '<span class="v3-chip v3-chip-bad">' + esc(w.ticker) + " " + fmtPct(w.returnPct, 1) + '</span>';
     }).join(" ");
 
-    card.innerHTML =
+    return (
       '<div class="v3-card-head">' +
         '<div>' +
           '<p class="v3-kicker">Verifiable Forward Track Record · Indexed to 100 at Inception</p>' +
-          '<h2 class="v3-title">Model Portfolio vs. SPY Equity Curve</h2>' +
+          '<h2 class="v3-title">Model Portfolio &amp; Holdings vs. SPY</h2>' +
           '<p class="v3-sub">' + esc(SB.inceptionDate) + ' → ' + esc(SB.latestCloseDate) + ' (' + esc(SB.tradingDays) + ' complete trading days). Real historical closes only; SHA-256 append-only ledger.</p>' +
         '</div>' +
-        '<div><span class="v3-chip ' + (s.modelAlphaPct >= 0 ? "v3-chip-good" : "v3-chip-bad") + '">Alpha vs SPY: ' + fmtPct(s.modelAlphaPct, 2) + ' (' + (s.modelAlphaBps >= 0 ? "+" : "") + esc(s.modelAlphaBps) + ' bps)</span></div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">' +
+          '<button type="button" class="v3-btn' + (perfState.includeHoldings ? " is-active" : "") + '" data-v3-toggle-holdings="1">' + (perfState.includeHoldings ? "✓ " : "+ ") + 'Include Your Holdings</button>' +
+          '<button type="button" class="v3-btn" data-v3-print-perf="1">Print / Export Tear Sheet</button>' +
+        '</div>' +
       '</div>' +
       '<div class="v3-kpi-grid">' +
-        '<div class="v3-kpi"><div class="v3-kpi-lbl">M+Q Model (Top 25)</div><div class="v3-kpi-val ' + (s.modelReturnPct >= 0 ? "up" : "dn") + '">' + fmtPct(s.modelReturnPct, 2) + '</div><div class="v3-kpi-sub">Max DD: ' + fmtPct(s.modelMaxDrawdownPct, 2) + '</div></div>' +
-        '<div class="v3-kpi"><div class="v3-kpi-lbl">Frozen Core (25)</div><div class="v3-kpi-val ' + (s.frozenCoreReturnPct >= 0 ? "up" : "dn") + '">' + fmtPct(s.frozenCoreReturnPct, 2) + '</div><div class="v3-kpi-sub">Max DD: ' + fmtPct(s.frozenMaxDrawdownPct, 2) + '</div></div>' +
-        '<div class="v3-kpi"><div class="v3-kpi-lbl">SPY Benchmark</div><div class="v3-kpi-val ' + (s.spyReturnPct >= 0 ? "up" : "dn") + '">' + fmtPct(s.spyReturnPct, 2) + '</div><div class="v3-kpi-sub">RSP: ' + fmtPct(s.rspReturnPct, 2) + ' · DD: ' + fmtPct(s.spyMaxDrawdownPct, 2) + '</div></div>' +
-        '<div class="v3-kpi"><div class="v3-kpi-lbl">Win Rate</div><div class="v3-kpi-val">' + fmtNum(bModel.positiveRatePct, 0) + '%</div><div class="v3-kpi-sub">' + esc(bModel.positiveCount) + '/' + esc(bModel.count) + ' names green · ' + fmtNum(s.dailyBeatSpyRateModelPct, 0) + '% days beat SPY</div></div>' +
+        '<div class="v3-kpi"><div class="v3-kpi-lbl">M+Q Model (Top 25)</div><div class="v3-kpi-val ' + (s.modelReturnPct >= 0 ? "up" : "dn") + '">' + fmtPct(s.modelReturnPct, 2) + '</div><div class="v3-kpi-sub">Alpha: ' + fmtBps(s.modelAlphaBps) + ' · DD ' + fmtPct(s.modelMaxDrawdownPct, 2) + '</div></div>' +
+        '<div class="v3-kpi"><div class="v3-kpi-lbl">Your Holdings (EW 4)</div><div class="v3-kpi-val ' + (s.holdingsReturnPct >= 0 ? "up" : "dn") + '">' + fmtPct(s.holdingsReturnPct, 2) + '</div><div class="v3-kpi-sub">Alpha: ' + fmtBps(s.holdingsAlphaBps) + ' · DD ' + fmtPct(s.holdingsMaxDrawdownPct, 2) + '</div></div>' +
+        '<div class="v3-kpi"><div class="v3-kpi-lbl">SPY Benchmark</div><div class="v3-kpi-val ' + (s.spyReturnPct >= 0 ? "up" : "dn") + '">' + fmtPct(s.spyReturnPct, 2) + '</div><div class="v3-kpi-sub">RSP: ' + fmtPct(s.rspReturnPct, 2) + ' · DD ' + fmtPct(s.spyMaxDrawdownPct, 2) + '</div></div>' +
+        '<div class="v3-kpi"><div class="v3-kpi-lbl">Model Win Rate</div><div class="v3-kpi-val">' + fmtNum(bModel.positiveRatePct, 0) + '%</div><div class="v3-kpi-sub">' + esc(bModel.positiveCount) + '/' + esc(bModel.count) + ' green · ' + fmtNum(s.dailyBeatSpyRateModelPct, 0) + '% days beat SPY</div></div>' +
       '</div>' +
+      buildSectorAttributionHtml(SB, perfState.attrMode) +
       '<div class="v3-chart-wrap">' +
         '<div class="v3-chart-legend">' +
+          (perfState.includeHoldings ? '<span class="v3-leg-item"><span class="v3-leg-dot" style="background:#d9480f"></span>Your Holdings (' + fmtPct(s.holdingsReturnPct, 2) + ')</span>' : '') +
           '<span class="v3-leg-item"><span class="v3-leg-dot" style="background:#1e4fd7"></span>M+Q Model (' + fmtPct(s.modelReturnPct, 2) + ')</span>' +
           '<span class="v3-leg-item"><span class="v3-leg-dot" style="background:#6b4ea0"></span>Frozen Core (' + fmtPct(s.frozenCoreReturnPct, 2) + ')</span>' +
           '<span class="v3-leg-item"><span class="v3-leg-dot" style="background:#0b7a45"></span>SPY (' + fmtPct(s.spyReturnPct, 2) + ')</span>' +
           '<span class="v3-leg-item"><span class="v3-leg-dot" style="background:#9a6700"></span>RSP (' + fmtPct(s.rspReturnPct, 2) + ')</span>' +
         '</div>' +
-        buildSpySvg(SB.curve) +
+        buildSpySvg(SB.curve, perfState.includeHoldings) +
       '</div>' +
       '<div style="display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 16px;font-size:12.5px">' +
         '<div><strong>Top Winners:</strong> ' + winners + '</div>' +
@@ -403,12 +605,134 @@
       '<div class="v3-table-wrap"><table class="v3-table">' +
         '<thead><tr><th>#</th><th>Close Date</th><th>Recorded (CT)</th><th class="v3-num">M+Q</th><th class="v3-num">Frozen</th><th class="v3-num">SPY</th><th class="v3-num">Alpha</th><th>SHA-256</th></tr></thead>' +
         '<tbody>' + auditRows + '</tbody>' +
-      '</table></div></details>';
-
-    app.insertBefore(card, app.firstChild);
+      '</table></div></details>'
+    );
   }
 
-  /* ---------- 5. Ticker Detail Drawer + Stock Page Lens Card ---------- */
+  function enhancePerformance() {
+    var app = document.getElementById("app");
+    var SB = window.SPY_BENCHMARK;
+    if (!app || !SB) return;
+    var card = document.getElementById("v3-spy-card");
+    if (!card) {
+      card = document.createElement("section");
+      card.id = "v3-spy-card";
+      card.className = "v3-card";
+      app.insertBefore(card, app.firstChild);
+    }
+    card.innerHTML = renderPerformanceInner(SB);
+  }
+
+  /* ---------- 5. Printable / Exportable Tear Sheet (Stock + Track Record) ---------- */
+  function triggerPrintSheet(html) {
+    var el = document.getElementById("v3-print-sheet");
+    if (!el) {
+      el = document.createElement("div");
+      el.id = "v3-print-sheet";
+      document.body.appendChild(el);
+    }
+    el.innerHTML = html;
+    document.body.setAttribute("data-v3-print-mode", "1");
+    var cleanup = function () {
+      document.body.removeAttribute("data-v3-print-mode");
+      window.removeEventListener("afterprint", cleanup);
+    };
+    window.addEventListener("afterprint", cleanup);
+    try {
+      window.print();
+    } catch (e) {
+      cleanup();
+    }
+    setTimeout(cleanup, 2500);
+  }
+
+  function buildStockTearSheetHtml(tk) {
+    var qInfo = getQuoteMap();
+    var q = qInfo.map[tk] || {};
+    var sc = getScoreEntry(tk) || {};
+    var ln = getLensEntry(tk);
+    var ec = getEarningsCountdown(tk);
+    var HC = window.HOLDINGS_COCKPIT;
+    var hObj = (HC && HC.holdings && HC.holdings[tk]) || null;
+    var bz = hObj && hObj.buy_zone;
+    var rep = (HC && HC.replacement_bar_2x && HC.replacement_bar_2x.by_holding && HC.replacement_bar_2x.by_holding[tk]) || null;
+
+    var lensRows = "";
+    if (ln) {
+      ["buffett", "thiel"].forEach(function (k) {
+        var obj = ln[k] || {};
+        (obj.checks || []).forEach(function (c) {
+          lensRows += '<tr><td><strong>' + esc(c.id) + '</strong></td><td>' + esc(c.label) + '</td><td>' + esc(c.value) + '</td><td>' + (c.na ? "n/a" : (c.pass ? "Pass" : "Fail")) + '</td></tr>';
+        });
+      });
+    }
+
+    var bzHtml = bz
+      ? '<h3 style="margin:10px 0 4px">Buy-Zone &amp; Drawdown Context</h3>' +
+        '<div class="v3-ps-grid">' +
+          '<div class="v3-ps-box"><small>Zone</small><strong>' + esc(bz.zone_badge) + '</strong></div>' +
+          '<div class="v3-ps-box"><small>52W Drawdown</small><strong>' + fmtPct(bz.drawdown_from_52w_high_pct, 1) + '</strong></div>' +
+          '<div class="v3-ps-box"><small>vs 50D / 200D</small><strong>' + fmtPct(bz.dist_sma50_pct, 1) + ' / ' + fmtPct(bz.dist_sma200_pct, 1) + '</strong></div>' +
+          '<div class="v3-ps-box"><small>Fwd P/E · EV/S</small><strong>' + (bz.forward_pe != null ? fmtNum(bz.forward_pe, 1) + "×" : "n/a") + ' · ' + (bz.ev_sales != null ? fmtNum(bz.ev_sales, 1) + "×" : "n/a") + '</strong></div>' +
+        '</div>'
+      : "";
+
+    var swapHtml = rep
+      ? '<p style="font-size:10pt;margin:6px 0"><strong>2x Swap Checker Verdict:</strong> ' + esc(rep.verdict || (rep.clears && rep.clears.length ? rep.clears.length + " challenger(s) clear 2x bar" : "Hold — no challenger clears 2x bar")) + ' (' + esc(rep.candidates_evaluable || 0) + ' challengers evaluated).</p>'
+      : "";
+
+    return (
+      '<div class="v3-ps-head">' +
+        '<div><div style="font-size:9pt;text-transform:uppercase;letter-spacing:0.06em;color:#555e6a">Bearish Bulls Picks · Stock Tear Sheet</div><h1 style="margin:2px 0 0;font-size:20pt">' + esc(tk) + ' — ' + esc(q.name || sc.name || tk) + '</h1></div>' +
+        '<div style="text-align:right"><div style="font-size:16pt;font-weight:700;font-family:IBM Plex Mono,monospace">' + fmtMoney(q.price) + ' (' + fmtPct(q.changePct, 2) + ')</div><div style="font-size:8.5pt;color:#555e6a">Unified quote · ' + esc(qInfo.updatedAt || "") + '</div></div>' +
+      '</div>' +
+      '<div class="v3-ps-grid">' +
+        '<div class="v3-ps-box"><small>Composite Score</small><strong>' + (sc.score != null ? esc(sc.score) : "n/a") + '</strong></div>' +
+        '<div class="v3-ps-box"><small>Piotroski F-Score</small><strong>' + (sc.fscore != null ? esc(sc.fscore) + "/9" : "n/a") + '</strong></div>' +
+        '<div class="v3-ps-box"><small>Buffett / Thiel</small><strong>' + (ln ? (ln.buffett.score + "/5 · " + ln.thiel.score + "/5") : "n/a") + '</strong></div>' +
+        '<div class="v3-ps-box"><small>Next Earnings</small><strong>' + (ec ? (ec.label + " (" + ec.days + "d)") : "n/a") + '</strong></div>' +
+      '</div>' +
+      '<p style="font-size:10pt;margin:4px 0"><strong>Hard Gates:</strong> ' + (ln && ln.hardGates && ln.hardGates.length ? "FAILED — " + esc(ln.hardGates.join(", ")) : "All passed") + '</p>' +
+      bzHtml +
+      swapHtml +
+      (lensRows ? '<h3 style="margin:10px 0 4px">Buffett (Q1–Q5) &amp; Thiel (D1–D5) Checklist</h3><table><thead><tr><th>Code</th><th>Criterion</th><th>Value</th><th>Status</th></tr></thead><tbody>' + lensRows + '</tbody></table>' : '') +
+      '<div class="v3-ps-foot">Bearish Bulls Picks — Research and education only, not investment advice. Real market data only; missing values shown as n/a.</div>'
+    );
+  }
+
+  function buildPerfTearSheetHtml() {
+    var SB = window.SPY_BENCHMARK;
+    if (!SB) return "";
+    var s = SB.summary || {};
+    var attr = (SB.sectorAttribution && SB.sectorAttribution[perfState.attrMode]) || [];
+    var attrRows = attr.map(function (r) {
+      return '<tr><td>' + esc(r.sector) + '</td><td>' + esc(r.count) + '</td><td>' + fmtNum(r.weightPct, 1) + '%</td><td>' + fmtPct(r.avgReturnPct, 2) + '</td><td>' + fmtBps(r.contributionBps) + '</td><td><strong>' + fmtBps(r.vsSpyBps) + '</strong></td></tr>';
+    }).join("");
+    var auditRows = (SB.auditTrail || []).map(function (r) {
+      return '<tr><td>#' + esc(r.seq) + '</td><td>' + esc(r.priceDate) + '</td><td>' + esc(r.recordedLabel) + '</td><td>' + fmtNum(r.mqModel, 2) + '</td><td>' + fmtNum(r.spy, 2) + '</td><td>' + fmtPct(r.mqModelVsSpy, 2) + '</td><td style="font-family:monospace">' + esc(r.hashShort) + '</td></tr>';
+    }).join("");
+
+    return (
+      '<div class="v3-ps-head">' +
+        '<div><div style="font-size:9pt;text-transform:uppercase;letter-spacing:0.06em;color:#555e6a">Bearish Bulls Picks · Investor Performance Tear Sheet</div><h1 style="margin:2px 0 0;font-size:18pt">Track Record vs. SPY (' + esc(SB.inceptionDate) + ' → ' + esc(SB.latestCloseDate) + ')</h1></div>' +
+        '<div style="text-align:right;font-size:9pt;color:#555e6a">Generated ' + esc(SB.generatedLabel || "") + '<br>' + esc(SB.tradingDays) + ' complete trading days</div>' +
+      '</div>' +
+      '<div class="v3-ps-grid">' +
+        '<div class="v3-ps-box"><small>M+Q Model (Top 25)</small><strong>' + fmtPct(s.modelReturnPct, 2) + '</strong></div>' +
+        '<div class="v3-ps-box"><small>Your Holdings (EW 4)</small><strong>' + fmtPct(s.holdingsReturnPct, 2) + '</strong></div>' +
+        '<div class="v3-ps-box"><small>SPY Benchmark</small><strong>' + fmtPct(s.spyReturnPct, 2) + '</strong></div>' +
+        '<div class="v3-ps-box"><small>Holdings Alpha vs SPY</small><strong>' + fmtBps(s.holdingsAlphaBps) + '</strong></div>' +
+      '</div>' +
+      '<div style="border:1px solid #d0d5dd;border-radius:8px;padding:8px;margin-bottom:10px">' + buildSpySvg(SB.curve, perfState.includeHoldings) + '</div>' +
+      '<h3 style="margin:8px 0 4px">Sector Attribution (' + (perfState.attrMode === "yourHoldings" ? "Your Holdings" : "M+Q Model") + ' vs. SPY)</h3>' +
+      '<table><thead><tr><th>Sector</th><th>Names</th><th>Weight</th><th>Avg Return</th><th>Contrib</th><th>vs SPY</th></tr></thead><tbody>' + attrRows + '</tbody></table>' +
+      '<h3 style="margin:8px 0 4px">SHA-256 Verified Snapshot Audit Trail</h3>' +
+      '<table><thead><tr><th>#</th><th>Close Date</th><th>Recorded (CT)</th><th>M+Q</th><th>SPY</th><th>Alpha</th><th>Hash</th></tr></thead><tbody>' + auditRows + '</tbody></table>' +
+      '<div class="v3-ps-foot">Bearish Bulls Picks — Research and education only, not investment advice. Daily complete adjusted closes only; incomplete intraday bars excluded.</div>'
+    );
+  }
+
+  /* ---------- 6. Ticker Detail Drawer + Stock Page Lens Card ---------- */
   function renderLensBreakdown(e) {
     if (!e) return '<p class="v3-sub">No Buffett/Thiel lens data available for this ticker.</p>';
     function listChecks(obj, title) {
@@ -440,10 +764,13 @@
       '<aside class="v3-drawer" role="dialog" aria-modal="true" aria-label="' + esc(tk) + ' Deep Research">' +
         '<div class="v3-drawer-hd">' +
           '<div>' +
-            '<div style="display:flex;align-items:center;gap:8px"><strong style="font-size:1.25rem">' + esc(tk) + '</strong> <span class="v3-chip">' + fmtMoney(q.price) + ' (' + fmtPct(q.changePct, 2) + ')</span></div>' +
+            '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap"><strong style="font-size:1.25rem">' + esc(tk) + '</strong> <span class="v3-chip">' + fmtMoney(q.price) + ' (' + fmtPct(q.changePct, 2) + ')</span> ' + earningsBadgeHtml(tk) + '</div>' +
             '<div style="font-size:12.5px;color:var(--v3-muted)">' + esc(q.name || sc.name || "") + ' · Unified quote ' + esc(qInfo.updatedAt ? qInfo.updatedAt.slice(0, 16).replace("T", " ") : "") + '</div>' +
           '</div>' +
-          '<button type="button" class="v3-drawer-close" aria-label="Close drawer">&times;</button>' +
+          '<div style="display:flex;gap:6px;align-items:center">' +
+            '<button type="button" class="v3-btn" data-v3-print-stock="' + esc(tk) + '">Tear Sheet</button>' +
+            '<button type="button" class="v3-drawer-close" aria-label="Close drawer">&times;</button>' +
+          '</div>' +
         '</div>' +
         '<div class="v3-drawer-body">' +
           '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px">' +
@@ -476,7 +803,7 @@
     card.innerHTML =
       '<div class="v3-card-head">' +
         '<div><p class="v3-kicker">Investor Lenses · Additive Only</p><h2 class="v3-title">Buffett (Q1–Q5) &amp; Thiel (D1–D5) Breakdown</h2></div>' +
-        '<div>' + lensChipsHtml(tk, false) + '</div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center">' + lensChipsHtml(tk, false) + ' ' + earningsBadgeHtml(tk) + ' <button type="button" class="v3-btn" data-v3-print-stock="' + esc(tk) + '">Print Tear Sheet</button></div>' +
       '</div>' +
       renderLensBreakdown(ln);
     app.appendChild(card);
@@ -495,6 +822,30 @@
     if (swapBtn) {
       var box = document.getElementById("v3-swap-checker");
       if (box) box.innerHTML = buildSwapCheckerHtml(swapBtn.getAttribute("data-v3-swap-hold"));
+      return;
+    }
+    var holdToggle = ev.target.closest && ev.target.closest("[data-v3-toggle-holdings]");
+    if (holdToggle) {
+      perfState.includeHoldings = !perfState.includeHoldings;
+      enhancePerformance();
+      return;
+    }
+    var attrBtn = ev.target.closest && ev.target.closest("[data-v3-attr-mode]");
+    if (attrBtn) {
+      perfState.attrMode = attrBtn.getAttribute("data-v3-attr-mode");
+      enhancePerformance();
+      return;
+    }
+    var printStock = ev.target.closest && ev.target.closest("[data-v3-print-stock]");
+    if (printStock) {
+      ev.preventDefault();
+      triggerPrintSheet(buildStockTearSheetHtml(printStock.getAttribute("data-v3-print-stock")));
+      return;
+    }
+    var printPerf = ev.target.closest && ev.target.closest("[data-v3-print-perf]");
+    if (printPerf) {
+      ev.preventDefault();
+      triggerPrintSheet(buildPerfTearSheetHtml());
       return;
     }
     if (ev.target.id === "v3-drawer-backdrop" || (ev.target.closest && (ev.target.closest(".v3-drawer-close") || ev.target.closest("[data-v3-close-go]")))) {

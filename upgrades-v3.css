@@ -330,3 +330,334 @@
   .v3-util-nav { margin-left: 0; width: 100%; padding-top: 4px; }
   .v3-kpi-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* ---------- Phase 2 Upgrades (Dec 28, 2026) ---------- */
+
+/* Earnings Countdown Badge */
+.v3-earn-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--v3-border);
+  background: var(--v3-surface-2);
+  color: var(--v3-ink);
+  white-space: nowrap;
+}
+.v3-earn-badge.is-soon {
+  background: var(--v3-warn-bg);
+  color: var(--v3-warn);
+  border-color: transparent;
+}
+
+/* Action / Print Button */
+.v3-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--v3-border);
+  background: var(--v3-surface-2);
+  color: var(--v3-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+.v3-btn:hover {
+  border-color: var(--v3-accent);
+  color: var(--v3-accent);
+}
+.v3-btn.is-active {
+  background: var(--v3-accent-soft);
+  border-color: var(--v3-accent);
+  color: var(--v3-accent);
+}
+
+/* Buy-Zone & Drawdown Panel */
+.v3-bz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+.v3-bz-card {
+  background: var(--v3-surface-2);
+  border: 1px solid var(--v3-border);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.v3-bz-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+.v3-bz-tk {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.v3-bz-px {
+  font-family: var(--mono);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+.v3-bz-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.v3-bz-stat {
+  background: var(--v3-surface);
+  border: 1px solid var(--v3-border);
+  border-radius: 10px;
+  padding: 7px 9px;
+}
+.v3-bz-stat-lbl {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--v3-muted);
+}
+.v3-bz-stat-val {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+.v3-bz-stat-sub {
+  font-size: 11px;
+  color: var(--v3-muted);
+  margin-top: 1px;
+}
+.v3-range-bar {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--v3-border);
+  overflow: hidden;
+  margin-top: 4px;
+}
+.v3-range-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+  background: var(--v3-accent);
+}
+.v3-bz-note {
+  font-size: 12px;
+  color: var(--v3-muted);
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* Dated Catalyst & Risk Strip */
+.v3-cat-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 10px;
+  margin-top: 8px;
+}
+.v3-cat-item {
+  background: var(--v3-surface-2);
+  border: 1px solid var(--v3-border);
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.v3-cat-item.is-holding-hit {
+  border-left: 3px solid var(--v3-warn);
+}
+.v3-cat-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--v3-muted);
+}
+.v3-cat-title {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--v3-ink);
+}
+.v3-cat-why {
+  font-size: 12px;
+  color: var(--v3-muted);
+  line-height: 1.4;
+}
+
+/* Sector Attribution Horizontal Bars */
+.v3-attr-wrap {
+  margin: 14px 0 16px;
+  padding: 14px;
+  background: var(--v3-surface-2);
+  border: 1px solid var(--v3-border);
+  border-radius: 14px;
+}
+.v3-attr-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.v3-attr-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.v3-attr-row {
+  display: grid;
+  grid-template-columns: minmax(130px, 190px) 1fr minmax(95px, 130px);
+  align-items: center;
+  gap: 10px;
+  font-size: 12.5px;
+}
+.v3-attr-sec {
+  font-weight: 600;
+  line-height: 1.25;
+}
+.v3-attr-sec small {
+  display: block;
+  font-weight: 400;
+  color: var(--v3-muted);
+  font-size: 11px;
+}
+.v3-attr-track {
+  position: relative;
+  height: 14px;
+  background: var(--v3-surface);
+  border: 1px solid var(--v3-border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.v3-attr-zero {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--v3-muted);
+  opacity: 0.45;
+}
+.v3-attr-bar {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  border-radius: 999px;
+}
+.v3-attr-bar.is-pos {
+  background: var(--v3-good);
+  left: 50%;
+}
+.v3-attr-bar.is-neg {
+  background: var(--v3-bad);
+  right: 50%;
+}
+.v3-attr-val {
+  font-family: var(--mono);
+  font-size: 12px;
+  text-align: right;
+  white-space: nowrap;
+}
+.v3-attr-val.up { color: var(--v3-good); font-weight: 700; }
+.v3-attr-val.dn { color: var(--v3-bad); font-weight: 700; }
+
+/* Printable Tear Sheet (screen hidden, print visible) */
+#v3-print-sheet {
+  display: none;
+}
+@media print {
+  body[data-v3-print-mode="1"] > *:not(#v3-print-sheet) {
+    display: none !important;
+  }
+  body[data-v3-print-mode="1"] #v3-print-sheet {
+    display: block !important;
+    background: #ffffff !important;
+    color: #111418 !important;
+    font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    padding: 0;
+    margin: 0;
+    font-size: 11pt;
+    line-height: 1.4;
+  }
+  #v3-print-sheet .v3-ps-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 2px solid #111418;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+  #v3-print-sheet .v3-ps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 10px 0 14px;
+  }
+  #v3-print-sheet .v3-ps-box {
+    border: 1px solid #d0d5dd;
+    border-radius: 8px;
+    padding: 7px 9px;
+  }
+  #v3-print-sheet .v3-ps-box small {
+    display: block;
+    font-size: 8.5pt;
+    text-transform: uppercase;
+    color: #555e6a;
+  }
+  #v3-print-sheet .v3-ps-box strong {
+    font-size: 11.5pt;
+    font-family: "IBM Plex Mono", monospace;
+  }
+  #v3-print-sheet table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+    margin: 8px 0 12px;
+  }
+  #v3-print-sheet th, #v3-print-sheet td {
+    border-bottom: 1px solid #e2e6ec;
+    padding: 5px 6px;
+    text-align: left;
+  }
+  #v3-print-sheet .v3-ps-foot {
+    margin-top: 14px;
+    padding-top: 8px;
+    border-top: 1px solid #d0d5dd;
+    font-size: 8.5pt;
+    color: #555e6a;
+  }
+}
+
+@media (max-width: 640px) {
+  .v3-attr-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+  .v3-attr-val {
+    text-align: left;
+  }
+  .v3-bz-grid {
+    grid-template-columns: 1fr;
+  }
+  .v3-cat-list {
+    grid-template-columns: 1fr;
+  }
+}
