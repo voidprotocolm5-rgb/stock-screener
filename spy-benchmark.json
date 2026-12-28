@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T14:18:50-06:00",
-  "generatedLabel": "Dec 28, 2026 2:18 PM CT",
+  "generatedAt": "2026-12-28T14:40:41-06:00",
+  "generatedLabel": "Dec 28, 2026 2:40 PM CT",
   "inceptionDate": "2026-12-15",
   "latestCloseDate": "2026-12-24",
   "tradingDays": 8,
@@ -15,6 +15,10 @@
     "modelReturnPct": 3.13,
     "frozenCoreReturnPct": 2.83,
     "holdingsReturnPct": 8.59,
+    "holdingsAll7ReturnPct": 8.32,
+    "holdingsAll7AlphaPct": 0.82,
+    "holdingsAll7AlphaBps": 82,
+    "holdingsAll7MaxDrawdownPct": -3.27,
     "spyReturnPct": 7.5,
     "rspReturnPct": 5.02,
     "modelAlphaPct": -4.37,
@@ -597,6 +601,66 @@
           }
         ]
       }
+    ],
+    "yourHoldingsAll7": [
+      {
+        "sector": "Technology Services",
+        "count": 4,
+        "weightPct": 57.1,
+        "avgReturnPct": 10.21,
+        "contributionBps": 583,
+        "vsSpyBps": 155,
+        "tickers": [
+          {
+            "ticker": "PLTR",
+            "returnPct": 16.97
+          },
+          {
+            "ticker": "ORCL",
+            "returnPct": 10.82
+          },
+          {
+            "ticker": "DLO",
+            "returnPct": 6.94
+          },
+          {
+            "ticker": "EXLS",
+            "returnPct": 6.09
+          }
+        ]
+      },
+      {
+        "sector": "Electronic Technology",
+        "count": 2,
+        "weightPct": 28.6,
+        "avgReturnPct": 6.97,
+        "contributionBps": 199,
+        "vsSpyBps": -15,
+        "tickers": [
+          {
+            "ticker": "CRDO",
+            "returnPct": 11.67
+          },
+          {
+            "ticker": "MU",
+            "returnPct": 2.28
+          }
+        ]
+      },
+      {
+        "sector": "Finance",
+        "count": 1,
+        "weightPct": 14.3,
+        "avgReturnPct": 3.44,
+        "contributionBps": 49,
+        "vsSpyBps": -58,
+        "tickers": [
+          {
+            "ticker": "SEZL",
+            "returnPct": 3.44
+          }
+        ]
+      }
     ]
   },
   "curve": [
@@ -609,7 +673,9 @@
       "rsp": 100.0,
       "alphaModelVsSpyPct": 0.0,
       "alphaFrozenVsSpyPct": 0.0,
-      "alphaHoldingsVsSpyPct": 0.0
+      "alphaHoldingsVsSpyPct": 0.0,
+      "holdingsAll7": 100.0,
+      "alphaHoldingsAll7VsSpyPct": 0.0
     },
     {
       "date": "2026-12-16",
@@ -620,7 +686,9 @@
       "rsp": 100.35,
       "alphaModelVsSpyPct": 0.91,
       "alphaFrozenVsSpyPct": 0.95,
-      "alphaHoldingsVsSpyPct": 5.27
+      "alphaHoldingsVsSpyPct": 5.27,
+      "holdingsAll7": 104.45,
+      "alphaHoldingsAll7VsSpyPct": 3.68
     },
     {
       "date": "2026-12-17",
@@ -631,7 +699,9 @@
       "rsp": 102.09,
       "alphaModelVsSpyPct": 0.62,
       "alphaFrozenVsSpyPct": -0.68,
-      "alphaHoldingsVsSpyPct": 11.0
+      "alphaHoldingsVsSpyPct": 11.0,
+      "holdingsAll7": 111.38,
+      "alphaHoldingsAll7VsSpyPct": 7.28
     },
     {
       "date": "2026-12-18",
@@ -642,7 +712,9 @@
       "rsp": 103.27,
       "alphaModelVsSpyPct": -0.28,
       "alphaFrozenVsSpyPct": -1.03,
-      "alphaHoldingsVsSpyPct": 8.82
+      "alphaHoldingsVsSpyPct": 8.82,
+      "holdingsAll7": 111.34,
+      "alphaHoldingsAll7VsSpyPct": 5.7
     },
     {
       "date": "2026-12-21",
@@ -653,7 +725,9 @@
       "rsp": 103.54,
       "alphaModelVsSpyPct": -1.8,
       "alphaFrozenVsSpyPct": -2.98,
-      "alphaHoldingsVsSpyPct": 6.13
+      "alphaHoldingsVsSpyPct": 6.13,
+      "holdingsAll7": 110.11,
+      "alphaHoldingsAll7VsSpyPct": 3.88
     },
     {
       "date": "2026-12-22",
@@ -664,7 +738,9 @@
       "rsp": 103.41,
       "alphaModelVsSpyPct": -2.76,
       "alphaFrozenVsSpyPct": -3.39,
-      "alphaHoldingsVsSpyPct": 3.01
+      "alphaHoldingsVsSpyPct": 3.01,
+      "holdingsAll7": 107.74,
+      "alphaHoldingsAll7VsSpyPct": 1.91
     },
     {
       "date": "2026-12-23",
@@ -675,7 +751,9 @@
       "rsp": 104.16,
       "alphaModelVsSpyPct": -4.09,
       "alphaFrozenVsSpyPct": -4.26,
-      "alphaHoldingsVsSpyPct": 2.43
+      "alphaHoldingsVsSpyPct": 2.43,
+      "holdingsAll7": 108.09,
+      "alphaHoldingsAll7VsSpyPct": 1.43
     },
     {
       "date": "2026-12-24",
@@ -686,9 +764,263 @@
       "rsp": 105.02,
       "alphaModelVsSpyPct": -4.37,
       "alphaFrozenVsSpyPct": -4.67,
-      "alphaHoldingsVsSpyPct": 1.09
+      "alphaHoldingsVsSpyPct": 1.09,
+      "holdingsAll7": 108.32,
+      "alphaHoldingsAll7VsSpyPct": 0.82
     }
   ],
+  "holdingDaily": {
+    "dates": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24"
+    ],
+    "core4": [
+      "SEZL",
+      "MU",
+      "CRDO",
+      "PLTR"
+    ],
+    "all7": [
+      "SEZL",
+      "MU",
+      "CRDO",
+      "PLTR",
+      "EXLS",
+      "ORCL",
+      "DLO"
+    ],
+    "series": {
+      "SEZL": {
+        "sector": "Finance",
+        "industry": "Finance/Rental/Leasing",
+        "baseAdjClose": 141.85,
+        "adjClose": [
+          141.85,
+          146.98,
+          153.44,
+          160.45,
+          150.15,
+          148.84,
+          142.97,
+          146.73
+        ],
+        "index": [
+          100.0,
+          103.6165,
+          108.1706,
+          113.1124,
+          105.8512,
+          104.9277,
+          100.7896,
+          103.4402
+        ],
+        "returnPct": 3.44
+      },
+      "MU": {
+        "sector": "Electronic Technology",
+        "industry": "Semiconductors",
+        "baseAdjClose": 743.26,
+        "adjClose": [
+          743.26,
+          801.79,
+          859.81,
+          806.37,
+          800.0,
+          773.92,
+          771.03,
+          760.19
+        ],
+        "index": [
+          100.0,
+          107.8748,
+          115.6809,
+          108.491,
+          107.6339,
+          104.1251,
+          103.7362,
+          102.2778
+        ],
+        "returnPct": 2.28
+      },
+      "CRDO": {
+        "sector": "Electronic Technology",
+        "industry": "Semiconductors",
+        "baseAdjClose": 84.31,
+        "adjClose": [
+          84.31,
+          92.63,
+          107.14,
+          102.41,
+          100.83,
+          93.31,
+          96.99,
+          94.15
+        ],
+        "index": [
+          100.0,
+          109.8683,
+          127.0786,
+          121.4684,
+          119.5944,
+          110.6749,
+          115.0397,
+          111.6712
+        ],
+        "returnPct": 11.67
+      },
+      "PLTR": {
+        "sector": "Technology Services",
+        "industry": "Packaged Software",
+        "baseAdjClose": 177.96,
+        "adjClose": [
+          177.96,
+          182.96,
+          194.8,
+          204.26,
+          207.04,
+          205.75,
+          207.83,
+          208.16
+        ],
+        "index": [
+          100.0,
+          102.8096,
+          109.4628,
+          114.7786,
+          116.3407,
+          115.6159,
+          116.7847,
+          116.9701
+        ],
+        "returnPct": 16.97
+      },
+      "EXLS": {
+        "sector": "Technology Services",
+        "industry": "Data Processing Services",
+        "baseAdjClose": 42.84,
+        "adjClose": [
+          42.84,
+          42.39,
+          43.03,
+          44.59,
+          44.4,
+          44.92,
+          44.88,
+          45.45
+        ],
+        "index": [
+          100.0,
+          98.9496,
+          100.4435,
+          104.085,
+          103.6415,
+          104.8553,
+          104.7619,
+          106.0924
+        ],
+        "returnPct": 6.09
+      },
+      "ORCL": {
+        "sector": "Technology Services",
+        "industry": "Packaged Software",
+        "baseAdjClose": 108.32,
+        "adjClose": [
+          108.32,
+          112.42,
+          120.01,
+          120.46,
+          120.98,
+          118.06,
+          117.82,
+          120.04
+        ],
+        "index": [
+          100.0,
+          103.7851,
+          110.7921,
+          111.2075,
+          111.6876,
+          108.9919,
+          108.7703,
+          110.8198
+        ],
+        "returnPct": 10.82
+      },
+      "DLO": {
+        "sector": "Technology Services",
+        "industry": "Packaged Software",
+        "baseAdjClose": 12.1,
+        "adjClose": [
+          12.1,
+          12.61,
+          13.07,
+          12.855,
+          12.83,
+          12.7,
+          12.92,
+          12.94
+        ],
+        "index": [
+          100.0,
+          104.2149,
+          108.0165,
+          106.2397,
+          106.0331,
+          104.9587,
+          106.7769,
+          106.9421
+        ],
+        "returnPct": 6.94
+      }
+    },
+    "presets": {
+      "equalCore4": {
+        "SEZL": 25.0,
+        "MU": 25.0,
+        "CRDO": 25.0,
+        "PLTR": 25.0,
+        "EXLS": 0.0,
+        "ORCL": 0.0,
+        "DLO": 0.0
+      },
+      "equalAll7": {
+        "SEZL": 14.2857,
+        "MU": 14.2857,
+        "CRDO": 14.2857,
+        "PLTR": 14.2857,
+        "EXLS": 14.2857,
+        "ORCL": 14.2857,
+        "DLO": 14.2857
+      }
+    },
+    "equalAll7Curve": [
+      100.0,
+      104.45,
+      111.38,
+      111.34,
+      110.11,
+      107.74,
+      108.09,
+      108.32
+    ],
+    "equalCore4Curve": [
+      100.0,
+      106.04,
+      115.1,
+      114.46,
+      112.36,
+      108.84,
+      109.09,
+      108.59
+    ],
+    "note": "Per-holding index from real daily adjusted closes, inception close = 100. Custom portfolio weights are entered by the user in the browser and stored only in localStorage; no weights or dollar amounts are published here."
+  },
   "auditTrail": [
     {
       "seq": 1,

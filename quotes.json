@@ -2,8 +2,8 @@
   "updatedAt": "2026-12-28T14:18:06-06:00",
   "capturedAt": "2026-12-28T13:41:37-06:00",
   "source": "/workspace/trade-thesis/finviz/2026-12-28",
-  "uniqueCount": 502,
-  "quotedCount": 502,
+  "uniqueCount": 503,
+  "quotedCount": 503,
   "ttfCount": 76,
   "tsmCount": 172,
   "ttgCount": 112,
@@ -23895,6 +23895,21 @@
       "marketCap": 5369417728,
       "packIds": [],
       "hasNpack": true
+    },
+    {
+      "ticker": "DLO",
+      "name": "DLocal Limited",
+      "price": 12.825,
+      "changePct": -0.8887,
+      "change": -0.115,
+      "volume": 614846,
+      "marketCap": null,
+      "packs": [],
+      "packIds": [],
+      "packCount": 0,
+      "sources": [],
+      "quoteAddedAt": "2026-12-28T14:34:36-06:00",
+      "quoteNote": "Added Dec 28, 2026 2:34 PM CT from the Yahoo Finance chart API (regularMarketPrice; previous close Dec 24) so the tracked holding DLO has a board quote. The other 502 quotes are the unchanged Dec 28 2:18 PM CT snapshot."
     }
   ],
   "failures": []

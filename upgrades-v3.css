@@ -661,3 +661,35 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== Phase 3 (Dec 28, 2026): custom weights, after-tax swap hurdle, insider buying filter ===== */
+.p3-w-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 18px; margin: 6px 0 10px; }
+.p3-w-row { display: grid; grid-template-columns: 92px minmax(80px, 1fr) 92px 78px; align-items: center; gap: 8px; padding: 6px 8px; border: 1px solid var(--v3-line, #e3e6ec); border-radius: 12px; }
+.p3-w-tk { font-weight: 700; font-size: 13.5px; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.p3-new-chip { font-size: 10px; padding: 1px 6px; }
+.p3-w-range { width: 100%; accent-color: #d9480f; }
+.p3-w-numwrap { display: flex; align-items: center; gap: 3px; font-size: 12px; color: var(--v3-muted); }
+.p3-w-num { width: 68px; padding: 5px 6px; border-radius: 8px; border: 1px solid var(--v3-line, #d0d5dd); background: transparent; color: inherit; font: inherit; font-size: 13px; }
+.p3-w-norm { font-size: 11.5px; color: var(--v3-muted); text-align: right; white-space: nowrap; }
+.p3-w-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.p3-w-kpis { margin-top: 4px; }
+.p3-tax { margin-top: 14px; border: 1px solid var(--v3-line, #e3e6ec); border-radius: 14px; padding: 10px 14px; }
+.p3-tax > summary { cursor: pointer; font-weight: 700; font-size: 14px; }
+.p3-tax-inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin: 8px 0 12px; }
+.p3-tax-inputs label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--v3-muted); font-weight: 600; }
+.p3-tax-inputs input, .p3-tax-inputs select { padding: 7px 9px; border-radius: 9px; border: 1px solid var(--v3-line, #d0d5dd); background: transparent; color: var(--v3-ink, inherit); font: inherit; font-size: 13.5px; min-width: 0; }
+.p3-tax-results { margin-bottom: 10px; }
+.p3-tax-line { margin: 6px 0; }
+.p3-insider-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 10px 0 12px; }
+.p3-insider-chip { cursor: pointer; }
+.p3-insider-status { font-size: 12.5px; }
+.p3-insider-links a { font-weight: 600; }
+.p3-insider-pill { margin-left: 4px; font-size: 11px; }
+[data-theme="dark"] .p3-w-row, [data-theme="dark"] .p3-tax { border-color: rgba(255,255,255,0.12); }
+@media (max-width: 900px) {
+  .p3-w-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .p3-w-row { grid-template-columns: 76px minmax(60px, 1fr) 84px; }
+  .p3-w-norm { grid-column: 2 / 4; text-align: left; }
+}
