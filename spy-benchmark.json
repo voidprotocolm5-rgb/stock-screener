@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T14:40:41-06:00",
-  "generatedLabel": "Dec 28, 2026 2:40 PM CT",
+  "generatedAt": "2026-12-29T11:00:12-06:00",
+  "generatedLabel": "Dec 29, 2026 11:00 AM CT",
   "inceptionDate": "2026-12-15",
-  "latestCloseDate": "2026-12-24",
-  "tradingDays": 8,
+  "latestCloseDate": "2026-12-28",
+  "tradingDays": 9,
   "yourHoldingsTickers": [
     "SEZL",
     "MU",
@@ -12,183 +12,82 @@
   ],
   "basis": "Daily complete closes from inception (Dec 15, 2026 = 100.0), equal-weight Momentum + Quality Top 25, Frozen Core Top 25, and Your Holdings (SEZL, MU, CRDO, PLTR equal-weight) vs SPY and RSP. Incomplete intraday bars excluded. Real historical prices only.",
   "summary": {
-    "modelReturnPct": 3.13,
-    "frozenCoreReturnPct": 2.83,
-    "holdingsReturnPct": 8.59,
-    "holdingsAll7ReturnPct": 8.32,
-    "holdingsAll7AlphaPct": 0.82,
-    "holdingsAll7AlphaBps": 82,
-    "holdingsAll7MaxDrawdownPct": -3.27,
-    "spyReturnPct": 7.5,
-    "rspReturnPct": 5.02,
-    "modelAlphaPct": -4.37,
-    "modelAlphaBps": -437,
-    "frozenAlphaPct": -4.67,
-    "frozenAlphaBps": -467,
-    "holdingsAlphaPct": 1.09,
-    "holdingsAlphaBps": 109,
-    "modelMaxDrawdownPct": -2.65,
-    "frozenMaxDrawdownPct": -2.11,
-    "holdingsMaxDrawdownPct": -5.66,
+    "modelReturnPct": 1.69,
+    "frozenCoreReturnPct": 1.96,
+    "holdingsReturnPct": 6.65,
+    "holdingsAll7ReturnPct": 6.87,
+    "holdingsAll7AlphaPct": -0.39,
+    "holdingsAll7AlphaBps": -39,
+    "holdingsAll7MaxDrawdownPct": -4.05,
+    "spyReturnPct": 7.26,
+    "rspReturnPct": 4.96,
+    "modelAlphaPct": -5.57,
+    "modelAlphaBps": -557,
+    "frozenAlphaPct": -5.3,
+    "frozenAlphaBps": -530,
+    "holdingsAlphaPct": -0.61,
+    "holdingsAlphaBps": -61,
+    "modelMaxDrawdownPct": -3.48,
+    "frozenMaxDrawdownPct": -2.53,
+    "holdingsMaxDrawdownPct": -7.34,
     "spyMaxDrawdownPct": -0.38,
-    "dailyBeatSpyRateModelPct": 14.3,
-    "dailyBeatSpyRateFrozenPct": 14.3,
-    "dailyBeatSpyRateHoldingsPct": 28.6,
-    "dailyDays": 7
+    "dailyBeatSpyRateModelPct": 12.5,
+    "dailyBeatSpyRateFrozenPct": 12.5,
+    "dailyBeatSpyRateHoldingsPct": 25.0,
+    "dailyDays": 8
   },
   "holdingsBreadth": {
     "model": {
       "count": 25,
-      "positiveCount": 19,
-      "positiveRatePct": 76.0,
-      "beatSpyCount": 3,
-      "beatSpyRatePct": 12.0,
+      "positiveCount": 15,
+      "positiveRatePct": 60.0,
+      "beatSpyCount": 4,
+      "beatSpyRatePct": 16.0,
       "topWinners": [
         {
           "ticker": "FTNT",
           "sector": "Technology Services",
           "weight": 0.04,
           "entryClose": 171.6,
-          "latestClose": 202.14,
-          "returnPct": 17.8,
-          "vsSpyPct": 10.3
-        },
-        {
-          "ticker": "ZETA",
-          "sector": "Technology Services",
-          "weight": 0.04,
-          "entryClose": 33.52,
-          "latestClose": 37.25,
-          "returnPct": 11.13,
-          "vsSpyPct": 3.63
-        },
-        {
-          "ticker": "HNGE",
-          "sector": "Technology Services",
-          "weight": 0.04,
-          "entryClose": 119.69,
-          "latestClose": 131.26,
-          "returnPct": 9.67,
-          "vsSpyPct": 2.17
-        },
-        {
-          "ticker": "DAVE",
-          "sector": "Finance",
-          "weight": 0.04,
-          "entryClose": 222.04,
-          "latestClose": 237.96,
-          "returnPct": 7.17,
-          "vsSpyPct": -0.33
+          "latestClose": 202.79,
+          "returnPct": 18.18,
+          "vsSpyPct": 10.92
         },
         {
           "ticker": "ANF",
           "sector": "Retail Trade",
           "weight": 0.04,
           "entryClose": 174.67,
-          "latestClose": 186.39,
-          "returnPct": 6.71,
-          "vsSpyPct": -0.79
-        }
-      ],
-      "topLaggards": [
-        {
-          "ticker": "ELF",
-          "sector": "Consumer Non-Durables",
-          "weight": 0.04,
-          "entryClose": 108.75,
-          "latestClose": 96.14,
-          "returnPct": -11.6,
-          "vsSpyPct": -19.1
-        },
-        {
-          "ticker": "LQDA",
-          "sector": "Health Technology",
-          "weight": 0.04,
-          "entryClose": 67.76,
-          "latestClose": 65.15,
-          "returnPct": -3.85,
-          "vsSpyPct": -11.35
-        },
-        {
-          "ticker": "DCTH",
-          "sector": "Health Technology",
-          "weight": 0.04,
-          "entryClose": 20.96,
-          "latestClose": 20.22,
-          "returnPct": -3.53,
-          "vsSpyPct": -11.03
-        },
-        {
-          "ticker": "ALEC",
-          "sector": "Health Technology",
-          "weight": 0.04,
-          "entryClose": 3.29,
-          "latestClose": 3.23,
-          "returnPct": -1.82,
-          "vsSpyPct": -9.32
-        },
-        {
-          "ticker": "RMNI",
-          "sector": "Unclassified",
-          "weight": 0.04,
-          "entryClose": 4.93,
-          "latestClose": 4.87,
-          "returnPct": -1.22,
-          "vsSpyPct": -8.72
-        }
-      ]
-    },
-    "frozenCore": {
-      "count": 25,
-      "positiveCount": 18,
-      "positiveRatePct": 72.0,
-      "beatSpyCount": 5,
-      "beatSpyRatePct": 20.0,
-      "topWinners": [
-        {
-          "ticker": "FTNT",
-          "sector": "Technology Services",
-          "weight": 0.04,
-          "entryClose": 171.6,
-          "latestClose": 202.14,
-          "returnPct": 17.8,
-          "vsSpyPct": 10.3
-        },
-        {
-          "ticker": "ZETA",
-          "sector": "Technology Services",
-          "weight": 0.04,
-          "entryClose": 33.52,
-          "latestClose": 37.25,
-          "returnPct": 11.13,
-          "vsSpyPct": 3.63
+          "latestClose": 193.04,
+          "returnPct": 10.52,
+          "vsSpyPct": 3.26
         },
         {
           "ticker": "HNGE",
           "sector": "Technology Services",
           "weight": 0.04,
           "entryClose": 119.69,
-          "latestClose": 131.26,
-          "returnPct": 9.67,
-          "vsSpyPct": 2.17
+          "latestClose": 130.76,
+          "returnPct": 9.25,
+          "vsSpyPct": 1.99
         },
         {
-          "ticker": "WWW",
-          "sector": "Consumer Non-Durables",
-          "weight": 0.04,
-          "entryClose": 21.35,
-          "latestClose": 23.27,
-          "returnPct": 8.99,
-          "vsSpyPct": 1.49
-        },
-        {
-          "ticker": "TENB",
+          "ticker": "ZETA",
           "sector": "Technology Services",
           "weight": 0.04,
-          "entryClose": 52.39,
-          "latestClose": 56.62,
-          "returnPct": 8.07,
-          "vsSpyPct": 0.57
+          "entryClose": 33.52,
+          "latestClose": 36.55,
+          "returnPct": 9.04,
+          "vsSpyPct": 1.78
+        },
+        {
+          "ticker": "SNDK",
+          "sector": "Electronic Technology",
+          "weight": 0.04,
+          "entryClose": 82.25,
+          "latestClose": 87.7,
+          "returnPct": 6.63,
+          "vsSpyPct": -0.63
         }
       ],
       "topLaggards": [
@@ -197,52 +96,153 @@
           "sector": "Consumer Non-Durables",
           "weight": 0.04,
           "entryClose": 108.75,
-          "latestClose": 96.14,
-          "returnPct": -11.6,
-          "vsSpyPct": -19.1
-        },
-        {
-          "ticker": "HAS",
-          "sector": "Consumer Durables",
-          "weight": 0.04,
-          "entryClose": 116.12,
-          "latestClose": 107.53,
-          "returnPct": -7.4,
-          "vsSpyPct": -14.9
+          "latestClose": 96.47,
+          "returnPct": -11.29,
+          "vsSpyPct": -18.55
         },
         {
           "ticker": "LQDA",
           "sector": "Health Technology",
           "weight": 0.04,
           "entryClose": 67.76,
-          "latestClose": 65.15,
-          "returnPct": -3.85,
-          "vsSpyPct": -11.35
+          "latestClose": 63.06,
+          "returnPct": -6.94,
+          "vsSpyPct": -14.2
         },
         {
           "ticker": "DCTH",
           "sector": "Health Technology",
           "weight": 0.04,
           "entryClose": 20.96,
-          "latestClose": 20.22,
-          "returnPct": -3.53,
-          "vsSpyPct": -11.03
+          "latestClose": 19.6,
+          "returnPct": -6.49,
+          "vsSpyPct": -13.75
         },
         {
-          "ticker": "TGT",
+          "ticker": "RMNI",
+          "sector": "Unclassified",
+          "weight": 0.04,
+          "entryClose": 4.93,
+          "latestClose": 4.77,
+          "returnPct": -3.25,
+          "vsSpyPct": -10.51
+        },
+        {
+          "ticker": "SEZL",
+          "sector": "Finance",
+          "weight": 0.04,
+          "entryClose": 141.85,
+          "latestClose": 140.77,
+          "returnPct": -0.76,
+          "vsSpyPct": -8.02
+        }
+      ]
+    },
+    "frozenCore": {
+      "count": 25,
+      "positiveCount": 15,
+      "positiveRatePct": 60.0,
+      "beatSpyCount": 6,
+      "beatSpyRatePct": 24.0,
+      "topWinners": [
+        {
+          "ticker": "FTNT",
+          "sector": "Technology Services",
+          "weight": 0.04,
+          "entryClose": 171.6,
+          "latestClose": 202.79,
+          "returnPct": 18.18,
+          "vsSpyPct": 10.92
+        },
+        {
+          "ticker": "TENB",
+          "sector": "Technology Services",
+          "weight": 0.04,
+          "entryClose": 52.39,
+          "latestClose": 57.96,
+          "returnPct": 10.63,
+          "vsSpyPct": 3.37
+        },
+        {
+          "ticker": "ANF",
           "sector": "Retail Trade",
           "weight": 0.04,
-          "entryClose": 158.61,
-          "latestClose": 157.95,
-          "returnPct": -0.42,
-          "vsSpyPct": -7.92
+          "entryClose": 174.67,
+          "latestClose": 193.04,
+          "returnPct": 10.52,
+          "vsSpyPct": 3.26
+        },
+        {
+          "ticker": "WWW",
+          "sector": "Consumer Non-Durables",
+          "weight": 0.04,
+          "entryClose": 21.35,
+          "latestClose": 23.47,
+          "returnPct": 9.93,
+          "vsSpyPct": 2.67
+        },
+        {
+          "ticker": "HNGE",
+          "sector": "Technology Services",
+          "weight": 0.04,
+          "entryClose": 119.69,
+          "latestClose": 130.76,
+          "returnPct": 9.25,
+          "vsSpyPct": 1.99
+        }
+      ],
+      "topLaggards": [
+        {
+          "ticker": "ELF",
+          "sector": "Consumer Non-Durables",
+          "weight": 0.04,
+          "entryClose": 108.75,
+          "latestClose": 96.47,
+          "returnPct": -11.29,
+          "vsSpyPct": -18.55
+        },
+        {
+          "ticker": "LQDA",
+          "sector": "Health Technology",
+          "weight": 0.04,
+          "entryClose": 67.76,
+          "latestClose": 63.06,
+          "returnPct": -6.94,
+          "vsSpyPct": -14.2
+        },
+        {
+          "ticker": "HAS",
+          "sector": "Consumer Durables",
+          "weight": 0.04,
+          "entryClose": 116.12,
+          "latestClose": 108.33,
+          "returnPct": -6.71,
+          "vsSpyPct": -13.97
+        },
+        {
+          "ticker": "DCTH",
+          "sector": "Health Technology",
+          "weight": 0.04,
+          "entryClose": 20.96,
+          "latestClose": 19.6,
+          "returnPct": -6.49,
+          "vsSpyPct": -13.75
+        },
+        {
+          "ticker": "TVTX",
+          "sector": "Health Technology",
+          "weight": 0.04,
+          "entryClose": 58.94,
+          "latestClose": 58.16,
+          "returnPct": -1.32,
+          "vsSpyPct": -8.58
         }
       ]
     },
     "yourHoldings": {
       "count": 4,
-      "positiveCount": 4,
-      "positiveRatePct": 100.0,
+      "positiveCount": 3,
+      "positiveRatePct": 75.0,
       "beatSpyCount": 2,
       "beatSpyRatePct": 50.0,
       "topWinners": [
@@ -251,74 +251,74 @@
           "sector": "Technology Services",
           "weight": 0.25,
           "entryClose": 177.96,
-          "latestClose": 208.16,
-          "returnPct": 16.97,
-          "vsSpyPct": 9.47
+          "latestClose": 206.82,
+          "returnPct": 16.22,
+          "vsSpyPct": 8.96
         },
         {
           "ticker": "CRDO",
           "sector": "Electronic Technology",
           "weight": 0.25,
           "entryClose": 84.31,
-          "latestClose": 94.15,
-          "returnPct": 11.67,
-          "vsSpyPct": 4.17
+          "latestClose": 93.34,
+          "returnPct": 10.71,
+          "vsSpyPct": 3.45
+        },
+        {
+          "ticker": "MU",
+          "sector": "Electronic Technology",
+          "weight": 0.25,
+          "entryClose": 743.11,
+          "latestClose": 746.26,
+          "returnPct": 0.42,
+          "vsSpyPct": -6.84
         },
         {
           "ticker": "SEZL",
           "sector": "Finance",
           "weight": 0.25,
           "entryClose": 141.85,
-          "latestClose": 146.73,
-          "returnPct": 3.44,
-          "vsSpyPct": -4.06
-        },
-        {
-          "ticker": "MU",
-          "sector": "Electronic Technology",
-          "weight": 0.25,
-          "entryClose": 743.26,
-          "latestClose": 760.19,
-          "returnPct": 2.28,
-          "vsSpyPct": -5.22
+          "latestClose": 140.77,
+          "returnPct": -0.76,
+          "vsSpyPct": -8.02
         }
       ],
       "topLaggards": [
         {
-          "ticker": "MU",
-          "sector": "Electronic Technology",
-          "weight": 0.25,
-          "entryClose": 743.26,
-          "latestClose": 760.19,
-          "returnPct": 2.28,
-          "vsSpyPct": -5.22
-        },
-        {
           "ticker": "SEZL",
           "sector": "Finance",
           "weight": 0.25,
           "entryClose": 141.85,
-          "latestClose": 146.73,
-          "returnPct": 3.44,
-          "vsSpyPct": -4.06
+          "latestClose": 140.77,
+          "returnPct": -0.76,
+          "vsSpyPct": -8.02
+        },
+        {
+          "ticker": "MU",
+          "sector": "Electronic Technology",
+          "weight": 0.25,
+          "entryClose": 743.11,
+          "latestClose": 746.26,
+          "returnPct": 0.42,
+          "vsSpyPct": -6.84
         },
         {
           "ticker": "CRDO",
           "sector": "Electronic Technology",
           "weight": 0.25,
           "entryClose": 84.31,
-          "latestClose": 94.15,
-          "returnPct": 11.67,
-          "vsSpyPct": 4.17
+          "latestClose": 93.34,
+          "returnPct": 10.71,
+          "vsSpyPct": 3.45
         },
         {
           "ticker": "PLTR",
           "sector": "Technology Services",
           "weight": 0.25,
           "entryClose": 177.96,
-          "latestClose": 208.16,
-          "returnPct": 16.97,
-          "vsSpyPct": 9.47
+          "latestClose": 206.82,
+          "returnPct": 16.22,
+          "vsSpyPct": 8.96
         }
       ],
       "items": [
@@ -327,36 +327,36 @@
           "sector": "Finance",
           "weight": 0.25,
           "entryClose": 141.85,
-          "latestClose": 146.73,
-          "returnPct": 3.44,
-          "vsSpyPct": -4.06
+          "latestClose": 140.77,
+          "returnPct": -0.76,
+          "vsSpyPct": -8.02
         },
         {
           "ticker": "MU",
           "sector": "Electronic Technology",
           "weight": 0.25,
-          "entryClose": 743.26,
-          "latestClose": 760.19,
-          "returnPct": 2.28,
-          "vsSpyPct": -5.22
+          "entryClose": 743.11,
+          "latestClose": 746.26,
+          "returnPct": 0.42,
+          "vsSpyPct": -6.84
         },
         {
           "ticker": "CRDO",
           "sector": "Electronic Technology",
           "weight": 0.25,
           "entryClose": 84.31,
-          "latestClose": 94.15,
-          "returnPct": 11.67,
-          "vsSpyPct": 4.17
+          "latestClose": 93.34,
+          "returnPct": 10.71,
+          "vsSpyPct": 3.45
         },
         {
           "ticker": "PLTR",
           "sector": "Technology Services",
           "weight": 0.25,
           "entryClose": 177.96,
-          "latestClose": 208.16,
-          "returnPct": 16.97,
-          "vsSpyPct": 9.47
+          "latestClose": 206.82,
+          "returnPct": 16.22,
+          "vsSpyPct": 8.96
         }
       ]
     }
@@ -367,93 +367,29 @@
         "sector": "Technology Services",
         "count": 5,
         "weightPct": 20.0,
-        "avgReturnPct": 10.0,
-        "contributionBps": 200,
-        "vsSpyBps": 50,
+        "avgReturnPct": 9.18,
+        "contributionBps": 184,
+        "vsSpyBps": 38,
         "tickers": [
           {
             "ticker": "FTNT",
-            "returnPct": 17.8
-          },
-          {
-            "ticker": "ZETA",
-            "returnPct": 11.13
+            "returnPct": 18.18
           },
           {
             "ticker": "HNGE",
-            "returnPct": 9.67
+            "returnPct": 9.25
           },
           {
-            "ticker": "HTFL",
-            "returnPct": 5.89
+            "ticker": "ZETA",
+            "returnPct": 9.04
           },
           {
             "ticker": "RSKD",
-            "returnPct": 5.5
-          }
-        ]
-      },
-      {
-        "sector": "Process Industries",
-        "count": 1,
-        "weightPct": 4.0,
-        "avgReturnPct": 3.67,
-        "contributionBps": 15,
-        "vsSpyBps": -15,
-        "tickers": [
-          {
-            "ticker": "KRT",
-            "returnPct": 3.67
-          }
-        ]
-      },
-      {
-        "sector": "Finance",
-        "count": 2,
-        "weightPct": 8.0,
-        "avgReturnPct": 5.3,
-        "contributionBps": 42,
-        "vsSpyBps": -18,
-        "tickers": [
-          {
-            "ticker": "DAVE",
-            "returnPct": 7.17
+            "returnPct": 5.4
           },
           {
-            "ticker": "SEZL",
-            "returnPct": 3.44
-          }
-        ]
-      },
-      {
-        "sector": "Electronic Technology",
-        "count": 2,
-        "weightPct": 8.0,
-        "avgReturnPct": 4.3,
-        "contributionBps": 34,
-        "vsSpyBps": -26,
-        "tickers": [
-          {
-            "ticker": "SNDK",
-            "returnPct": 6.33
-          },
-          {
-            "ticker": "MU",
-            "returnPct": 2.28
-          }
-        ]
-      },
-      {
-        "sector": "Consumer Durables",
-        "count": 1,
-        "weightPct": 4.0,
-        "avgReturnPct": 1.07,
-        "contributionBps": 4,
-        "vsSpyBps": -26,
-        "tickers": [
-          {
-            "ticker": "SN",
-            "returnPct": 1.07
+            "ticker": "HTFL",
+            "returnPct": 4.05
           }
         ]
       },
@@ -461,35 +397,99 @@
         "sector": "Retail Trade",
         "count": 2,
         "weightPct": 8.0,
-        "avgReturnPct": 3.66,
-        "contributionBps": 29,
-        "vsSpyBps": -31,
+        "avgReturnPct": 5.75,
+        "contributionBps": 46,
+        "vsSpyBps": -12,
         "tickers": [
           {
             "ticker": "ANF",
-            "returnPct": 6.71
+            "returnPct": 10.52
           },
           {
             "ticker": "GRDN",
-            "returnPct": 0.61
+            "returnPct": 0.97
+          }
+        ]
+      },
+      {
+        "sector": "Electronic Technology",
+        "count": 2,
+        "weightPct": 8.0,
+        "avgReturnPct": 3.52,
+        "contributionBps": 28,
+        "vsSpyBps": -30,
+        "tickers": [
+          {
+            "ticker": "SNDK",
+            "returnPct": 6.63
+          },
+          {
+            "ticker": "MU",
+            "returnPct": 0.4
+          }
+        ]
+      },
+      {
+        "sector": "Process Industries",
+        "count": 1,
+        "weightPct": 4.0,
+        "avgReturnPct": -0.34,
+        "contributionBps": -1,
+        "vsSpyBps": -30,
+        "tickers": [
+          {
+            "ticker": "KRT",
+            "returnPct": -0.34
+          }
+        ]
+      },
+      {
+        "sector": "Consumer Durables",
+        "count": 2,
+        "weightPct": 8.0,
+        "avgReturnPct": 2.45,
+        "contributionBps": 20,
+        "vsSpyBps": -38,
+        "tickers": [
+          {
+            "ticker": "FNKO",
+            "returnPct": 2.76
+          },
+          {
+            "ticker": "SN",
+            "returnPct": 2.14
           }
         ]
       },
       {
         "sector": "Unclassified",
-        "count": 2,
-        "weightPct": 8.0,
-        "avgReturnPct": 1.72,
-        "contributionBps": 14,
-        "vsSpyBps": -46,
+        "count": 1,
+        "weightPct": 4.0,
+        "avgReturnPct": -3.25,
+        "contributionBps": -13,
+        "vsSpyBps": -42,
         "tickers": [
           {
-            "ticker": "FNKO",
-            "returnPct": 4.65
+            "ticker": "RMNI",
+            "returnPct": -3.25
+          }
+        ]
+      },
+      {
+        "sector": "Finance",
+        "count": 2,
+        "weightPct": 8.0,
+        "avgReturnPct": -0.33,
+        "contributionBps": -3,
+        "vsSpyBps": -61,
+        "tickers": [
+          {
+            "ticker": "DAVE",
+            "returnPct": 0.1
           },
           {
-            "ticker": "RMNI",
-            "returnPct": -1.22
+            "ticker": "SEZL",
+            "returnPct": -0.76
           }
         ]
       },
@@ -497,21 +497,21 @@
         "sector": "Consumer Non-Durables",
         "count": 3,
         "weightPct": 12.0,
-        "avgReturnPct": -2.02,
-        "contributionBps": -24,
-        "vsSpyBps": -114,
+        "avgReturnPct": -3.59,
+        "contributionBps": -43,
+        "vsSpyBps": -130,
         "tickers": [
           {
             "ticker": "FIGS",
-            "returnPct": 5.54
+            "returnPct": 0.55
           },
           {
             "ticker": "CROX",
-            "returnPct": -0.01
+            "returnPct": -0.04
           },
           {
             "ticker": "ELF",
-            "returnPct": -11.6
+            "returnPct": -11.29
           }
         ]
       },
@@ -519,37 +519,37 @@
         "sector": "Health Technology",
         "count": 7,
         "weightPct": 28.0,
-        "avgReturnPct": -0.05,
-        "contributionBps": -1,
-        "vsSpyBps": -211,
+        "avgReturnPct": -1.72,
+        "contributionBps": -48,
+        "vsSpyBps": -252,
         "tickers": [
           {
-            "ticker": "ETON",
-            "returnPct": 3.23
+            "ticker": "EXEL",
+            "returnPct": 1.51
           },
           {
             "ticker": "XERS",
-            "returnPct": 2.72
-          },
-          {
-            "ticker": "EXEL",
-            "returnPct": 1.76
-          },
-          {
-            "ticker": "CDNA",
-            "returnPct": 1.14
+            "returnPct": 1.09
           },
           {
             "ticker": "ALEC",
-            "returnPct": -1.82
+            "returnPct": -0.3
+          },
+          {
+            "ticker": "ETON",
+            "returnPct": -0.42
+          },
+          {
+            "ticker": "CDNA",
+            "returnPct": -0.51
           },
           {
             "ticker": "DCTH",
-            "returnPct": -3.53
+            "returnPct": -6.49
           },
           {
             "ticker": "LQDA",
-            "returnPct": -3.85
+            "returnPct": -6.94
           }
         ]
       }
@@ -559,13 +559,13 @@
         "sector": "Technology Services",
         "count": 1,
         "weightPct": 25.0,
-        "avgReturnPct": 16.97,
-        "contributionBps": 424,
-        "vsSpyBps": 237,
+        "avgReturnPct": 16.22,
+        "contributionBps": 406,
+        "vsSpyBps": 224,
         "tickers": [
           {
             "ticker": "PLTR",
-            "returnPct": 16.97
+            "returnPct": 16.22
           }
         ]
       },
@@ -573,17 +573,17 @@
         "sector": "Electronic Technology",
         "count": 2,
         "weightPct": 50.0,
-        "avgReturnPct": 6.97,
-        "contributionBps": 349,
-        "vsSpyBps": -26,
+        "avgReturnPct": 5.57,
+        "contributionBps": 278,
+        "vsSpyBps": -85,
         "tickers": [
           {
             "ticker": "CRDO",
-            "returnPct": 11.67
+            "returnPct": 10.71
           },
           {
             "ticker": "MU",
-            "returnPct": 2.28
+            "returnPct": 0.42
           }
         ]
       },
@@ -591,13 +591,13 @@
         "sector": "Finance",
         "count": 1,
         "weightPct": 25.0,
-        "avgReturnPct": 3.44,
-        "contributionBps": 86,
-        "vsSpyBps": -102,
+        "avgReturnPct": -0.76,
+        "contributionBps": -19,
+        "vsSpyBps": -200,
         "tickers": [
           {
             "ticker": "SEZL",
-            "returnPct": 3.44
+            "returnPct": -0.76
           }
         ]
       }
@@ -607,25 +607,25 @@
         "sector": "Technology Services",
         "count": 4,
         "weightPct": 57.1,
-        "avgReturnPct": 10.21,
-        "contributionBps": 583,
-        "vsSpyBps": 155,
+        "avgReturnPct": 9.42,
+        "contributionBps": 539,
+        "vsSpyBps": 124,
         "tickers": [
           {
             "ticker": "PLTR",
-            "returnPct": 16.97
+            "returnPct": 16.22
           },
           {
             "ticker": "ORCL",
-            "returnPct": 10.82
-          },
-          {
-            "ticker": "DLO",
-            "returnPct": 6.94
+            "returnPct": 8.67
           },
           {
             "ticker": "EXLS",
-            "returnPct": 6.09
+            "returnPct": 6.86
+          },
+          {
+            "ticker": "DLO",
+            "returnPct": 5.95
           }
         ]
       },
@@ -633,17 +633,17 @@
         "sector": "Electronic Technology",
         "count": 2,
         "weightPct": 28.6,
-        "avgReturnPct": 6.97,
-        "contributionBps": 199,
-        "vsSpyBps": -15,
+        "avgReturnPct": 5.57,
+        "contributionBps": 159,
+        "vsSpyBps": -48,
         "tickers": [
           {
             "ticker": "CRDO",
-            "returnPct": 11.67
+            "returnPct": 10.71
           },
           {
             "ticker": "MU",
-            "returnPct": 2.28
+            "returnPct": 0.42
           }
         ]
       },
@@ -651,13 +651,13 @@
         "sector": "Finance",
         "count": 1,
         "weightPct": 14.3,
-        "avgReturnPct": 3.44,
-        "contributionBps": 49,
-        "vsSpyBps": -58,
+        "avgReturnPct": -0.76,
+        "contributionBps": -11,
+        "vsSpyBps": -115,
         "tickers": [
           {
             "ticker": "SEZL",
-            "returnPct": 3.44
+            "returnPct": -0.76
           }
         ]
       }
@@ -744,12 +744,12 @@
     },
     {
       "date": "2026-12-23",
-      "model": 102.57,
+      "model": 102.56,
       "frozenCore": 102.4,
       "yourHoldings": 109.09,
       "spy": 106.66,
       "rsp": 104.16,
-      "alphaModelVsSpyPct": -4.09,
+      "alphaModelVsSpyPct": -4.1,
       "alphaFrozenVsSpyPct": -4.26,
       "alphaHoldingsVsSpyPct": 2.43,
       "holdingsAll7": 108.09,
@@ -767,6 +767,19 @@
       "alphaHoldingsVsSpyPct": 1.09,
       "holdingsAll7": 108.32,
       "alphaHoldingsAll7VsSpyPct": 0.82
+    },
+    {
+      "date": "2026-12-28",
+      "model": 101.69,
+      "frozenCore": 101.96,
+      "yourHoldings": 106.65,
+      "spy": 107.26,
+      "rsp": 104.96,
+      "alphaModelVsSpyPct": -5.57,
+      "alphaFrozenVsSpyPct": -5.3,
+      "alphaHoldingsVsSpyPct": -0.61,
+      "holdingsAll7": 106.87,
+      "alphaHoldingsAll7VsSpyPct": -0.39
     }
   ],
   "holdingDaily": {
@@ -778,7 +791,8 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      "2026-12-24"
+      "2026-12-24",
+      "2026-12-28"
     ],
     "core4": [
       "SEZL",
@@ -808,7 +822,8 @@
           150.15,
           148.84,
           142.97,
-          146.73
+          146.73,
+          140.77
         ],
         "index": [
           100.0,
@@ -818,23 +833,25 @@
           105.8512,
           104.9277,
           100.7896,
-          103.4402
+          103.4402,
+          99.2386
         ],
-        "returnPct": 3.44
+        "returnPct": -0.76
       },
       "MU": {
         "sector": "Electronic Technology",
         "industry": "Semiconductors",
-        "baseAdjClose": 743.26,
+        "baseAdjClose": 743.1133,
         "adjClose": [
-          743.26,
-          801.79,
-          859.81,
-          806.37,
-          800.0,
-          773.92,
-          771.03,
-          760.19
+          743.1133,
+          801.6318,
+          859.6404,
+          806.2109,
+          799.8422,
+          773.7673,
+          770.8779,
+          760.04,
+          746.26
         ],
         "index": [
           100.0,
@@ -843,10 +860,11 @@
           108.491,
           107.6339,
           104.1251,
-          103.7362,
-          102.2778
+          103.7363,
+          102.2778,
+          100.4234
         ],
-        "returnPct": 2.28
+        "returnPct": 0.42
       },
       "CRDO": {
         "sector": "Electronic Technology",
@@ -860,7 +878,8 @@
           100.83,
           93.31,
           96.99,
-          94.15
+          94.15,
+          93.34
         ],
         "index": [
           100.0,
@@ -870,9 +889,10 @@
           119.5944,
           110.6749,
           115.0397,
-          111.6712
+          111.6712,
+          110.7105
         ],
-        "returnPct": 11.67
+        "returnPct": 10.71
       },
       "PLTR": {
         "sector": "Technology Services",
@@ -886,7 +906,8 @@
           207.04,
           205.75,
           207.83,
-          208.16
+          208.16,
+          206.82
         ],
         "index": [
           100.0,
@@ -896,9 +917,10 @@
           116.3407,
           115.6159,
           116.7847,
-          116.9701
+          116.9701,
+          116.2171
         ],
-        "returnPct": 16.97
+        "returnPct": 16.22
       },
       "EXLS": {
         "sector": "Technology Services",
@@ -912,7 +934,8 @@
           44.4,
           44.92,
           44.88,
-          45.45
+          45.45,
+          45.78
         ],
         "index": [
           100.0,
@@ -922,9 +945,10 @@
           103.6415,
           104.8553,
           104.7619,
-          106.0924
+          106.0924,
+          106.8627
         ],
-        "returnPct": 6.09
+        "returnPct": 6.86
       },
       "ORCL": {
         "sector": "Technology Services",
@@ -938,7 +962,8 @@
           120.98,
           118.06,
           117.82,
-          120.04
+          120.04,
+          117.71
         ],
         "index": [
           100.0,
@@ -948,9 +973,10 @@
           111.6876,
           108.9919,
           108.7703,
-          110.8198
+          110.8198,
+          108.6688
         ],
-        "returnPct": 10.82
+        "returnPct": 8.67
       },
       "DLO": {
         "sector": "Technology Services",
@@ -964,7 +990,8 @@
           12.83,
           12.7,
           12.92,
-          12.94
+          12.94,
+          12.82
         ],
         "index": [
           100.0,
@@ -974,9 +1001,10 @@
           106.0331,
           104.9587,
           106.7769,
-          106.9421
+          106.9421,
+          105.9504
         ],
-        "returnPct": 6.94
+        "returnPct": 5.95
       }
     },
     "presets": {
@@ -1007,7 +1035,8 @@
       110.11,
       107.74,
       108.09,
-      108.32
+      108.32,
+      106.87
     ],
     "equalCore4Curve": [
       100.0,
@@ -1017,7 +1046,8 @@
       112.36,
       108.84,
       109.09,
-      108.59
+      108.59,
+      106.65
     ],
     "note": "Per-holding index from real daily adjusted closes, inception close = 100. Custom portfolio weights are entered by the user in the browser and stored only in localStorage; no weights or dollar amounts are published here."
   },
@@ -1073,6 +1103,19 @@
       "frozenCoreVsSpy": -4.68,
       "stale": false,
       "hashShort": "7672fb6bd708"
+    },
+    {
+      "seq": 5,
+      "recordedLabel": "Dec 29, 2026 10:54 AM CT",
+      "priceDate": "2026-12-28",
+      "mqModel": 101.69,
+      "frozenCore": 101.96,
+      "spy": 107.26,
+      "rsp": 104.96,
+      "mqModelVsSpy": -5.57,
+      "frozenCoreVsSpy": -5.3,
+      "stale": false,
+      "hashShort": "badbc2aef45c"
     }
   ]
 }

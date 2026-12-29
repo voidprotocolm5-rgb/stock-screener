@@ -94,6 +94,29 @@
    "staleReason": null,
    "prevHash": "f4913de8e6289a7549ffb70312e543602972d1120b294e8febddc63865443eb1",
    "hash": "7672fb6bd708a75b3cc6876cd596048bcc5117ad65de9304ef0f6e04d6101266"
+  },
+  {
+   "seq": 5,
+   "recordedAt": "2026-12-29T10:54:56-06:00",
+   "recordedLabel": "Dec 29, 2026 10:54 AM CT",
+   "priceDate": "2026-12-28",
+   "priceLabel": "2026-12-28 close",
+   "frozenCore": 101.96,
+   "mqModel": 101.69,
+   "spy": 107.26,
+   "rsp": 104.96,
+   "mqSpy": 107.26,
+   "mqRsp": 104.96,
+   "frozenCoreVsSpy": -5.3,
+   "mqModelVsSpy": -5.57,
+   "sourceSnapshots": {
+    "frozenCore": 1,
+    "mqModel": 1
+   },
+   "stale": false,
+   "staleReason": null,
+   "prevHash": "7672fb6bd708a75b3cc6876cd596048bcc5117ad65de9304ef0f6e04d6101266",
+   "hash": "badbc2aef45c75c07bfc7f69b2581d292d07e990b3314d65fcaf3f82fd7161a7"
   }
  ]
 }

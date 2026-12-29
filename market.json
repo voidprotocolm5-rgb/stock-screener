@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-28T13:50:05-06:00",
+  "updatedAt": "2026-12-29T10:51:15-06:00",
   "timezone": "America/Chicago",
   "disclaimer": "Research organizer only — not investment advice. Headlines are cited from live sources at fetch time; never fabricated. Does not place trades or connect to a broker.",
-  "angle": "Monday midday (1:40 PM CT): U.S. equities pared early losses after U.S. military strikes on Cuba while chip stocks remain under heavy pressure after President Trump said he will not veto the China AI chip export-control bill (effective Jan 1). Live Yahoo Finance intraday quotes (1:40 PM CT): S&P 500 7,420.54 (+1.63% vs prior close), Nasdaq 25,080.98 (+0.77%), Dow 50,541.69 (+1.95%), SPY $738.89 (+1.58%), QQQ $678.30 (+0.06%), SMH $449.16 (-4.56%), VIX 15.65 (-9.80%), 10-year Treasury yield 5.034% (+0.48%). Holdings intraday: MU $744.18 (-7.71%), CRDO $92.48 (-9.70%), PLTR $207.42 (+1.55%), SEZL $140.52 (-12.42%).",
+  "angle": "Tuesday morning (10:40 AM CT): U.S. stocks are slightly lower as investors weigh the fallout from the U.S. strikes on Cuba, AI-trade jitters around the China chip export-control law (effective Jan 1) and a 10-year Treasury yield near 5.06%, its highest since Dec 4. Live Yahoo Finance quotes (10:40 AM CT): S&P 500 7,395.76 (-0.31% vs Monday close 7,418.97), Nasdaq 25,019.64 (-0.28%), Dow 50,411.49 (-0.14%), SPY $736.41 (-0.29%), QQQ $677.37 (-0.19%), SMH $446.14 (-1.27%), SOXX $140.66 (-1.37%), VIX 15.62 (+1.23%), 10-year Treasury yield 5.06%. Energy leads (XLE +0.87%); chipmakers are lower again. Holdings intraday: MU $728.44 (-2.39%), CRDO $89.66 (-3.95%), PLTR $209.14 (+1.12%), SEZL $140.66 (-0.08%), EXLS $45.57 (-0.46%), ORCL $115.88 (-1.56%), DLO $12.76 (-0.51%).",
   "briefingWindow": "intraday",
-  "contentDate": "2026-12-28",
+  "contentDate": "2026-12-29",
   "stale": false,
   "sourceGaps": [
     {
       "source": "Thin year-end holiday liquidity",
       "status": "note",
-      "note": "Final full trading week of 2026; intraday swings in semiconductors and small/mid-cap growth names are amplified by year-end tax-loss and rebalancing flows."
+      "note": "Final three trading days of 2026 (NYSE closed Fri Jan 1); Fed December meeting minutes due Wednesday Dec 30; 7-year Treasury auction Tuesday."
     }
   ],
   "sections": [
@@ -19,17 +19,19 @@
       "title": "Macro / Headlines",
       "items": [
         {
-          "id": "1228-cuba-nasdaq",
-          "title": "Stocks pare morning losses after U.S. strikes on Cuba; Nasdaq lags as chip export curbs weigh",
-          "whyItMatters": "Broad indexes shrugged off early geopolitical risk-off selling after strikes on a Havana military facility and naval shipyard, but tech/semiconductor leadership stays under pressure.",
+          "id": "1229-cuba-ai",
+          "title": "Wall Street muted as AI trade jitters, rising yields sap risk appetite; Cuba severed diplomatic ties with Washington after U.S. strikes",
+          "whyItMatters": "Indexes are little changed but breadth is weak (decliners outnumber advancers 1.73-to-1 on the NYSE); energy is the only major sector clearly higher, tracking firmer oil.",
           "source": {
-            "name": "WSJ Live Dec 28",
-            "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-28-2026",
-            "fetchedAt": "2026-12-28T13:45:00-06:00"
+            "name": "Reuters via Investing.com Dec 29",
+            "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+            "fetchedAt": "2026-12-29T10:45:00-06:00"
           },
           "matchedTickers": [
             "SPY",
-            "QQQ"
+            "QQQ",
+            "XLE",
+            "AS"
           ],
           "tags": [
             "macro",
@@ -39,13 +41,13 @@
           "offWatchlistMentions": []
         },
         {
-          "id": "1228-chip-bill",
-          "title": "Chip stocks slide as President Trump says he will not veto China AI chip export-control bill taking effect Jan 1; Singapore charges Megaspeed in Nvidia chip-smuggling probe",
-          "whyItMatters": "Bars export licenses for top-tier AI chips and chipmaking equipment to China, hitting semiconductor and AI optical/connectivity names (SMH -4.56%, MU -7.71%, CRDO -9.70% intraday).",
+          "id": "1229-chip-curbs",
+          "title": "Tougher U.S. chip curbs put Washington and Beijing's trade truce to test; chipmakers dip again Tuesday, extending losses",
+          "whyItMatters": "The Export Controls Modernization Act becomes law Jan 1 even though President Trump refused to sign it; enforcement uncertainty keeps pressure on semis (SMH -1.27%, SOXX -1.37% intraday). Monday's chip index had recovered to close higher as traders weighed delay and exemption clauses.",
           "source": {
-            "name": "StockAnalysis Dec 28",
-            "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/",
-            "fetchedAt": "2026-12-28T13:45:00-06:00"
+            "name": "CNBC Dec 28 / CNBC movers Dec 29",
+            "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+            "fetchedAt": "2026-12-29T10:45:00-06:00"
           },
           "matchedTickers": [
             "SMH",
@@ -54,13 +56,31 @@
             "MRVL",
             "MU",
             "CRDO",
-            "ARM",
-            "INTC"
+            "INTC",
+            "AVGO"
           ],
           "tags": [
             "semiconductors",
             "export-controls",
             "china"
+          ],
+          "offWatchlistMentions": []
+        },
+        {
+          "id": "1229-ionq",
+          "title": "IonQ jumps after S&P Dow Jones Indices says it will join the S&P MidCap 400 before the open on Jan 4",
+          "whyItMatters": "Index-driven buying lifted quantum names (IonQ, Rigetti, D-Wave) on an otherwise soft tape.",
+          "source": {
+            "name": "Yahoo Finance Live Dec 29",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+            "fetchedAt": "2026-12-29T10:45:00-06:00"
+          },
+          "matchedTickers": [
+            "IONQ"
+          ],
+          "tags": [
+            "index",
+            "quantum"
           ],
           "offWatchlistMentions": []
         }
@@ -71,25 +91,41 @@
       "title": "Rates / Fed / Oil / Commodities",
       "items": [
         {
-          "id": "1228-rates-metals",
-          "title": "10-year Treasury yield holds above 5.03% (effective fed funds 4.14%); gold (-1.3% to ~$3,599) and silver (-2.1%) pull back alongside miners (GDX -1.65%)",
-          "whyItMatters": "A 5%+ 10-year yield keeps valuation pressure on high-multiple growth and compresses precious-metals miners after a strong 2026 run.",
+          "id": "1229-yields",
+          "title": "10-year Treasury yield at 5.07% this morning, up from 5.03% at Monday's close and nearing its highest of the month; Fed minutes due Wednesday",
+          "whyItMatters": "Higher yields add pressure on high-multiple growth stocks; traders see an 82% chance of a 25 bp Fed hike in January (CME FedWatch, per Yahoo Finance).",
           "source": {
-            "name": "EEI Briefings / Investing.com Dec 28",
-            "url": "https://briefings.eagleeyeinsightsllc.com/markets/2026-12-28",
-            "fetchedAt": "2026-12-28T13:45:00-06:00"
+            "name": "Investopedia Dec 29",
+            "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12292026-12426897",
+            "fetchedAt": "2026-12-29T10:45:00-06:00"
           },
           "matchedTickers": [
-            "SPY",
-            "GDX",
-            "NEM",
-            "WPM",
-            "FNV"
+            "SPY"
           ],
           "tags": [
             "rates",
             "treasuries",
-            "metals"
+            "fed"
+          ],
+          "offWatchlistMentions": []
+        },
+        {
+          "id": "1229-oil-gold",
+          "title": "Oil edges up as Hormuz shipping attacks keep supply risk in focus (Brent near $90, WTI just under $80); gold futures tick lower to about $3,590",
+          "whyItMatters": "Energy is the best-performing sector today while gold is slightly lower.",
+          "source": {
+            "name": "Yahoo Finance Live / Investopedia Dec 29",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+            "fetchedAt": "2026-12-29T10:45:00-06:00"
+          },
+          "matchedTickers": [
+            "XLE",
+            "AS"
+          ],
+          "tags": [
+            "oil",
+            "gold",
+            "commodities"
           ],
           "offWatchlistMentions": []
         }
@@ -100,27 +136,23 @@
       "title": "Earnings & Catalysts",
       "items": [
         {
-          "id": "1228-biotech-jpm",
-          "title": "Biotech & pharma stocks rally ahead of early-January J.P. Morgan Healthcare Conference on AI drug-discovery and licensing deal expectations",
-          "whyItMatters": "Healthcare/biotech is showing relative strength as money rotates out of export-exposed semiconductors into JPM conference catalysts.",
+          "id": "1229-moderna",
+          "title": "Moderna jumps 6% after appeals court rules it shielded from $1.3 billion Covid vaccine patent liability; Arbutus Biopharma falls nearly 23%",
+          "whyItMatters": "A legal catalyst, not earnings; no notable earnings are scheduled today.",
           "source": {
-            "name": "MoneyToday Dec 28",
-            "url": "https://www.mt.co.kr/en/stock/2026/12/28/2026122815583267456",
-            "fetchedAt": "2026-12-28T13:45:00-06:00"
+            "name": "CNBC movers Dec 29",
+            "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+            "fetchedAt": "2026-12-29T10:45:00-06:00"
           },
           "matchedTickers": [
-            "LLY",
-            "ABBV",
-            "AMGN"
+            "MRNA"
           ],
           "tags": [
             "biotech",
-            "pharma",
+            "legal",
             "catalyst"
           ],
-          "offWatchlistMentions": [
-            "GILD"
-          ]
+          "offWatchlistMentions": []
         }
       ]
     },
@@ -129,31 +161,54 @@
       "title": "Single-name / Watchlist",
       "items": [
         {
-          "id": "1228-holdings-tape",
-          "title": "Holdings divergence: PLTR holds green (+1.55% to $207.42) while semis & fintech sell off (MU -7.71%, CRDO -9.70%, SEZL -12.42%)",
-          "whyItMatters": "Semiconductor export-control overhang is driving correlated downside across MU and CRDO, reinforcing why semis concentration and swap-line discipline matter.",
+          "id": "1229-holdings-tape",
+          "title": "Holdings tape: PLTR up (+1.12% to $209.14) while MU (-2.39%) and CRDO (-3.95%) extend chip-related losses; SEZL -0.08%, EXLS -0.46%, ORCL -1.56%, DLO -0.51%",
+          "whyItMatters": "Semiconductor export-control and yield pressure remain concentrated in MU and CRDO, while PLTR continues to hold up.",
           "source": {
-            "name": "Yahoo Finance Live Dec 28",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html",
-            "fetchedAt": "2026-12-28T13:45:00-06:00"
+            "name": "Yahoo Finance quotes 10:40 AM CT Dec 29",
+            "url": "https://finance.yahoo.com/quote/MU/",
+            "fetchedAt": "2026-12-29T10:41:00-06:00"
           },
           "matchedTickers": [
             "MU",
             "CRDO",
             "PLTR",
-            "SEZL"
+            "SEZL",
+            "EXLS",
+            "ORCL"
           ],
           "tags": [
             "holdings",
-            "semiconductors",
-            "fintech"
+            "semiconductors"
+          ],
+          "offWatchlistMentions": [
+            "DLO"
+          ]
+        },
+        {
+          "id": "1229-alphabet",
+          "title": "Alphabet falls about 0.9% after Google said an attacker stole code from two Gemini AI models; cybersecurity stocks edge higher",
+          "whyItMatters": "Megacap weakness weighs on the Nasdaq; software/security names such as CrowdStrike gained.",
+          "source": {
+            "name": "Reuters via Investing.com / CNBC movers Dec 29",
+            "url": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+            "fetchedAt": "2026-12-29T10:45:00-06:00"
+          },
+          "matchedTickers": [
+            "GOOGL",
+            "CRWD"
+          ],
+          "tags": [
+            "megacap",
+            "software",
+            "cybersecurity"
           ],
           "offWatchlistMentions": []
         }
       ]
     }
   ],
-  "watchlistTickerCount": 493,
-  "itemCount": 5,
-  "matchedTickerCount": 19
+  "watchlistTickerCount": 495,
+  "itemCount": 8,
+  "matchedTickerCount": 20
 }

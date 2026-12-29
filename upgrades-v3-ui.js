@@ -160,7 +160,7 @@
       banner.innerHTML =
         '<div class="v3-card-head">' +
           '<div>' +
-            '<p class="v3-kicker">Bearish Bulls Picks · Dec 28, 2026</p>' +
+            '<p class="v3-kicker">Bearish Bulls Picks · Dec 29, 2026</p>' +
             '<h2 class="v3-title">Today&#39;s Act List &amp; Investor Lenses</h2>' +
             '<p class="v3-sub">' + esc(trendLine) + ' <a href="#/trends">Open full Market Read →</a></p>' +
           '</div>' +
