@@ -1,7 +1,7 @@
 {
   "mode": "lean",
-  "leanRunAt": "2026-12-29T10:53-06:00",
-  "leanRunLabel": "Dec 29, 2026 10:53 AM CT",
+  "leanRunAt": "2026-12-30T10:11-06:00",
+  "leanRunLabel": "Dec 30, 2026 10:11 AM CT",
   "note": "This refresh ran in lean mode: Finviz packs, quotes, scores and top tier, the Act list, the holdings cockpit and the Market read were updated. The sections below were not rebuilt and still show their last full-refresh output.",
   "kept": [
     {
