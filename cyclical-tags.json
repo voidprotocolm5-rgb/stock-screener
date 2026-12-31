@@ -1,16 +1,16 @@
 {
- "asOf": "2026-12-30 10:11 CT",
- "scoresDate": "2026-12-30",
+ "asOf": "2026-12-31 11:48 CT",
+ "scoresDate": "2026-12-31",
  "combinedScoreAvailable": true,
- "boardMedianQST": 53.33,
+ "boardMedianQST": 52.67,
  "medianBasis": "median of the average of the quality, balance-sheet strength and technical family scores, over every scored name that day",
  "cyclicalRule": "Sector is Energy Minerals, Transportation, Non-Energy Minerals or Process Industries, or the ticker is a memory/storage name (MU, SNDK, SKHY, WDC, STX). Same rule as the Dec 15 diagnosis.",
  "actConfirmedRule": "Top tier, not cyclical, and the average of quality, balance-sheet strength and technical is at or above the median of all scored names. Tracked, testing since Dec 15. The Act list is unchanged.",
  "cyclical": [
   "AA",
   "AEM",
+  "AGRO",
   "ATI",
-  "AU",
   "AUGO",
   "B",
   "BP",
@@ -24,8 +24,6 @@
   "CSX",
   "CTVA",
   "CVX",
-  "DAL",
-  "DD",
   "DHT",
   "DK",
   "DMC",
@@ -39,7 +37,6 @@
   "FRO",
   "GFI",
   "GPRE",
-  "HCC",
   "HUBG",
   "IAG",
   "INSW",
@@ -48,7 +45,6 @@
   "KRT",
   "LEU",
   "LPG",
-  "LUV",
   "MP",
   "MPC",
   "MTUS",
@@ -58,31 +54,34 @@
   "PARR",
   "PBF",
   "PFGC",
+  "PPC",
   "PSX",
   "PTEN",
   "RGLD",
-  "RYAAY",
   "SARO",
   "SB",
   "SCZM",
   "SD",
-  "SFL",
   "SHEL",
   "SKHY",
   "SNDK",
   "SOLS",
   "STNG",
   "STX",
+  "TEN",
   "TMC",
   "TRMD",
+  "TS",
   "TTE",
   "TX",
   "UBER",
   "UPS",
   "VLO",
   "WDC",
+  "WDS",
   "WPM",
-  "XOM"
+  "XOM",
+  "YPF"
  ],
  "cyclicalWhy": {
   "AA": [
@@ -91,10 +90,10 @@
   "AEM": [
    "Non-Energy Minerals"
   ],
-  "ATI": [
-   "Non-Energy Minerals"
+  "AGRO": [
+   "Process Industries"
   ],
-  "AU": [
+  "ATI": [
    "Non-Energy Minerals"
   ],
   "AUGO": [
@@ -136,12 +135,6 @@
   "CVX": [
    "Energy Minerals"
   ],
-  "DAL": [
-   "Transportation"
-  ],
-  "DD": [
-   "Process Industries"
-  ],
   "DHT": [
    "Transportation"
   ],
@@ -181,9 +174,6 @@
   "GPRE": [
    "Process Industries"
   ],
-  "HCC": [
-   "Energy Minerals"
-  ],
   "HUBG": [
    "Transportation"
   ],
@@ -206,9 +196,6 @@
    "Non-Energy Minerals"
   ],
   "LPG": [
-   "Transportation"
-  ],
-  "LUV": [
    "Transportation"
   ],
   "MP": [
@@ -238,6 +225,9 @@
   "PFGC": [
    "Transportation"
   ],
+  "PPC": [
+   "Process Industries"
+  ],
   "PSX": [
    "Energy Minerals"
   ],
@@ -246,9 +236,6 @@
   ],
   "RGLD": [
    "Non-Energy Minerals"
-  ],
-  "RYAAY": [
-   "Transportation"
   ],
   "SARO": [
    "Transportation"
@@ -261,9 +248,6 @@
   ],
   "SD": [
    "Energy Minerals"
-  ],
-  "SFL": [
-   "Transportation"
   ],
   "SHEL": [
    "Energy Minerals"
@@ -283,11 +267,17 @@
   "STX": [
    "memory/storage"
   ],
+  "TEN": [
+   "Transportation"
+  ],
   "TMC": [
    "Non-Energy Minerals"
   ],
   "TRMD": [
    "Transportation"
+  ],
+  "TS": [
+   "Non-Energy Minerals"
   ],
   "TTE": [
    "Energy Minerals"
@@ -307,18 +297,24 @@
   "WDC": [
    "memory/storage"
   ],
+  "WDS": [
+   "Energy Minerals"
+  ],
   "WPM": [
    "Non-Energy Minerals"
   ],
   "XOM": [
+   "Energy Minerals"
+  ],
+  "YPF": [
    "Energy Minerals"
   ]
  },
  "cyclicalOnBoard": [
   "AA",
   "AEM",
+  "AGRO",
   "ATI",
-  "AU",
   "AUGO",
   "B",
   "BP",
@@ -332,8 +328,6 @@
   "CSX",
   "CTVA",
   "CVX",
-  "DAL",
-  "DD",
   "DHT",
   "DMC",
   "ECO",
@@ -346,14 +340,11 @@
   "FRO",
   "GFI",
   "GPRE",
-  "HCC",
   "IAG",
   "INSW",
   "KGC",
-  "KRT",
   "LEU",
   "LPG",
-  "LUV",
   "MP",
   "MPC",
   "MU",
@@ -362,40 +353,42 @@
   "PARR",
   "PBF",
   "PFGC",
+  "PPC",
   "PSX",
   "PTEN",
   "RGLD",
-  "RYAAY",
   "SARO",
   "SB",
   "SCZM",
   "SD",
-  "SFL",
   "SHEL",
   "SKHY",
   "SNDK",
   "SOLS",
   "STNG",
   "STX",
+  "TEN",
   "TMC",
   "TRMD",
+  "TS",
   "TTE",
   "TX",
   "UBER",
   "UPS",
   "VLO",
   "WDC",
+  "WDS",
   "WPM",
-  "XOM"
+  "XOM",
+  "YPF"
  ],
  "topTier": [
+  "ABUS",
   "APP",
-  "ASND",
   "BAM",
   "CMBT",
   "DHT",
   "ECO",
-  "ELMT",
   "ETON",
   "EVER",
   "EXEL",
@@ -416,7 +409,6 @@
   "PARR",
   "PAYS",
   "PBF",
-  "PLX",
   "PSX",
   "PTGX",
   "QNST",
@@ -447,8 +439,8 @@
   "VLO"
  ],
  "actConfirmed": [
+  "ABUS",
   "APP",
-  "ASND",
   "BAM",
   "ETON",
   "EVER",
@@ -460,7 +452,6 @@
   "MO",
   "NBIX",
   "PAYS",
-  "PLX",
   "PTGX",
   "QNST",
   "SEZL",
@@ -499,190 +490,180 @@
   }
  },
  "qst": {
+  "ABUS": [
+   93,
+   63,
+   5
+  ],
   "APP": [
    97,
    61,
-   36
-  ],
-  "ASND": [
-   81,
-   58,
-   83
+   47
   ],
   "BAM": [
    74,
    37,
-   83
+   86
   ],
   "CMBT": [
    48,
    38,
-   45
+   47
   ],
   "DHT": [
    70,
    72,
-   55
+   86
   ],
   "ECO": [
    77,
    56,
-   83
-  ],
-  "ELMT": [
-   null,
-   61,
-   null
+   86
   ],
   "ETON": [
    86,
-   53,
-   50
+   54,
+   52
   ],
   "EVER": [
    75,
    75,
-   61
+   66
   ],
   "EXEL": [
    93,
    80,
-   83
+   86
   ],
   "FRO": [
-   77,
-   56,
-   83
+   76,
+   57,
+   86
   ],
   "GFI": [
    85,
-   63,
-   26
+   64,
+   21
   ],
   "GLBE": [
-   62,
+   61,
    59,
-   83
+   86
   ],
   "HALO": [
    81,
    55,
-   83
+   86
   ],
   "HRB": [
    81,
-   66,
-   83
+   65,
+   86
   ],
   "IAG": [
-   78,
+   77,
    61,
-   21
+   18
   ],
   "INSW": [
-   78,
+   77,
    67,
-   83
+   86
   ],
   "IRWD": [
    98,
-   65,
-   61
+   64,
+   66
   ],
   "LPG": [
    71,
-   69,
-   83
+   68,
+   86
   ],
   "MO": [
    90,
    72,
-   83
+   86
   ],
   "MPC": [
    53,
    64,
-   83
+   86
   ],
   "MU": [
    95,
    61,
-   26
+   31
   ],
   "NBIX": [
    78,
    68,
-   83
+   86
   ],
   "OSCR": [
    63,
    41,
-   33
+   31
   ],
   "PARR": [
    56,
    72,
-   38
+   42
   ],
   "PAYS": [
    64,
    67,
-   61
+   52
   ],
   "PBF": [
-   44,
+   45,
    63,
-   61
-  ],
-  "PLX": [
-   76,
-   53,
-   61
+   66
   ],
   "PSX": [
-   45,
+   46,
    69,
-   83
+   86
   ],
   "PTGX": [
    82,
    80,
-   83
+   86
   ],
   "QNST": [
    45,
    62,
-   61
+   66
   ],
   "SEZL": [
    95,
-   63,
-   50
+   64,
+   52
   ],
   "SKHY": [
-   91,
+   92,
    55,
    null
   ],
   "SLDE": [
    95,
    70,
-   83
+   86
   ],
   "STNG": [
    67,
-   78,
-   83
+   77,
+   86
   ],
   "TRMD": [
    62,
    58,
-   83
+   86
   ],
   "VLO": [
    55,
    71,
-   83
+   86
   ]
  }
 }

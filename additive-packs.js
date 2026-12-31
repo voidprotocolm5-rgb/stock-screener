@@ -2,7 +2,7 @@
 window.ADDITIVE_PACKS = {
   "id": "additive-packs",
   "version": "1.0",
-  "generatedAt": "2026-12-30T10:10:20-06:00",
+  "generatedAt": "2026-12-31T11:46:50-06:00",
   "disclaimer": "Research organizer only — not investment advice. Additive Finviz packs; never merge into v2.1 six.",
   "sourceRegistry": "finviz/additive-packs.json",
   "packs": [
@@ -13,11 +13,11 @@ window.ADDITIVE_PACKS = {
       "mode": "strict",
       "count": 3,
       "tickers": [
-        "WSE",
-        "PAY",
+        "PLGO",
+        "NDAQ",
         "PCTY"
       ],
-      "capturedAt": "2026-12-30T10:02:26-06:00",
+      "capturedAt": "2026-12-31T11:39:21-06:00",
       "publicUrl": "https://finviz.com/screener.ashx?v=121&f=cap_smallover,fa_debteq_u1,fa_eps5years_o10,fa_estltgrowth_o10,fa_peg_u2,fa_pfcf_u30,fa_roe_o10,fa_sales5years_o5,sh_avgvol_o200,sh_insiderown_o10,ta_rsi_nob60,ta_sma200_pa,ta_sma50_pa&o=peg",
       "filterHighlight": "keeps sh_insiderown_o10 + fa_pfcf_u30",
       "companyNames": {}
@@ -27,37 +27,44 @@ window.ADDITIVE_PACKS = {
       "name": "TTF×Books FCF Compounder",
       "short": "TTF×FCF",
       "mode": "fcf_no_insider",
-      "count": 14,
+      "count": 15,
       "tickers": [
         "PLGO",
+        "NUE",
         "QNST",
-        "JLL",
         "NXPI",
         "G",
-        "TEL",
         "RGLD",
+        "EXLS",
         "HQY",
-        "PAY",
         "DXCM",
         "FSS",
-        "CTS",
+        "STN",
+        "NDAQ",
+        "ENSG",
         "PCTY",
         "MSA"
       ],
-      "capturedAt": "2026-12-30T10:02:26-06:00",
+      "capturedAt": "2026-12-31T11:39:21-06:00",
       "publicUrl": "https://finviz.com/screener.ashx?v=121&f=cap_smallover,fa_debteq_u1,fa_eps5years_o10,fa_estltgrowth_o10,fa_peg_u2,fa_pfcf_u30,fa_roe_o10,fa_sales5years_o5,sh_avgvol_o200,ta_rsi_nob60,ta_sma200_pa,ta_sma50_pa&o=peg",
       "filterHighlight": "drops sh_insiderown_o10; keeps fa_pfcf_u30",
       "companyNames": {}
     }
   ],
   "tickers": {
-    "CTS": {
+    "DXCM": {
       "packIds": [
         "ttf-books-fcf-compounder"
       ],
       "name": null
     },
-    "DXCM": {
+    "ENSG": {
+      "packIds": [
+        "ttf-books-fcf-compounder"
+      ],
+      "name": null
+    },
+    "EXLS": {
       "packIds": [
         "ttf-books-fcf-compounder"
       ],
@@ -81,13 +88,20 @@ window.ADDITIVE_PACKS = {
       ],
       "name": null
     },
-    "JLL": {
+    "MSA": {
       "packIds": [
         "ttf-books-fcf-compounder"
       ],
       "name": null
     },
-    "MSA": {
+    "NDAQ": {
+      "packIds": [
+        "ttf-books-long-compounder",
+        "ttf-books-fcf-compounder"
+      ],
+      "name": null
+    },
+    "NUE": {
       "packIds": [
         "ttf-books-fcf-compounder"
       ],
@@ -95,13 +109,6 @@ window.ADDITIVE_PACKS = {
     },
     "NXPI": {
       "packIds": [
-        "ttf-books-fcf-compounder"
-      ],
-      "name": null
-    },
-    "PAY": {
-      "packIds": [
-        "ttf-books-long-compounder",
         "ttf-books-fcf-compounder"
       ],
       "name": null
@@ -115,6 +122,7 @@ window.ADDITIVE_PACKS = {
     },
     "PLGO": {
       "packIds": [
+        "ttf-books-long-compounder",
         "ttf-books-fcf-compounder"
       ],
       "name": null
@@ -131,21 +139,15 @@ window.ADDITIVE_PACKS = {
       ],
       "name": null
     },
-    "TEL": {
+    "STN": {
       "packIds": [
         "ttf-books-fcf-compounder"
-      ],
-      "name": null
-    },
-    "WSE": {
-      "packIds": [
-        "ttf-books-long-compounder"
       ],
       "name": null
     }
   },
   "counts": {
     "ttf-books-long-compounder": 3,
-    "ttf-books-fcf-compounder": 14
+    "ttf-books-fcf-compounder": 15
   }
 };

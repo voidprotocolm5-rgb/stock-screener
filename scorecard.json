@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-30T10:12:28-06:00",
- "asOfLabel": "Dec 30, 2026 10:12 AM CT",
- "priceDate": "2026-12-29",
+ "generatedAt": "2026-12-31T11:49:27-06:00",
+ "asOfLabel": "Dec 31, 2026 11:49 AM CT",
+ "priceDate": "2026-12-30",
  "stale": false,
  "staleReason": null,
  "note": "row appended",
@@ -144,26 +144,49 @@
    "staleReason": null,
    "prevHash": "badbc2aef45c75c07bfc7f69b2581d292d07e990b3314d65fcaf3f82fd7161a7",
    "hash": "93e93d60870b66aad7076d56ca69a1ddfefb53dc981779adb28f187202db3b0a"
+  },
+  {
+   "seq": 7,
+   "recordedAt": "2026-12-31T11:49:27-06:00",
+   "recordedLabel": "Dec 31, 2026 11:49 AM CT",
+   "priceDate": "2026-12-30",
+   "priceLabel": "2026-12-30 close",
+   "frozenCore": 101.14,
+   "mqModel": 99.94,
+   "spy": 105.96,
+   "rsp": 103.83,
+   "mqSpy": 105.96,
+   "mqRsp": 103.83,
+   "frozenCoreVsSpy": -4.82,
+   "mqModelVsSpy": -6.02,
+   "sourceSnapshots": {
+    "frozenCore": 1,
+    "mqModel": 1
+   },
+   "stale": false,
+   "staleReason": null,
+   "prevHash": "93e93d60870b66aad7076d56ca69a1ddfefb53dc981779adb28f187202db3b0a",
+   "hash": "988b6a61cc2d1d7cde08d49cc1b516b3bdbcf263fc60ea1116110b0fd9e870e8"
   }
  ],
  "months": [
   {
    "month": "2026-12",
-   "through": "2026-12-29",
+   "through": "2026-12-30",
    "partial": true,
-   "frozenCore": 2.27,
-   "mqModel": 1.86,
-   "spy": 6.93,
-   "rsp": 4.79
+   "frozenCore": 1.14,
+   "mqModel": -0.06,
+   "spy": 5.96,
+   "rsp": 3.83
   }
  ],
  "sinceInception": {
   "inceptionDate": "2026-12-15",
-  "latestDate": "2026-12-29",
-  "frozenCore": 2.27,
-  "mqModel": 1.86,
-  "spy": 6.93,
-  "rsp": 4.79
+  "latestDate": "2026-12-30",
+  "frozenCore": 1.14,
+  "mqModel": -0.06,
+  "spy": 5.96,
+  "rsp": 3.83
  },
  "label": "Tracked / info only. Rules frozen Dec 15, 2026 to Jun 15, 2027.",
  "series": [
@@ -208,6 +231,13 @@
    "mqModel": 101.86,
    "spy": 106.93,
    "rsp": 104.79
+  },
+  {
+   "date": "2026-12-30",
+   "frozenCore": 101.14,
+   "mqModel": 99.94,
+   "spy": 105.96,
+   "rsp": 103.83
   }
  ]
 }

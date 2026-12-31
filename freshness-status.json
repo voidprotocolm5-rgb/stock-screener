@@ -1,14 +1,14 @@
 {
   "id": "freshness-status",
   "timezone": "America/Chicago",
-  "generatedAt": "2026-12-30 10:17:41 CST",
-  "contentDate": "2026-12-30",
+  "generatedAt": "2026-12-31 11:53:15 CST",
+  "contentDate": "2026-12-31",
   "stale": false,
-  "quotesAt": "2026-12-30T10:10:18-06:00",
-  "capturedAt": "2026-12-30T10:01:44-06:00",
-  "marketContentDate": "2026-12-30",
-  "uniqueCount": 494,
-  "quotedCount": 494,
+  "quotesAt": "2026-12-31T11:46:47-06:00",
+  "capturedAt": "2026-12-31T11:38:38-06:00",
+  "marketContentDate": "2026-12-31",
+  "uniqueCount": 464,
+  "quotedCount": 464,
   "core": {
     "finviz_v21": "ok",
     "finviz_additive": "ok",
@@ -91,8 +91,11 @@
     "Dec 29: lean write_status hit its known bug (freshness not written by the script); freshness-status.json rewritten by hand from refresh-lean.log. Quote counts include the tracked holding DLO added from the Yahoo chart API (497/497).",
     "Lean refresh on 2026-12-30: heavy modules were skipped and keep their last outputs (see lean-status.js).",
     "Dec 30: lean write_status hit its known bug (freshness not written by the script); freshness-status.json rewritten by hand from refresh-lean.log. Quote counts include the tracked holding DLO added from the Yahoo chart API (494/494). ROKU and WBD remain last-trade prices because both tickers were delisted after acquisitions.",
-    "Dec 30: yfinance EPS revisions were rate-limited; flags were filled from the public Yahoo Finance analysis pages."
+    "Dec 30: yfinance EPS revisions were rate-limited; flags were filled from the public Yahoo Finance analysis pages.",
+    "Lean refresh on 2026-12-31: heavy modules were skipped and keep their last outputs (see lean-status.js).",
+    "Dec 31: lean write_status hit its known bug (freshness not written by the script); freshness-status.json rewritten by hand from refresh-lean.log. Quote counts include the tracked holding DLO added from the Yahoo chart API (464/464). ROKU and WBD remain last-trade prices because both tickers were delisted after acquisitions.",
+    "Dec 31: yfinance was rate-limited; prices came from the Yahoo chart API backup. EPS revisions were filled from the public Yahoo Finance analysis pages. Last trading day of 2026: NYSE equities run a full session 8:30 AM-3:00 PM CT (bond market closes early 1:00 PM CT); quotes are intraday."
   ],
-  "dataAsOfLabel": "Dec 30, 2026 10:10 AM CT (intraday)",
+  "dataAsOfLabel": "Dec 31, 2026 11:46 AM CT (intraday)",
   "refreshMode": "lean"
 }
